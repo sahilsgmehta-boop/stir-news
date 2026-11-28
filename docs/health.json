@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28T20:22:00Z",
+ "built": "2026-11-28T20:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 52,
+   "fetched": 32,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 51,
-   "kept": 19,
+   "kept": 20,
    "added": 5,
    "error": "",
    "near_misses": [
@@ -102,8 +102,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 73,
-   "kept": 11,
+   "fetched": 94,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -168,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 12,
+   "fetched": 13,
    "kept": 0,
    "added": 0,
    "error": "",
