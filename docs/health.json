@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28T22:52:01Z",
+ "built": "2026-11-28T23:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,12 +58,13 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
-   "kept": 3,
+   "fetched": 50,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
+    "Warsh puts an AI stock slump on the Fed\u2019s what-if list",
     "Week Ahead for FX, Bonds: Key Labor Data in Focus Ahead of Fed\u2019s December Rate Decision",
     "Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle",
     "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
@@ -71,8 +72,7 @@
     "Thanksgiving Inflation, The Fed\u2019s Debt Trap, And Gold\u2019s Eastward Shift",
     "High Inflation Puts Fed\u2019s Credibility On the Line",
     "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
-    "Watch Fed's Dec. Meeting May Mark Turning Point for Markets: Economist",
-    "Fed\u2019s December Rate Hike Is Priced In, but January Remains Uncertain"
+    "Watch Fed's Dec. Meeting May Mark Turning Point for Markets: Economist"
    ]
   },
   {
@@ -124,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 24,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 35,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -160,7 +160,7 @@
     "Bank of England boss warns banks may pass on costs of Labour\u2019s tax hike to customers",
     "Bank of England warns frontier AI could put encryption at risk",
     "Bank of England Governor warns lenders may pass bank tax hike to customers",
-    "What Bank of England report means for mortgages, savings and bills"
+    "December Bank of England Rate Rise Not a Formality After Bailey's Testimony"
    ]
   },
   {
@@ -168,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 11,
+   "fetched": 6,
    "kept": 0,
    "added": 0,
    "error": "",
