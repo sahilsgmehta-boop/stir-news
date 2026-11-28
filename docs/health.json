@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28T23:37:01Z",
+ "built": "2026-11-28T23:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -102,8 +102,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 68,
-   "kept": 10,
+   "fetched": 85,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -114,9 +114,9 @@
     "THINK Ahead: The ECB\u2019s new boss has timing on his side",
     "Spanish economist to succeed Lagarde at the ECB",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
+    "ECB may have to raise rates further as inflation stays above 3%",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "Euro Zone picks Spain's Pablo Hernandez de Cos as next ECB president (VGK:NYSEARCA)",
-    "Spanish central banker Pablo Hern\u00e1ndez de Cos nominated as next ECB president"
+    "Euro Zone picks Spain's Pablo Hernandez de Cos as next ECB president (VGK:NYSEARCA)"
    ]
   },
   {
@@ -124,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 47,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -134,11 +134,11 @@
     "ECB's gender gap set to widen further after Lagarde exit",
     "New ECB leadership inherits a broken playbook",
     "ECB officials signal further rate hikes as inflation remains elevated",
+    "Hern\u00e1ndez de Cos, the pragmatic liberal tapped to head the ECB and take on Europe\u2019s upcoming challenges",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
     "Euro Zone picks Spain's Pablo Hernandez de Cos as next ECB president (VGK:NYSEARCA)",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
-    "EU leaders remain split on long-term budget, discuss Ukraine funding and ECB succession"
+    "European Workers\u2019 AI Use on Par With That of US Peers, ECB Says"
    ]
   },
   {
@@ -168,12 +168,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 6,
+   "fetched": 11,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
+    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
     "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
     "Loonie Steadies as Traders Price December Fed Hike"
    ]
