@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28T22:37:00Z",
+ "built": "2026-11-28T22:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,13 +58,12 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
-   "kept": 4,
+   "fetched": 29,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
-    "Warsh puts an AI stock slump on the Fed\u2019s what-if list",
     "Week Ahead for FX, Bonds: Key Labor Data in Focus Ahead of Fed\u2019s December Rate Decision",
     "Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle",
     "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
@@ -72,7 +71,8 @@
     "Thanksgiving Inflation, The Fed\u2019s Debt Trap, And Gold\u2019s Eastward Shift",
     "High Inflation Puts Fed\u2019s Credibility On the Line",
     "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
-    "Watch Fed's Dec. Meeting May Mark Turning Point for Markets: Economist"
+    "Watch Fed's Dec. Meeting May Mark Turning Point for Markets: Economist",
+    "Fed\u2019s December Rate Hike Is Priced In, but January Remains Uncertain"
    ]
   },
   {
@@ -88,11 +88,11 @@
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
+    "Fed president says central bank has \u2018work to do\u2019 to lower inflation",
     "The Fed is likely to raise rates in December. What it means for your holiday spending",
     "AI boom looms over Warsh's Fed as inflation worries grow",
-    "Fed president says central bank has \u2018work to do\u2019 to lower inflation",
-    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
     "Burghley Capital Says Fed Minutes Favour More Hikes",
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
     "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
     "Barkin sees interest rate hikes ahead, but at a gradual pace"
    ]
@@ -102,8 +102,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 86,
-   "kept": 12,
+   "fetched": 68,
+   "kept": 11,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -114,9 +114,9 @@
     "THINK Ahead: The ECB\u2019s new boss has timing on his side",
     "Spanish economist to succeed Lagarde at the ECB",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "ECB may have to raise rates further as inflation stays above 3%",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "Euro Zone picks Spain's Pablo Hernandez de Cos as next ECB president (VGK:NYSEARCA)"
+    "Euro Zone picks Spain's Pablo Hernandez de Cos as next ECB president (VGK:NYSEARCA)",
+    "Spanish central banker Pablo Hern\u00e1ndez de Cos nominated as next ECB president"
    ]
   },
   {
@@ -125,7 +125,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 23,
-   "kept": 4,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -168,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 7,
+   "fetched": 11,
    "kept": 0,
    "added": 0,
    "error": "",
