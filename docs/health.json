@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T12:07:01Z",
+ "built": "2026-11-29T12:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -80,21 +80,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
-   "kept": 15,
-   "added": 5,
+   "fetched": 100,
+   "kept": 68,
+   "added": 16,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
     "Burghley Capital Says Fed Minutes Favour More Hikes",
-    "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "NY Fed chief warned inflation remains too high, won't rule out back-to-back rate hikes",
-    "AI boom looms over Warsh's Fed as inflation worries grow",
     "The Fed is likely to raise rates in December. What it means for your holiday spending",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Fed governor Waller muddies outlook on possible rate hike later this month"
+    "AI boom looms over Warsh's Fed as inflation worries grow",
+    "NY Fed chief warned inflation remains too high, won't rule out back-to-back rate hikes",
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
+    "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar"
    ]
   },
   {
@@ -102,21 +102,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
-   "kept": 11,
+   "fetched": 39,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
-    "ANALYSIS - ECB's gender gap set to widen further after Lagarde exit",
+    "ECB's gender gap set to widen further after Lagarde exit",
     "Europe Picks a Technocrat for the ECB\u2019s Next Crisis",
     "Sweden signs deal to settle krona payments on the ECB's T2 from 2030",
     "THINK Ahead: The ECB\u2019s new boss has timing on his side",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "ECB may have to raise rates further as inflation stays above 3%",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe"
+    "DAX Rose As Europe Lined Up The Next ECB President"
    ]
   },
   {
@@ -124,21 +124,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
-   "kept": 4,
+   "fetched": 44,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
     "ECB's gender gap set to widen further after Lagarde exit",
     "Interview With Kurier: ECB",
-    "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
+    "New ECB leadership inherits a broken playbook",
     "ECB officials signal further rate hikes as inflation remains elevated",
+    "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
     "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "ECB may have to raise rates further as inflation stays above 3%",
-    "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
-    "Pablo Hern\u00e1ndez de Cos Selected to Lead ECB as Europe Reworks Top Leadership"
+    "EU leaders remain split on long-term budget, discuss Ukraine funding and ECB succession",
+    "Europe Picks a Technocrat for the ECB\u2019s Next Crisis"
    ]
   },
   {
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 20,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -158,9 +158,9 @@
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
     "Sterling Got A Lift As Stocks Rebounded And BoE Talk Softened",
     "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
-    "Bank of England may not enter tightening cycle, says QNB | Gulf Times",
     "Bank of England governor warns banks may raise customer charges to protect profits",
-    "FTSE 100 Climbs to 10,698.81 as Banks Rally on Bank of England Capital Plan and Miners Extend Gains"
+    "FTSE 100 Climbs to 10,698.81 as Banks Rally on Bank of England Capital Plan and Miners Extend Gains",
+    "HMRC late payment interest rates rise to 8% after Bank of England base rate update"
    ]
   },
   {
@@ -168,13 +168,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 10,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
-    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus"
+    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
+    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage"
    ]
   },
   {
