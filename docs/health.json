@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T09:52:01Z",
+ "built": "2026-11-29T10:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 29,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 55,
+   "fetched": 52,
    "kept": 12,
    "added": 0,
    "error": "",
@@ -124,21 +124,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
-   "kept": 4,
+   "fetched": 45,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
-    "Interview With Kurier: ECB",
     "ECB's gender gap set to widen further after Lagarde exit",
-    "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
+    "Interview With Kurier: ECB",
+    "New ECB leadership inherits a broken playbook",
+    "Hern\u00e1ndez de Cos, the pragmatic liberal tapped to head the ECB and take on Europe\u2019s upcoming challenges",
     "ECB officials signal further rate hikes as inflation remains elevated",
+    "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
     "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "EU leaders remain far apart on budget but reach agreement on next ECB president",
-    "ECB: Germany\u2019s control room behind the Spanish presidency",
-    "ECB may have to raise rates further as inflation stays above 3%"
+    "EU leaders remain split on long-term budget, discuss Ukraine funding and ECB succession"
    ]
   },
   {
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 41,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -159,8 +159,8 @@
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
     "The Bank of England has just vindicated my warning over mortgages",
     "Sterling Got A Lift As Stocks Rebounded And BoE Talk Softened",
-    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
-    "Banks may pass on \u00a31.5bn tax rise to customers, warns Bank of England chief"
+    "China is 'one of the bigger risks' to global economy: BoE's Carney",
+    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure"
    ]
   },
   {
@@ -181,11 +181,11 @@
    "id": "gn_snb",
    "name": "Google News: SNB",
    "kind": "news",
-   "ok": true,
-   "fetched": 1,
+   "ok": false,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
+   "error": "feed returned no items",
    "near_misses": []
   },
   {
