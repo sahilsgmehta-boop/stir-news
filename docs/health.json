@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T11:22:00Z",
+ "built": "2026-11-29T11:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 27,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -81,8 +81,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 68,
-   "added": 13,
+   "kept": 69,
+   "added": 14,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
@@ -91,10 +91,10 @@
     "The Fed is likely to raise rates in December. What it means for your holiday spending",
     "AI boom looms over Warsh's Fed as inflation worries grow",
     "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
-    "Fed president says central bank has \u2018work to do\u2019 to lower inflation",
     "Burghley Capital Says Fed Minutes Favour More Hikes",
     "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "Barkin sees interest rate hikes ahead, but at a gradual pace"
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
+    "NY Fed chief warned inflation remains too high, won't rule out back-to-back rate hikes"
    ]
   },
   {
@@ -102,39 +102,51 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
-   "kept": 12,
+   "fetched": 42,
+   "kept": 11,
    "added": 0,
    "error": "",
    "near_misses": [
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
-    "Spain\u2019s Pablo Hern\u00e1ndez de Cos wins race to be next ECB president",
     "ANALYSIS - ECB's gender gap set to widen further after Lagarde exit",
     "Europe Picks a Technocrat for the ECB\u2019s Next Crisis",
     "THINK Ahead: The ECB\u2019s new boss has timing on his side",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "ECB may have to raise rates further as inflation stays above 3%",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "Spanish central banker Pablo Hern\u00e1ndez de Cos nominated as next ECB president"
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
+    "EU leaders remain far apart on budget but reach agreement on next ECB president"
    ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
+   "ok": true,
+   "fetched": 45,
+   "kept": 6,
    "added": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "",
+   "near_misses": [
+    "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
+    "ECB's gender gap set to widen further after Lagarde exit",
+    "Interview With Kurier: ECB",
+    "New ECB leadership inherits a broken playbook",
+    "ECB officials signal further rate hikes as inflation remains elevated",
+    "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
+    "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
+    "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
+    "EU leaders remain split on long-term budget, discuss Ukraine funding and ECB succession",
+    "EU leaders remain far apart on budget but reach agreement on next ECB president"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 33,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -156,13 +168,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 10,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
-    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus"
+    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
+    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage"
    ]
   },
   {
