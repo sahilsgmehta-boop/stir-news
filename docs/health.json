@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T15:37:00Z",
+ "built": "2026-11-29T15:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 47,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -69,12 +69,12 @@
     "Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle",
     "Hotter inflation sharpens debate over the Fed\u2019s next move",
     "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
+    "Will the Fed and BOJ raise rates in December?",
     "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
+    "Fear of the Fed Hurt Gold and Lifted the Dollar",
+    "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
     "Fed\u2019s December Rate Hike Is Priced In, but January Remains Uncertain",
-    "Macro strategist Greg Faranello talks factors determining Fed's rate timeline",
-    "High inflation has puts US Fed\u2019s credibility on the line",
-    "Fed's aggressive rate hikes risk economic downt...",
-    "Thanksgiving Inflation, the Fed\u2019s Debt Trap, and Gold\u2019s Eastward Shift"
+    "Macro strategist Greg Faranello talks factors determining Fed's rate timeline"
    ]
   },
   {
@@ -82,21 +82,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
-   "kept": 16,
-   "added": 6,
+   "fetched": 100,
+   "kept": 68,
+   "added": 17,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "NY Fed chief warned inflation remains too high, won't rule out back-to-back rate hikes",
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
     "The Fed is likely to raise rates in December. What it means for your holiday spending",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Fed governor Waller muddies outlook on possible rate hike later this month",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "WATCH: New Fed chair Kevin Warsh holds first news conference after leaving interest rate unchanged"
+    "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
+    "NY Fed chief warned inflation remains too high, won't rule out back-to-back rate hikes",
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
+    "AI arms race has changed the nature of economic competition, Fed chair warns"
    ]
   },
   {
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 26,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -115,8 +115,8 @@
     "ECB's gender gap set to widen further after Lagarde exit",
     "Europe Picks a Technocrat for the ECB\u2019s Next Crisis",
     "Sweden signs deal to settle krona payments on the ECB's T2 from 2030",
-    "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "Thomas Nagel: AI Consciousness Is \"Just Ridiculous\" (2026)",
+    "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "DAX Rose As Europe Lined Up The Next ECB President"
    ]
@@ -126,7 +126,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 21,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -158,11 +158,11 @@
     "China is 'one of the bigger risks' to global economy: BoE's Carney",
     "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "Bank of England may not enter tightening cycle, says QNB | Gulf Times",
-    "QNB rules out chances BOE could enter tightening cycle",
     "Bank of England governor warns banks may raise customer charges to protect profits",
     "FTSE 100 Climbs to 10,698.81 as Banks Rally on Bank of England Capital Plan and Miners Extend Gains",
     "Pound Gains as BoE Hike Odds Hold Near 80%",
-    "HMRC late payment interest rates rise to 8% after Bank of England base rate update"
+    "HMRC late payment interest rates rise to 8% after Bank of England base rate update",
+    "Bank of England Clarifies Non-Resident Account Classification"
    ]
   },
   {
@@ -170,13 +170,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 4,
+   "fetched": 7,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
-    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus"
+    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
+    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage"
    ]
   },
   {
@@ -337,7 +338,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
