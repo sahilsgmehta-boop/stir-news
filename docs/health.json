@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T00:07:00Z",
+ "built": "2026-11-29T00:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 49,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -80,21 +80,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 65,
-   "added": 10,
+   "fetched": 51,
+   "kept": 19,
+   "added": 4,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
     "Fed president says central bank has \u2018work to do\u2019 to lower inflation",
-    "The Fed is likely to raise rates in December. What it means for your holiday spending",
-    "AI boom looms over Warsh's Fed as inflation worries grow",
     "Burghley Capital Says Fed Minutes Favour More Hikes",
-    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
+    "NY Fed chief warned inflation remains too high, won't rule out back-to-back rate hikes",
+    "AI boom looms over Warsh's Fed as inflation worries grow",
     "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "Barkin sees interest rate hikes ahead, but at a gradual pace"
+    "The Fed is likely to raise rates in December. What it means for your holiday spending",
+    "BlackRock Challenges Fed Rate Path as Williams Keeps Door Open to Back-to-Back Hikes"
    ]
   },
   {
@@ -102,8 +102,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 65,
-   "kept": 10,
+   "fetched": 82,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -114,9 +114,9 @@
     "THINK Ahead: The ECB\u2019s new boss has timing on his side",
     "Spanish economist to succeed Lagarde at the ECB",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
+    "ECB may have to raise rates further as inflation stays above 3%",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "Euro Zone picks Spain's Pablo Hernandez de Cos as next ECB president (VGK:NYSEARCA)",
-    "Spanish central banker Pablo Hern\u00e1ndez de Cos nominated as next ECB president"
+    "Euro Zone picks Spain's Pablo Hernandez de Cos as next ECB president (VGK:NYSEARCA)"
    ]
   },
   {
@@ -124,8 +124,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
-   "kept": 4,
+   "fetched": 23,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 36,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -168,12 +168,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 6,
+   "fetched": 11,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
+    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
     "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
     "Loonie Steadies as Traders Price December Fed Hike"
    ]
