@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T13:22:01Z",
+ "built": "2026-11-29T13:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 26,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -67,12 +67,12 @@
     "Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle",
     "Hotter inflation sharpens debate over the Fed\u2019s next move",
     "Fed's Dec. Meeting May Mark Turning Point for Markets: Economist",
-    "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
     "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
-    "Fear of the Fed Hurt Gold and Lifted the Dollar",
-    "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
+    "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
     "Fed\u2019s December Rate Hike Is Priced In, but January Remains Uncertain",
-    "Macro strategist Greg Faranello talks factors determining Fed's rate timeline"
+    "Macro strategist Greg Faranello talks factors determining Fed's rate timeline",
+    "High inflation has puts US Fed\u2019s credibility on the line",
+    "Fed's Bullard hopes for more trade deals like NAFTA 2.0 to reduce uncertainty"
    ]
   },
   {
@@ -102,8 +102,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
-   "kept": 8,
+   "fetched": 34,
+   "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -114,9 +114,9 @@
     "Sweden signs deal to settle krona payments on the ECB's T2 from 2030",
     "THINK Ahead: The ECB\u2019s new boss has timing on his side",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "ECB may have to raise rates further as inflation stays above 3%",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe"
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
+    "DAX Rose As Europe Lined Up The Next ECB President"
    ]
   },
   {
@@ -124,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 20,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -132,13 +132,13 @@
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
     "ECB's gender gap set to widen further after Lagarde exit",
     "Interview With Kurier: ECB",
+    "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
     "ECB officials signal further rate hikes as inflation remains elevated",
     "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
-    "The Bank of Spain highlights the suitability of Hern\u00e1ndez de Cos to lead the challenges of the ECB",
-    "De Cos to replace Lagarde as ECB president from February 2027"
+    "The Bank of Spain highlights the suitability of Hern\u00e1ndez de Cos to lead the challenges of the ECB"
    ]
   },
   {
@@ -147,7 +147,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 27,
-   "kept": 1,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -168,14 +168,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 8,
+   "fetched": 4,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
-    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
-    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage"
+    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus"
    ]
   },
   {
@@ -335,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
