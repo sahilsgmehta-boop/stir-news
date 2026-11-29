@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T08:37:00Z",
+ "built": "2026-11-29T08:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 46,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -82,7 +82,7 @@
    "ok": true,
    "fetched": 43,
    "kept": 15,
-   "added": 4,
+   "added": 5,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 55,
+   "fetched": 50,
    "kept": 12,
    "added": 0,
    "error": "",
@@ -110,13 +110,13 @@
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
     "Spain\u2019s Pablo Hern\u00e1ndez de Cos wins race to be next ECB president",
+    "ANALYSIS - ECB's gender gap set to widen further after Lagarde exit",
     "What the ECB\u2019s new leadership could mean for interest rates",
     "Europe Picks a Technocrat for the ECB\u2019s Next Crisis",
     "THINK Ahead: The ECB\u2019s new boss has timing on his side",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "ECB may have to raise rates further as inflation stays above 3%",
-    "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "Spanish central banker Pablo Hern\u00e1ndez de Cos nominated as next ECB president"
+    "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president"
    ]
   },
   {
@@ -124,16 +124,16 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 6,
+   "fetched": 24,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
     "Interview With Kurier: ECB",
     "ECB's gender gap set to widen further after Lagarde exit",
-    "ECB officials signal further rate hikes as inflation remains elevated",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
+    "ECB officials signal further rate hikes as inflation remains elevated",
     "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "EU leaders remain far apart on budget but reach agreement on next ECB president",
@@ -146,20 +146,20 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 34,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of England flags opaque AI financing as systemic threat",
-    "BoE warns AI financing is deepening links across markets",
     "Bank of England flags AI and quantum risks to financial encryption",
-    "What Bank of England report means for mortgages, savings and bills",
+    "Bank of England boss warns banks may pass on costs of Labour\u2019s tax hike to customers",
     "Bank of England warns frontier AI could put encryption at risk",
     "Bank of England Governor warns lenders may pass bank tax hike to customers",
     "December Bank of England Rate Rise Not a Formality After Bailey's Testimony",
     "Lloyds to capture most of \u00a34bn prize from Bank of England shakeup",
-    "Bank of England boss warns banks may pass on costs of Labour\u2019s tax hike to customers",
+    "What Bank of England report means for mortgages, savings and bills",
+    "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
     "The Bank of England has just vindicated my warning over mortgages"
    ]
   },
@@ -168,13 +168,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 10,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
-    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus"
+    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
+    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage"
    ]
   },
   {
@@ -265,7 +266,7 @@
    "ok": true,
    "fetched": 50,
    "kept": 15,
-   "added": 8,
+   "added": 9,
    "error": ""
   },
   {
