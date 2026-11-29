@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T13:52:01Z",
+ "built": "2026-11-29T14:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -51,14 +51,16 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "A stock-market bottom could be forming \u2014 but the Fed remains a wild card"
+   ]
   },
   {
    "id": "gn_fed",
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 26,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -68,11 +70,11 @@
     "Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle",
     "Hotter inflation sharpens debate over the Fed\u2019s next move",
     "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
-    "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
-    "Fear of the Fed Hurt Gold and Lifted the Dollar",
-    "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
     "Fed\u2019s December Rate Hike Is Priced In, but January Remains Uncertain",
-    "Macro strategist Greg Faranello talks factors determining Fed's rate timeline"
+    "Macro strategist Greg Faranello talks factors determining Fed's rate timeline",
+    "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
+    "High inflation has puts US Fed\u2019s credibility on the line",
+    "Fed's Bullard hopes for more trade deals like NAFTA 2.0 to reduce uncertainty"
    ]
   },
   {
@@ -102,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 43,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -112,11 +114,11 @@
     "ECB's gender gap set to widen further after Lagarde exit",
     "Europe Picks a Technocrat for the ECB\u2019s Next Crisis",
     "Sweden signs deal to settle krona payments on the ECB's T2 from 2030",
-    "THINK Ahead: The ECB\u2019s new boss has timing on his side",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
+    "New ECB leadership inherits a broken playbook",
     "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
-    "DAX Rose As Europe Lined Up The Next ECB President"
+    "DAX Rose As Europe Lined Up The Next ECB President",
+    "Eurozone leaders back Hern\u00e1ndez de Cos as next ECB chief, reports say"
    ]
   },
   {
@@ -124,7 +126,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 19,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -132,13 +134,13 @@
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
     "ECB's gender gap set to widen further after Lagarde exit",
     "Interview With Kurier: ECB",
-    "New ECB leadership inherits a broken playbook",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "ECB officials signal further rate hikes as inflation remains elevated",
-    "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
     "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "EU leaders remain split on long-term budget, discuss Ukraine funding and ECB succession"
+    "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
+    "The Bank of Spain highlights the suitability of Hern\u00e1ndez de Cos to lead the challenges of the ECB",
+    "De Cos to replace Lagarde as ECB president from February 2027"
    ]
   },
   {
@@ -146,15 +148,17 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 28,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
-    "What Bank of England report means for mortgages, savings and bills",
     "Bank of England warns frontier AI could put encryption at risk",
     "The Bank of England has just vindicated my warning over mortgages",
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
+    "China is 'one of the bigger risks' to global economy: BoE's Carney",
+    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
+    "Bank of England may not enter tightening cycle, says QNB | Gulf Times",
     "Bank of England governor warns banks may raise customer charges to protect profits",
     "FTSE 100 Climbs to 10,698.81 as Banks Rally on Bank of England Capital Plan and Miners Extend Gains",
     "Pound Gains as BoE Hike Odds Hold Near 80%",
@@ -197,7 +201,6 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "The new ECB team could quickly be tested",
     "Bank of England to defy market pricing and stick with gradual tightening",
     "Pablo Hern\u00e1ndez de Cos wins race for ECB presidency",
     "Pablo Hern\u00e1ndez de Cos: the \u2018consensus-builder\u2019 taking over the ECB",
