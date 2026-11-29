@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T18:39:49Z",
+ "built": "2026-11-29T18:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 55,
+   "fetched": 56,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -74,7 +74,7 @@
     "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
     "Fed\u2019s December Rate Hike Is Priced In, but January Remains Uncertain",
     "Macro strategist Greg Faranello talks factors determining Fed's rate timeline",
-    "Fed Rate Hike Bets Harden as Inflation Hits 3.8% and Tech Stocks Slide"
+    "Fed December Rate Hike Looms as Core Inflation Climbs to 3.3%: The Numbers"
    ]
   },
   {
@@ -82,21 +82,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
-   "kept": 16,
-   "added": 6,
+   "fetched": 100,
+   "kept": 69,
+   "added": 15,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
-    "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "NY Fed chief warned inflation remains too high, won't rule out back-to-back rate hikes",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "Fed governor Waller muddies outlook on possible rate hike later this month",
+    "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
     "The Fed is likely to raise rates in December. What it means for your holiday spending",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed"
+    "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
+    "NY Fed chief warned inflation remains too high, won't rule out back-to-back rate hikes",
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
+    "AI arms race has changed the nature of economic competition, Fed chair warns"
    ]
   },
   {
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 23,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -112,8 +112,8 @@
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
+    "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic",
     "ANALYSIS - ECB's gender gap set to widen further after Lagarde exit",
-    "Sweden signs deal to settle krona payments on the ECB's T2 from 2030",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "Thomas Nagel: AI Consciousness Is \"Just Ridiculous\" (2026)",
     "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
@@ -126,7 +126,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 34,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -148,7 +148,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 22,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -161,8 +161,7 @@
     "Pound Gains as BoE Hike Odds Hold Near 80%",
     "HMRC late payment interest rates rise to 8% after Bank of England base rate update",
     "Bank of England Clarifies Non-Resident Account Classification",
-    "Bank of England proposes further 30 basis point cut to UK bank capital rules",
-    "Bank of England Delivers Worrying News for Anyone With a Mortgage or Savings"
+    "Bank of England proposes further 30 basis point cut to UK bank capital rules"
    ]
   },
   {
@@ -170,14 +169,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 9,
+   "fetched": 8,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
-    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage",
-    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus"
+    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage"
    ]
   },
   {
@@ -338,7 +336,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
