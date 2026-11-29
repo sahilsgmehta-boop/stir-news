@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T01:37:00Z",
+ "built": "2026-11-29T01:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,21 +58,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
-   "kept": 3,
+   "fetched": 49,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "Week Ahead for FX, Bonds: Key Labor Data in Focus Ahead of Fed\u2019s December Rate Decision",
     "Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle",
-    "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
     "Fed's Dec. Meeting May Mark Turning Point for Markets: Economist",
+    "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
     "The Fed\u2019s Preferred Inflation Gauge Just Hit a Level Not Seen Since 2023, and It\u2019s Bad News for Wall Street",
     "Thanksgiving Inflation, The Fed\u2019s Debt Trap, And Gold\u2019s Eastward Shift",
     "High Inflation Puts Fed\u2019s Credibility On the Line",
     "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
-    "Fed\u2019s December Rate Hike Is Priced In, but January Remains Uncertain"
+    "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In"
    ]
   },
   {
@@ -124,21 +124,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
-   "kept": 4,
+   "fetched": 45,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
     "Interview With Kurier: ECB",
     "ECB's gender gap set to widen further after Lagarde exit",
+    "New ECB leadership inherits a broken playbook",
+    "Hern\u00e1ndez de Cos, the pragmatic liberal tapped to head the ECB and take on Europe\u2019s upcoming challenges",
     "ECB officials signal further rate hikes as inflation remains elevated",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
     "Euro Zone picks Spain's Pablo Hernandez de Cos as next ECB president (VGK:NYSEARCA)",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "EU leaders remain far apart on budget but reach agreement on next ECB president",
-    "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
-    "ECB: Germany\u2019s control room behind the Spanish presidency"
+    "European Workers\u2019 AI Use on Par With That of US Peers, ECB Says"
    ]
   },
   {
@@ -146,20 +146,20 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 34,
    "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of England to defy market pricing and stick with gradual tightening",
-    "Banks may pass on \u00a31.5bn tax rise to customers, warns Bank of England chief",
     "Bank of England boss warns AI must benefit humans",
+    "Banks may pass on \u00a31.5bn tax rise to customers, warns Bank of England chief",
     "Bank of England flags opaque AI financing as systemic threat",
     "BoE warns AI financing is deepening links across markets",
     "Bank of England flags AI and quantum risks to financial encryption",
     "Bank of England boss warns banks may pass on costs of Labour\u2019s tax hike to customers",
-    "Bank of England Governor warns lenders may pass bank tax hike to customers",
     "Bank of England warns frontier AI could put encryption at risk",
+    "Bank of England Governor warns lenders may pass bank tax hike to customers",
     "What Bank of England report means for mortgages, savings and bills"
    ]
   },
