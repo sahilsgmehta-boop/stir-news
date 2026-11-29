@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T07:37:01Z",
+ "built": "2026-11-29T07:39:56Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,11 +57,23 @@
    "id": "gn_fed",
    "name": "Google News: Fed",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
+   "ok": true,
+   "fetched": 30,
+   "kept": 4,
    "added": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "",
+   "near_misses": [
+    "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
+    "Week Ahead for FX, Bonds: Key Labor Data in Focus Ahead of Fed\u2019s December Rate Decision",
+    "Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle",
+    "Hotter inflation sharpens debate over the Fed\u2019s next move",
+    "Fed's Dec. Meeting May Mark Turning Point for Markets: Economist",
+    "The Fed\u2019s Preferred Inflation Gauge Just Hit a Level Not Seen Since 2023, and It\u2019s Bad News for Wall Street",
+    "High Inflation Puts Fed\u2019s Credibility On the Line",
+    "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
+    "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
+    "Fed\u2019s December Rate Hike Is Priced In, but January Remains Uncertain"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -90,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 57,
    "kept": 12,
    "added": 0,
    "error": "",
@@ -102,9 +114,9 @@
     "Europe Picks a Technocrat for the ECB\u2019s Next Crisis",
     "THINK Ahead: The ECB\u2019s new boss has timing on his side",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
+    "ECB may have to raise rates further as inflation stays above 3%",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "Spanish central banker Pablo Hern\u00e1ndez de Cos nominated as next ECB president",
-    "Spain\u2019s Pablo Hernandez de Cos set to succeed Christine Lagarde as ECB president"
+    "Spanish central banker Pablo Hern\u00e1ndez de Cos nominated as next ECB president"
    ]
   },
   {
@@ -112,21 +124,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
-   "kept": 4,
+   "fetched": 45,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
     "Interview With Kurier: ECB",
     "ECB's gender gap set to widen further after Lagarde exit",
-    "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
+    "New ECB leadership inherits a broken playbook",
+    "Hern\u00e1ndez de Cos, the pragmatic liberal tapped to head the ECB and take on Europe\u2019s upcoming challenges",
     "ECB officials signal further rate hikes as inflation remains elevated",
+    "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
     "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "EU leaders remain far apart on budget but reach agreement on next ECB president",
-    "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
-    "ECB: Germany\u2019s control room behind the Spanish presidency"
+    "European Workers\u2019 AI Use on Par With That of US Peers, ECB Says"
    ]
   },
   {
@@ -134,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 27,
    "kept": 1,
    "added": 0,
    "error": "",
