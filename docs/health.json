@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T11:52:00Z",
+ "built": "2026-11-29T12:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -80,21 +80,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 69,
-   "added": 14,
+   "fetched": 42,
+   "kept": 15,
+   "added": 5,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "The Fed is likely to raise rates in December. What it means for your holiday spending",
-    "AI boom looms over Warsh's Fed as inflation worries grow",
-    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
     "Burghley Capital Says Fed Minutes Favour More Hikes",
     "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "Barkin sees interest rate hikes ahead, but at a gradual pace",
-    "NY Fed chief warned inflation remains too high, won't rule out back-to-back rate hikes"
+    "NY Fed chief warned inflation remains too high, won't rule out back-to-back rate hikes",
+    "AI boom looms over Warsh's Fed as inflation worries grow",
+    "The Fed is likely to raise rates in December. What it means for your holiday spending",
+    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
+    "Fed governor Waller muddies outlook on possible rate hike later this month"
    ]
   },
   {
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 41,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -124,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 22,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -132,8 +132,8 @@
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
     "ECB's gender gap set to widen further after Lagarde exit",
     "Interview With Kurier: ECB",
-    "ECB officials signal further rate hikes as inflation remains elevated",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
+    "ECB officials signal further rate hikes as inflation remains elevated",
     "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "ECB may have to raise rates further as inflation stays above 3%",
@@ -145,11 +145,23 @@
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
+   "ok": true,
+   "fetched": 30,
+   "kept": 1,
    "added": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "",
+   "near_misses": [
+    "What Bank of England report means for mortgages, savings and bills",
+    "Bank of England warns frontier AI could put encryption at risk",
+    "December Bank of England Rate Rise Not a Formality After Bailey's Testimony",
+    "The Bank of England has just vindicated my warning over mortgages",
+    "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
+    "Sterling Got A Lift As Stocks Rebounded And BoE Talk Softened",
+    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
+    "Bank of England may not enter tightening cycle, says QNB | Gulf Times",
+    "Bank of England governor warns banks may raise customer charges to protect profits",
+    "FTSE 100 Climbs to 10,698.81 as Banks Rally on Bank of England Capital Plan and Miners Extend Gains"
+   ]
   },
   {
    "id": "gn_boc",
@@ -322,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
