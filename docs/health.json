@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T12:52:00Z",
+ "built": "2026-11-29T13:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 24,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -70,9 +70,9 @@
     "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
     "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
     "Fed\u2019s December Rate Hike Is Priced In, but January Remains Uncertain",
-    "What the Fed's December hike means for the Australian Dollar's bounce",
     "Macro strategist Greg Faranello talks factors determining Fed's rate timeline",
-    "What a Surprise GDP Upgrade Means for the Fed's December Decision"
+    "High inflation has puts US Fed\u2019s credibility on the line",
+    "Fed's Bullard hopes for more trade deals like NAFTA 2.0 to reduce uncertainty"
    ]
   },
   {
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 34,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -124,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 43,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -132,12 +132,12 @@
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
     "ECB's gender gap set to widen further after Lagarde exit",
     "Interview With Kurier: ECB",
-    "New ECB leadership inherits a broken playbook",
     "ECB officials signal further rate hikes as inflation remains elevated",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
     "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "Europe Picks a Technocrat for the ECB\u2019s Next Crisis",
+    "Breakingviews - COMMENTARY: New ECB leadership inherits a broken playbook",
     "EU leaders remain split on long-term budget, discuss Ukraine funding and ECB succession"
    ]
   },
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 27,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -156,8 +156,10 @@
     "The Bank of England has just vindicated my warning over mortgages",
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
     "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
+    "Bank of England may not enter tightening cycle, says QNB | Gulf Times",
     "Bank of England governor warns banks may raise customer charges to protect profits",
     "FTSE 100 Climbs to 10,698.81 as Banks Rally on Bank of England Capital Plan and Miners Extend Gains",
+    "Pound Gains as BoE Hike Odds Hold Near 80%",
     "HMRC late payment interest rates rise to 8% after Bank of England base rate update"
    ]
   },
@@ -166,14 +168,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 9,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
-    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
-    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage"
+    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus"
    ]
   },
   {
@@ -334,7 +335,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
