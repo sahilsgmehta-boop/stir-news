@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T10:52:01Z",
+ "built": "2026-11-29T11:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 48,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -69,10 +69,10 @@
     "Hotter inflation sharpens debate over the Fed\u2019s next move",
     "Fed's Dec. Meeting May Mark Turning Point for Markets: Economist",
     "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
-    "High Inflation Puts Fed\u2019s Credibility On the Line",
     "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
     "Fed\u2019s December Rate Hike Is Priced In, but January Remains Uncertain",
-    "What the Fed's December hike means for the Australian Dollar's bounce"
+    "What the Fed's December hike means for the Australian Dollar's bounce",
+    "Macro strategist Greg Faranello talks factors determining Fed's rate timeline"
    ]
   },
   {
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 49,
    "kept": 12,
    "added": 0,
    "error": "",
@@ -111,12 +111,12 @@
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
     "Spain\u2019s Pablo Hern\u00e1ndez de Cos wins race to be next ECB president",
     "ANALYSIS - ECB's gender gap set to widen further after Lagarde exit",
-    "Europe Picks a Technocrat for the ECB\u2019s Next Crisis",
     "THINK Ahead: The ECB\u2019s new boss has timing on his side",
-    "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "ECB may have to raise rates further as inflation stays above 3%",
+    "Europe Picks a Technocrat for the ECB\u2019s Next Crisis",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "Spanish central banker Pablo Hern\u00e1ndez de Cos nominated as next ECB president"
+    "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
+    "Spanish central banker Pablo Hern\u00e1ndez de Cos nominated as next ECB president",
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe"
    ]
   },
   {
@@ -124,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 24,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 24,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -154,13 +154,13 @@
     "What Bank of England report means for mortgages, savings and bills",
     "Bank of England warns frontier AI could put encryption at risk",
     "December Bank of England Rate Rise Not a Formality After Bailey's Testimony",
-    "Lloyds to capture most of \u00a34bn prize from Bank of England shakeup",
     "Bank of England boss warns banks may pass on costs of Labour\u2019s tax hike to customers",
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
     "The Bank of England has just vindicated my warning over mortgages",
     "Sterling Got A Lift As Stocks Rebounded And BoE Talk Softened",
     "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
-    "Bank of England may not enter tightening cycle, says QNB | Gulf Times"
+    "Banks may pass on \u00a31.5bn tax rise to customers, warns Bank of England chief",
+    "Bank of England governor warns banks may raise customer charges to protect profits"
    ]
   },
   {
@@ -168,13 +168,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 10,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
-    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus"
+    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
+    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage"
    ]
   },
   {
