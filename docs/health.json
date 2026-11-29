@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T23:37:01Z",
+ "built": "2026-11-29T23:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 52,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -68,13 +68,13 @@
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
-    "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
-    "Fed's aggressive rate hikes risk economic downt...",
     "Will the Fed and BOJ raise rates in December?",
-    "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
     "US Fed enters quiet period ahead of rate decision \u2014 The National",
+    "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
+    "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
     "Fed December Rate Hike Looms as Core Inflation Climbs to 3.3%: The Numbers",
-    "Thanksgiving Inflation, the Fed\u2019s Debt Trap, and Gold\u2019s Eastward Shift"
+    "Fed's aggressive rate hikes risk economic downt...",
+    "US Fed enters quiet period as policymakers see inflation broadening"
    ]
   },
   {
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 75,
+   "kept": 74,
    "added": 29,
    "error": "",
    "near_misses": [
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 22,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -126,7 +126,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 27,
+   "fetched": 26,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -144,18 +144,16 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 15,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
     "Bank of England Warns AI Could Weaken Financial Encryption",
-    "QNB Rules Out Chances BOE Could Enter Tightening Cycle",
     "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "Bank of England Moves Toward Minimum Gilt Repo Haircuts",
     "HMRC late payment interest rates rise to 8% after Bank of England base rate update",
-    "Bank of England Clarifies Non-Resident Account Classification",
     "Bank of England proposes further 30 basis point cut to UK bank capital rules",
     "Bank of England Delivers Worrying News for Anyone With a Mortgage or Savings"
    ]
@@ -165,13 +163,12 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 8,
+   "fetched": 4,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
-    "USD/CAD pares three-week rally as BoC hawkishness and US yields steer focus to December rates"
+    "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world"
    ]
   },
   {
