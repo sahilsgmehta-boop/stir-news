@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T11:37:00Z",
+ "built": "2026-11-29T11:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -111,12 +111,12 @@
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
     "ANALYSIS - ECB's gender gap set to widen further after Lagarde exit",
     "Europe Picks a Technocrat for the ECB\u2019s Next Crisis",
+    "Sweden signs deal to settle krona payments on the ECB's T2 from 2030",
     "THINK Ahead: The ECB\u2019s new boss has timing on his side",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "ECB may have to raise rates further as inflation stays above 3%",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
-    "EU leaders remain far apart on budget but reach agreement on next ECB president"
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe"
    ]
   },
   {
@@ -124,58 +124,45 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 6,
+   "fetched": 23,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
     "ECB's gender gap set to widen further after Lagarde exit",
     "Interview With Kurier: ECB",
-    "New ECB leadership inherits a broken playbook",
     "ECB officials signal further rate hikes as inflation remains elevated",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
     "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "EU leaders remain split on long-term budget, discuss Ukraine funding and ECB succession",
-    "EU leaders remain far apart on budget but reach agreement on next ECB president"
+    "ECB may have to raise rates further as inflation stays above 3%",
+    "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
+    "Pablo Hern\u00e1ndez de Cos Selected to Lead ECB as Europe Reworks Top Leadership"
    ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
-   "ok": true,
-   "fetched": 33,
-   "kept": 1,
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of England boss warns banks may pass on costs of Labour\u2019s tax hike to customers",
-    "Bank of England warns frontier AI could put encryption at risk",
-    "December Bank of England Rate Rise Not a Formality After Bailey's Testimony",
-    "What Bank of England report means for mortgages, savings and bills",
-    "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
-    "The Bank of England has just vindicated my warning over mortgages",
-    "Sterling Got A Lift As Stocks Rebounded And BoE Talk Softened",
-    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
-    "Bank of England may not enter tightening cycle, says QNB | Gulf Times",
-    "Bank of England governor warns banks may raise customer charges to protect profits"
-   ]
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 10,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
-    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
-    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage"
+    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus"
    ]
   },
   {
@@ -335,7 +322,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
