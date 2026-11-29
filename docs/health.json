@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T08:07:01Z",
+ "built": "2026-11-29T08:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,23 +57,11 @@
    "id": "gn_fed",
    "name": "Google News: Fed",
    "kind": "news",
-   "ok": true,
-   "fetched": 30,
-   "kept": 4,
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
-    "Week Ahead for FX, Bonds: Key Labor Data in Focus Ahead of Fed\u2019s December Rate Decision",
-    "Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle",
-    "Hotter inflation sharpens debate over the Fed\u2019s next move",
-    "Fed's Dec. Meeting May Mark Turning Point for Markets: Economist",
-    "The Fed\u2019s Preferred Inflation Gauge Just Hit a Level Not Seen Since 2023, and It\u2019s Bad News for Wall Street",
-    "High Inflation Puts Fed\u2019s Credibility On the Line",
-    "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
-    "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
-    "Fed\u2019s December Rate Hike Is Priced In, but January Remains Uncertain"
-   ]
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gn_fed2",
@@ -82,7 +70,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 69,
-   "added": 15,
+   "added": 13,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
@@ -102,7 +90,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 50,
    "kept": 12,
    "added": 0,
    "error": "",
@@ -116,7 +104,7 @@
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
     "Spanish central banker Pablo Hern\u00e1ndez de Cos nominated as next ECB president",
-    "Spain\u2019s Pablo Hernandez de Cos set to succeed Christine Lagarde as ECB president"
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe"
    ]
   },
   {
@@ -124,21 +112,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 6,
+   "fetched": 24,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
     "Interview With Kurier: ECB",
     "ECB's gender gap set to widen further after Lagarde exit",
-    "ECB officials signal further rate hikes as inflation remains elevated",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
+    "ECB officials signal further rate hikes as inflation remains elevated",
     "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "EU leaders remain far apart on budget but reach agreement on next ECB president",
-    "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
-    "ECB: Germany\u2019s control room behind the Spanish presidency"
+    "ECB: Germany\u2019s control room behind the Spanish presidency",
+    "ECB may have to raise rates further as inflation stays above 3%"
    ]
   },
   {
@@ -146,7 +134,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 23,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -155,12 +143,12 @@
     "BoE warns AI financing is deepening links across markets",
     "Bank of England flags AI and quantum risks to financial encryption",
     "What Bank of England report means for mortgages, savings and bills",
-    "Bank of England boss warns banks may pass on costs of Labour\u2019s tax hike to customers",
     "Bank of England warns frontier AI could put encryption at risk",
     "Bank of England Governor warns lenders may pass bank tax hike to customers",
     "December Bank of England Rate Rise Not a Formality After Bailey's Testimony",
     "Lloyds to capture most of \u00a34bn prize from Bank of England shakeup",
-    "Bank of England puts AI hyperscaler exposure above $4 trillion"
+    "Bank of England boss warns banks may pass on costs of Labour\u2019s tax hike to customers",
+    "The Bank of England has just vindicated my warning over mortgages"
    ]
   },
   {
@@ -168,14 +156,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 10,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
-    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
-    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage"
+    "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus"
    ]
   },
   {
