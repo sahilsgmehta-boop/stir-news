@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T00:52:00Z",
+ "built": "2026-11-29T01:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,8 +58,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
-   "kept": 4,
+   "fetched": 48,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -68,11 +68,11 @@
     "Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle",
     "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
     "Fed's Dec. Meeting May Mark Turning Point for Markets: Economist",
-    "The Fed's Preferred Inflation Gauge Just Hit a Level Not Seen Since 2023, and It's Bad News for Wall Street",
+    "The Fed\u2019s Preferred Inflation Gauge Just Hit a Level Not Seen Since 2023, and It\u2019s Bad News for Wall Street",
     "Thanksgiving Inflation, The Fed\u2019s Debt Trap, And Gold\u2019s Eastward Shift",
     "High Inflation Puts Fed\u2019s Credibility On the Line",
     "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
-    "What the Fed's December hike means for the Australian Dollar's bounce"
+    "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In"
    ]
   },
   {
@@ -124,21 +124,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
-   "kept": 6,
+   "fetched": 24,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
     "Interview With Kurier: ECB",
     "ECB's gender gap set to widen further after Lagarde exit",
-    "New ECB leadership inherits a broken playbook",
     "ECB officials signal further rate hikes as inflation remains elevated",
-    "Hern\u00e1ndez de Cos, the pragmatic liberal tapped to head the ECB and take on Europe\u2019s upcoming challenges",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
     "Euro Zone picks Spain's Pablo Hernandez de Cos as next ECB president (VGK:NYSEARCA)",
+    "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "European Workers\u2019 AI Use on Par With That of US Peers, ECB Says"
+    "EU leaders remain far apart on budget but reach agreement on next ECB president",
+    "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift"
    ]
   },
   {
@@ -168,13 +168,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 6,
+   "fetched": 11,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
     "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
+    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage",
     "Loonie Steadies as Traders Price December Fed Hike"
    ]
   },
