@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T05:07:00Z",
+ "built": "2026-11-29T05:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 46,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -103,7 +103,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 62,
-   "kept": 11,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -137,8 +137,8 @@
     "ECB officials signal further rate hikes as inflation remains elevated",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
     "Euro Zone picks Spain's Pablo Hernandez de Cos as next ECB president (VGK:NYSEARCA)",
-    "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
-    "European Workers\u2019 AI Use on Par With That of US Peers, ECB Says"
+    "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
+    "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits"
    ]
   },
   {
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 29,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -168,15 +168,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 10,
+   "fetched": 9,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
     "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
-    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage",
-    "Loonie Steadies as Traders Price December Fed Hike"
+    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage"
    ]
   },
   {
