@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T04:22:00Z",
+ "built": "2026-11-29T04:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,9 +58,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 3,
-   "added": 0,
+   "fetched": 31,
+   "kept": 4,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
@@ -102,8 +102,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 64,
-   "kept": 11,
+   "fetched": 77,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -115,8 +115,8 @@
     "THINK Ahead: The ECB\u2019s new boss has timing on his side",
     "Spanish economist to succeed Lagarde at the ECB",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "Euro Zone picks Spain's Pablo Hernandez de Cos as next ECB president (VGK:NYSEARCA)"
+    "ECB may have to raise rates further as inflation stays above 3%",
+    "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president"
    ]
   },
   {
@@ -124,21 +124,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 6,
+   "fetched": 23,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
     "Interview With Kurier: ECB",
     "ECB's gender gap set to widen further after Lagarde exit",
-    "New ECB leadership inherits a broken playbook",
-    "Hern\u00e1ndez de Cos, the pragmatic liberal tapped to head the ECB and take on Europe\u2019s upcoming challenges",
     "ECB officials signal further rate hikes as inflation remains elevated",
     "E.U. leaders nominated Pablo Hern\u00e1ndez de Cos as next ECB president",
     "Euro Zone picks Spain's Pablo Hernandez de Cos as next ECB president (VGK:NYSEARCA)",
-    "European Workers\u2019 AI Use on Par With That of US Peers, ECB Says",
-    "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits"
+    "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
+    "EU leaders remain far apart on budget but reach agreement on next ECB president",
+    "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
+    "ECB: Germany\u2019s control room behind the Spanish presidency"
    ]
   },
   {
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 29,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -168,13 +168,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 11,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
     "Canadian Dollar draws support from BoC rate hike bets, jobs data in focus",
+    "Canadian Dollar finds support in BoC rate hike expectations as jobs data take centre stage",
     "Loonie Steadies as Traders Price December Fed Hike"
    ]
   },
