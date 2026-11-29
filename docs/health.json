@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T16:22:01Z",
+ "built": "2026-11-29T16:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,21 +60,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 27,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle",
-    "Hotter inflation sharpens debate over the Fed\u2019s next move",
-    "Macro Strategist Greg Faranello Talks Factors Determining Fed\u2019s Rate Timeline",
     "Will the Fed and BOJ raise rates in December?",
     "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
-    "Fear of the Fed Hurt Gold and Lifted the Dollar",
     "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
     "Fed\u2019s December Rate Hike Is Priced In, but January Remains Uncertain",
-    "Macro strategist Greg Faranello talks factors determining Fed's rate timeline"
+    "Macro strategist Greg Faranello talks factors determining Fed's rate timeline",
+    "Fed Rate Hike Bets Harden as Inflation Hits 3.8% and Tech Stocks Slide",
+    "Fed December Rate Hike Looms as Core Inflation Climbs to 3.3%: The Numbers",
+    "Fed's aggressive rate hikes risk economic downt..."
    ]
   },
   {
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 70,
+   "kept": 69,
    "added": 15,
    "error": "",
    "near_misses": [
@@ -104,8 +104,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 3,
+   "fetched": 24,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -137,8 +137,8 @@
     "New ECB leadership inherits a broken playbook",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "ECB officials signal further rate hikes as inflation remains elevated",
-    "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
+    "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
     "EU leaders remain split on long-term budget, discuss Ukraine funding and ECB succession"
    ]
@@ -148,18 +148,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
-   "kept": 2,
+   "fetched": 24,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of England warns frontier AI could put encryption at risk",
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
+    "China is 'one of the bigger risks' to global economy: BoE's Carney",
     "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
+    "Bank of England may not enter tightening cycle, says QNB | Gulf Times",
     "Bank of England governor warns banks may raise customer charges to protect profits",
     "FTSE 100 Climbs to 10,698.81 as Banks Rally on Bank of England Capital Plan and Miners Extend Gains",
     "Pound Gains as BoE Hike Odds Hold Near 80%",
-    "HMRC late payment interest rates rise to 8% after Bank of England base rate update"
+    "HMRC late payment interest rates rise to 8% after Bank of England base rate update",
+    "Bank of England Clarifies Non-Resident Account Classification"
    ]
   },
   {
