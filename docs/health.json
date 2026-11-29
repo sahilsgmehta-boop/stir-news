@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T14:52:00Z",
+ "built": "2026-11-29T15:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 48,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
+   "fetched": 44,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -126,21 +126,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 2,
+   "fetched": 38,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
     "ECB's gender gap set to widen further after Lagarde exit",
     "Interview With Kurier: ECB",
-    "New ECB leadership inherits a broken playbook",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "ECB officials signal further rate hikes as inflation remains elevated",
     "New ECB Presidential pick could sway digital euro holding limits, boost tokenized deposits",
     "European Council endorses Pablo Hern\u00e1ndez de Cos as next ECB President",
     "Europe Picks a Technocrat for the ECB\u2019s Next Crisis",
-    "EU leaders remain split on long-term budget, discuss Ukraine funding and ECB succession"
+    "EU leaders remain split on long-term budget, discuss Ukraine funding and ECB succession",
+    "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift"
    ]
   },
   {
@@ -337,7 +337,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
