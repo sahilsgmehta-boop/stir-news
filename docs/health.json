@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T15:22:00Z",
+ "built": "2026-11-30T15:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -62,14 +62,14 @@
    "near_misses": [
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "The Economy Just Grew a Stunning 4.3%. The Fed\u2019s Latest Report Reveals Why Families Aren\u2019t Giving Thanks.",
-    "The Fed's Next Hike Is Priced, The Dot Plot Is Not (OTCMKTS:TIPS)",
+    "How The Fed's $1.1 Trillion Unrealized Loss Will Hinder Balance Sheet Reduction (NYSEARCA:SPY)",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Bill Ackman predicts a year-end stock rally after the Fed's December meeting",
     "Dallas Fed president finds oil companies and data centers competing for Permian Basin resources during regional listening tour",
     "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
-    "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
-    "How The Fed's $1.1 Trillion Unrealized Loss Will Hinder Balance Sheet Reduction (NYSEARCA:SPY)"
+    "The Fed's Next Hike Is Priced, The Dot Plot Is Not (OTCMKTS:TIPS)",
+    "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks"
    ]
   },
   {
@@ -101,18 +101,18 @@
    "ok": true,
    "fetched": 44,
    "kept": 13,
-   "added": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
+    "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
     "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
-    "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
-    "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot",
     "ECB\u2019s measured approach leaves euro under pressure from dollar strength",
     "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
     "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus",
+    "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot",
     "Forex Today: Euro retreats ahead of Lagarde speech, US Dollar looks to post strong monthly gains"
    ]
   },
@@ -121,7 +121,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 27,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -129,11 +129,11 @@
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "German bunds eye second monthly rally as hawkish ECB bets pressure front end",
+    "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved \u2018Significantly\u2019",
     "Interview With Kurier: ECB",
+    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
-    "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved \u2018Significantly\u2019",
-    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "ECB Set to Name Pablo Hern\u00e1ndez de Cos as President"
    ]
   },
@@ -142,7 +142,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 18,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -151,8 +151,9 @@
     "Nearly half of BoE policymakers to leave within a week next year",
     "Bank of England Raises Rates to 4% Amid Middle East Tensions, Warns of Further Hikes if Conflict Persists",
     "The Bank of England is failing Scotland \u2013 and its latest report shows why",
-    "Same shock, different economy: why the Bank of England need not follow the Fed",
     "Mortgage and property experts react to October\u2019s Bank of England Money and Credit data",
+    "Same shock, different economy: why the Bank of England need not follow the Fed",
+    "Sudden boost for homeowners selling up in UK as Bank of England issues update",
     "Bank of England Moves Toward Minimum Gilt Repo Haircuts"
    ]
   },
@@ -161,7 +162,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 12,
+   "fetched": 13,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -326,7 +327,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
