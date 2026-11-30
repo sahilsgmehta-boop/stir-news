@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T04:22:00Z",
+ "built": "2026-11-30T04:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,21 +60,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 22,
    "kept": 3,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
+    "Week Ahead for FX, Bonds: Key Labor Data in Focus Ahead of Fed\u2019s December Rate Decision",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
     "Dallas Fed president finds oil companies and data centers competing for Permian Basin resources during regional listening tour",
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
-    "Week Ahead for FX, Bonds : Key Labor Data in Focus Ahead of Fed's December Rate Decision",
     "The Fed's interest rate hike roadmap with an AI test.",
     "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
-    "US Fed enters quiet period as policymakers see inflation broadening"
+    "Bond Traders Look To Jobs Data For Clues On Fed's Rate-Hike Path"
    ]
   },
   {
@@ -84,7 +84,7 @@
    "ok": true,
    "fetched": 36,
    "kept": 12,
-   "added": 6,
+   "added": 7,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 22,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -112,13 +112,13 @@
     "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
+    "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic",
     "ANALYSIS - ECB's gender gap set to widen further after Lagarde exit",
     "Thomas Nagel: AI Consciousness Is \"Just Ridiculous\" (2026)",
     "Eurozone leaders back Hern\u00e1ndez de Cos as next ECB chief, reports say",
     "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
-    "Sweden signs deal to settle krona payments on the ECB's T2 from 2030",
-    "Pablo Hern\u00e1ndez de Kos at the head of the European Central Bank"
+    "Sweden signs deal to settle krona payments on the ECB's T2 from 2030"
    ]
   },
   {
@@ -143,16 +143,19 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 20,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
     "Bank of England Warns AI Could Weaken Financial Encryption",
+    "QNB rules out chances BOE could enter tightening cycle",
     "Bank of England Moves Toward Minimum Gilt Repo Haircuts",
     "HMRC late payment interest rates rise to 8% after Bank of England base rate update",
-    "Bank of England proposes further 30 basis point cut to UK bank capital rules"
+    "Bank of England Clarifies Non-Resident Account Classification",
+    "Bank of England proposes further 30 basis point cut to UK bank capital rules",
+    "Bank of England Delivers Worrying News for Anyone With a Mortgage or Savings"
    ]
   },
   {
@@ -326,7 +329,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
