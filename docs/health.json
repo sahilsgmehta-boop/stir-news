@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T10:52:00Z",
+ "built": "2026-11-30T11:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,8 +55,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
-   "kept": 4,
+   "fetched": 53,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -66,9 +66,9 @@
     "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
+    "Week Ahead for FX, Bonds : Key Labor Data in Focus Ahead of Fed's December Rate Decision",
     "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
     "Thanksgiving inflation, the Fed\u2019s debt trap, and Gold\u2019s eastward shift [Video]",
-    "The Fed's interest rate hike roadmap with an AI test.",
     "Will the Fed and BOJ raise rates in December?"
    ]
   },
@@ -99,7 +99,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 46,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -121,17 +121,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
-   "kept": 2,
+   "fetched": 24,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "German bunds eye second monthly rally as hawkish ECB bets pressure front end",
+    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "Interview With Kurier: ECB",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
-    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says"
    ]
   },
@@ -140,7 +140,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 20,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -324,7 +324,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
