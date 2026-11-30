@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T11:07:00Z",
+ "built": "2026-11-30T11:09:38Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,7 +55,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
+   "fetched": 26,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -66,9 +66,9 @@
     "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
-    "Week Ahead for FX, Bonds : Key Labor Data in Focus Ahead of Fed's December Rate Decision",
     "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
     "Thanksgiving inflation, the Fed\u2019s debt trap, and Gold\u2019s eastward shift [Video]",
+    "The Fed's interest rate hike roadmap with an AI test.",
     "Will the Fed and BOJ raise rates in December?"
    ]
   },
@@ -77,21 +77,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
-   "kept": 11,
-   "added": 7,
+   "fetched": 100,
+   "kept": 75,
+   "added": 31,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "Fed Chairman Highlights Economic Uncertainty of A.I. Boom",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
     "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
-    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair",
-    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts",
-    "Bessent sees 'substantial disinflation' ahead as Warsh takes over the Fed"
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
+    "Interrogating confusion at the Fed",
+    "Top Federal Reserve official considers largest rate rise since 2022"
    ]
   },
   {
@@ -121,17 +121,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
-   "kept": 1,
+   "fetched": 20,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "German bunds eye second monthly rally as hawkish ECB bets pressure front end",
-    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "Interview With Kurier: ECB",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
+    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says"
    ]
   },
@@ -140,7 +140,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 19,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -158,7 +158,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 8,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -324,7 +324,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
