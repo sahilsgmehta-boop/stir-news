@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T06:52:01Z",
+ "built": "2026-11-30T07:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 23,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -74,7 +74,7 @@
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
     "The Fed's interest rate hike roadmap with an AI test.",
-    "US Fed enters quiet period as policymakers see inflation broadening"
+    "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In"
    ]
   },
   {
@@ -82,21 +82,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 76,
-   "added": 30,
+   "fetched": 36,
+   "kept": 12,
+   "added": 6,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "Fed Chairman Highlights Economic Uncertainty of A.I. Boom",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "The Fed is likely to raise rates in December. What it means for your holiday spending",
-    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
-    "Barkin sees interest rate hikes ahead, but at a gradual pace",
     "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
-    "Interrogating confusion at the Fed"
+    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
+    "The Fed is likely to raise rates in December. What it means for your holiday spending",
+    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
+    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
+    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts",
+    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair"
    ]
   },
   {
@@ -104,21 +104,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 20,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
-    "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
+    "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic",
     "ANALYSIS - ECB's gender gap set to widen further after Lagarde exit",
-    "Spain's Pablo Hernandez de Cos to Lead European Central Bank",
     "Thomas Nagel: AI Consciousness Is \"Just Ridiculous\" (2026)",
-    "Eurozone leaders back Hern\u00e1ndez de Cos as next ECB chief, reports say"
+    "Eurozone leaders back Hern\u00e1ndez de Cos as next ECB chief, reports say",
+    "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift"
    ]
   },
   {
@@ -145,7 +145,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -331,7 +331,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
