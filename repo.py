@@ -1021,8 +1021,9 @@ def main():
     try:
         g = gdp()
     except Exception as e:  # noqa: BLE001
-        note(f"GDP: {e}")
         g = store.get("gdp", {})
+        # GDP is quarterly: when its source (DBnomics) is down, the stored series stands and that is not a failure
+        (info if g else note)(f"GDP: {e}" + (" (showing the stored series)" if g else ""))
     store["gdp"] = g
 
     iss = None

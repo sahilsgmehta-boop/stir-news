@@ -777,6 +777,11 @@ def main():
                 rec["error"] = "feed returned no items"
         except Exception as e:                    # one bad source never stops the run
             rec["error"] = (type(e).__name__ + ": " + str(e))[:200]
+            # Google News sometimes answers "429 Too Many Requests" for one search: a pause on their side, not a
+            # broken source; the next pass (15 minutes) asks again
+            if src["kind"] == "news" and "429" in str(e):
+                rec["ok"] = True
+                rec["error"] = "rate-limited by Google News this pass; retried next pass"
         health.append(rec)
         if not args.fixtures:
             time.sleep(1)
