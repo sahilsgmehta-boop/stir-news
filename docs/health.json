@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T06:22:00Z",
+ "built": "2026-11-30T06:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 48,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -73,8 +73,8 @@
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
     "The Fed's interest rate hike roadmap with an AI test.",
-    "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
-    "Bond Traders Look To Jobs Data For Clues On Fed's Rate-Hike Path"
+    "US Fed enters quiet period as policymakers see inflation broadening",
+    "Is The Fed Fighting The Wrong War? You Don't Fix A Supply Shock By Hiking, Says This Strategist"
    ]
   },
   {
@@ -91,12 +91,12 @@
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Fed Chairman Highlights Economic Uncertainty of A.I. Boom",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
+    "The Fed is likely to raise rates in December. What it means for your holiday spending",
     "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
     "Barkin sees interest rate hikes ahead, but at a gradual pace",
-    "The Fed is likely to raise rates in December. What it means for your holiday spending",
+    "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
     "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
-    "Interrogating confusion at the Fed",
-    "Top Federal Reserve official considers largest rate rise since 2022"
+    "Interrogating confusion at the Fed"
    ]
   },
   {
@@ -126,16 +126,15 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 23,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
-    "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved \u2018Significantly\u2019",
+    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "Interview With Kurier: ECB",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
-    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says"
    ]
@@ -145,15 +144,15 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Nearly half of BoE policymakers to leave within a week next year",
     "The Bank of England is failing Scotland \u2013 and its latest report shows why",
-    "Bank of England Warns AI Could Weaken Financial Encryption",
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
+    "Bank of England Warns AI Could Weaken Financial Encryption",
     "QNB rules out chances BOE could enter tightening cycle",
     "Bank of England Moves Toward Minimum Gilt Repo Haircuts",
     "Bank of England proposes further 30 basis point cut to UK bank capital rules",
@@ -332,7 +331,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
