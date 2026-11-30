@@ -798,5 +798,19 @@ def main():
     return 0
 
 
+def _commod_news():
+    # Commodity news (commod_news.py) also runs from the workflow loop; started here too so a
+    # change goes live on the next pass. Separate process, own time limit, paces itself:
+    # it can never affect cb.js, which is already written by now.
+    try:
+        import subprocess
+        subprocess.run([sys.executable, os.path.join(HERE, "commod_news.py")], timeout=280,
+                       env=dict(os.environ, COMMOD_BUDGET="200"))
+    except Exception as e:
+        print("commod_news not run:", e)
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    rc = main()
+    _commod_news()
+    sys.exit(rc)
