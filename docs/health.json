@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T00:52:01Z",
+ "built": "2026-11-30T01:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -82,21 +82,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 73,
-   "added": 28,
+   "fetched": 40,
+   "kept": 14,
+   "added": 6,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "Fed Chairman Highlights Economic Uncertainty of A.I. Boom",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Fed likely to need to raise rates amid worsening inflation: Daly",
-    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
+    "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
+    "NY Fed chief warned inflation remains too high, won't rule out back-to-back rate hikes",
+    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
     "The Fed is likely to raise rates in December. What it means for your holiday spending",
-    "Barkin sees interest rate hikes ahead, but at a gradual pace",
-    "Interrogating confusion at the Fed",
-    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar"
+    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
+    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
+    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts"
    ]
   },
   {
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 23,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -117,8 +117,8 @@
     "Thomas Nagel: AI Consciousness Is \"Just Ridiculous\" (2026)",
     "Eurozone leaders back Hern\u00e1ndez de Cos as next ECB chief, reports say",
     "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
-    "The ECB\u2019s new boss has timing on his side",
-    "Sweden signs deal to settle krona payments on the ECB's T2 from 2030"
+    "Sweden signs deal to settle krona payments on the ECB's T2 from 2030",
+    "Pablo Hern\u00e1ndez de Kos at the head of the European Central Bank"
    ]
   },
   {
@@ -144,17 +144,15 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 15,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
     "Bank of England Warns AI Could Weaken Financial Encryption",
-    "QNB Rules Out Chances BOE Could Enter Tightening Cycle",
     "Bank of England Moves Toward Minimum Gilt Repo Haircuts",
     "HMRC late payment interest rates rise to 8% after Bank of England base rate update",
-    "Bank of England Clarifies Non-Resident Account Classification",
     "Bank of England proposes further 30 basis point cut to UK bank capital rules",
     "Bank of England Delivers Worrying News for Anyone With a Mortgage or Savings"
    ]
