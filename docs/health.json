@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T04:07:00Z",
+ "built": "2026-11-30T04:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,11 +59,23 @@
    "id": "gn_fed",
    "name": "Google News: Fed",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "fetched": 48,
+   "kept": 3,
+   "added": 1,
+   "error": "",
+   "near_misses": [
+    "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
+    "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
+    "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
+    "Dallas Fed president finds oil companies and data centers competing for Permian Basin resources during regional listening tour",
+    "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
+    "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
+    "Week Ahead for FX, Bonds : Key Labor Data in Focus Ahead of Fed's December Rate Decision",
+    "The Fed's interest rate hike roadmap with an AI test.",
+    "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
+    "US Fed enters quiet period as policymakers see inflation broadening"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -93,7 +105,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 23,
-   "kept": 2,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -114,15 +126,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 24,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved \u2018Significantly\u2019",
+    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "Interview With Kurier: ECB",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
-    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says"
    ]
@@ -132,19 +143,16 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
+   "fetched": 14,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
     "Bank of England Warns AI Could Weaken Financial Encryption",
-    "QNB Rules Out Chances BOE Could Enter Tightening Cycle",
     "Bank of England Moves Toward Minimum Gilt Repo Haircuts",
     "HMRC late payment interest rates rise to 8% after Bank of England base rate update",
-    "Bank of England Clarifies Non-Resident Account Classification",
-    "Bank of England proposes further 30 basis point cut to UK bank capital rules",
-    "Bank of England Delivers Worrying News for Anyone With a Mortgage or Savings"
+    "Bank of England proposes further 30 basis point cut to UK bank capital rules"
    ]
   },
   {
@@ -152,7 +160,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 3,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
    "error": "",
