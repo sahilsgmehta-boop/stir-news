@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T12:07:00Z",
+ "built": "2026-11-30T12:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,21 +55,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
-   "kept": 3,
+   "fetched": 26,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
+    "The Fed's Next Hike Is Priced, The Dot Plot Is Not (OTCMKTS:TIPS)",
     "Dallas Fed president finds oil companies and data centers competing for Permian Basin resources during regional listening tour",
     "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
     "Thanksgiving inflation, the Fed\u2019s debt trap, and Gold\u2019s eastward shift [Video]",
-    "Will the Fed and BOJ raise rates in December?",
-    "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In"
+    "The Fed's interest rate hike roadmap with an AI test."
    ]
   },
   {
@@ -77,21 +77,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
-   "kept": 10,
-   "added": 6,
+   "fetched": 100,
+   "kept": 75,
+   "added": 31,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "Fed Chairman Highlights Economic Uncertainty of A.I. Boom",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
     "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "The Fed - Live Video",
-    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
-    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair",
-    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts"
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
+    "Interrogating confusion at the Fed",
+    "Top Federal Reserve official considers largest rate rise since 2022"
    ]
   },
   {
@@ -99,7 +99,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 46,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -109,11 +109,11 @@
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
     "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot",
     "Forex Today: Euro retreats ahead of Lagarde speech, US Dollar looks to post strong monthly gains",
+    "OJ: Addiko Bank\u2019s action challenging ECB\u2019s Decision on group recovery plan",
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
-    "OJ: Addiko Bank\u2019s action challenging ECB\u2019s Decision on group recovery plan",
-    "Forex Today: US Dollar eyes strong monthly gains as Euro falls before Lagarde speech"
+    "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank"
    ]
   },
   {
@@ -141,7 +141,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -322,7 +322,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
