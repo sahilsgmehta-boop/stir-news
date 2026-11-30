@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T23:22:00Z",
+ "built": "2026-11-30T23:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -104,11 +104,11 @@
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
-   "ok": false,
+   "ok": true,
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
