@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T20:22:01Z",
+ "built": "2026-11-30T20:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,8 +57,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 54,
-   "kept": 6,
+   "fetched": 28,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -88,8 +88,8 @@
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
     "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
     "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "The Fed - Live Video",
     "Fed officials are already saying they\u2019ll need to get back to hiking rates",
+    "Warsh pledges Fed policy 'regime change' to rid inflation 'tax' on American people",
     "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
     "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair",
     "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts",
@@ -101,21 +101,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 57,
+   "fetched": 51,
    "kept": 20,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde speech: Policy decisions still warrant a measured approach",
-    "Lagarde speech: Policy decisions still call for a measured approach",
-    "German Inflation Slows But Stays Well Above ECB\u2019s 2% Target",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
+    "Lagarde speech: Policy decisions still call for a measured approach",
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
     "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
-    "ECB\u2019s measured approach leaves euro under pressure from dollar strength",
+    "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
     "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus",
-    "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?"
+    "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
+    "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot"
    ]
   },
   {
@@ -123,17 +123,20 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
-   "kept": 3,
+   "fetched": 40,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
+    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
+    "ECB: Italy's Draft Bank Tax may undermine legal certainty regarding the stability of the tax treatment of these credits over time and may affect the capital pos",
     "Interview With Kurier: ECB",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
-    "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool"
+    "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool",
+    "ECB Set to Name Pablo Hern\u00e1ndez de Cos as President"
    ]
   },
   {
@@ -141,7 +144,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 29,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -154,7 +157,6 @@
     "Same shock, different economy: why the Bank of England need not follow the Fed",
     "Mortgage and property experts react to October\u2019s Bank of England Money and Credit data",
     "Bank of England Warns AI Could Weaken Financial Encryption",
-    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "Bank of England Moves Toward Minimum Gilt Repo Haircuts"
    ]
   },
@@ -163,7 +165,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 13,
    "kept": 1,
    "added": 0,
    "error": "",
