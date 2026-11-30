@@ -11887,6 +11887,22 @@
    "read": "Not a policy remark.",
    "at": "2026-11-29T06:49:05Z",
    "by": "claude"
+  },
+  "0fe20a1ae3ba": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Remarks on AI and emerging technology; no signal on the rate path.",
+   "sum": "Warsh says emerging technologies will have a significant economic impact but carry risks, without addressing near-term policy.",
+   "pts": [
+    "Expects emerging technologies such as AI to have a significant impact on the economy.",
+    "Flags risks alongside the potential gains.",
+    "No comment reported on inflation, the labour market or the next FOMC decision."
+   ],
+   "rr": "No read-through for December or the 2027 path; pricing is unaffected. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-11-30T06:49:19Z",
+   "by": "claude"
   }
  }
 }
