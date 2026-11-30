@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T18:07:01Z",
+ "built": "2026-11-30T18:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,21 +55,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 56,
    "kept": 6,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
-    "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Fed\u2019s Preferred Inflation Gauge Accelerates to 3-Year High",
     "The Economy Just Grew a Stunning 4.3%. The Fed\u2019s Latest Report Reveals Why Families Aren\u2019t Giving Thanks.",
     "Bill Ackman predicts a year-end stock rally after the Fed's December meeting",
     "The Fed's Next Hike Is Priced, The Dot Plot Is Not (OTCMKTS:TIPS)",
     "Fed\u2019s Latest Beige Book Finds Modest Gains, Rising Costs in Arkansas Region",
+    "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Steady US Job Growth Keeps Fed's Focus on Inflation",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Dallas Fed president finds oil companies and data centers competing for Permian Basin resources during regional listening tour",
-    "Watch Steady US Job Growth Keeps Fed\u2019s Focus on Inflation"
+    "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path"
    ]
   },
   {
@@ -77,21 +77,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
-   "kept": 10,
-   "added": 6,
+   "fetched": 100,
+   "kept": 78,
+   "added": 34,
    "error": "",
    "near_misses": [
+    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
     "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "The Fed - Live Video",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
-    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair",
-    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts",
-    "Bessent sees 'substantial disinflation' ahead as Warsh takes over the Fed"
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
+    "Interrogating confusion at the Fed",
+    "Top Federal Reserve official considers largest rate rise since 2022",
+    "Boston Fed president: Local leaders key to addressing rural New England\u2019s challenges",
+    "AI arms race has changed the nature of economic competition, Fed chair warns"
    ]
   },
   {
@@ -99,9 +99,9 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 15,
-   "added": 0,
+   "fetched": 46,
+   "kept": 17,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Lagarde speech: Policy decisions still warrant a measured approach",
@@ -121,13 +121,15 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
-   "kept": 5,
+   "fetched": 40,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
+    "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved \u2018Significantly\u2019",
+    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "Interview With Kurier: ECB",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
@@ -151,9 +153,9 @@
     "The Bank of England is failing Scotland \u2013 and its latest report shows why",
     "Same shock, different economy: why the Bank of England need not follow the Fed",
     "Mortgage and property experts react to October\u2019s Bank of England Money and Credit data",
+    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "Bank of England Warns AI Could Weaken Financial Encryption",
-    "Bank of England Moves Toward Minimum Gilt Repo Haircuts",
-    "Bank of England Delivers Worrying News for Anyone With a Mortgage or Savings"
+    "Bank of England Moves Toward Minimum Gilt Repo Haircuts"
    ]
   },
   {
@@ -161,7 +163,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 13,
    "kept": 1,
    "added": 0,
    "error": "",
