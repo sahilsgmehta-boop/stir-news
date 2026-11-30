@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T05:52:00Z",
+ "built": "2026-11-30T06:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 23,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -73,8 +73,8 @@
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
-    "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
-    "The Fed's interest rate hike roadmap with an AI test."
+    "The Fed's interest rate hike roadmap with an AI test.",
+    "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision"
    ]
   },
   {
@@ -104,21 +104,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 22,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
-    "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
+    "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic",
     "ANALYSIS - ECB's gender gap set to widen further after Lagarde exit",
-    "Spain's Pablo Hernandez de Cos to Lead European Central Bank",
     "Thomas Nagel: AI Consciousness Is \"Just Ridiculous\" (2026)",
-    "Sweden signs deal to settle krona payments on the ECB's T2 from 2030"
+    "Eurozone leaders back Hern\u00e1ndez de Cos as next ECB chief, reports say",
+    "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift"
    ]
   },
   {
@@ -145,19 +145,18 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
-   "kept": 0,
+   "fetched": 20,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Nearly half of BoE policymakers to leave within a week next year",
     "The Bank of England is failing Scotland \u2013 and its latest report shows why",
     "Bank of England Warns AI Could Weaken Financial Encryption",
-    "QNB rules out chances BOE could enter tightening cycle",
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
+    "QNB rules out chances BOE could enter tightening cycle",
     "Bank of England Moves Toward Minimum Gilt Repo Haircuts",
     "Bank of England proposes further 30 basis point cut to UK bank capital rules",
-    "HMRC late payment interest rates rise to 8% after Bank of England base rate update",
     "Bank of England Clarifies Non-Resident Account Classification",
     "Bank of England Delivers Worrying News for Anyone With a Mortgage or Savings"
    ]
@@ -196,7 +195,6 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Nearly half of BoE policymakers to leave within a week next year",
     "The new ECB team could quickly be tested",
     "Bank of England to defy market pricing and stick with gradual tightening",
     "Pablo Hern\u00e1ndez de Cos wins race for ECB presidency",
@@ -204,7 +202,8 @@
     "The new ECB team is set for a baptism of fire",
     "Further tightening to come from the ECB to prevent inflation persistence",
     "The Federal Reserve\u2019s balance sheet yo-yo",
-    "AI borrowing binge has \u2018historic parallels\u2019 with subprime bubble, says ECB"
+    "AI borrowing binge has \u2018historic parallels\u2019 with subprime bubble, says ECB",
+    "ECB contender Klaas Knot \u2018won\u2019t hesitate\u2019 to act in a debt crisis"
    ]
   },
   {
