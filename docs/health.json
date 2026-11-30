@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T04:37:01Z",
+ "built": "2026-11-30T04:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 48,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -72,9 +72,9 @@
     "Dallas Fed president finds oil companies and data centers competing for Permian Basin resources during regional listening tour",
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
+    "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "The Fed's interest rate hike roadmap with an AI test.",
-    "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
-    "Bond Traders Look To Jobs Data For Clues On Fed's Rate-Hike Path"
+    "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision"
    ]
   },
   {
@@ -82,21 +82,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
-   "kept": 12,
-   "added": 7,
+   "fetched": 100,
+   "kept": 77,
+   "added": 31,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
-    "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
     "The Fed is likely to raise rates in December. What it means for your holiday spending",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
-    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts",
-    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair"
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
+    "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
+    "Interrogating confusion at the Fed",
+    "Top Federal Reserve official considers largest rate rise since 2022"
    ]
   },
   {
@@ -104,15 +104,15 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 47,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
+    "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
-    "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic",
     "ANALYSIS - ECB's gender gap set to widen further after Lagarde exit",
     "Thomas Nagel: AI Consciousness Is \"Just Ridiculous\" (2026)",
@@ -126,13 +126,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 20,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
+    "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved \u2018Significantly\u2019",
     "Interview With Kurier: ECB",
+    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says"
@@ -143,8 +144,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
-   "kept": 2,
+   "fetched": 19,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -153,8 +154,8 @@
     "QNB rules out chances BOE could enter tightening cycle",
     "Bank of England Moves Toward Minimum Gilt Repo Haircuts",
     "HMRC late payment interest rates rise to 8% after Bank of England base rate update",
-    "Bank of England Clarifies Non-Resident Account Classification",
     "Bank of England proposes further 30 basis point cut to UK bank capital rules",
+    "Bank of England Clarifies Non-Resident Account Classification",
     "Bank of England Delivers Worrying News for Anyone With a Mortgage or Savings"
    ]
   },
@@ -163,7 +164,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 6,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -329,7 +330,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
