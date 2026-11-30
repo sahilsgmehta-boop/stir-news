@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T09:07:00Z",
+ "built": "2026-11-30T09:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,12 +17,10 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 0,
-   "added": 0,
+   "kept": 1,
+   "added": 1,
    "error": "",
-   "near_misses": [
-    "Connecting the dots: When does the AI selloff become a Fed problem?"
-   ]
+   "near_misses": []
   },
   {
    "id": "cnbc",
@@ -59,21 +57,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
-   "kept": 3,
+   "fetched": 50,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
-    "Week Ahead for FX, Bonds: Key Labor Data in Focus Ahead of Fed\u2019s December Rate Decision",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Dallas Fed president finds oil companies and data centers competing for Permian Basin resources during regional listening tour",
     "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
+    "Will the Fed and BOJ raise rates in December?",
     "Thanksgiving inflation, the Fed\u2019s debt trap, and Gold\u2019s eastward shift [Video]",
-    "The Fed's interest rate hike roadmap with an AI test."
+    "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In"
    ]
   },
   {
@@ -103,16 +101,16 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 21,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
+    "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
     "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot",
     "Forex Today: Euro retreats ahead of Lagarde speech, US Dollar looks to post strong monthly gains",
-    "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
@@ -125,18 +123,18 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 25,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
+    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
+    "German bunds eye second monthly rally as hawkish ECB bets pressure front end",
     "Interview With Kurier: ECB",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
-    "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
-    "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved \u2018Significantly\u2019",
-    "EUR/USD Recovers as Markets Fully Price in Fed Hike"
+    "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says"
    ]
   },
   {
@@ -144,7 +142,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -160,7 +158,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 6,
+   "fetched": 7,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -326,7 +324,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
