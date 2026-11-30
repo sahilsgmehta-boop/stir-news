@@ -40,13 +40,12 @@ UA = "Mozilla/5.0 (compatible; stir-news-commodities/1.0; +https://github.com)"
 # ---------------------------------------------------------------------------
 # SOURCES  (kind: official | news)   a source that keeps failing can be deleted
 SOURCES = [
-    # official  (USDA, FAS and OPEC refuse automated readers (403) - left out on purpose)
+    # official  (USDA, FAS, OPEC and IEA refuse automated readers (403) - left out on purpose)
     ("EIA Today in Energy", "official", "https://www.eia.gov/rss/todayinenergy.xml"),
     ("EIA press releases", "official", "https://www.eia.gov/rss/press_rss.xml"),
     ("Federal Reserve", "official", "https://www.federalreserve.gov/feeds/press_all.xml"),
     ("ECB press", "official", "https://www.ecb.europa.eu/rss/press.html"),
     ("CFTC press", "official", "https://www.cftc.gov/RSS/RSSGP/rssgp.xml"),
-    ("IEA news", "official", ["https://www.iea.org/rss/news", "https://www.iea.org/rss/news.xml"]),
     # energy
     ("Oilprice.com", "news", "https://oilprice.com/rss/main"),
     ("Rigzone", "news", "https://www.rigzone.com/news/rss/rigzone_latest.aspx"),
@@ -60,7 +59,6 @@ SOURCES = [
     # agriculture and livestock
     ("farmdoc daily", "news", "https://farmdocdaily.illinois.edu/feed"),
     ("Brownfield Ag News", "news", "https://www.brownfieldagnews.com/feed/"),
-    ("DTN Ag News", "news", ["https://www.dtnpf.com/agriculture/web/ag/news/rss", "https://www.dtnpf.com/agriculture/web/ag/rss"]),
     ("World-Grain", "news", "https://www.world-grain.com/rss/articles"),
     ("Feedstuffs", "news", ["https://www.feedstuffs.com/rss.xml", "https://www.feedstuffs.com/rss"]),
     ("National Hog Farmer", "news", ["https://www.nationalhogfarmer.com/rss.xml", "https://www.nationalhogfarmer.com/rss"]),
@@ -71,8 +69,6 @@ SOURCES = [
     # metals
     ("Mining.com", "news", "https://www.mining.com/feed/"),
     ("Mining Technology", "news", "https://www.mining-technology.com/feed/"),
-    ("Kitco News", "news", ["https://www.kitco.com/news/rss", "https://www.kitco.com/feed/rss/news"]),
-    ("Mining Weekly", "news", ["https://www.miningweekly.com/page/latest-news/rss", "https://www.miningweekly.com/rss"]),
     # broad business
     ("BBC Business", "news", "https://feeds.bbci.co.uk/news/business/rss.xml"),
     ("Investing.com commodities", "news", "https://www.investing.com/rss/news_11.rss"),
