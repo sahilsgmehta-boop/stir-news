@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T19:52:00Z",
+ "built": "2026-11-30T20:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -48,7 +48,9 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "Bond traders are betting on more Fed rate hikes beyond December"
+   ]
   },
   {
    "id": "gn_fed",
@@ -99,7 +101,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 54,
+   "fetched": 48,
    "kept": 18,
    "added": 0,
    "error": "",
@@ -108,12 +110,12 @@
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
     "Lagarde speech: Policy decisions still call for a measured approach",
-    "German Inflation Slows But Stays Well Above ECB\u2019s 2% Target",
-    "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
-    "ECB\u2019s measured approach leaves euro under pressure from dollar strength",
+    "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
     "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus",
-    "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony"
+    "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
+    "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
+    "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot"
    ]
   },
   {
@@ -121,20 +123,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
-   "kept": 4,
+   "fetched": 26,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
-    "ECB: Italy's Draft Bank Tax may undermine legal certainty regarding the stability of the tax treatment of these credits over time and may affect the capital pos",
-    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "Interview With Kurier: ECB",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
-    "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool",
-    "ECB Set to Name Pablo Hern\u00e1ndez de Cos as President"
+    "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool"
    ]
   },
   {
@@ -164,13 +163,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 13,
+   "fetched": 18,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
-    "Q3 GDP sets the stage for Bank of Canada rate hike: economists"
+    "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
+    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike"
    ]
   },
   {
