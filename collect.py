@@ -770,7 +770,9 @@ def main():
             rec["kept"] = len(kept)
             rec["added"] = merge(store, kept)
             total_new += rec["added"]
-            rec["ok"] = rec["fetched"] > 0
+            # a Google News search answering with no items just means no news in its window (e.g. no SNB
+            # speaker in 2 days): the feed worked. Other feeds should never be empty.
+            rec["ok"] = rec["fetched"] > 0 or src["kind"] == "news"
             if not rec["ok"]:
                 rec["error"] = "feed returned no items"
         except Exception as e:                    # one bad source never stops the run

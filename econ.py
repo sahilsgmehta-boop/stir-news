@@ -601,8 +601,15 @@ def main():
             # Statistics Canada locks its tables every night (midnight to 8:30am Ottawa time) and answers 409:
             # that is a closed door, not a failure, so the last data stands without a warning
             locked = "409" in str(e) and d["src"] == "Statistics Canada" and sid in old and old[sid].get("data")
+            fs = (old.get(sid) or {}).get("fail_since") or NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
+            rec["fail_since"] = fs
+            hours = (NOW - datetime.fromisoformat(fs.replace("Z", "+00:00"))).total_seconds() / 3600
             if locked:
                 note("Statistics Canada is closed for its nightly update; showing the data from the last run")
+            elif sid in old and old[sid].get("data") and hours < 24:
+                # a source not answering for a few hours (DBnomics timed out all morning on 30 Nov 2026): keep the last
+                # data, say so quietly, and only flag it as a failure once it has lasted a day
+                note("%s: source not answering since %s UTC, showing the last data (%s)" % (sid, fs[11:16], str(e)[:60]))
             else:
                 health["errors"].append("%s: %s" % (sid, str(e)[:140]))
             if sid in old and old[sid].get("data"):
@@ -620,7 +627,7 @@ def main():
     out = {"built": built, "version": VERSION, "countries": COUNTRIES, "groups": GROUPS, "indicators": INDICATORS,
            "series": series, "health": health}
     os.makedirs(os.path.dirname(STORE), exist_ok=True)
-    json.dump({"built": built, "version": VERSION, "errors": len(health["errors"]), "series": {r["id"]: r for r in series}}, open(STORE, "w", encoding="utf-8"),
+    json.dump({"built": built, "version": VERSION, "errors": len(health["errors"]) + sum(1 for r in series if r.get("fail_since")), "series": {r["id"]: r for r in series}}, open(STORE, "w", encoding="utf-8"),
               separators=(",", ":"))
     open(OUT, "w", encoding="utf-8").write("window.ECON = " + json.dumps(out, separators=(",", ":"), ensure_ascii=False) + ";\n")
     print("econ: %d series, %d errors, %d kept from before, %d requests" % (len(series), len(health["errors"]), len(kept), health["requests"]))

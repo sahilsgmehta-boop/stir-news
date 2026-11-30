@@ -50,10 +50,10 @@ AHEAD_DAYS = 125           # issuance projection: three full calendar months ahe
 # estimates the same evening.
 RUN_SLOTS_IST = [(19, 0), (23, 45)]
 IST = timezone(timedelta(hours=5, minutes=30))
-VERSION = 13                 # bump when the output changes: forces a run straight away
+VERSION = 14                 # bump when the output changes: forces a run straight away
 H41_PER_RUN = int(os.environ.get("REPO_H41_MAX", "60"))   # weekly H.4.1 pages per run while backfilling
 
-health = {"errors": [], "requests": 0}
+health = {"errors": [], "notes": [], "requests": 0}
 MODE = {"dump": None, "cache": None}
 
 
@@ -92,6 +92,11 @@ def jget(url):
 
 def note(msg):
     health["errors"].append(str(msg)[:240])
+
+
+def info(msg):
+    """for the record, not a failure (the dashboard's health strip only warns on health["errors"])"""
+    health["notes"].append(str(msg)[:240])
 
 
 def num(v):
@@ -367,7 +372,7 @@ def td_window(hist, today):
                 last = d
     lag = (today - last).days if last else 60
     if lag > 21:
-        note(f"Treasury's auction results database is {lag} days behind; filled from TreasuryDirect")
+        info(f"Treasury's auction results database is {lag} days behind; filled from TreasuryDirect")
     return int(min(180, max(30, lag + 21)))
 
 
