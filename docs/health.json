@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T14:22:01Z",
+ "built": "2026-11-30T14:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,21 +55,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 54,
    "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "The Economy Just Grew a Stunning 4.3%. The Fed\u2019s Latest Report Reveals Why Families Aren\u2019t Giving Thanks.",
+    "The Fed's Next Hike Is Priced, The Dot Plot Is Not (OTCMKTS:TIPS)",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
-    "How The Fed's $1.1 Trillion Unrealized Loss Will Hinder Balance Sheet Reduction (NYSEARCA:SPY)",
     "Bill Ackman predicts a year-end stock rally after the Fed's December meeting",
     "Dallas Fed president finds oil companies and data centers competing for Permian Basin resources during regional listening tour",
     "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
-    "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
-    "The Fed's Next Hike Is Priced, The Dot Plot Is Not (OTCMKTS:TIPS)"
+    "How The Fed's $1.1 Trillion Unrealized Loss Will Hinder Balance Sheet Reduction (NYSEARCA:SPY)",
+    "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation"
    ]
   },
   {
@@ -99,14 +99,14 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
-   "kept": 1,
-   "added": 0,
+   "fetched": 30,
+   "kept": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
-    "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
+    "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
     "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
     "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
     "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot",
@@ -121,7 +121,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 23,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -160,7 +160,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 8,
+   "fetched": 12,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -245,8 +245,8 @@
    "kind": "official",
    "ok": true,
    "fetched": 15,
-   "kept": 6,
-   "added": 0,
+   "kept": 7,
+   "added": 1,
    "error": ""
   },
   {
