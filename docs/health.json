@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T01:07:00Z",
+ "built": "2026-11-30T01:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 24,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -69,12 +69,12 @@
     "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
-    "Will the Fed and BOJ raise rates in December?",
-    "US Fed enters quiet period ahead of rate decision \u2014 The National",
     "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision",
+    "Will the Fed and BOJ raise rates in December?",
     "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
+    "US Fed enters quiet period ahead of rate decision \u2014 The National",
     "Fed December Rate Hike Looms as Core Inflation Climbs to 3.3%: The Numbers",
-    "US Fed enters quiet period as policymakers see inflation broadening"
+    "Thanksgiving Inflation, the Fed\u2019s Debt Trap, and Gold\u2019s Eastward Shift"
    ]
   },
   {
@@ -109,8 +109,8 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
+    "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
     "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic",
     "ANALYSIS - ECB's gender gap set to widen further after Lagarde exit",
@@ -118,7 +118,7 @@
     "Eurozone leaders back Hern\u00e1ndez de Cos as next ECB chief, reports say",
     "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
     "Sweden signs deal to settle krona payments on the ECB's T2 from 2030",
-    "Pablo Hern\u00e1ndez de Kos at the head of the European Central Bank"
+    "The \u2018new\u2019 ECB sticks to Lagarde\u2019s \u2018old\u2019 line. And the interest rate conundrum"
    ]
   },
   {
@@ -144,15 +144,17 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 19,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
     "Bank of England Warns AI Could Weaken Financial Encryption",
+    "QNB Rules Out Chances BOE Could Enter Tightening Cycle",
     "Bank of England Moves Toward Minimum Gilt Repo Haircuts",
     "HMRC late payment interest rates rise to 8% after Bank of England base rate update",
+    "Bank of England Clarifies Non-Resident Account Classification",
     "Bank of England proposes further 30 basis point cut to UK bank capital rules",
     "Bank of England Delivers Worrying News for Anyone With a Mortgage or Savings"
    ]
@@ -328,7 +330,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
