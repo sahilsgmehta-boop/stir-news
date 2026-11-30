@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T21:22:00Z",
+ "built": "2026-11-30T21:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,7 +57,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
+   "fetched": 55,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -79,21 +79,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
-   "kept": 10,
-   "added": 6,
+   "fetched": 100,
+   "kept": 78,
+   "added": 35,
    "error": "",
    "near_misses": [
+    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
     "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Warsh pledges Fed policy 'regime change' to rid inflation 'tax' on American people",
-    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
-    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair",
-    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts",
-    "Bessent sees 'substantial disinflation' ahead as Warsh takes over the Fed"
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
+    "Interrogating confusion at the Fed",
+    "Top Federal Reserve official considers largest rate rise since 2022",
+    "Boston Fed president: Local leaders key to addressing rural New England\u2019s challenges",
+    "Fed officials are already saying they\u2019ll need to get back to hiking rates"
    ]
   },
   {
@@ -101,20 +101,20 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 52,
    "kept": 19,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
-    "Lagarde speech: Policy decisions still warrant a measured approach",
-    "Lagarde speech: Policy decisions still call for a measured approach",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
-    "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
-    "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
+    "Lagarde speech: Policy decisions still warrant a measured approach",
+    "Lagarde speech: Policy decisions still call for a measured approach",
     "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus",
     "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
+    "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
+    "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
     "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot"
    ]
   },
@@ -155,7 +155,6 @@
     "Same shock, different economy: why the Bank of England need not follow the Fed",
     "Mortgage and property experts react to October\u2019s Bank of England Money and Credit data",
     "Bank of England Warns AI Could Weaken Financial Encryption",
-    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "Bank of England Moves Toward Minimum Gilt Repo Haircuts"
    ]
   },
@@ -164,7 +163,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 13,
+   "fetched": 12,
    "kept": 1,
    "added": 0,
    "error": "",
