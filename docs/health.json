@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T16:22:00Z",
+ "built": "2026-11-30T16:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,22 +55,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
-   "kept": 4,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
-    "The Economy Just Grew a Stunning 4.3%. The Fed\u2019s Latest Report Reveals Why Families Aren\u2019t Giving Thanks.",
-    "How The Fed's $1.1 Trillion Unrealized Loss Will Hinder Balance Sheet Reduction (NYSEARCA:SPY)",
-    "Fed\u2019s Latest Beige Book Finds Modest Gains, Rising Costs in Arkansas Region",
-    "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
-    "Bill Ackman predicts a year-end stock rally after the Fed's December meeting",
-    "Dallas Fed president finds oil companies and data centers competing for Permian Basin resources during regional listening tour",
-    "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
-    "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
-    "The Fed's Next Hike Is Priced, The Dot Plot Is Not (OTCMKTS:TIPS)"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -99,21 +87,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
-   "kept": 16,
-   "added": 1,
+   "fetched": 49,
+   "kept": 17,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde speech: Policy decisions still warrant a measured approach",
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
-    "ECB\u2019s measured approach leaves euro under pressure from dollar strength",
     "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
     "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
-    "German Inflation Slows But Stays Well Above ECB\u2019s 2% Target",
-    "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
     "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus",
-    "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony"
+    "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
+    "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
+    "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot",
+    "Forex Today: Euro retreats ahead of Lagarde speech, US Dollar looks to post strong monthly gains"
    ]
   },
   {
@@ -121,15 +109,15 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 37,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
-    "German bunds eye second monthly rally as hawkish ECB bets pressure front end",
     "Interview With Kurier: ECB",
+    "German bunds eye second monthly rally as hawkish ECB bets pressure front end",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
     "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved \u2018Significantly\u2019",
@@ -163,11 +151,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 9,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": []
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
@@ -328,7 +315,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
