@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T12:52:00Z",
+ "built": "2026-11-30T13:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,7 +55,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 26,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -66,10 +66,10 @@
     "Dallas Fed president finds oil companies and data centers competing for Permian Basin resources during regional listening tour",
     "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
-    "US Equity Investors to Focus on Labor Market This Week To Map Fed's Policy Path Amid Nvidia CEO's Congressional Testimony",
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
-    "Thanksgiving inflation, the Fed\u2019s debt trap, and Gold\u2019s eastward shift [Video]"
+    "Thanksgiving inflation, the Fed\u2019s debt trap, and Gold\u2019s eastward shift [Video]",
+    "The Fed's interest rate hike roadmap with an AI test."
    ]
   },
   {
@@ -99,7 +99,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 26,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -107,8 +107,8 @@
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
     "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
+    "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
     "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot",
-    "Forex Today: Euro retreats ahead of Lagarde speech, US Dollar looks to post strong monthly gains",
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
     "OJ: Addiko Bank\u2019s action challenging ECB\u2019s Decision on group recovery plan",
@@ -141,7 +141,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 18,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -159,12 +159,11 @@
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
-   "ok": true,
-   "fetched": 9,
-   "kept": 1,
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": []
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gn_snb",
