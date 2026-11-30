@@ -673,10 +673,10 @@
    "stance": "centre",
    "next": {
     "call": "open",
-    "note": "Inflation will stay high over the coming quarters but she sees little reason to change course; no commitment on December (Nov 7-9).",
     "how": "said",
-    "quote": "sees little reason to alter rate course",
-    "qsrc": "headline (Investing.com), Nov 7"
+    "note": "Nov 30 (ECON hearing): measured, meeting-by-meeting approach remains appropriate; not pre-committing; December to lean on new staff projections.",
+    "quote": "We are not pre-committing to a particular rate path.",
+    "qsrc": "ECON hearing statement, Nov 30"
    },
    "following": {
     "call": "",
@@ -687,13 +687,13 @@
     "by": "",
     "note": ""
    },
-   "view": "Inflation set to stay high for some quarters; second-round effects no bigger than the ECB expected.",
+   "view": "Inflation at 4.0% with upside risks and growth above projections, but a measured, data-dependent approach remains appropriate; no pre-commitment on December.",
    "shift": "",
-   "last": "2026-11-09",
-   "ev": "Interview, Yomiuri Shimbun",
-   "basis": "reports",
-   "conf": "medium",
-   "asof": "2026-11-18"
+   "last": "2026-11-30",
+   "ev": "Hearing, European Parliament ECON committee",
+   "basis": "verbatim",
+   "conf": "high",
+   "asof": "2026-11-30"
   },
   "ECB|Vujcic": {
    "votes": {

@@ -11929,14 +11929,138 @@
    "tone": "neutral",
    "score": 0,
    "read": "Interview text could not be read; the headline gives no rate signal.",
-   "at": "2026-11-30T11:54:36Z",
-   "by": "claude"
+   "at": "2026-11-30T15:49:45Z",
+   "by": "claude",
+   "sum": "Cipollone focuses on payments and tokenisation: TIPS-UPI link pilot in 2027, Pontes settlement, stablecoin risks and the digital euro; nothing on rates.",
+   "pts": [
+    "Eurosystem plans to link TIPS with India's UPI, with a pilot in H1 2027; joining Nexus under consideration.",
+    "Pontes tokenised settlement in central bank money is live since September.",
+    "Stablecoins are no substitute for central bank money and could drain bank deposits.",
+    "Digital euro to be distributed by banks, with no interest, no pre-funding and a holding limit; 36 PSPs picked for the 2027 pilot."
+   ],
+   "rr": "No monetary policy content; no read for December or the curve.",
+   "ev": "Interview, The Asian Banker",
+   "basis": "verbatim"
   },
   "ebe7f4661166": {
    "tone": "neutral",
    "score": 0,
    "read": "Staff speech on money and bond markets; text unread, no rate-path signal in headline.",
    "at": "2026-11-30T11:54:36Z",
+   "by": "claude"
+  },
+  "cab1d3303d16": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Keeps a measured, meeting-by-meeting approach; flags upside inflation risks but gives no December steer.",
+   "sum": "Lagarde says a measured, data-dependent approach remains appropriate, with no pre-commitment, as inflation rises to 4.0% and 2026 growth beats projections.",
+   "pts": [
+    "Headline inflation rose to 4.0% in October; energy inflation 21%, core edged up to 2.6%.",
+    "No material wage response to the energy shock so far; profit margins have buffered higher costs.",
+    "Q3 GDP grew 0.4%; 2026 growth expected above the September projections.",
+    "Unemployment edged up to 6.5%; risks are upside for inflation and downside for growth.",
+    "Policy stays data-dependent and meeting by meeting; no pre-commitment to a rate path.",
+    "Decision in December will lean on new staff projections due 17 December."
+   ],
+   "rr": "Neither validates nor fights the December hike that markets price; leaves it to the December projections. Firmer growth and 4% inflation give hawks support, while \"measured\" language caps expectations of a larger or faster move.",
+   "ev": "Hearing, European Parliament ECON committee",
+   "basis": "verbatim",
+   "at": "2026-11-30T15:49:45Z",
+   "by": "claude"
+  },
+  "1bf8bb232c82": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Calendar listing of the ECON hearing; measured, no-pre-commitment message.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T15:49:45Z",
+   "by": "claude"
+  },
+  "d5e71c9104b6": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Reiterates a measured response is still right; no endorsement of December hike pricing.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T15:49:45Z",
+   "by": "claude"
+  },
+  "3e214345ac06": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Measured approach still appropriate; firms absorbing costs via margins limits pass-through.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T15:49:45Z",
+   "by": "claude"
+  },
+  "7aa409a488b3": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Firms absorbing energy costs suggests contained second-round effects.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T15:49:45Z",
+   "by": "claude"
+  },
+  "81fbb21a7b59": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Warns of rising inflation alongside weaker growth; balanced risk picture.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T15:49:45Z",
+   "by": "claude"
+  },
+  "754000c8d257": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Says outlook still uncertain; no rate signal.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T15:49:45Z",
+   "by": "claude"
+  },
+  "c6f54726e18b": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Growth in 2026 seen above September projections; mildly supports tightening case.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T15:49:45Z",
+   "by": "claude"
+  },
+  "2989bc7b2067": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Growth in 2026 seen above ECB estimates; mildly supports tightening case.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T15:49:45Z",
+   "by": "claude"
+  },
+  "c5676a285e31": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Comment on the bond-purchase backstop not serving one country; no rate signal.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T15:49:45Z",
+   "by": "claude"
+  },
+  "a153239e6716": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Growth likely above forecasts this year; mildly supports tightening case.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T15:49:45Z",
+   "by": "claude"
+  },
+  "0fc8ee8ba037": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Firms absorbed the oil shock so far, but grocery price pass-through still a risk.",
+   "sum": "Macklem says businesses have so far absorbed the oil shock, but higher grocery prices could still reach Canadians.",
+   "pts": [
+    "Businesses have absorbed higher oil costs so far rather than passing them on fully.",
+    "Higher food prices could still feed through to consumers in coming months."
+   ],
+   "rr": "Keeps the inflation-persistence risk alive but signals no new urgency; little change for December 9 hike/hold pricing. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-11-30T15:49:45Z",
    "by": "claude"
   }
  }
