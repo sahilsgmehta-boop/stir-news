@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T06:07:00Z",
+ "built": "2026-11-30T06:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 22,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -71,10 +71,10 @@
     "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
     "Dallas Fed president finds oil companies and data centers competing for Permian Basin resources during regional listening tour",
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
-    "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
     "The Fed's interest rate hike roadmap with an AI test.",
-    "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision"
+    "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
+    "Bond Traders Look To Jobs Data For Clues On Fed's Rate-Hike Path"
    ]
   },
   {
@@ -82,21 +82,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
-   "kept": 12,
-   "added": 7,
+   "fetched": 100,
+   "kept": 76,
+   "added": 30,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "Fed Chairman Highlights Economic Uncertainty of A.I. Boom",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
     "The Fed is likely to raise rates in December. What it means for your holiday spending",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
-    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair",
-    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts"
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
+    "Interrogating confusion at the Fed",
+    "Top Federal Reserve official considers largest rate rise since 2022"
    ]
   },
   {
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 21,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -145,8 +145,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
-   "kept": 1,
+   "fetched": 22,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -166,7 +166,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 4,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -195,6 +195,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Nearly half of BoE policymakers to leave within a week next year",
     "The new ECB team could quickly be tested",
     "Bank of England to defy market pricing and stick with gradual tightening",
     "Pablo Hern\u00e1ndez de Cos wins race for ECB presidency",
@@ -202,8 +203,7 @@
     "The new ECB team is set for a baptism of fire",
     "Further tightening to come from the ECB to prevent inflation persistence",
     "The Federal Reserve\u2019s balance sheet yo-yo",
-    "AI borrowing binge has \u2018historic parallels\u2019 with subprime bubble, says ECB",
-    "ECB contender Klaas Knot \u2018won\u2019t hesitate\u2019 to act in a debt crisis"
+    "AI borrowing binge has \u2018historic parallels\u2019 with subprime bubble, says ECB"
    ]
   },
   {
