@@ -34,23 +34,19 @@ KEEP_DAYS = 14
 SHOW_DAYS = 7
 MAX_SHOW = 3000
 MIN_GAP_MIN = 12          # pacing between runs
-GDELT_EVERY_MIN = 28      # GDELT asks for gentle use
 TIME_BUDGET_S = int(os.environ.get("COMMOD_BUDGET", "420"))   # stop fetching after this, write what we have
 UA = "Mozilla/5.0 (compatible; stir-news-commodities/1.0; +https://github.com)"
 
 # ---------------------------------------------------------------------------
 # SOURCES  (kind: official | news)   a source that keeps failing can be deleted
 SOURCES = [
-    # official
+    # official  (USDA, FAS and OPEC refuse automated readers (403) - left out on purpose)
     ("EIA Today in Energy", "official", "https://www.eia.gov/rss/todayinenergy.xml"),
     ("EIA press releases", "official", "https://www.eia.gov/rss/press_rss.xml"),
-    ("USDA news releases", "official", "https://www.usda.gov/rss/latest-releases.xml"),
-    ("USDA FAS", "official", "https://www.fas.usda.gov/rss.xml"),
-    ("OPEC press", "official", "https://www.opec.org/opec_web/en/press_room/rss.xml"),
-    ("IEA news", "official", "https://www.iea.org/api/rss/news"),
     ("Federal Reserve", "official", "https://www.federalreserve.gov/feeds/press_all.xml"),
     ("ECB press", "official", "https://www.ecb.europa.eu/rss/press.html"),
     ("CFTC press", "official", "https://www.cftc.gov/RSS/RSSGP/rssgp.xml"),
+    ("IEA news", "official", ["https://www.iea.org/rss/news", "https://www.iea.org/rss/news.xml"]),
     # energy
     ("Oilprice.com", "news", "https://oilprice.com/rss/main"),
     ("Rigzone", "news", "https://www.rigzone.com/news/rss/rigzone_latest.aspx"),
@@ -58,20 +54,25 @@ SOURCES = [
     ("gCaptain", "news", "https://gcaptain.com/feed/"),
     ("LNG Prime", "news", "https://lngprime.com/feed/"),
     ("Offshore Energy", "news", "https://www.offshore-energy.biz/feed/"),
+    ("Offshore Technology", "news", "https://www.offshore-technology.com/feed/"),
+    ("NGI natural gas", "news", "https://www.naturalgasintel.com/feed/"),
     ("CNBC Energy", "news", "https://www.cnbc.com/id/19836768/device/rss/rss.html"),
-    # agriculture
+    # agriculture and livestock
     ("farmdoc daily", "news", "https://farmdocdaily.illinois.edu/feed"),
     ("Brownfield Ag News", "news", "https://www.brownfieldagnews.com/feed/"),
-    ("DTN Ag News", "news", "https://www.dtnpf.com/agriculture/web/ag/news/rss"),
+    ("DTN Ag News", "news", ["https://www.dtnpf.com/agriculture/web/ag/news/rss", "https://www.dtnpf.com/agriculture/web/ag/rss"]),
     ("World-Grain", "news", "https://www.world-grain.com/rss/articles"),
-    ("Agriculture.com", "news", "https://www.agriculture.com/rss/news"),
+    ("Feedstuffs", "news", ["https://www.feedstuffs.com/rss.xml", "https://www.feedstuffs.com/rss"]),
+    ("National Hog Farmer", "news", ["https://www.nationalhogfarmer.com/rss.xml", "https://www.nationalhogfarmer.com/rss"]),
+    ("Beef Magazine", "news", ["https://www.beefmagazine.com/rss.xml", "https://www.beefmagazine.com/rss"]),
     ("Comunicaffe", "news", "https://www.comunicaffe.com/feed/"),
     ("Global Coffee Report", "news", "https://www.gcrmag.com/feed/"),
     ("ChiniMandi (sugar)", "news", "https://www.chinimandi.com/feed/"),
     # metals
     ("Mining.com", "news", "https://www.mining.com/feed/"),
-    ("Kitco News", "news", "https://www.kitco.com/rss/KitcoNews.xml"),
-    ("Mining Weekly", "news", "https://www.miningweekly.com/page/rss"),
+    ("Mining Technology", "news", "https://www.mining-technology.com/feed/"),
+    ("Kitco News", "news", ["https://www.kitco.com/news/rss", "https://www.kitco.com/feed/rss/news"]),
+    ("Mining Weekly", "news", ["https://www.miningweekly.com/page/latest-news/rss", "https://www.miningweekly.com/rss"]),
     # broad business
     ("BBC Business", "news", "https://feeds.bbci.co.uk/news/business/rss.xml"),
     ("Investing.com commodities", "news", "https://www.investing.com/rss/news_11.rss"),
@@ -87,7 +88,7 @@ GDELT = [
     ("metals", '("gold prices" OR "silver prices" OR "copper prices" OR "copper mine")'),
     ("livestock", '("cattle prices" OR "hog prices" OR "beef prices" OR "pork prices" OR "swine fever")'),
 ]
-GDELT_URL = "https://api.gdeltproject.org/api/v2/doc/doc?query={q}%20sourcelang:english&mode=artlist&maxrecords=75&format=json&timespan=1d&sort=datedesc"
+GDELT_URL = "https://api.gdeltproject.org/api/v2/doc/doc?query={q}%20sourcelang:english&mode=artlist&maxrecords=150&format=json&timespan=1d&sort=datedesc"
 
 # ---------------------------------------------------------------------------
 # TAGS: dashboard product keys, matched on whole words in the headline (and summary for official feeds)
@@ -248,8 +249,19 @@ def main():
         if time.time() - start > TIME_BUDGET_S:
             health.append({"name": name, "ok": False, "error": "skipped: time budget"}); continue
         rec = {"name": name, "kind": kind, "ok": False, "fetched": 0, "added": 0, "error": ""}
+        urls = url if isinstance(url, list) else [url]
+        good = store.setdefault("src_url", {}).get(name)
+        if good in urls:
+            urls = [good] + [u for u in urls if u != good]
         try:
-            items = parse_feed(fetch(url))
+            items, err = None, None
+            for u in urls:
+                try:
+                    items = parse_feed(fetch(u)); store["src_url"][name] = u; break
+                except Exception as e:
+                    err = e
+            if items is None:
+                raise err
             rec["fetched"] = len(items)
             rec["added"] = sum(add(store, it, name, kind, now) for it in items)
             rec["ok"] = len(items) > 0
@@ -259,25 +271,38 @@ def main():
             rec["error"] = (type(e).__name__ + ": " + str(e))[:160]
         health.append(rec)
         time.sleep(0.5)
-    # GDELT, every ~half hour
-    if force or time.time() - store.get("last_gdelt", 0) > GDELT_EVERY_MIN * 60:
-        for theme, q in GDELT:
+    # GDELT: two themes per run in rotation (it throttles shared GitHub addresses); stop at the first refusal
+    if time.time() < store.get("gdelt_pause", 0) and not force:
+        health.extend(store.get("gdelt_health", []))
+    else:
+        gh = {h["name"]: h for h in store.get("gdelt_health", [])}
+        k = store.get("gdelt_next", 0) % len(GDELT)
+        for theme, q in (GDELT + GDELT)[k:k + 2]:
             if time.time() - start > TIME_BUDGET_S:
                 break
             rec = {"name": "GDELT: " + theme, "kind": "news", "ok": False, "fetched": 0, "added": 0, "error": ""}
             try:
-                data = json.loads(fetch(GDELT_URL.format(q=urllib.parse.quote(q)), timeout=40) or b"{}")
+                raw = fetch(GDELT_URL.format(q=urllib.parse.quote(q)), timeout=40)
+                try:
+                    data = json.loads(raw or b"{}")
+                except ValueError:
+                    raise Exception("not JSON (rate limited?): " + raw[:80].decode("utf-8", "replace"))
                 arts = data.get("articles", [])
                 rec["fetched"] = len(arts)
                 for a in arts:
                     it = {"title": clean(a.get("title", "")), "url": a.get("url", ""), "t": parse_time(a.get("seendate", "")), "sum": ""}
                     rec["added"] += add(store, it, a.get("domain") or "GDELT", "news", now)
                 rec["ok"] = True
+                store["gdelt_next"] = (store.get("gdelt_next", 0) + 1) % len(GDELT)
             except Exception as e:
                 rec["error"] = (type(e).__name__ + ": " + str(e))[:160]
-            health.append(rec)
-            time.sleep(6)               # GDELT asks for one request every few seconds
-        store["last_gdelt"] = time.time()
+                gh[rec["name"]] = rec
+                store["gdelt_pause"] = time.time() + 25 * 60     # refused: leave GDELT alone for a while
+                break
+            gh[rec["name"]] = rec
+            time.sleep(10)
+        store["gdelt_health"] = [gh[n] for n in ("GDELT: " + t for t, _ in GDELT) if n in gh]
+        health.extend(store["gdelt_health"])
     # prune and write
     cut = (now - timedelta(days=KEEP_DAYS)).timestamp()
     store["items"] = [i for i in store["items"] if i["t"] >= cut]
