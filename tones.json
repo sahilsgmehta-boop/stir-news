@@ -11908,8 +11908,17 @@
    "tone": "neutral",
    "score": 0,
    "read": "Remarks on AI labs and encryption risks; nothing on the rate path.",
-   "at": "2026-11-30T11:54:36Z",
-   "by": "claude"
+   "at": "2026-11-30T20:49:36Z",
+   "by": "claude",
+   "sum": "Bailey says AI labs are right to be cautious about risks to encryption, framing it as a financial-system resilience issue.",
+   "pts": [
+    "Backs AI developers taking a cautious approach on encryption-breaking capabilities.",
+    "Frames the issue as a risk to the security of financial infrastructure.",
+    "Nothing said on inflation or the path of Bank Rate."
+   ],
+   "rr": "No implication for December MPC pricing or the curve. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports"
   },
   "f617333b622e": {
    "tone": "neutral",
@@ -12061,6 +12070,84 @@
    "ev": "",
    "basis": "reports",
    "at": "2026-11-30T15:49:45Z",
+   "by": "claude"
+  },
+  "94340d15e3f4": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "TPI only usable when its criteria are met; backstop comment, no rate-path signal.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T20:49:36Z",
+   "by": "claude"
+  },
+  "e0ce6419ff82": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Rejects using the bond backstop to help France; no bearing on the rate path.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T20:49:36Z",
+   "by": "claude"
+  },
+  "41fabe97fd0f": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Not a policy remark.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T20:49:36Z",
+   "by": "claude"
+  },
+  "b8e676b774fe": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Warns subsidy races raise costs for Europeans; fiscal point, no rate signal.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T20:49:36Z",
+   "by": "claude"
+  },
+  "1964bbb9d86b": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Recap of the hearing: measured approach despite energy-driven inflation; no December steer.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T20:49:36Z",
+   "by": "claude"
+  },
+  "8afab4d4a7e8": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "About the timing of her early departure; no rate signal.",
+   "lead": "cab1d3303d16",
+   "at": "2026-11-30T20:49:36Z",
+   "by": "claude"
+  },
+  "686c36589e86": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Not a policy remark.",
+   "at": "2026-11-30T20:49:36Z",
+   "by": "claude"
+  },
+  "4bfb93c6a168": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Not a policy remark.",
+   "at": "2026-11-30T20:49:36Z",
+   "by": "claude"
+  },
+  "de4c3eaded21": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Financial-stability worry about opaque AI financing; no new rate-path guidance.",
+   "sum": "Goolsbee flags opaque financing of the AI build-out as a risk, arguing that hidden leverage usually signals bad news.",
+   "pts": [
+    "Says firms rarely hide good news, so opaque AI financing deals are a warning sign.",
+    "Concern centres on leverage behind data-centre spending and how an unwind could play out.",
+    "No new guidance on the size or timing of further hikes reported."
+   ],
+   "rr": "No change to December or 2027 pricing; adds to his theme that the AI boom risks overheating, consistent with his hawkish lean. Only news paraphrases were available.",
+   "ev": "Commentary on recent remarks (TIKR)",
+   "basis": "reports",
+   "at": "2026-11-30T20:49:36Z",
    "by": "claude"
   }
  }
