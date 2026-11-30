@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T07:52:00Z",
+ "built": "2026-11-30T08:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 50,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 43,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -111,13 +111,13 @@
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
     "Forex Today: Euro retreats ahead of Lagarde speech, US Dollar looks to post strong monthly gains",
+    "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
     "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic",
     "ANALYSIS - ECB's gender gap set to widen further after Lagarde exit",
-    "Thomas Nagel: AI Consciousness Is \"Just Ridiculous\" (2026)",
-    "Eurozone leaders back Hern\u00e1ndez de Cos as next ECB chief, reports say"
+    "Spain's Pablo Hernandez de Cos to Lead European Central Bank"
    ]
   },
   {
@@ -125,35 +125,44 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 23,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
+    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "Interview With Kurier: ECB",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
-    "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
-    "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved \u2018Significantly\u2019",
-    "EUR/USD Recovers as Markets Fully Price in Fed Hike"
+    "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says"
    ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "fetched": 22,
+   "kept": 1,
+   "added": 1,
+   "error": "",
+   "near_misses": [
+    "Nearly half of BoE policymakers to leave within a week next year",
+    "The Bank of England is failing Scotland \u2013 and its latest report shows why",
+    "Bank of England Warns AI Could Weaken Financial Encryption",
+    "QNB rules out chances BOE could enter tightening cycle",
+    "Bank of England Moves Toward Minimum Gilt Repo Haircuts",
+    "Bank of England proposes further 30 basis point cut to UK bank capital rules",
+    "Bank of England Clarifies Non-Resident Account Classification",
+    "Bank of England Delivers Worrying News for Anyone With a Mortgage or Savings"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 4,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
    "error": "",
