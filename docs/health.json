@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T00:07:00Z",
+ "built": "2026-11-30T00:10:47Z",
  "sources": [
   {
    "id": "il_cb",
@@ -90,8 +90,8 @@
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "The Fed is likely to raise rates in December. What it means for your holiday spending",
     "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
+    "The Fed is likely to raise rates in December. What it means for your holiday spending",
     "Barkin sees interest rate hikes ahead, but at a gradual pace",
     "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
     "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 48,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -126,40 +126,50 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 20,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
+    "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved \u2018Significantly\u2019",
     "Interview With Kurier: ECB",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "ECB officials signal further rate hikes as inflation remains elevated",
     "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
-    "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
-    "EUR/USD Recovers as Markets Fully Price in Fed Hike"
+    "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says"
    ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
+   "ok": true,
+   "fetched": 15,
+   "kept": 1,
    "added": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "",
+   "near_misses": [
+    "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
+    "Bank of England Warns AI Could Weaken Financial Encryption",
+    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
+    "Bank of England Moves Toward Minimum Gilt Repo Haircuts",
+    "HMRC late payment interest rates rise to 8% after Bank of England base rate update",
+    "Bank of England proposes further 30 basis point cut to UK bank capital rules",
+    "Bank of England Delivers Worrying News for Anyone With a Mortgage or Savings"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 4,
+   "fetched": 8,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world"
+    "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world",
+    "USD/CAD pares three-week rally as BoC hawkishness and US yields steer focus to December rates"
    ]
   },
   {
@@ -170,7 +180,8 @@
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "feed returned no items",
+   "near_misses": []
   },
   {
    "id": "ft_cb",
