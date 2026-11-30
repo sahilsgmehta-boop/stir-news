@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T05:37:00Z",
+ "built": "2026-11-30T05:39:29Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 23,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -70,8 +70,8 @@
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
     "Dallas Fed president finds oil companies and data centers competing for Permian Basin resources during regional listening tour",
-    "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
+    "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "The Fed's interest rate hike roadmap with an AI test.",
     "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision"
@@ -82,21 +82,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 76,
-   "added": 30,
+   "fetched": 36,
+   "kept": 12,
+   "added": 7,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "Fed Chairman Highlights Economic Uncertainty of A.I. Boom",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "The Fed is likely to raise rates in December. What it means for your holiday spending",
-    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
-    "Barkin sees interest rate hikes ahead, but at a gradual pace",
     "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
-    "Interrogating confusion at the Fed"
+    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
+    "The Fed is likely to raise rates in December. What it means for your holiday spending",
+    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
+    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
+    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair",
+    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts"
    ]
   },
   {
@@ -104,21 +104,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 46,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
+    "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
-    "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic",
     "ANALYSIS - ECB's gender gap set to widen further after Lagarde exit",
+    "Spain's Pablo Hernandez de Cos to Lead European Central Bank",
     "Thomas Nagel: AI Consciousness Is \"Just Ridiculous\" (2026)",
-    "Eurozone leaders back Hern\u00e1ndez de Cos as next ECB chief, reports say",
-    "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift"
+    "Sweden signs deal to settle krona payments on the ECB's T2 from 2030"
    ]
   },
   {
@@ -126,15 +126,16 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 19,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
-    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
+    "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved \u2018Significantly\u2019",
     "Interview With Kurier: ECB",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
+    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "EU Council seeks Hern\u00e1ndez de Cos as ECB president in pivotal leadership shift",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says"
    ]
@@ -144,18 +145,20 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
-   "kept": 0,
+   "fetched": 19,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Nearly half of BoE policymakers to leave within a week next year",
     "The Bank of England is failing Scotland \u2013 and its latest report shows why",
     "Bank of England Warns AI Could Weaken Financial Encryption",
+    "QNB rules out chances BOE could enter tightening cycle",
     "Treasury Committee on Bank of England Monetary Policy Reports on BBC Parliament HD: full details and when it's on",
     "Bank of England Moves Toward Minimum Gilt Repo Haircuts",
     "Bank of England proposes further 30 basis point cut to UK bank capital rules",
     "HMRC late payment interest rates rise to 8% after Bank of England base rate update",
+    "Bank of England Clarifies Non-Resident Account Classification",
     "Bank of England Delivers Worrying News for Anyone With a Mortgage or Savings"
    ]
   },
@@ -163,14 +166,11 @@
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
-   "ok": true,
-   "fetched": 6,
+   "ok": false,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Kevin Carmichael: Macklem steels the Bank of Canada for a more shock-prone world"
-   ]
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gn_snb",
@@ -193,6 +193,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Nearly half of BoE policymakers to leave within a week next year",
     "The new ECB team could quickly be tested",
     "Bank of England to defy market pricing and stick with gradual tightening",
     "Pablo Hern\u00e1ndez de Cos wins race for ECB presidency",
@@ -200,8 +201,7 @@
     "The new ECB team is set for a baptism of fire",
     "Further tightening to come from the ECB to prevent inflation persistence",
     "The Federal Reserve\u2019s balance sheet yo-yo",
-    "AI borrowing binge has \u2018historic parallels\u2019 with subprime bubble, says ECB",
-    "ECB contender Klaas Knot \u2018won\u2019t hesitate\u2019 to act in a debt crisis"
+    "AI borrowing binge has \u2018historic parallels\u2019 with subprime bubble, says ECB"
    ]
   },
   {
@@ -330,7 +330,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
