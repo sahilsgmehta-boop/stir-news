@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T10:22:00Z",
+ "built": "2026-11-30T10:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,7 +55,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 25,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -68,8 +68,8 @@
     "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation",
     "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
     "Thanksgiving inflation, the Fed\u2019s debt trap, and Gold\u2019s eastward shift [Video]",
-    "Will the Fed and BOJ raise rates in December?",
-    "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In"
+    "The Fed's interest rate hike roadmap with an AI test.",
+    "Will the Fed and BOJ raise rates in December?"
    ]
   },
   {
@@ -99,9 +99,9 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
-   "kept": 1,
-   "added": 0,
+   "fetched": 47,
+   "kept": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
@@ -110,10 +110,10 @@
     "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot",
     "Forex Today: Euro retreats ahead of Lagarde speech, US Dollar looks to post strong monthly gains",
     "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+    "OJ: Addiko Bank\u2019s action challenging ECB\u2019s Decision on group recovery plan",
     "European Press Weighs Nomination of Spain\u2019s Hernandez de Cos to Lead ECB",
     "World in Brief: the European Council picks the next ECB president; Musk promises American children SpaceX shares",
-    "Forex Today: US Dollar eyes strong monthly gains as Euro falls before Lagarde speech",
-    "Thomas Nagel calls AI consciousness 'just ridiculous' and faults Anthropic"
+    "Forex Today: US Dollar eyes strong monthly gains as Euro falls before Lagarde speech"
    ]
   },
   {
@@ -121,17 +121,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 19,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
-    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "German bunds eye second monthly rally as hawkish ECB bets pressure front end",
     "Interview With Kurier: ECB",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
+    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says"
    ]
   },
@@ -140,7 +140,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 18,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -149,10 +149,9 @@
     "Nearly half of BoE policymakers to leave within a week next year",
     "Bank of England Raises Rates to 4% Amid Middle East Tensions, Warns of Further Hikes if Conflict Persists",
     "The Bank of England is failing Scotland \u2013 and its latest report shows why",
-    "Bank of England Warns AI Could Weaken Financial Encryption",
+    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "Bank of England Moves Toward Minimum Gilt Repo Haircuts",
-    "Bank of England proposes further 30 basis point cut to UK bank capital rules",
-    "Bank of England Delivers Worrying News for Anyone With a Mortgage or Savings"
+    "Bank of England proposes further 30 basis point cut to UK bank capital rules"
    ]
   },
   {
@@ -160,7 +159,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 7,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -277,7 +276,7 @@
    "ok": true,
    "fetched": 50,
    "kept": 37,
-   "added": 29,
+   "added": 28,
    "error": ""
   },
   {
