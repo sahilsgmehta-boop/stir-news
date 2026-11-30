@@ -1,6 +1,46 @@
 {
 "items": [
 {
+"t": "2026-11-30T15:15:17Z",
+"bank": "ECB",
+"speaker": "Lagarde",
+"hl": "ECB's bond scheme not there to help any one country, Lagarde says",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPblVIT3JOaTgyZWlBTVhPeWVSTG9tbDh6amFNN3hhdnlPdmhkMnU2aTNJNElFdC1xYlF5eHZva1pKMzQtLVo0a3Y3eFFYSGRWbjRxeTNzX28tMmJtN2sweTJKY1FZaHFvWmNaQ0ZUUFA5dVVfNlB3WmdDZFQ3SzhVVVRBSjRJVV9sTHFrbm11Nmt5SEV3VHVTbERvUlZZNHNlS3RZMThmY1haRl9YZldnNEFKbVh2N0dm?oc=5",
+"src": "marketscreener.com",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "c5676a285e31",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": ""
+},
+{
+"t": "2026-11-30T15:02:52Z",
+"bank": "ECB",
+"speaker": "Lagarde",
+"hl": "Lagarde expects that growth in the eurozone in 2026 will exceed the ECB's estimates",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLU83TE9ObmRROW1CUnRpaEpfaDlDdkhKRDhadk1oTVctTkNVTHdtWVVfZ2I5Y3VGRU5vcDNEQVNoNTRtZmNBdE1Nc0ZQR2RHbkhDTlM2UFhfSXR4WDJfRjBvRUpZU3FIanJZTGkzQnk3dW5jYkRtUEtXd3RwRm5oSGxhUDJsNVF2Ui1fck95MkwzNVo2Unh3Z1VKVGQ4cjUtb2ZRQ081eF91ekR3LTZ3SUprRkQ3QTUtemcyWdIBwgFBVV95cUxObWRYLWFzSkRxdnhWX3A5Ymo4N285Y3Ezb1dQZ1lVVm9XM1hkLWljR00zMExDaWZLMHVnMWlrUGRuNkVxRnJZRU91Z0lqaXpIMDYyUWptUHhmeTY1azM3UlRrekVTVHpxV2NYR1dCVm5EU0NYS25lMC1LZHhmT2dNZDZaTG5ZMWZkZVpwaG5SNzZPdEx6dXprcUxXazFPUTd1bXd5dWNCcUs5SFBBcGZLc0lZdjN4cjJpeFlCdVptU1FoQQ?oc=5",
+"src": "Demócrata",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "2989bc7b2067",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": ""
+},
+{
 "t": "2026-11-30T14:51:13Z",
 "bank": "ECB",
 "speaker": "Lagarde",
@@ -49,7 +89,10 @@
 "src": "investingLive central banks",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"investingLive",
+"Bloomberg.com"
+],
 "desc": "Comments from ECB President Lagarde: Profit margin indicators up to Q2 show unit profits have acted as a buffer to the increase in total costs A recovery in confidence and real incomes, driven by declining energy prices and a still robust labour market, should bolster domestic demand The outlook remains surrounded by uncertainty, with upside risks to inflation and downside risks to growth A measured approach to policy decisions remains appropriate Renewed energy price increases since late summer have hit confidence, although they have recently come down Higher financing costs are likely to wei",
 "id": "3e214345ac06",
 "score": null,
@@ -90,7 +133,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"Reuters"
+"Reuters",
+"Euronext Markets: Real-time Stock Market Data | live"
 ],
 "desc": "",
 "id": "7aa409a488b3",

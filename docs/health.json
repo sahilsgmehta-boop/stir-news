@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T15:07:00Z",
+ "built": "2026-11-30T15:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 4,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -55,7 +55,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
+   "fetched": 54,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -68,8 +68,8 @@
     "Dallas Fed president finds oil companies and data centers competing for Permian Basin resources during regional listening tour",
     "Pro/Con: Fed's numbers show Trump's tariffs not causing inflation",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
-    "How The Fed's $1.1 Trillion Unrealized Loss Will Hinder Balance Sheet Reduction (NYSEARCA:SPY)",
-    "Steady US Job Growth Set to Keep the Fed\u2019s Focus on Inflation"
+    "AI scare clouds US Fed\u2019s hike call as market turmoil raises financial stability risks",
+    "How The Fed's $1.1 Trillion Unrealized Loss Will Hinder Balance Sheet Reduction (NYSEARCA:SPY)"
    ]
   },
   {
@@ -77,21 +77,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 75,
-   "added": 32,
+   "fetched": 32,
+   "kept": 9,
+   "added": 6,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "Fed Chairman Highlights Economic Uncertainty of A.I. Boom",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Barkin sees interest rate hikes ahead, but at a gradual pace",
     "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation",
-    "Interrogating confusion at the Fed",
-    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
-    "Top Federal Reserve official considers largest rate rise since 2022",
-    "AI arms race has changed the nature of economic competition, Fed chair warns"
+    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
+    "The Fed - Live Video",
+    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
+    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
+    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair",
+    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts"
    ]
   },
   {
@@ -100,20 +100,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 44,
-   "kept": 8,
-   "added": 3,
+   "kept": 13,
+   "added": 2,
    "error": "",
    "near_misses": [
-    "German Inflation Slows But Stays Well Above ECB\u2019s 2% Target",
-    "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
+    "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
     "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
     "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
-    "A Bank Account for the Court - How the European Central Bank can keep the International Criminal Court paying",
     "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot",
     "ECB\u2019s measured approach leaves euro under pressure from dollar strength",
-    "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony"
+    "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
+    "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus",
+    "Forex Today: Euro retreats ahead of Lagarde speech, US Dollar looks to post strong monthly gains"
    ]
   },
   {
@@ -121,7 +121,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 32,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -132,6 +132,8 @@
     "Interview With Kurier: ECB",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
+    "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved \u2018Significantly\u2019",
+    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
     "ECB Set to Name Pablo Hern\u00e1ndez de Cos as President"
    ]
   },
@@ -140,7 +142,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 20,
    "kept": 0,
    "added": 0,
    "error": "",
