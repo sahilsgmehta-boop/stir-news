@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T07:07:01Z",
+ "built": "2026-12-01T07:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,7 +55,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 37,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -99,40 +99,25 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
-   "kept": 21,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Will Christine Lagarde save France from Le Pen?",
-    "Lagarde speech: Measured approach to policy decisions remains appropriate",
-    "ECB president pick faces a French fiscal test before Paris votes",
-    "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
-    "Lagarde speech: Policy decisions still warrant a measured approach",
-    "Lagarde speech: Policy decisions still call for a measured approach",
-    "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
-    "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
-    "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
-    "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 3,
+   "fetched": 28,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Cipollone proposes paying for stablecoin purchases with ECB money",
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
-    "ECB warns Italy about risks of higher bank taxes",
-    "S&P 500 forecast: Hawkish Fed, resilient equities",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
-    "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
     "Asian Banker: ECB Plans India Payment Link and Pontes",
     "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool"
    ]
@@ -142,7 +127,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
+   "fetched": 22,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -163,17 +148,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
-    "Bank of Canada not insulated from Fed\u2019s moves",
-    "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
-    "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
-    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
@@ -334,7 +312,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
