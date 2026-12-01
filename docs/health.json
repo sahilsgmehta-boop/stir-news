@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T11:52:00Z",
+ "built": "2026-12-01T12:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -20,7 +20,9 @@
    "kept": 1,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "Solana consolidates near recent lows as a lasting recovery hinges on the Fed and Middle East developments"
+   ]
   },
   {
    "id": "cnbc",
@@ -56,21 +58,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 7,
+   "fetched": 39,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
     "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight",
     "Fed\u2019s Preferred Inflation Gauge Accelerates to 3-Year High",
     "Cracks in consumer spending could lead to 'Fed's nightmare,' investor says",
-    "Why Borrowing at the Fed\u2019s Standing Repo Facility Surged by Nearly $65 Billion",
-    "Fed-hired consultant provides deeper look into Silicon Valley Bank's failure",
-    "Fed's shutter bank in biggest failure since 2024",
+    "Fed-hired consultant provides deeper look into Silicon Valley Bank\u2019s failure",
     "Manufacturing grows 'modestly' in Fed's November Beige Book",
     "US Banks Hit The Fed\u2019s Repo Backstop For $65 Billion",
+    "Fed's shutter bank in biggest failure since 2024",
     "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
-    "Fed\u2019s Latest Beige Book Finds Modest Gains, Rising Costs in Arkansas Region"
+    "Fed\u2019s Latest Beige Book Finds Modest Gains, Rising Costs in Arkansas Region",
+    "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path"
    ]
   },
   {
@@ -78,21 +80,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
-   "kept": 12,
-   "added": 7,
+   "fetched": 100,
+   "kept": 72,
+   "added": 21,
    "error": "",
    "near_misses": [
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Fed governor Waller muddies outlook on possible rate hike later this month",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
-    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair",
-    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts",
-    "Bessent sees 'substantial disinflation' ahead as Warsh takes over the Fed"
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
+    "Top Federal Reserve official considers largest rate rise since 2022",
+    "AI arms race has changed the nature of economic competition, Fed chair warns",
+    "Trump-appointed Fed member signals big interest rate hike as inflation runs hot",
+    "Interrogating confusion at the Fed"
    ]
   },
   {
@@ -107,14 +109,14 @@
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
     "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
+    "Christine Lagarde set to be named as chair of Davos organiser WEF",
     "Lagarde set to be named WEF chair; Nomura CEO says AI could make bankers\u2019 jobs harder",
     "Lagarde to take WEF helm as board prepares rule change: report (SP500:)",
     "Christine Lagarde to be the new president of the Davos Forum",
     "ECB President To Head World Economic Forum",
     "Watch Lagarde Set to Take WEF Helm, US Gasoline Drops Below $3.50 Gallon",
     "WEF board aims to elect Lagarde chair on Friday, source says",
-    "Christine Lagarde set to become World Economic Forum chair, reports say - CNBC TV18",
-    "WEF board aims to elect Lagarde chair on Friday, source says"
+    "Christine Lagarde set to become World Economic Forum chair, reports say - CNBC TV18"
    ]
   },
   {
@@ -122,8 +124,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
-   "kept": 3,
+   "fetched": 24,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -142,8 +144,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
-   "kept": 1,
+   "fetched": 22,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -152,8 +154,9 @@
     "Bank of England Raises Rates to 4% Amid Middle East Tensions, Warns of Further Hikes if Conflict Persists",
     "The Bank of England is failing Scotland \u2013 and its latest report shows why",
     "Bank of England Moves Bank Sepah Toward Administration",
-    "Mortgage and property experts react to October\u2019s Bank of England Money and Credit data",
     "Same shock, different economy: why the Bank of England need not follow the Fed",
+    "Mortgage and property experts react to October\u2019s Bank of England Money and Credit data",
+    "Bank of England raises interest rates to 4% with hints of more to come",
     "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "Boost for homeowners selling up in UK as Bank of England issues update"
    ]
@@ -163,11 +166,12 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 19,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
     "Bank of Canada not insulated from Fed\u2019s moves",
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
