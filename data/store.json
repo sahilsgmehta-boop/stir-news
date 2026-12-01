@@ -55,7 +55,8 @@
 "101 WIXX",
 "City AM",
 "MLQ.ai",
-"WSAU"
+"WSAU",
+"KELO-AM"
 ],
 "desc": "",
 "id": "a2a143fea8dc",
@@ -27769,29 +27770,6 @@
 "pts": [],
 "rr": "No implication for ECB rate pricing. Only news paraphrases were available.",
 "ev": "Speech (via BIS)",
-"basis": "reports"
-},
-{
-"t": "2026-10-17T15:00:00Z",
-"bank": "Fed",
-"speaker": "Warsh",
-"hl": "Fed Chair Warsh Sees AI Productivity Potential While Maintaining Focus on Inflation",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNjM2aWRtTEU1WUVDaG5fb3JTSTZLUnVobWdISURBSkJhNURCMUlBVWlrbE82OWNSMVNadHRkRTlVSnF0NkRoaDVxNElyVWJtbVdmZXNENjJHbnUybVFGYWNRWGZ5MTB5b2dYTm50YTRWSFVvaG1JZi04MXBYNnRPRDdnaHRrWG1ZcXlCU3VpQmFkZw?oc=5",
-"src": "Yahoo Finance",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "1e10d74072e6",
-"score": -1,
-"read": "Sees AI productivity upside but keeps inflation focus; mixed signal.",
-"sum": "Warsh highlighted AI's productivity potential while saying the Fed remains focused on inflation.",
-"pts": [
-"Sees AI as a potential productivity boost.",
-"Said the focus remains on inflation."
-],
-"rr": "Productivity optimism is a mild argument against extended hikes, offset by the inflation focus; little change to pricing. Only news paraphrases were available.",
-"ev": "",
 "basis": "reports"
 }
 ]
