@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T02:22:01Z",
+ "built": "2026-12-01T02:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,8 +55,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
-   "kept": 9,
+   "fetched": 42,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -78,20 +78,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 77,
-   "added": 35,
+   "kept": 80,
+   "added": 37,
    "error": "",
    "near_misses": [
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Fed Chairman Highlights Economic Uncertainty of A.I. Boom",
-    "Fed likely to need to raise rates amid worsening inflation: Daly",
-    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
     "Barkin sees interest rate hikes ahead, but at a gradual pace",
-    "Barkin Says Appropriate Direction of Monetary Policy Relatively Straightforward",
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
     "Interrogating confusion at the Fed",
-    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar"
+    "Top Federal Reserve official considers largest rate rise since 2022",
+    "Boston Fed president: Local leaders key to addressing rural New England\u2019s challenges",
+    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
+    "AI arms race has changed the nature of economic competition, Fed chair warns"
    ]
   },
   {
@@ -99,9 +99,9 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 60,
-   "kept": 23,
-   "added": 0,
+   "fetched": 61,
+   "kept": 24,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
@@ -121,11 +121,12 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 26,
    "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Cipollone proposes paying for stablecoin purchases with ECB money",
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
@@ -138,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -160,14 +161,15 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 12,
+   "fetched": 17,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
-    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike"
+    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike",
+    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike"
    ]
   },
   {
@@ -257,11 +259,11 @@
    "id": "boe",
    "name": "Bank of England news",
    "kind": "official",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "feed returned no items"
+   "ok": true,
+   "fetched": 50,
+   "kept": 16,
+   "added": 9,
+   "error": ""
   },
   {
    "id": "ecb_blog",
@@ -277,11 +279,11 @@
    "id": "boe_sp",
    "name": "Bank of England speeches",
    "kind": "official",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "feed returned no items"
+   "ok": true,
+   "fetched": 50,
+   "kept": 37,
+   "added": 28,
+   "error": ""
   },
   {
    "id": "boc",
@@ -329,7 +331,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
