@@ -12142,12 +12142,101 @@
    "pts": [
     "Says firms rarely hide good news, so opaque AI financing deals are a warning sign.",
     "Concern centres on leverage behind data-centre spending and how an unwind could play out.",
+    "Later the same day called the latest month a discouraging one for inflation.",
     "No new guidance on the size or timing of further hikes reported."
    ],
-   "rr": "No change to December or 2027 pricing; adds to his theme that the AI boom risks overheating, consistent with his hawkish lean. Only news paraphrases were available.",
+   "rr": "Adds hawkish colour ahead of the Dec 9 FOMC: a discouraging inflation month and AI-boom overheating risks fit his push for more tightening; no size named. Only news paraphrases were available.",
    "ev": "Commentary on recent remarks (TIKR)",
    "basis": "reports",
-   "at": "2026-11-30T20:49:36Z",
+   "at": "2026-12-01T06:54:29Z",
+   "by": "claude"
+  },
+  "0782196958b5": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Says the energy shock has passed only modestly into core inflation; slightly softens hike urgency.",
+   "lead": "cab1d3303d16",
+   "at": "2026-12-01T06:54:29Z",
+   "by": "claude"
+  },
+  "9e900a67b0b4": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Confirms she steps down on 7 February 2027; no rate signal.",
+   "lead": "cab1d3303d16",
+   "at": "2026-12-01T06:54:29Z",
+   "by": "claude"
+  },
+  "9b2b7ab49f23": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Market write-up of the hearing: steady, measured stance with no December steer.",
+   "lead": "cab1d3303d16",
+   "at": "2026-12-01T06:54:29Z",
+   "by": "claude"
+  },
+  "161247321c1f": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Bank capital rules (Basel III endgame); nothing on the rate path.",
+   "sum": "Bowman says the Fed will finalize its Basel III capital plan and GSIB surcharge changes shortly, a lighter outcome than first proposed for large banks.",
+   "pts": [
+    "Expects the Basel III endgame rule to be finalized soon.",
+    "GSIB surcharge recalibration to be finalized alongside it.",
+    "Coverage frames the outcome as a win for large banks versus the original proposal.",
+    "No remarks on inflation or the path of rates were reported."
+   ],
+   "rr": "No read for the December FOMC or the curve; a supervisory item. Lighter capital rules may ease bank balance-sheet capacity at the margin, including for Treasury intermediation. Only news paraphrases were available.",
+   "ev": "Remarks on bank capital rules",
+   "basis": "reports",
+   "at": "2026-12-01T06:54:29Z",
+   "by": "claude"
+  },
+  "2be7215f0be4": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Signals Basel III completion is imminent; supervision, no rate signal.",
+   "lead": "161247321c1f",
+   "at": "2026-12-01T06:54:29Z",
+   "by": "claude"
+  },
+  "e4c800bf00f3": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Basel III and GSIB surcharge to be finalized shortly; no rate content.",
+   "lead": "161247321c1f",
+   "at": "2026-12-01T06:54:29Z",
+   "by": "claude"
+  },
+  "44874a740b2c": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Calls the latest inflation month discouraging, adding to his case for more tightening.",
+   "lead": "de4c3eaded21",
+   "at": "2026-12-01T06:54:29Z",
+   "by": "claude"
+  },
+  "fb2ed1fea49a": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Not a policy remark.",
+   "at": "2026-12-01T06:54:29Z",
+   "by": "claude"
+  },
+  "a695acd0aa50": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Digital euro and stablecoin interview; nothing on rates.",
+   "sum": "Cipollone discusses the digital euro, stablecoins and the future of money with The Banker; coverage carries no monetary policy content.",
+   "pts": [
+    "Interview centres on the digital euro project and its pilot.",
+    "Discusses the role of stablecoins relative to central bank money.",
+    "No comments on inflation or the rate path reported."
+   ],
+   "rr": "No read for December or the curve. Only news paraphrases were available.",
+   "ev": "Interview, The Banker",
+   "basis": "reports",
+   "at": "2026-12-01T06:54:29Z",
    "by": "claude"
   }
  }
