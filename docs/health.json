@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T23:07:01Z",
+ "built": "2026-12-01T23:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,7 +57,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 52,
    "kept": 10,
    "added": 0,
    "error": "",
@@ -79,22 +79,11 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 18,
-   "added": 8,
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
    "error": "",
-   "near_misses": [
-    "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "Fed set to finalize 'Basel' bank capital rules by end of year",
-    "December Rate Hike By The Fed Would Be A \u2018Big Mistake,\u2019 Says Apollo\u2019s Chief Economist",
-    "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics",
-    "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
-    "Fed governor Waller muddies outlook on possible rate hike later this month",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed"
-   ]
+   "near_misses": []
   },
   {
    "id": "gn_ecb",
@@ -102,7 +91,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 30,
+   "kept": 31,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -123,7 +112,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 48,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -167,19 +156,21 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 26,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
+    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Bank of Canada not insulated from Fed\u2019s moves",
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
     "The Bank of Canada\u2019s Plans to Pre-Emptively Hike",
-    "CIBC expects BoC rate hike in December"
+    "CIBC expects BoC rate hike in December",
+    "Bank of Canada rate signals land differently by income, age and region, C.D. Howe study finds"
    ]
   },
   {
