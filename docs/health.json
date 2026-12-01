@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T02:52:00Z",
+ "built": "2026-12-01T03:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,8 +55,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 10,
+   "fetched": 43,
+   "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -64,8 +64,8 @@
     "Fed\u2019s Preferred Inflation Gauge Accelerates to 3-Year High",
     "Fed-hired consultant provides deeper look into Silicon Valley Bank's failure",
     "US Banks Hit The Fed\u2019s Repo Backstop For $65 Billion",
-    "Manufacturing grows 'modestly' in Fed's November Beige Book",
     "Cracks in consumer spending could lead to 'Fed's nightmare,' investor says",
+    "Manufacturing grows 'modestly' in Fed's November Beige Book",
     "Fed's shutter bank in biggest failure since 2024",
     "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
     "The Economy Just Grew a Stunning 4.3%. The Fed\u2019s Latest Report Reveals Why Families Aren\u2019t Giving Thanks.",
@@ -99,21 +99,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
-   "kept": 20,
+   "fetched": 61,
+   "kept": 23,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
+    "German Inflation Slows But Stays Well Above ECB\u2019s 2% Target",
     "Lagarde speech: Policy decisions still warrant a measured approach",
     "Lagarde speech: Policy decisions still call for a measured approach",
+    "ECB\u2019s measured approach leaves euro under pressure from dollar strength",
     "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
     "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
     "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
-    "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
-    "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus",
-    "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot"
+    "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell"
    ]
   },
   {
@@ -121,17 +121,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
-   "kept": 3,
+   "fetched": 44,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Cipollone proposes paying for stablecoin purchases with ECB money",
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
+    "ECB: Italy's Draft Bank Tax may undermine legal certainty regarding the stability of the tax treatment of these credits over time and may affect the capital pos",
+    "ECB warns Italy about risks of higher bank taxes",
+    "S&P 500 forecast: Hawkish Fed, resilient equities",
+    "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
     "Asian Banker: ECB Plans India Payment Link and Pontes",
-    "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool"
+    "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool",
+    "ECB Set to Name Pablo Hern\u00e1ndez de Cos as President"
    ]
   },
   {
@@ -161,15 +165,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 13,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
-    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike",
-    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike"
+    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike"
    ]
   },
   {
@@ -331,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
