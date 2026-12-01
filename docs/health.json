@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T05:37:01Z",
+ "built": "2026-12-01T05:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,14 +55,14 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
-   "kept": 6,
-   "added": 0,
+   "fetched": 44,
+   "kept": 8,
+   "added": 1,
    "error": "",
    "near_misses": [
     "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight",
     "Fed\u2019s Preferred Inflation Gauge Accelerates to 3-Year High",
-    "Fed-hired consultant provides deeper look into Silicon Valley Bank\u2019s failure",
+    "Fed-hired consultant provides deeper look into Silicon Valley Bank's failure",
     "US Banks Hit The Fed\u2019s Repo Backstop For $65 Billion",
     "Manufacturing grows 'modestly' in Fed's November Beige Book",
     "Cracks in consumer spending could lead to 'Fed's nightmare,' investor says",
@@ -99,21 +99,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
-   "kept": 21,
-   "added": 0,
+   "fetched": 67,
+   "kept": 26,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Will Christine Lagarde save France from Le Pen?",
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
+    "German Inflation Slows But Stays Well Above ECB\u2019s 2% Target",
     "Lagarde speech: Policy decisions still warrant a measured approach",
     "Lagarde speech: Policy decisions still call for a measured approach",
+    "ECB\u2019s measured approach leaves euro under pressure from dollar strength",
+    "ECB president pick faces a French fiscal test before Paris votes",
     "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
-    "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
-    "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
-    "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus",
-    "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell"
+    "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony"
    ]
   },
   {
@@ -139,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 33,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -161,13 +161,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 14,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
+    "Bank of Canada not insulated from Fed\u2019s moves",
     "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
     "The Bank of Canada\u2019s Plans to Pre-Emptively Hike"
    ]
@@ -331,7 +332,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
