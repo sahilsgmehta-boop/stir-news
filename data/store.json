@@ -1,6 +1,26 @@
 {
 "items": [
 {
+"t": "2026-12-01T10:00:00Z",
+"bank": "ECB",
+"speaker": "",
+"hl": "Itchy feet, tighter budget? How households are adapting their summer holiday plans",
+"url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261201~7701d71c22.en.html",
+"src": "ECB blog",
+"tier": "official",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "7851cd9b223e",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": ""
+},
+{
 "t": "2026-12-01T09:17:17Z",
 "bank": "ECB",
 "speaker": "Lagarde",
@@ -134,6 +154,26 @@
 "rr": "No read for December or the curve. Only news paraphrases were available.",
 "ev": "Interview, The Banker",
 "basis": "reports"
+},
+{
+"t": "2026-12-01T03:49:41Z",
+"bank": "ECB",
+"speaker": "Lagarde",
+"hl": "Lagarde sees stronger growth, warns of inflation risks",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVXVKSDJzWFR4aDQ5M0R4a2NnY1JUSnBNaUlGQUFwVUxkaUMtd3p2dVdNS1RYWGFZVGwtUEsxVHpIT3ZaQnZBTm5PWDBzNXVjZHgwaHB4aVVSNS1IUlh0VVIza0x4MkVOeDlSMmdicFZVUnNad0VpMWlYZV9Td2VlV0c0WE5qbV80UXg2aXI4RmE1eFZTYm96ZXVB?oc=5",
+"src": "Hürriyet Daily News",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "f5e27f5ca2e3",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": ""
 },
 {
 "t": "2026-12-01T01:02:39Z",
@@ -428,7 +468,8 @@
 "www.marketscreener.com",
 "marketscreener.com",
 "JournalArta",
-"The Economic Times"
+"The Economic Times",
+"Sacramento Bee"
 ],
 "desc": "",
 "id": "41fabe97fd0f",
