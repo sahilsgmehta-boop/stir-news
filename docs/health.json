@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T16:37:00Z",
+ "built": "2026-12-01T16:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -63,14 +63,14 @@
    "near_misses": [
     "BPI Comments on Fed\u2019s GENIUS Act Stablecoin Proposal",
     "The Fed's Last Rate Hike Was Worth $20 a Year to a 70-Year-Old With $200,000 in the Average Savings Account. Traders See a 100% Chance of Another on Dec. 9",
-    "Fed\u2019s Preferred Inflation Gauge Accelerates to 3-Year High",
     "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight",
+    "Fed\u2019s Preferred Inflation Gauge Accelerates to 3-Year High",
     "Cracks in consumer spending could lead to 'Fed's nightmare,' investor says",
-    "Fed's shutter bank in biggest failure since 2024",
-    "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
+    "Fed-hired consultant provides deeper look into Silicon Valley Bank\u2019s failure",
     "US Banks Hit The Fed\u2019s Repo Backstop For $65 Billion",
     "Manufacturing grows 'modestly' in Fed's November Beige Book",
-    "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path"
+    "Fed's shutter bank in biggest failure since 2024",
+    "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly"
    ]
   },
   {
@@ -101,7 +101,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 30,
+   "kept": 28,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -112,9 +112,9 @@
     "Outgoing ECB president Christine Lagarde set to chair the World Economic Forum, reports say",
     "Christine Lagarde poised to chair the World Economic Forum",
     "Lagarde set to be named WEF chair; Nomura CEO says AI could make bankers\u2019 jobs harder",
-    "WEF board aims to elect Lagarde chair on Friday, source says",
     "Christine Lagarde set to become WEF chairwoman this week after board rule change",
-    "Christine Lagarde to be the new president of the Davos Forum"
+    "Christine Lagarde to be the new president of the Davos Forum",
+    "Christine Lagarde to take charge of Davos after ECB exit"
    ]
   },
   {
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 25,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -142,20 +142,20 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
-   "kept": 12,
+   "fetched": 40,
+   "kept": 14,
    "added": 0,
    "error": "",
    "near_misses": [
     "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter",
     "Bank of England Signals Possible December Rate Rise",
-    "Bank of England boss warns second interest rate rise is 'in play'",
     "Bank of England considers another rate hike in December \u2014 City A.M.",
+    "Bank of England boss warns second interest rate rise is 'in play'",
     "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
     "Bank of England statement: Bank Sepah International Plc",
     "Nearly half of BoE policymakers to leave within a week next year",
-    "Bank of England Moves Bank Sepah Toward Administration",
     "Bank of England Raises Rates to 4% Amid Middle East Tensions, Warns of Further Hikes if Conflict Persists",
+    "Bank of England Moves Bank Sepah Toward Administration",
     "The Bank of England is failing Scotland \u2013 and its latest report shows why"
    ]
   },
@@ -164,16 +164,17 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 24,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
+    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
     "Bank of Canada not insulated from Fed\u2019s moves",
-    "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
+    "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
     "The Bank of Canada\u2019s Plans to Pre-Emptively Hike"
    ]
@@ -183,10 +184,11 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 3,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": []
   },
   {
    "id": "ft_cb",
@@ -336,7 +338,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
