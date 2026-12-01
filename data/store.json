@@ -1,6 +1,26 @@
 {
 "items": [
 {
+"t": "2026-12-01T13:00:00Z",
+"bank": "BoE",
+"speaker": "Breeden",
+"hl": "Sparks catching and damp squibs – where could we be really wrong? - speech by Sarah Breeden",
+"url": "https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference",
+"src": "Bank of England speeches",
+"tier": "official",
+"tone": "",
+"also": [],
+"desc": "Given at the Society of Professional Economists Annual Conference",
+"id": "4f65d0d442ac",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": ""
+},
+{
 "t": "2026-12-01T10:00:00Z",
 "bank": "ECB",
 "speaker": "",
@@ -340,7 +360,9 @@
 "src": "Anadolu Ajansı",
 "tier": "comment",
 "tone": "neutral",
-"also": [],
+"also": [
+"US Muslims"
+],
 "desc": "",
 "id": "1964bbb9d86b",
 "score": 0,
