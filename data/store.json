@@ -59,7 +59,8 @@
 "US News Money",
 "Investing.com",
 "KELO-AM",
-"93.3 The Drive"
+"93.3 The Drive",
+"Euronext Markets: Real-time Stock Market Data | live"
 ],
 "desc": "",
 "id": "cdea45471398",
@@ -27685,29 +27686,6 @@
 "rr": "",
 "ev": "",
 "basis": ""
-},
-{
-"t": "2026-10-17T10:31:21Z",
-"bank": "BoE",
-"speaker": "Bailey",
-"hl": "BoE’s Bailey tells G30 they ‘have got to address’ AI agent concerns",
-"url": "https://www.ft.com/content/3185b4cd-ab35-4efc-9d75-dcecc1631625?syn-25a6b1a6=1",
-"src": "FT central banks",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "Central Bank governor warns rapid development of AI is a major issue for financial stability",
-"id": "babe3ec015ad",
-"score": 0,
-"read": "Financial-stability warning on AI agents; no rate signal.",
-"sum": "Bailey told the G30 that concerns over AI agents must be addressed, calling rapid AI development a major financial-stability issue.",
-"pts": [
-"Said regulators 'have got to address' AI agent concerns.",
-"Flagged rapid AI development as a major financial-stability issue."
-],
-"rr": "No implication for November MPC pricing. Only news paraphrases were available.",
-"ev": "G30 remarks",
-"basis": "reports"
 }
 ]
 }

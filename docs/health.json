@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T10:22:01Z",
+ "built": "2026-12-01T10:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -98,20 +98,20 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 96,
-   "kept": 40,
+   "fetched": 77,
+   "kept": 34,
    "added": 0,
    "error": "",
    "near_misses": [
     "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
-    "Lagarde to take WEF helm as board prepares rule change: report (SP500:)",
     "WEF board aims to elect Lagarde chair on Friday, source says",
+    "Lagarde to take WEF helm as board prepares rule change: report (SP500:)",
     "Lagarde bids farewell to Parliament, confident in the future and leaving behind a strong ECB",
     "Lagarde might be named as WEF chair on Friday",
     "Lagarde Set to Become Chief of World Economic Forum",
-    "German Inflation Slows But Stays Well Above ECB\u2019s 2% Target",
     "Will Christine Lagarde save France from Le Pen?",
     "Christine Lagarde will preside over the World Economic Forum after her departure from the ECB",
+    "ECB president pick faces a French fiscal test before Paris votes",
     "Lagarde speech: Measured approach to policy decisions remains appropriate"
    ]
   },
@@ -120,7 +120,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 47,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -131,8 +131,10 @@
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
-    "Asian Banker: ECB Plans India Payment Link and Pontes",
-    "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool"
+    "ECB warns Italy about risks of higher bank taxes",
+    "S&P 500 forecast: Hawkish Fed, resilient equities",
+    "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
+    "Asian Banker: ECB Plans India Payment Link and Pontes"
    ]
   },
   {
@@ -140,7 +142,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 22,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -162,12 +164,11 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 14,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
     "Bank of Canada not insulated from Fed\u2019s moves",
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
@@ -333,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
