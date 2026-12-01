@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T00:52:00Z",
+ "built": "2026-12-01T01:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -99,21 +99,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 58,
-   "kept": 23,
+   "fetched": 46,
+   "kept": 19,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
-    "German Inflation Slows But Stays Well Above ECB\u2019s 2% Target",
     "Lagarde speech: Policy decisions still warrant a measured approach",
     "Lagarde speech: Policy decisions still call for a measured approach",
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
     "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
-    "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
     "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
-    "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus"
+    "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
+    "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus",
+    "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot"
    ]
   },
   {
@@ -121,8 +121,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 5,
+   "fetched": 26,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -130,10 +130,6 @@
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
-    "ECB: Italy's Draft Bank Tax may undermine legal certainty regarding the stability of the tax treatment of these credits over time and may affect the capital pos",
-    "ECB warns Italy about risks of higher bank taxes",
-    "S&P 500 forecast: Hawkish Fed, resilient equities",
-    "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
     "Asian Banker: ECB Plans India Payment Link and Pontes",
     "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool"
    ]
@@ -143,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 22,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -333,7 +329,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
