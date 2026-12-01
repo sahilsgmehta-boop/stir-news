@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T09:11:31Z",
+ "built": "2026-12-01T09:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,8 +55,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 7,
+   "fetched": 45,
+   "kept": 8,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -77,7 +77,7 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 33,
    "kept": 12,
    "added": 7,
    "error": "",
@@ -88,10 +88,10 @@
     "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
     "Fed governor Waller muddies outlook on possible rate hike later this month",
     "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "The Fed - Live Video",
-    "Warsh pledges Fed policy 'regime change' to rid inflation 'tax' on American people",
     "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
-    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair"
+    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts",
+    "Bessent sees 'substantial disinflation' ahead as Warsh takes over the Fed",
+    "Tillis ends block of Fed chair nominee Warsh, clears way for Trump pick"
    ]
   },
   {
@@ -99,21 +99,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 81,
-   "kept": 34,
-   "added": 0,
+   "fetched": 67,
+   "kept": 32,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
+    "Lagarde to take WEF helm as board prepares rule change: report (SP500:)",
     "Lagarde bids farewell to Parliament, confident in the future and leaving behind a strong ECB",
-    "German Inflation Slows But Stays Well Above ECB\u2019s 2% Target",
     "Will Christine Lagarde save France from Le Pen?",
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
     "ECB president pick faces a French fiscal test before Paris votes",
     "Lagarde speech: Policy decisions still warrant a measured approach",
-    "Lagarde speech: Policy decisions still call for a measured approach",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
-    "ECB\u2019s measured approach leaves euro under pressure from dollar strength"
+    "Lagarde speech: Policy decisions still call for a measured approach",
+    "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell"
    ]
   },
   {
@@ -121,8 +121,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
-   "kept": 3,
+   "fetched": 26,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -130,10 +130,7 @@
     "Cipollone proposes paying for stablecoin purchases with ECB money",
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
-    "ECB warns Italy about risks of higher bank taxes",
-    "S&P 500 forecast: Hawkish Fed, resilient equities",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
-    "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
     "Asian Banker: ECB Plans India Payment Link and Pontes",
     "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool"
    ]
@@ -144,7 +141,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 22,
-   "kept": 1,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -164,11 +161,12 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 13,
+   "fetched": 18,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
     "Bank of Canada not insulated from Fed\u2019s moves",
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
