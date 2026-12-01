@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T03:22:00Z",
+ "built": "2026-12-01T03:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,8 +55,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
-   "kept": 9,
+   "fetched": 42,
+   "kept": 8,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -77,21 +77,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 79,
-   "added": 37,
+   "fetched": 33,
+   "kept": 11,
+   "added": 6,
    "error": "",
    "near_misses": [
-    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Barkin sees interest rate hikes ahead, but at a gradual pace",
-    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
-    "Interrogating confusion at the Fed",
-    "Top Federal Reserve official considers largest rate rise since 2022",
-    "Boston Fed president: Local leaders key to addressing rural New England\u2019s challenges",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates"
+    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
+    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
+    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair",
+    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
+    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts",
+    "Bessent sees 'substantial disinflation' ahead as Warsh takes over the Fed",
+    "Tillis ends block of Fed chair nominee Warsh, clears way for Trump pick"
    ]
   },
   {
@@ -99,8 +99,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 62,
-   "kept": 24,
+   "fetched": 63,
+   "kept": 25,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -122,11 +122,10 @@
    "kind": "news",
    "ok": true,
    "fetched": 44,
-   "kept": 4,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Cipollone proposes paying for stablecoin purchases with ECB money",
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
@@ -135,7 +134,8 @@
     "S&P 500 forecast: Hawkish Fed, resilient equities",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
     "Asian Banker: ECB Plans India Payment Link and Pontes",
-    "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool"
+    "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool",
+    "ECB Set to Name Pablo Hern\u00e1ndez de Cos as President"
    ]
   },
   {
@@ -170,7 +170,7 @@
    "near_misses": [
     "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
-    "Resilience in Q3 GDP Sets the Stage for Another Bank of Canada Rate Hike: Economists",
+    "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
     "The Bank of Canada\u2019s Plans to Pre-Emptively Hike"
    ]
   },
@@ -333,7 +333,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
