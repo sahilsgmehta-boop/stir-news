@@ -1472,8 +1472,10 @@
    "stance": "centre",
    "next": {
     "call": "open",
-    "note": "Expects more tightening if energy prices stay high, but financial conditions are restrictive enough for now (Nov minutes).",
-    "how": "vote"
+    "how": "said",
+    "note": "Dec 1: the case for a further Bank Rate rise is in play but not assured; not behind the curve; inflation news softer than the November forecast.",
+    "quote": "case for a further increase in Bank Rate is in play",
+    "qsrc": "headline/summary (investingLive), Dec 1"
    },
    "following": {
     "call": "",
@@ -1482,15 +1484,15 @@
    "path": {
     "total": "",
     "by": "",
-    "note": ""
+    "note": "Further tightening more likely the longer the energy shock lasts; would act early if repeated inflation misses threaten expectations."
    },
-   "view": "Second-round effects still limited, but energy could entrench inflation.",
-   "shift": "",
-   "last": "2026-11-05",
-   "ev": "MPC minutes",
-   "basis": "verbatim",
+   "view": "Keeps a further hike on the table but not assured: downside inflation news and no second-round effects yet, against an energy shock that could build pipeline pressure.",
+   "shift": "Slightly more open to a hike: from policy restrictive enough for now (Nov 5 minutes) to a hike in play but not assured (Dec 1).",
+   "last": "2026-12-01",
+   "ev": "Speech, Society of Professional Economists Annual Conference",
+   "basis": "reports",
    "conf": "medium",
-   "asof": "2026-11-18"
+   "asof": "2026-12-01"
   },
   "BoE|Ramsden": {
    "votes": {

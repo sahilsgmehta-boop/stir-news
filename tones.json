@@ -12283,6 +12283,95 @@
    "read": "Not a policy remark.",
    "at": "2026-12-01T11:53:18Z",
    "by": "claude"
+  },
+  "4f65d0d442ac": {
+   "tone": "neutral",
+   "score": -2,
+   "read": "Hike \"in play but not assured\"; not behind the curve, inflation news softer than forecast.",
+   "sum": "Breeden keeps a further Bank Rate rise on the table but not assured, citing softer inflation news since November against risks from a prolonged energy shock.",
+   "pts": [
+    "The case for a further increase in Bank Rate is in play but not assured.",
+    "Sees no evidence the MPC is behind the curve in its policy response.",
+    "A lot of downside news on inflation since the November forecast; indirect effects weaker than expected, no second-round effects yet.",
+    "The longer the energy shock lasts, the greater the inflationary pressure in the pipeline.",
+    "Activity and the labour market have held up better than she expected.",
+    "Sees value in responding early if repeated inflation misses risk unsettling expectations; flagged the January energy bill rise and mortgage strain."
+   ],
+   "rr": "Keeps the December 17 hike a live option without endorsing it; the downside-inflation and not-behind-the-curve framing leans against fully pricing a December move, while energy persistence keeps further tightening in early 2027 possible. Only news paraphrases were available.",
+   "ev": "Speech, Society of Professional Economists Annual Conference",
+   "basis": "reports",
+   "at": "2026-12-01T20:53:48Z",
+   "by": "claude"
+  },
+  "2193a5bc3490": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Report frames the speech as hinting at a further rate rise.",
+   "lead": "4f65d0d442ac",
+   "at": "2026-12-01T20:53:48Z",
+   "by": "claude"
+  },
+  "873c1405046b": {
+   "tone": "neutral",
+   "score": -2,
+   "read": "Downside inflation news and not behind the curve offset a hike still being in play.",
+   "lead": "4f65d0d442ac",
+   "at": "2026-12-01T20:53:48Z",
+   "by": "claude"
+  },
+  "36e9d98cd45f": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Flags January energy bill rise and mortgage strain ahead of the decision; mixed signal.",
+   "lead": "4f65d0d442ac",
+   "at": "2026-12-01T20:53:48Z",
+   "by": "claude"
+  },
+  "a2a143fea8dc": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Hike case in play but not assured; no commitment to December.",
+   "lead": "4f65d0d442ac",
+   "at": "2026-12-01T20:53:48Z",
+   "by": "claude"
+  },
+  "9cfb8afc12cb": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Warns a prolonged energy shock could require further rate hikes.",
+   "lead": "4f65d0d442ac",
+   "at": "2026-12-01T20:53:48Z",
+   "by": "claude"
+  },
+  "d5c04cfc1185": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Says another hike might be needed, but conditional and not assured.",
+   "lead": "4f65d0d442ac",
+   "at": "2026-12-01T20:53:48Z",
+   "by": "claude"
+  },
+  "e43002b72bc7": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Big-bank capital rules due by year-end; supervision, no rate signal.",
+   "sum": "Bowman says final big-bank capital rules should be done by year-end, though no Board vote date has been set.",
+   "pts": [
+    "Expects final big-bank capital rules (Basel III endgame, GSIB surcharge) by year-end.",
+    "No date yet for the Board vote."
+   ],
+   "rr": "No read for the December 9 FOMC or the rates path; relevant to bank balance-sheet capacity and repo/Treasury intermediation rather than policy rates. Only news paraphrases were available.",
+   "ev": "Remarks on bank capital (reported by Latin Times, Kitco)",
+   "basis": "reports",
+   "at": "2026-12-01T20:53:48Z",
+   "by": "claude"
+  },
+  "10307ead8ce6": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Not a policy remark.",
+   "at": "2026-12-01T20:53:48Z",
+   "by": "claude"
   }
  }
 }
