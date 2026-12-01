@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T00:07:00Z",
+ "built": "2026-12-01T00:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,9 +55,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
-   "kept": 8,
-   "added": 0,
+   "fetched": 39,
+   "kept": 9,
+   "added": 1,
    "error": "",
    "near_misses": [
     "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight",
@@ -77,21 +77,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 79,
-   "added": 35,
+   "fetched": 31,
+   "kept": 11,
+   "added": 6,
    "error": "",
    "near_misses": [
-    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Barkin sees interest rate hikes ahead, but at a gradual pace",
-    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
-    "Interrogating confusion at the Fed",
-    "Top Federal Reserve official considers largest rate rise since 2022",
-    "Boston Fed president: Local leaders key to addressing rural New England\u2019s challenges",
+    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
     "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "AI arms race has changed the nature of economic competition, Fed chair warns"
+    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
+    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair",
+    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts",
+    "Bessent sees 'substantial disinflation' ahead as Warsh takes over the Fed",
+    "Tillis ends block of Fed chair nominee Warsh, clears way for Trump pick",
+    "Trump signals DOJ should continue Powell probe, complicating Warsh Fed nomination"
    ]
   },
   {
@@ -100,8 +100,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 59,
-   "kept": 24,
-   "added": 1,
+   "kept": 23,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
@@ -156,8 +156,7 @@
     "Mortgage and property experts react to October\u2019s Bank of England Money and Credit data",
     "Same shock, different economy: why the Bank of England need not follow the Fed",
     "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
-    "Boost for homeowners selling up in UK as Bank of England issues update",
-    "Bank of England Moves Toward Minimum Gilt Repo Haircuts"
+    "Boost for homeowners selling up in UK as Bank of England issues update"
    ]
   },
   {
@@ -165,15 +164,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 12,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Resilience in Q3 GDP Sets the Stage for Another Bank of Canada Rate Hike: Economists",
-    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike",
-    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike"
+    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike"
    ]
   },
   {
@@ -335,7 +333,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
