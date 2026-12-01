@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T00:37:00Z",
+ "built": "2026-12-01T00:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -99,21 +99,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
-   "kept": 20,
+   "fetched": 58,
+   "kept": 23,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
+    "German Inflation Slows But Stays Well Above ECB\u2019s 2% Target",
     "Lagarde speech: Policy decisions still warrant a measured approach",
     "Lagarde speech: Policy decisions still call for a measured approach",
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
     "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
     "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
     "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
-    "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus",
-    "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot"
+    "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus"
    ]
   },
   {
@@ -132,7 +132,7 @@
     "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "ECB: Italy's Draft Bank Tax may undermine legal certainty regarding the stability of the tax treatment of these credits over time and may affect the capital pos",
     "ECB warns Italy about risks of higher bank taxes",
-    "EUR/USD Recovers as Markets Fully Price in Fed Hike",
+    "S&P 500 forecast: Hawkish Fed, resilient equities",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
     "Asian Banker: ECB Plans India Payment Link and Pontes",
     "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool"
@@ -143,13 +143,13 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
-   "kept": 0,
+   "fetched": 23,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Nearly half of BoE policymakers to leave within a week next year",
     "Bank of England statement: Bank Sepah International Plc",
+    "Nearly half of BoE policymakers to leave within a week next year",
     "Bank of England Raises Rates to 4% Amid Middle East Tensions, Warns of Further Hikes if Conflict Persists",
     "The Bank of England is failing Scotland \u2013 and its latest report shows why",
     "Bank of England Moves Bank Sepah Toward Administration",
@@ -164,15 +164,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 12,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
-    "Resilience in Q3 GDP Sets the Stage for Another Bank of Canada Rate Hike: Economists",
-    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike",
-    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike"
+    "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
+    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike"
    ]
   },
   {
@@ -334,7 +333,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
