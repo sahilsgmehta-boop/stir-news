@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T09:22:00Z",
+ "built": "2026-12-01T09:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -77,21 +77,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
-   "kept": 12,
-   "added": 7,
+   "fetched": 100,
+   "kept": 78,
+   "added": 36,
    "error": "",
    "near_misses": [
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "Fed governor Waller muddies outlook on possible rate hike later this month",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
-    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts",
-    "Bessent sees 'substantial disinflation' ahead as Warsh takes over the Fed",
-    "Tillis ends block of Fed chair nominee Warsh, clears way for Trump pick"
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
+    "Interrogating confusion at the Fed",
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
+    "Top Federal Reserve official considers largest rate rise since 2022",
+    "Boston Fed president: Local leaders key to addressing rural New England\u2019s challenges",
+    "Fed governor Waller muddies outlook on possible rate hike later this month"
    ]
   },
   {
@@ -99,21 +99,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 67,
-   "kept": 32,
-   "added": 1,
+   "fetched": 88,
+   "kept": 39,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
     "Lagarde to take WEF helm as board prepares rule change: report (SP500:)",
     "Lagarde bids farewell to Parliament, confident in the future and leaving behind a strong ECB",
+    "German Inflation Slows But Stays Well Above ECB\u2019s 2% Target",
     "Will Christine Lagarde save France from Le Pen?",
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
     "ECB president pick faces a French fiscal test before Paris votes",
     "Lagarde speech: Policy decisions still warrant a measured approach",
-    "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
     "Lagarde speech: Policy decisions still call for a measured approach",
-    "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell"
+    "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?"
    ]
   },
   {
@@ -161,12 +161,11 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 13,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
     "Bank of Canada not insulated from Fed\u2019s moves",
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
