@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T00:22:00Z",
+ "built": "2026-12-01T00:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,9 +55,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "kept": 9,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight",
@@ -77,21 +77,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
-   "kept": 11,
-   "added": 6,
+   "fetched": 100,
+   "kept": 79,
+   "added": 35,
    "error": "",
    "near_misses": [
+    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
+    "Interrogating confusion at the Fed",
+    "Top Federal Reserve official considers largest rate rise since 2022",
+    "Boston Fed president: Local leaders key to addressing rural New England\u2019s challenges",
     "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
-    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair",
-    "Kevin Warsh sworn in as Fed chair as Trump seeks interest rate cuts",
-    "Bessent sees 'substantial disinflation' ahead as Warsh takes over the Fed",
-    "Tillis ends block of Fed chair nominee Warsh, clears way for Trump pick",
-    "Trump signals DOJ should continue Powell probe, complicating Warsh Fed nomination"
+    "AI arms race has changed the nature of economic competition, Fed chair warns"
    ]
   },
   {
@@ -99,21 +99,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 59,
-   "kept": 23,
+   "fetched": 47,
+   "kept": 20,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde speech: Measured approach to policy decisions remains appropriate",
     "DHL, DSV, and Kuehne+Nagel: Does Forwarding Scale Improve Service?",
-    "German Inflation Slows But Stays Well Above ECB\u2019s 2% Target",
     "Lagarde speech: Policy decisions still warrant a measured approach",
     "Lagarde speech: Policy decisions still call for a measured approach",
     "THIS WEEK: Spanish election result, US tariffs and Lagarde\u2019s farewell",
     "The ECB's Changing of the Guard: A Steadier Hand for Europe's Next Financial Storm?",
     "Euro posts modest gains against British Pound before Lagarde\u2019s testimony",
     "Euro edges higher against British Pound ahead of Lagarde\u2019s testimony",
-    "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus"
+    "Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus",
+    "Pablo Hern\u00e1ndez de Cos Backed as Next ECB President Ahead of 2027 Digital Euro Pilot"
    ]
   },
   {
@@ -129,10 +129,10 @@
     "Cipollone proposes paying for stablecoin purchases with ECB money",
     "How the ECB is reshaping euro payments and settlement",
     "European Council puts forward Pablo Hern\u00e1ndez de Cos as next President of the European Central Bank",
+    "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
+    "ECB: Italy's Draft Bank Tax may undermine legal certainty regarding the stability of the tax treatment of these credits over time and may affect the capital pos",
     "ECB warns Italy about risks of higher bank taxes",
     "EUR/USD Recovers as Markets Fully Price in Fed Hike",
-    "ECB: Italy's Draft Bank Tax may undermine legal certainty regarding the stability of the tax treatment of these credits over time and may affect the capital pos",
-    "ECB Vice President Rules Out a Debt Crisis in France but Calls for Measures to Reduce the Deficit",
     "Euro zone consumers lift year-ahead inflation view to 3.5%, ECB says",
     "Asian Banker: ECB Plans India Payment Link and Pontes",
     "ECB explores broader access to euro swap lines as Lagarde clarifies limits of crisis intervention tool"
@@ -148,8 +148,8 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Bank of England statement: Bank Sepah International Plc",
     "Nearly half of BoE policymakers to leave within a week next year",
+    "Bank of England statement: Bank Sepah International Plc",
     "Bank of England Raises Rates to 4% Amid Middle East Tensions, Warns of Further Hikes if Conflict Persists",
     "The Bank of England is failing Scotland \u2013 and its latest report shows why",
     "Bank of England Moves Bank Sepah Toward Administration",
@@ -164,14 +164,15 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 12,
+   "fetched": 17,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Resilience in Q3 GDP Sets the Stage for Another Bank of Canada Rate Hike: Economists",
-    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike"
+    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike",
+    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike"
    ]
   },
   {
