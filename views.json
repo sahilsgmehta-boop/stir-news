@@ -1111,27 +1111,31 @@
    "votes": {
     "2026-12-17": true
    },
-   "stance": "dove",
+   "stance": "lean dove",
    "next": {
-    "call": "",
-    "note": "No recent remarks on rates."
+    "call": "hike",
+    "how": "said",
+    "note": "Dec 2: a December rate hike is highly likely; size not stated.",
+    "quote": "December Rate Hike Highly Likely",
+    "qsrc": "headline (Forex Factory), Dec 2"
    },
    "following": {
-    "call": "",
-    "note": ""
+    "call": "open",
+    "how": "said",
+    "note": "Dec 2: uncertain what follows the December move."
    },
    "path": {
     "total": "",
     "by": "",
     "note": ""
    },
-   "view": "Nov 24: the ECB cannot wait for the full wage and price effects of the energy shock before reacting; no meeting or size named.",
-   "shift": "More hawkish than his usual dovish lean (Nov 24).",
-   "last": "2026-11-24",
+   "view": "Sees a December hike as highly likely but is uncommitted on anything after it.",
+   "shift": "More hawkish: from no call (Nov 24, cannot wait for full energy effects) to a December hike highly likely (Dec 2).",
+   "last": "2026-12-02",
    "ev": "",
    "basis": "reports",
-   "conf": "low",
-   "asof": "2026-11-24"
+   "conf": "medium",
+   "asof": "2026-12-02"
   },
   "ECB|Kaasik": {
    "votes": {

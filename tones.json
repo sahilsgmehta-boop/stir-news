@@ -12372,6 +12372,88 @@
    "read": "Not a policy remark.",
    "at": "2026-12-01T20:53:48Z",
    "by": "claude"
+  },
+  "edc0fa54e28d": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Usually dovish governor calls a December hike highly likely; backs the priced move, no commitment beyond.",
+   "sum": "Stournaras says a December rate hike is highly likely, but that it is uncertain what the ECB does after that.",
+   "pts": [
+    "Sees a rate hike at the December 17 meeting as highly likely.",
+    "Uncertain about the path after December; no commitment to further moves."
+   ],
+   "rr": "Supports the 25bp hike priced for December 17; a dovish governor (voting in December) joining the chorus makes it close to a done deal. Gives no steer on February, so it does not add to 2027 hike pricing. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-02T06:58:00Z",
+   "by": "claude"
+  },
+  "d278157e98bb": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Stablecoin rule timing versus the GENIUS Act; regulatory, no rate signal.",
+   "sum": "Bowman says the Fed's stablecoin rules may not be final in time for the GENIUS Act start date, while defending her restructuring of bank supervision before a House panel.",
+   "pts": [
+    "Fed stablecoin rules likely won't be finalised before the GENIUS Act takes effect.",
+    "Defended the restructuring of the Fed's bank supervision function before House lawmakers."
+   ],
+   "rr": "No read for the December 9 FOMC or the rates path; regulatory and supervisory remarks only. Only news paraphrases were available.",
+   "ev": "Testimony, House panel",
+   "basis": "reports",
+   "at": "2026-12-02T06:58:00Z",
+   "by": "claude"
+  },
+  "ea629df23563": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Defends supervision restructuring; no rate signal.",
+   "lead": "d278157e98bb",
+   "at": "2026-12-02T06:58:00Z",
+   "by": "claude"
+  },
+  "8f87c8c6efdc": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Stablecoin rules unlikely final before GENIUS Act; regulatory, no rate signal.",
+   "lead": "d278157e98bb",
+   "at": "2026-12-02T06:58:00Z",
+   "by": "claude"
+  },
+  "0fb0fcb82fc5": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Further rise not assured; no commitment to a December hike.",
+   "lead": "4f65d0d442ac",
+   "at": "2026-12-02T06:58:00Z",
+   "by": "claude"
+  },
+  "16093458cefd": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Digital euro launch timing tied to legislation; no rate signal.",
+   "sum": "Cipollone says a 2029 digital euro launch depends on EU lawmakers reaching a trilogue deal by year-end.",
+   "pts": [
+    "A 2029 digital euro launch is tied to a trilogue agreement by the end of the year."
+   ],
+   "rr": "No read for the December 17 meeting or the rates path; payments project only. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-02T06:58:00Z",
+   "by": "claude"
+  },
+  "ed2054ab8fe8": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Not a policy remark.",
+   "at": "2026-12-02T06:58:00Z",
+   "by": "claude"
+  },
+  "7851cd9b223e": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Staff blog on household holiday budgets; no rate signal.",
+   "at": "2026-12-02T06:58:00Z",
+   "by": "claude"
   }
  }
 }
