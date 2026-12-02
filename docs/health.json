@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T22:37:01Z",
+ "built": "2026-12-02T22:41:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -79,73 +79,38 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 73,
-   "added": 26,
-   "error": "",
-   "near_misses": [
-    "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-    "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
-    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
-    "Fed set to finalize 'Basel' bank capital rules by end of year",
-    "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "Fed 'has some work to do on inflation,' Kansas City Fed chief says",
-    "Fed set to finalize 'Basel' bank capital rules by end of year",
-    "December Rate Hike By The Fed Would Be A \u2018Big Mistake,\u2019 Says Apollo\u2019s Chief Economist",
-    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
-    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 34,
-   "added": 1,
-   "error": "",
-   "near_misses": [
-    "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
-    "Christine Lagarde set to be named as chair of Davos organiser WEF",
-    "ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage",
-    "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
-    "WEF board aims to elect Lagarde chair on Friday, source says",
-    "The ECB\u2019s Next Chief Better Brush Up on His French",
-    "Bank buffers still needed even in downturn, ECB VP says",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
-    "ECB's Brunnermeier says inflation is the most immediate challenge and need to be more careful in looking through supply shocks"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 22,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank buffers still needed even in downturn, ECB VP says",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
-    "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
-    "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "ECB says the digital euro could launch in 2029 if EU law passes this year",
-    "ECB Official Urges EU Joint Treasury",
-    "Asian Banker: ECB Plans India Payment Link and Pontes",
-    "Bank of Greece governor signals possible ECB interest rate rise in December",
-    "ECB Draws 130 Expressions of Interest for Digital Euro"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
-   "kept": 15,
+   "fetched": 33,
+   "kept": 16,
    "added": 0,
    "error": "",
    "near_misses": [
