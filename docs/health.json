@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T01:52:00Z",
+ "built": "2026-12-02T02:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,7 +17,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 1,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -56,22 +56,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 54,
-   "kept": 12,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
-    "The Fed\u2019s next meeting could end this selloff",
-    "Banks Just Pulled $65 Billion From the Fed\u2019s Standing Repo Facility in 2 Days",
-    "Andrew Rechenberg: Tariffs aren\u2019t driving inflation; the Fed\u2019s numbers say so",
-    "BPI Comments on Fed\u2019s GENIUS Act Stablecoin Proposal",
-    "The Fed's Last Rate Hike Was Worth $20 a Year to a 70-Year-Old With $200,000 in the Average Savings Account. Traders See a 100% Chance of Another on Dec. 9",
-    "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
-    "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight",
-    "Fed\u2019s December Rate Hike May Be Priced In, but the Bigger Risk Lies in 2027",
-    "Steady US Job Growth Keeps Fed's Focus on Inflation"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -101,8 +89,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 30,
-   "added": 1,
+   "kept": 28,
+   "added": 0,
    "error": "",
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
@@ -113,8 +101,8 @@
     "Lagarde set to be named WEF chair; Nomura CEO says AI could make bankers\u2019 jobs harder",
     "Outgoing ECB president Christine Lagarde set to chair the World Economic Forum, reports say",
     "Christine Lagarde set to become WEF chairwoman this week after board rule change",
-    "Christine Lagarde Emerges as Leading Candidate to Chair World Economic Forum",
-    "Watch Lagarde Set to Take WEF Helm, US Gasoline Drops Below $3.50 Gallon"
+    "Watch Lagarde Set to Take WEF Helm, US Gasoline Drops Below $3.50 Gallon",
+    "Christine Lagarde Emerges as Leading Candidate to Chair World Economic Forum"
    ]
   },
   {
@@ -122,21 +110,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
-   "kept": 1,
+   "fetched": 50,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
-    "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
-    "Cipollone proposes paying for stablecoin purchases with ECB money",
-    "ECB says the digital euro could launch in 2029 if EU law passes this year",
-    "ECB digital euro initiative draws interest from 130 institutions",
     "ECB Digital Euro Initiative Draws Interest From 130 Institutions Ahead of 2029 Launch: 7 outlets compared",
+    "Cipollone proposes paying for stablecoin purchases with ECB money",
+    "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
+    "ECB says the digital euro could launch in 2029 if EU law passes this year",
     "How the ECB is reshaping euro payments and settlement",
     "ECB chief Christine Lagarde set to take over as World Economic Forum chair",
+    "ECB digital euro initiative draws interest from 130 institutions",
     "Asian Banker: ECB Plans India Payment Link and Pontes",
-    "Bank of Greece governor signals possible ECB interest rate rise in December",
-    "ECB Draws 130 Expressions of Interest for Digital Euro"
+    "ECB Digital Euro Project Attracts 130 Institutions, Signal Growing Interest",
+    "Bank of Greece governor signals possible ECB interest rate rise in December"
    ]
   },
   {
@@ -151,8 +139,8 @@
    "near_misses": [
     "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter",
     "Bank of England Signals Possible December Rate Rise",
-    "Bank of England boss warns second interest rate rise is 'in play'",
     "Nearly half of BoE policymakers to leave within a week next year",
+    "Bank of England boss warns second interest rate rise is 'in play'",
     "Bank of England statement: Bank Sepah International Plc",
     "Bank of England considers another rate hike in December \u2014 City A.M.",
     "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
