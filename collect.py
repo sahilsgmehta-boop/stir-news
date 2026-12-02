@@ -615,7 +615,12 @@ def write_outputs(store, health, now):
     clean_items(store, index)
     tones = load_tones()
     _apply_labels(store, tones)
-    return _write(store, health, now, people)
+    # Headlines the labelling task marked "drop" never reach the page or the archive:
+    # a recap of remarks made on an earlier day ("recap"), or a story that is not the
+    # policymaker's own remark at all ("not a remark": previews, profiles, market wraps).
+    # They stay in the store so the same headline is not picked up and labelled again.
+    dropped = {k for k, v in tones.items() if isinstance(v, dict) and v.get("drop")}
+    return _write(store, health, now, people, dropped)
 
 
 def clean_items(store, index):
@@ -665,9 +670,10 @@ def _apply_labels(store, tones):
         x["rr"] = str(t.get("rr", ""))[:500]
         x["ev"] = str(t.get("ev", ""))[:160]
         x["basis"] = t.get("basis") if t.get("basis") in ("verbatim", "reports") else ""
+        x["drop"] = str(t.get("drop", "") or "")
 
 
-def _write(store, health, now, people):
+def _write(store, health, now, people, dropped=frozenset()):
     os.makedirs(os.path.dirname(STORE), exist_ok=True)
     os.makedirs(os.path.dirname(OUT_JS), exist_ok=True)
 
@@ -678,7 +684,7 @@ def _write(store, health, now, people):
         json.dump({"items": store}, f, ensure_ascii=False, indent=0)
 
     cut_show = (now - timedelta(days=SHOW_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    show = [x for x in store if x["t"] >= cut_show][:MAX_SHOW]
+    show = [x for x in store if x["t"] >= cut_show and not x.get("drop")][:MAX_SHOW]
     payload = {
         "built": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "cols": ["t", "bank", "speaker", "headline", "tone", "url", "source", "tier", "also",
@@ -700,7 +706,7 @@ def _write(store, health, now, people):
         f.write("window.STELLAR_CB = " + body + ";\n")
     with open(OUT_HEALTH, "w", encoding="utf-8") as f:
         json.dump({"built": payload["built"], "sources": health}, f, indent=1)
-    write_archive(store, payload)
+    write_archive(store, payload, dropped)
     return len(show)
 
 
@@ -708,7 +714,7 @@ ARCHIVE_COLS = ["t", "bank", "speaker", "headline", "tone", "url", "source", "ti
                 "id", "score", "read", "sum", "pts", "rr", "ev", "basis"]
 
 
-def write_archive(store, payload):
+def write_archive(store, payload, dropped=frozenset()):
     """The comment history for the dashboard's CB commentary page. The store
     drops items after KEEP_DAYS; the archive keeps every item for good, and
     takes the latest labels each run (labels land hours after the headline)."""
@@ -717,7 +723,11 @@ def write_archive(store, payload):
             arch = json.load(f).get("items", {})
     except (OSError, ValueError):
         arch = {}
+    for k in dropped:                            # also clears rows archived before the flag
+        arch.pop(k, None)
     for x in store:
+        if x.get("drop"):
+            continue
         row = [x["t"], x["bank"], x["speaker"], x["hl"], x["tone"], x["url"], x["src"],
                x["tier"], x["also"], x["id"], x["score"], x["read"], x["sum"], x["pts"],
                x["rr"], x["ev"], x["basis"]]
