@@ -137,6 +137,30 @@ def dbn(sid):
     return out
 
 
+def fred(sid):
+    """FRED's public CSV (no key) - same BEA/BLS numbers; used when DBnomics doesn't answer"""
+    t = get("https://fred.stlouisfed.org/graph/fredgraph.csv?id=" + sid, accept="text/csv", timeout=90)
+    out = {}
+    for line in t.splitlines()[1:]:
+        p = line.split(",")
+        if len(p) >= 2 and re.match(r"\d{4}-\d\d-01$", p[0]):
+            v = num(p[1])
+            if v is not None:
+                out[p[0][:7]] = v
+    return out
+
+
+def dbn_or_fred(sid, fred_id):
+    # DBnomics timed out on the BEA PCE tables for two days (30 Nov - 2 Dec 2026): fall back to FRED
+    try:
+        return dbn(sid)
+    except Exception as e:
+        try:
+            return fred(fred_id)
+        except Exception as e2:
+            raise RuntimeError("DBnomics: %s; FRED: %s" % (str(e)[:60], str(e2)[:60]))
+
+
 BLS_IDS = ["CUUR0000SA0", "CUUR0000SA0L1E", "CUSR0000SA0", "CUSR0000SA0L1E", "CUUR0000SASLE",
            "LNS14000000", "CES0000000001", "CES0500000003"]
 
@@ -469,8 +493,8 @@ add("US", "core", "Core CPI (ex food & energy)", "% y/y", "BLS", lambda: yoy(bls
 add("US", "svc", "Services ex energy services", "% y/y", "BLS", lambda: yoy(bls("CUUR0000SASLE")))
 add("US", "core3m", "Core CPI, 3-month annualised", "% saar", "BLS", lambda: ann3(bls("CUSR0000SA0L1E")),
     hint="Seasonally adjusted core index, change over three months at an annual rate")
-add("US", "pce", "PCE price index", "% y/y", "BEA", lambda: yoy(dbn("BEA/NIPA-T20804/DPCERG-M")))
-add("US", "corepce", "Core PCE price index", "% y/y", "BEA", lambda: yoy(dbn("BEA/NIPA-T20804/DPCCRG-M")))
+add("US", "pce", "PCE price index", "% y/y", "BEA", lambda: yoy(dbn_or_fred("BEA/NIPA-T20804/DPCERG-M", "PCEPI")))
+add("US", "corepce", "Core PCE price index", "% y/y", "BEA", lambda: yoy(dbn_or_fred("BEA/NIPA-T20804/DPCCRG-M", "PCEPILFE")))
 add("US", "unemp", "Unemployment rate", "%", "BLS", lambda: bls("LNS14000000"))
 add("US", "jobs", "Nonfarm payrolls", "k m/m", "BLS", lambda: diff(bls("CES0000000001")), dp=0)
 add("US", "wages", "Average hourly earnings", "% y/y", "BLS", lambda: yoy(bls("CES0500000003")))
