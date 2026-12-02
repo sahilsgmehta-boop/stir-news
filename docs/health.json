@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T16:37:01Z",
+ "built": "2026-12-02T16:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,10 +58,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 59,
+   "kept": 14,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
+    "The Fed\u2019s Own Words Show the Limits of Its Mandate",
+    "The US Fed\u2019s grip on Asia is slipping",
+    "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
+    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
+    "Citigroup adds January Fed hike after run of hawkish data",
+    "The Fed\u2019s next meeting could end this selloff",
+    "Fed's Standing Repo Operations Is Back At Work With Usage Above USD 23 Billion For 3 Days",
+    "Connecting the dots: Could a stronger dollar end up doing the Fed's work for it?",
+    "BPI Comments on Fed\u2019s GENIUS Act Stablecoin Proposal"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -92,19 +104,19 @@
    "ok": true,
    "fetched": 100,
    "kept": 32,
-   "added": 4,
+   "added": 0,
    "error": "",
    "near_misses": [
-    "WEF board aims to elect Lagarde chair on Friday, source says",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
     "The ECB\u2019s Next Chief Better Brush Up on His French",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "Christine Lagarde set to be named as chair of Davos organiser WEF",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
     "Christine Lagarde set to lead Davos, distances herself from French presidential bid",
+    "WEF board aims to elect Lagarde chair on Friday, source says",
     "ECB chief economist tells Die Zeit he backs December rate hike By Reuters",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Lagarde acknowledges the state\u2019s failure: Pensions should not depend solely on public finances",
-    "The FOMC Is Repeating the ECB's 2011 Mistake | The Daily Spark"
+    "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting"
    ]
   },
   {
@@ -112,25 +124,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
-   "kept": 16,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "ECB chief economist tells Die Zeit he backs December rate hike",
-    "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
-    "ECB says the digital euro could launch in 2029 if EU law passes this year",
-    "Asian Banker: ECB Plans India Payment Link and Pontes",
-    "Bank of Greece governor signals possible ECB interest rate rise in December",
-    "ECB Draws 130 Expressions of Interest for Digital Euro"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 39,
    "kept": 17,
    "added": 0,
    "error": "",
@@ -141,10 +145,10 @@
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Bank of England launches defence of its independence",
     "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter",
+    "Bank of England boss warns second interest rate rise is 'in play'",
     "Bank of England Signals Possible December Rate Rise",
     "Bank of England considers another rate hike in December \u2014 City A.M.",
-    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
-    "Bank of England boss warns second interest rate rise is 'in play'"
+    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed"
    ]
   },
   {
@@ -152,7 +156,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
+   "fetched": 20,
    "kept": 0,
    "added": 0,
    "error": "",
