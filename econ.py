@@ -34,7 +34,7 @@ STORE = os.path.join(HERE, "data", "econ.json")
 OUT = os.path.join(HERE, "docs", "econ.js")
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/129.0 Safari/537.36")
-VERSION = 2
+VERSION = 3
 EVERY_HOURS = 3
 NOW = datetime.now(timezone.utc)
 Y0 = NOW.year - 11            # fetch from here; one spare year so year-on-year rates reach back ten
