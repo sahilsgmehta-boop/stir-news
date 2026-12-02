@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T03:52:01Z",
+ "built": "2026-12-02T04:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -21,6 +21,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Connecting the dots: Could a stronger dollar end up doing the Fed's work for it?",
     "US 10-year yield tops 5% as odds of a 50 bp Fed hike rise to 11.1%. European stocks close higher."
    ]
   },
@@ -56,7 +57,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 65,
+   "fetched": 64,
    "kept": 14,
    "added": 0,
    "error": "",
@@ -101,8 +102,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 30,
-   "added": 1,
+   "kept": 29,
+   "added": 0,
    "error": "",
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
@@ -113,8 +114,8 @@
     "Outgoing ECB president Christine Lagarde set to chair the World Economic Forum, reports say",
     "Christine Lagarde poised to chair the World Economic Forum",
     "Christine Lagarde Emerges as Leading Candidate to Chair World Economic Forum",
-    "Christine Lagarde set to become WEF chairwoman this week after board rule change",
-    "Watch Lagarde Set to Take WEF Helm, US Gasoline Drops Below $3.50 Gallon"
+    "Watch Lagarde Set to Take WEF Helm, US Gasoline Drops Below $3.50 Gallon",
+    "Outgoing ECB president Christine Lagarde set to chair the World Economic Forum, reports say"
    ]
   },
   {
@@ -122,21 +123,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
-   "kept": 3,
+   "fetched": 22,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
-    "ECB Digital Euro Initiative Draws Interest From 130 Institutions Ahead of 2029 Launch: 7 outlets compared",
     "Cipollone proposes paying for stablecoin purchases with ECB money",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
-    "How the ECB is reshaping euro payments and settlement",
-    "ECB chief Christine Lagarde set to take over as World Economic Forum chair",
-    "The ECB\u2019s next chief economist is a YouTuber",
     "ECB digital euro initiative draws interest from 130 institutions",
-    "Bank of Greece governor signals possible ECB interest rate rise in December",
-    "Asian Banker: ECB Plans India Payment Link and Pontes"
+    "ECB Digital Euro Initiative Draws Interest From 130 Institutions Ahead of 2029 Launch: 7 outlets compared",
+    "How the ECB is reshaping euro payments and settlement",
+    "The ECB\u2019s next chief economist is a YouTuber",
+    "ECB chief Christine Lagarde set to take over as World Economic Forum chair",
+    "Asian Banker: ECB Plans India Payment Link and Pontes",
+    "Bank of Greece governor signals possible ECB interest rate rise in December"
    ]
   },
   {
@@ -166,7 +167,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 26,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -178,7 +179,9 @@
     "Bank of Canada not insulated from Fed\u2019s moves",
     "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
     "The Bank of Canada\u2019s Plans to Pre-Emptively Hike",
-    "CIBC expects BoC rate hike in December"
+    "CIBC expects BoC rate hike in December",
+    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
+    "Bank of Canada rate signals land differently by income, age and region, C.D. Howe study finds"
    ]
   },
   {
