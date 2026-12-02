@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T21:37:01Z",
+ "built": "2026-12-02T21:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,13 +58,13 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 67,
+   "fetched": 66,
    "kept": 14,
    "added": 0,
    "error": "",
    "near_misses": [
-    "The Fed's $99 Billion Warning: Something Is Breaking (SPX)",
     "The Fed\u2019s Own Words Show the Limits of Its Mandate",
+    "The Fed's $99 Billion Warning: Something Is Breaking (SPX)",
     "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
     "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
     "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
@@ -80,8 +80,8 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 55,
-   "kept": 25,
+   "fetched": 53,
+   "kept": 23,
    "added": 9,
    "error": "",
    "near_misses": [
@@ -103,7 +103,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 34,
+   "kept": 33,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -124,8 +124,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
-   "kept": 25,
+   "fetched": 43,
+   "kept": 21,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -134,11 +134,11 @@
     "ECB should raise rates this month - Lane",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
     "ECB Official Urges EU Joint Treasury",
     "Asian Banker: ECB Plans India Payment Link and Pontes",
-    "Bank of Greece governor signals possible ECB interest rate rise in December"
+    "Bank of Greece governor signals possible ECB interest rate rise in December",
+    "ECB Draws 130 Expressions of Interest for Digital Euro"
    ]
   },
   {
@@ -146,8 +146,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
-   "kept": 14,
+   "fetched": 34,
+   "kept": 13,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -157,10 +157,10 @@
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Bank of England launches defence of its independence",
     "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter",
-    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
     "Bank of England boss warns second interest rate rise is 'in play'",
     "Bank of England Signals Possible December Rate Rise",
-    "Bank of England considers another rate hike in December \u2014 City A.M."
+    "Bank of England considers another rate hike in December \u2014 City A.M.",
+    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed"
    ]
   },
   {
