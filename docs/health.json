@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T08:22:01Z",
+ "built": "2026-12-02T08:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,8 +57,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 65,
-   "kept": 14,
+   "fetched": 68,
+   "kept": 16,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -79,7 +79,7 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 51,
    "kept": 23,
    "added": 10,
    "error": "",
@@ -123,21 +123,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
-   "kept": 3,
+   "fetched": 46,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB Digital Euro Initiative Draws Interest From 130 Institutions Ahead of 2029 Launch: 7 outlets compared",
+    "The ECB\u2019s Next Chief Better Brush Up on His French",
     "Cipollone proposes paying for stablecoin purchases with ECB money",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
     "How the ECB is reshaping euro payments and settlement",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
     "The ECB\u2019s next chief economist is a YouTuber",
-    "ECB chief Christine Lagarde set to take over as World Economic Forum chair",
-    "Asian Banker: ECB Plans India Payment Link and Pontes",
-    "Bank of Greece governor signals possible ECB interest rate rise in December",
-    "ECB Digital Euro Project Attracts 130 Institutions, Signal Growing Interest"
+    "Euro Down 9% as Fed and ECB Rate Paths Diverge",
+    "Lagarde set to be named WEF chief after leaving ECB \u2014 Bloomberg",
+    "Bank of Greece governor signals possible ECB interest rate rise in December"
    ]
   },
   {
@@ -145,8 +145,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
-   "kept": 13,
+   "fetched": 36,
+   "kept": 14,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -157,8 +157,8 @@
     "Bank of England considers another rate hike in December \u2014 City A.M.",
     "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
     "Bank of England Raises Rates to 4% Amid Middle East Tensions, Warns of Further Hikes if Conflict Persists",
-    "Mortgage and property experts react to October\u2019s Bank of England Money and Credit data",
-    "Boost for homeowners selling up in UK as Bank of England issues update"
+    "Bank of England Moves Bank Sepah Toward Administration",
+    "Mortgage and property experts react to October\u2019s Bank of England Money and Credit data"
    ]
   },
   {
@@ -166,13 +166,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
-   "kept": 1,
+   "fetched": 25,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
+    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Bank of Canada not insulated from Fed\u2019s moves",
@@ -340,7 +341,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
