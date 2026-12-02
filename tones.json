@@ -12239,8 +12239,16 @@
    "tone": "neutral",
    "score": 0,
    "read": "Staff speech on money and bond markets; text unread, no rate-path signal in headline.",
-   "at": "2026-11-30T11:54:36Z",
-   "by": "claude"
+   "at": "2026-12-02T15:54:58Z",
+   "by": "claude",
+   "sum": "BoE's Matt Roberts-Sklar spoke on why money markets matter from a bond-market perspective; he is not an MPC member and gave no rate signal.",
+   "pts": [
+    "Speech on the links between money markets and bond markets.",
+    "Staff speech, not an MPC view on Bank Rate."
+   ],
+   "rr": "No implication for December 17 pricing. Only news paraphrases were available.",
+   "ev": "Speech, ICMA Secondary Market Forum (London)",
+   "basis": "reports"
   },
   "cab1d3303d16": {
    "tone": "neutral",
@@ -12749,8 +12757,16 @@
    "tone": "neutral",
    "score": 0,
    "read": "Staff blog on household holiday budgets; no rate signal.",
-   "at": "2026-12-02T06:58:00Z",
-   "by": "claude"
+   "at": "2026-12-02T15:54:58Z",
+   "by": "claude",
+   "sum": "ECB staff blog on how euro-area households are adapting summer holiday plans to tighter budgets; a consumer-behaviour study, not a policy signal.",
+   "pts": [
+    "Looks at how tighter household budgets are changing holiday plans.",
+    "Staff analysis, not a Governing Council member's view."
+   ],
+   "rr": "No implication for December 17 pricing. Only news paraphrases were available.",
+   "ev": "ECB blog",
+   "basis": "reports"
   },
   "31aef9bac97c": {
    "tone": "neutral",
@@ -12808,6 +12824,116 @@
   "e282ffc6460d": {
    "drop": "not a remark",
    "at": "2026-12-02T14:49:18Z",
+   "by": "claude"
+  },
+  "9ff3cfa4d5d6": {
+   "tone": "neutral",
+   "score": -2,
+   "read": "Sees no sign of unmoored inflation expectations, easing urgency for repeated hikes.",
+   "sum": "Lane says inflation expectations remain anchored, higher yields will weigh on future inflation, and French debt stress has caused only limited spillovers.",
+   "pts": [
+    "Sees no sign that inflation expectations are becoming unmoored.",
+    "Says higher bond yields are likely to weigh on future inflation.",
+    "Higher yields add to headwinds for the economy.",
+    "Describes spillovers from French debt stress as limited."
+   ],
+   "rr": "Does not challenge the hike priced for December 17, but leans against further hikes in early 2027 by crediting higher yields with doing some tightening. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-02T15:54:58Z",
+   "by": "claude"
+  },
+  "60c56ad48ec9": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Says higher yields will weigh on inflation and add headwinds, doing some tightening for the ECB.",
+   "lead": "9ff3cfa4d5d6",
+   "at": "2026-12-02T15:54:58Z",
+   "by": "claude"
+  },
+  "e4f147d0a733": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Calls spillovers from French debt stress limited; market-functioning comment, no rate signal.",
+   "lead": "9ff3cfa4d5d6",
+   "at": "2026-12-02T15:54:58Z",
+   "by": "claude"
+  },
+  "a407a31233e9": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Sees little proof of second-round effects, arguing against hikes beyond December.",
+   "sum": "Stournaras says there is little evidence of second-round effects from the energy shock, a day he also called a December hike highly likely.",
+   "pts": [
+    "Sees little proof of second-round effects so far.",
+    "Earlier the same day called a December hike highly likely but was uncertain about what follows."
+   ],
+   "rr": "Accepts the December 17 hike but pushes back on pricing of a follow-up move in February. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-02T15:54:58Z",
+   "by": "claude"
+  },
+  "358fb37347b7": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "December voter says softer November inflation won't change the case for a rate hike.",
+   "sum": "Kocher says the drop in November inflation does not change the outlook for a rate hike, and a further hike is necessary.",
+   "pts": [
+    "November's inflation decline does not alter the rate-hike outlook.",
+    "Says a further rate hike is necessary.",
+    "Votes at the December 17 meeting."
+   ],
+   "rr": "Supports the hike priced for December 17 and resists any fade of it after the softer November print; gives no size or path beyond. Only news paraphrases were available.",
+   "ev": "Remarks (reported by Reuters)",
+   "basis": "reports",
+   "at": "2026-12-02T15:54:58Z",
+   "by": "claude"
+  },
+  "1f8cec5bc8ba": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Says a further rate hike is necessary, backing the December move.",
+   "lead": "358fb37347b7",
+   "at": "2026-12-02T15:54:58Z",
+   "by": "claude"
+  },
+  "7cb0e9b37e9c": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Hawkish MPC member says the BoE must act more and talk less to halt inflation.",
+   "sum": "Mann says the Bank of England needs more action and less talk to halt inflation, restating her case for bigger, earlier hikes.",
+   "pts": [
+    "Argues the BoE should rely on rate moves rather than words to curb inflation.",
+    "Consistent with her 50bp vote in November and call to hike more and sooner."
+   ],
+   "rr": "Supports pricing of a December 17 hike and leans toward a larger move; she is one voice on a committee that hiked 25bp by 8-1. Only news paraphrases were available.",
+   "ev": "Remarks (reported by Bloomberg)",
+   "basis": "reports",
+   "at": "2026-12-02T15:54:58Z",
+   "by": "claude"
+  },
+  "11a98cdb7f0a": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Piece on why financial literacy matters; no rate signal.",
+   "sum": "Lagarde focused on structural themes: the importance of financial literacy and Europe's urgent need to invest in defence, AI and clean energy; nothing on rates.",
+   "pts": [
+    "Says financial literacy matters for Europe's future.",
+    "Says Europe urgently needs more investment in defence, AI, clean energy and electricity."
+   ],
+   "rr": "No bearing on December 17 pricing; she reiterated a measured, no-pre-commitment stance at the Nov 30 hearing. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-02T15:54:58Z",
+   "by": "claude"
+  },
+  "294c664185e4": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Calls for more investment in defence, AI and clean energy; structural, not a rate signal.",
+   "lead": "11a98cdb7f0a",
+   "at": "2026-12-02T15:54:58Z",
    "by": "claude"
   }
  }

@@ -1058,8 +1058,10 @@
    "stance": "lean hawk",
    "next": {
     "call": "hike",
-    "note": "Nov 25: ECB cannot fall behind the curve; market pricing not unreasonable; inflation outlook likely revised up in December. No size given.",
-    "how": "implied"
+    "how": "implied",
+    "note": "Dec 2: November's inflation drop won't change the rate-hike outlook; a further hike is necessary. No size given.",
+    "quote": "Further rate hike is necessary",
+    "qsrc": "headline (TMGM), Dec 2"
    },
    "following": {
     "call": "",
@@ -1070,13 +1072,13 @@
     "by": "",
     "note": ""
    },
-   "view": "Wants to keep inflation from becoming entrenched; says the ECB cannot fall behind the curve and current market pricing is not unreasonable.",
-   "shift": "More hawkish: from a conditional hike (Oct 30) to warning against falling behind the curve (Nov 25).",
-   "last": "2026-11-25",
-   "ev": "Remarks (reported by Bloomberg)",
+   "view": "Says a further hike is necessary and that the softer November inflation print does not change that; warned on Nov 25 against falling behind the curve.",
+   "shift": "Firmer: from readiness to hike again (Nov 25) to calling a further hike necessary despite softer November inflation (Dec 2).",
+   "last": "2026-12-02",
+   "ev": "Remarks (reported by Reuters)",
    "basis": "reports",
-   "conf": "medium",
-   "asof": "2026-11-25"
+   "conf": "high",
+   "asof": "2026-12-02"
   },
   "ECB|Zigman": {
    "votes": {
@@ -1122,7 +1124,7 @@
    "following": {
     "call": "open",
     "how": "said",
-    "note": "Dec 2: uncertain what follows the December move."
+    "note": "Dec 2: uncertain what follows the December move; sees little proof of second-round effects."
    },
    "path": {
     "total": "",
@@ -1347,7 +1349,7 @@
    "next": {
     "call": "+50",
     "how": "vote",
-    "note": "Voted 50bp on Nov 5; on Nov 25 told MPs the best response is to hike more and sooner.",
+    "note": "Voted 50bp on Nov 5; Nov 25 told MPs the best response is to hike more and sooner; Dec 2 said the BoE needs more action, less talk.",
     "quote": "a 50-basis point hike in Bank Rate is 'good policy'",
     "qsrc": "November MPC minutes"
    },
@@ -1361,13 +1363,13 @@
     "by": "",
     "note": "Wants more and earlier hikes; no level given."
    },
-   "view": "Upside risks to inflation expectations call for bigger, earlier hikes; bigger moves work faster on firms' pricing.",
+   "view": "Upside risks to inflation expectations call for bigger, earlier hikes; wants the BoE to act rather than signal.",
    "shift": "",
-   "last": "2026-11-25",
-   "ev": "Treasury Committee hearing",
+   "last": "2026-12-02",
+   "ev": "Remarks (reported by Bloomberg)",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-11-25"
+   "asof": "2026-12-02"
   },
   "BoE|Pill": {
    "votes": {
