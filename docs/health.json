@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T12:52:01Z",
+ "built": "2026-12-02T13:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -80,9 +80,9 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 68,
-   "added": 6,
+   "fetched": 51,
+   "kept": 23,
+   "added": 10,
    "error": "",
    "near_misses": [
     "Fed set to finalize 'Basel' bank capital rules by end of year",
@@ -90,11 +90,11 @@
     "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "December Rate Hike By The Fed Would Be A \u2018Big Mistake,\u2019 Says Apollo\u2019s Chief Economist",
-    "Fed 'has some work to do on inflation,' Kansas City Fed chief says",
-    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
-    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
-    "Why would the Fed consider a half-percentage-point hike in December?"
+    "Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics",
+    "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
+    "Fed governor Waller muddies outlook on possible rate hike later this month",
+    "Fed officials are already saying they\u2019ll need to get back to hiking rates"
    ]
   },
   {
@@ -114,8 +114,8 @@
     "Christine Lagarde set to lead Davos, distances herself from French presidential bid",
     "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
     "The FOMC Is Repeating the ECB's 2011 Mistake | The Daily Spark",
-    "Outgoing ECB president Christine Lagarde set to chair the World Economic Forum, reports say",
     "Lagarde set to be named WEF chair; Nomura CEO says AI could make bankers\u2019 jobs harder",
+    "Outgoing ECB president Christine Lagarde set to chair the World Economic Forum, reports say",
     "Christine Lagarde poised to chair the World Economic Forum"
    ]
   },
@@ -124,8 +124,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
-   "kept": 5,
+   "fetched": 14,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -160,22 +160,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
-    "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
-    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
-    "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
-    "Bank of Canada not insulated from Fed\u2019s moves",
-    "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
-    "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
-    "Oil is falling, yet CIBC moves up its BoC rate-hike forecast: Could borrowing costs rise before Christmas?",
-    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike",
-    "CIBC expects BoC rate hike in December"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
