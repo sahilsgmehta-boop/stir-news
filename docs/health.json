@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T03:22:00Z",
+ "built": "2026-12-02T03:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,21 +56,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 63,
-   "kept": 14,
+   "fetched": 55,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
     "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
+    "The US Fed\u2019s grip on Asia is slipping",
     "The Fed\u2019s next meeting could end this selloff",
-    "Andrew Rechenberg: Tariffs aren\u2019t driving inflation; the Fed\u2019s numbers say so",
     "Banks Just Pulled $65 Billion From the Fed\u2019s Standing Repo Facility in 2 Days",
+    "Andrew Rechenberg: Tariffs aren\u2019t driving inflation; the Fed\u2019s numbers say so",
     "Connecting the dots: Could a stronger dollar end up doing the Fed's work for it?",
     "BPI Comments on Fed\u2019s GENIUS Act Stablecoin Proposal",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "The Fed's Last Rate Hike Was Worth $20 a Year to a 70-Year-Old With $200,000 in the Average Savings Account. Traders See a 100% Chance of Another on Dec. 9",
-    "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight",
-    "Fed\u2019s December Rate Hike May Be Priced In, but the Bigger Risk Lies in 2027"
+    "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight"
    ]
   },
   {
@@ -78,21 +78,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
-   "kept": 20,
-   "added": 8,
+   "fetched": 100,
+   "kept": 73,
+   "added": 13,
    "error": "",
    "near_misses": [
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Fed set to finalize 'Basel' bank capital rules by end of year",
+    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
     "Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics",
     "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
-    "Fed governor Waller muddies outlook on possible rate hike later this month",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "Chairman Warsh drastically alters Fed rate statement. Here's what's changed",
-    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair"
+    "Tech leaders tell Fed chairman Warsh how AI could transform the economy",
+    "Top Federal Reserve official considers largest rate rise since 2022"
    ]
   },
   {
@@ -101,8 +101,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 28,
-   "added": 0,
+   "kept": 29,
+   "added": 1,
    "error": "",
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
@@ -122,19 +122,19 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 22,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
-    "ECB Digital Euro Initiative Draws Interest From 130 Institutions Ahead of 2029 Launch: 7 outlets compared",
-    "Cipollone proposes paying for stablecoin purchases with ECB money",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
+    "Cipollone proposes paying for stablecoin purchases with ECB money",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
-    "How the ECB is reshaping euro payments and settlement",
-    "ECB chief Christine Lagarde set to take over as World Economic Forum chair",
-    "The ECB\u2019s next chief economist is a YouTuber",
     "ECB digital euro initiative draws interest from 130 institutions",
+    "ECB Digital Euro Initiative Draws Interest From 130 Institutions Ahead of 2029 Launch: 7 outlets compared",
+    "How the ECB is reshaping euro payments and settlement",
+    "The ECB\u2019s next chief economist is a YouTuber",
+    "ECB chief Christine Lagarde set to take over as World Economic Forum chair",
     "Bank of Greece governor signals possible ECB interest rate rise in December",
     "Asian Banker: ECB Plans India Payment Link and Pontes"
    ]
@@ -144,7 +144,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "kept": 13,
    "added": 0,
    "error": "",
@@ -157,8 +157,8 @@
     "Bank of England considers another rate hike in December \u2014 City A.M.",
     "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
     "The Bank of England is failing Scotland \u2013 and its latest report shows why",
-    "Bank of England Moves Bank Sepah Toward Administration",
-    "Bank of England Raises Rates to 4% Amid Middle East Tensions, Warns of Further Hikes if Conflict Persists"
+    "Bank of England Raises Rates to 4% Amid Middle East Tensions, Warns of Further Hikes if Conflict Persists",
+    "Bank of England Moves Bank Sepah Toward Administration"
    ]
   },
   {
@@ -166,10 +166,20 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 15,
+   "kept": 1,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
+    "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
+    "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
+    "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
+    "Bank of Canada not insulated from Fed\u2019s moves",
+    "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
+    "The Bank of Canada\u2019s Plans to Pre-Emptively Hike",
+    "CIBC expects BoC rate hike in December"
+   ]
   },
   {
    "id": "gn_snb",
@@ -330,7 +340,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
