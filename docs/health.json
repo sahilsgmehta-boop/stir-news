@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T05:52:01Z",
+ "built": "2026-12-02T06:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,8 +57,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 65,
-   "kept": 15,
+   "fetched": 66,
+   "kept": 16,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -67,10 +67,10 @@
     "Connecting the dots: Could a stronger dollar end up doing the Fed's work for it?",
     "Banks Just Pulled $65 Billion From the Fed\u2019s Standing Repo Facility in 2 Days",
     "Andrew Rechenberg: Tariffs aren\u2019t driving inflation; the Fed\u2019s numbers say so",
+    "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight",
     "BPI Comments on Fed\u2019s GENIUS Act Stablecoin Proposal",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
     "The Fed's Last Rate Hike Was Worth $20 a Year to a 70-Year-Old With $200,000 in the Average Savings Account. Traders See a 100% Chance of Another on Dec. 9",
-    "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight",
     "Fed\u2019s December Rate Hike May Be Priced In, but the Bigger Risk Lies in 2027"
    ]
   },
@@ -123,21 +123,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
-   "kept": 3,
+   "fetched": 22,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
-    "The ECB\u2019s Next Chief Better Brush Up on His French",
-    "ECB Digital Euro Initiative Draws Interest From 130 Institutions Ahead of 2029 Launch: 7 outlets compared",
     "Cipollone proposes paying for stablecoin purchases with ECB money",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
-    "How the ECB is reshaping euro payments and settlement",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
+    "The ECB\u2019s Next Chief Better Brush Up on His French",
+    "ECB Digital Euro Initiative Draws Interest From 130 Institutions Ahead of 2029 Launch: 7 outlets compared",
+    "How the ECB is reshaping euro payments and settlement",
     "The ECB\u2019s next chief economist is a YouTuber",
-    "Bank of Greece governor signals possible ECB interest rate rise in December",
-    "Lagarde set to be named WEF chief after leaving ECB \u2014 Bloomberg",
-    "Asian Banker: ECB Plans India Payment Link and Pontes"
+    "ECB chief Christine Lagarde set to take over as World Economic Forum chair",
+    "Asian Banker: ECB Plans India Payment Link and Pontes",
+    "Bank of Greece governor signals possible ECB interest rate rise in December"
    ]
   },
   {
@@ -166,14 +166,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 15,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
-    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Bank of Canada not insulated from Fed\u2019s moves",
@@ -341,7 +340,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
