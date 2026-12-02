@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T23:37:00Z",
+ "built": "2026-12-02T23:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,8 +57,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 68,
-   "kept": 15,
+   "fetched": 58,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -109,13 +109,13 @@
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
     "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
+    "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Christine Lagarde set to be named as chair of Davos organiser WEF",
     "ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "WEF board aims to elect Lagarde chair on Friday, source says",
-    "The ECB\u2019s Next Chief Better Brush Up on His French",
-    "ECB's Brunnermeier says inflation is the most immediate challenge and need to be more careful in looking through supply shocks"
+    "The ECB\u2019s Next Chief Better Brush Up on His French"
    ]
   },
   {
@@ -125,7 +125,7 @@
    "ok": true,
    "fetched": 48,
    "kept": 26,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
@@ -144,7 +144,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 35,
    "kept": 15,
    "added": 0,
    "error": "",
@@ -166,7 +166,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
