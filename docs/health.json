@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T17:37:01Z",
+ "built": "2026-12-02T17:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,9 +58,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 61,
-   "kept": 14,
-   "added": 0,
+   "fetched": 75,
+   "kept": 17,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
@@ -70,9 +70,9 @@
     "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
     "The Fed's $99 Billion Warning: Something Is Breaking (SPX)",
     "Citigroup adds January Fed hike after run of hawkish data",
-    "The Fed\u2019s next meeting could end this selloff",
-    "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
-    "Connecting the dots: Could a stronger dollar end up doing the Fed's work for it?"
+    "Santa Rally or Santa Crash? The Fed's December Decision Will Settle It",
+    "Will the Fed raise interest rates this year? Divided economists weigh in",
+    "The Fed\u2019s next meeting could end this selloff"
    ]
   },
   {
@@ -80,8 +80,8 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
-   "kept": 24,
+   "fetched": 54,
+   "kept": 25,
    "added": 9,
    "error": "",
    "near_misses": [
@@ -104,19 +104,19 @@
    "ok": true,
    "fetched": 100,
    "kept": 36,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
     "Christine Lagarde set to be named as chair of Davos organiser WEF",
-    "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "Christine Lagarde set to lead Davos, distances herself from French presidential bid",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB chief economist tells Die Zeit he backs December rate hike By Reuters",
+    "The ECB\u2019s Next Chief Better Brush Up on His French",
     "WEF board aims to elect Lagarde chair on Friday, source says",
-    "The ECB\u2019s Next Chief Better Brush Up on His French"
+    "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
+    "Bank buffers still needed even in downturn, ECB VP says"
    ]
   },
   {
@@ -124,13 +124,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 38,
    "kept": 19,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "ECB may need to raise rates this month - chief economist Philip Lane",
+    "ECB may need to raise rates this month - Lane",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
     "Asian Banker: ECB Plans India Payment Link and Pontes",
@@ -143,31 +144,43 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 32,
+   "kept": 16,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Economists urge broader expertise on Bank of England\u2019s rate-setting panel",
+    "Bank of England keeps December rate hike on the table as inflation persists",
+    "Economics is \u2018too male, too white\u2019, says Bank of England official",
+    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
+    "Bank of England launches defence of its independence",
+    "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter",
+    "Bank of England Signals Possible December Rate Rise",
+    "Bank of England considers another rate hike in December \u2014 City A.M.",
+    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
+    "Bank of England boss warns second interest rate rise is 'in play'"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 12,
+   "fetched": 21,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
+    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Bank of Canada not insulated from Fed\u2019s moves",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
+    "Oil is falling, yet CIBC moves up its BoC rate-hike forecast: Could borrowing costs rise before Christmas?",
     "The Bank of Canada\u2019s Plans to Pre-Emptively Hike",
-    "CIBC expects BoC rate hike in December",
-    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
-    "Oil is falling, yet CIBC moves up its BoC rate-hike forecast: Could borrowing costs rise before Christmas?"
+    "CIBC expects BoC rate hike in December"
    ]
   },
   {
