@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T12:07:01Z",
+ "built": "2026-12-02T12:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 70,
+   "fetched": 69,
    "kept": 16,
    "added": 0,
    "error": "",
@@ -103,20 +103,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 32,
-   "added": 1,
+   "kept": 31,
+   "added": 0,
    "error": "",
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
     "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
-    "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
     "Christine Lagarde set to be named as chair of Davos organiser WEF",
     "Christine Lagarde set to lead Davos, distances herself from French presidential bid",
     "The ECB\u2019s Next Chief Better Brush Up on His French",
     "The FOMC Is Repeating the ECB's 2011 Mistake | The Daily Spark",
     "Outgoing ECB president Christine Lagarde set to chair the World Economic Forum, reports say",
     "Christine Lagarde poised to chair the World Economic Forum",
-    "Lagarde set to be named WEF chair; Nomura CEO says AI could make bankers\u2019 jobs harder"
+    "Lagarde set to be named WEF chair; Nomura CEO says AI could make bankers\u2019 jobs harder",
+    "Christine Lagarde set to become WEF chairwoman this week after board rule change"
    ]
   },
   {
@@ -124,17 +124,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 31,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
+    "The ECB\u2019s Next Chief Better Brush Up on His French",
+    "ECB Digital Euro Initiative Draws Interest From 130 Institutions Ahead of 2029 Launch: 7 outlets compared",
+    "ECB omits 2029 launch date for digital euro as talks hit snag",
     "Cipollone proposes paying for stablecoin purchases with ECB money",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
-    "Asian Banker: ECB Plans India Payment Link and Pontes",
-    "Bank of Greece governor signals possible ECB interest rate rise in December",
-    "ECB Draws 130 Expressions of Interest for Digital Euro"
+    "The ECB\u2019s next chief economist is a YouTuber",
+    "ECB chief Christine Lagarde set to take over as World Economic Forum chair",
+    "ECB\u2019s Potential 2029 Digital Euro Issuance Depends on 2026 EU Law",
+    "Asian Banker: ECB Plans India Payment Link and Pontes"
    ]
   },
   {
@@ -185,7 +189,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 6,
+   "fetched": 7,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -339,7 +343,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
