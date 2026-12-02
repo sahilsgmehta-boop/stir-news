@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T15:07:00Z",
+ "built": "2026-12-02T15:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -80,21 +80,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 52,
-   "kept": 24,
-   "added": 9,
+   "fetched": 100,
+   "kept": 74,
+   "added": 22,
    "error": "",
    "near_misses": [
     "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
     "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "Fed 'has some work to do on inflation,' Kansas City Fed chief says",
     "December Rate Hike By The Fed Would Be A \u2018Big Mistake,\u2019 Says Apollo\u2019s Chief Economist",
+    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
     "Bill Ackman Warns: \u201cThe Fed Is About to Make Another Mistake\u201d as Fed Governor Pushes for 50 Basis Point Hike",
-    "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
-    "Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics",
-    "Fed governor Waller muddies outlook on possible rate hike later this month",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates"
+    "Why would the Fed consider a half-percentage-point hike in December?"
    ]
   },
   {
@@ -102,8 +102,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 96,
-   "kept": 30,
+   "fetched": 100,
+   "kept": 31,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -124,29 +124,36 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 18,
+   "kept": 8,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
+    "ECB says the digital euro could launch in 2029 if EU law passes this year",
+    "Asian Banker: ECB Plans India Payment Link and Pontes",
+    "Bank of Greece governor signals possible ECB interest rate rise in December",
+    "ECB Draws 130 Expressions of Interest for Digital Euro"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
-   "kept": 16,
+   "fetched": 32,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
     "Economists urge broader expertise on Bank of England\u2019s rate-setting panel",
     "Bank of England keeps December rate hike on the table as inflation persists",
-    "Bank of England boss warns second interest rate rise is 'in play'",
+    "Economics is \u2018too male, too white\u2019, says Bank of England official",
     "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
     "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter",
     "Bank of England Signals Possible December Rate Rise",
     "Bank of England considers another rate hike in December \u2014 City A.M.",
-    "Bank of England Moves Bank Sepah Toward Administration"
+    "Bank of England boss warns second interest rate rise is 'in play'"
    ]
   },
   {
@@ -154,20 +161,21 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 11,
+   "fetched": 21,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
+    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
     "Bank of Canada not insulated from Fed\u2019s moves",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
+    "Oil is falling, yet CIBC moves up its BoC rate-hike forecast: Could borrowing costs rise before Christmas?",
     "The Bank of Canada\u2019s Plans to Pre-Emptively Hike",
-    "CIBC expects BoC rate hike in December",
-    "Oil is falling, yet CIBC moves up its BoC rate-hike forecast: Could borrowing costs rise before Christmas?"
+    "CIBC expects BoC rate hike in December"
    ]
   },
   {
