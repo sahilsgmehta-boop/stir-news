@@ -12475,17 +12475,18 @@
   "4a6fd52d8a9d": {
    "tone": "neutral",
    "score": 0,
-   "read": "Defends Fed independence and data-driven policy; no new steer on the December hike.",
-   "sum": "Barr defends Fed independence as serving the public and says policy decisions remain data-driven, without new guidance on rates.",
+   "read": "Blackout-period recap of earlier remarks on independence; no new rate signal.",
+   "sum": "A lone aggregator write-up of Barr defending Fed independence and data-driven policy; the Fed is in its pre-meeting blackout, so this is not a new appearance.",
    "pts": [
-    "Said central bank independence helps the Fed serve the public.",
-    "Described monetary policy as data-driven.",
-    "No new view on the December meeting was reported."
+    "Only one outlet (scanx.trade) carried it; no Fed speech or other report matches Dec 1.",
+    "The FOMC blackout for the Dec 8-9 meeting began Nov 28, so Barr would not give new policy remarks.",
+    "His last rate remarks were on Nov 18: further hikes likely appropriate if the outlook holds.",
+    "Nothing in the headline adds to that view."
    ],
-   "rr": "Leaves the priced December hike untouched; his Nov 18 lean toward further hikes if the outlook holds still stands. Only news paraphrases were available.",
-   "ev": "",
+   "rr": "No new information for December pricing; his Nov 18 lean toward further hikes stands. Only news paraphrases were available.",
+   "ev": "Recap of earlier remarks; date not confirmed",
    "basis": "reports",
-   "at": "2026-12-02T11:48:51Z",
+   "at": "2026-12-02T13:08:53Z",
    "by": "claude"
   }
  }
