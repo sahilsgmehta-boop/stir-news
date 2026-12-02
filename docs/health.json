@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T16:22:00Z",
+ "built": "2026-12-02T16:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,22 +58,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 58,
-   "kept": 14,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
-    "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
-    "The Fed\u2019s Own Words Show the Limits of Its Mandate",
-    "The US Fed\u2019s grip on Asia is slipping",
-    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
-    "Citigroup adds January Fed hike after run of hawkish data",
-    "The Fed\u2019s next meeting could end this selloff",
-    "Fed's Standing Repo Operations Is Back At Work With Usage Above USD 23 Billion For 3 Days",
-    "Connecting the dots: Could a stronger dollar end up doing the Fed's work for it?",
-    "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -86,15 +74,15 @@
    "error": "",
    "near_misses": [
     "Fed set to finalize 'Basel' bank capital rules by end of year",
+    "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
     "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
-    "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Fed 'has some work to do on inflation,' Kansas City Fed chief says",
     "December Rate Hike By The Fed Would Be A \u2018Big Mistake,\u2019 Says Apollo\u2019s Chief Economist",
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
-    "Bill Ackman Warns: \u201cThe Fed Is About to Make Another Mistake\u201d as Fed Governor Pushes for 50 Basis Point Hike",
-    "Why would the Fed consider a half-percentage-point hike in December?"
+    "Bill Ackman Warns: \u201cThe Fed Is About to Make Another Mistake\u201d as Fed Governor Pushes for 50 Basis Point Hike"
    ]
   },
   {
@@ -102,21 +90,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 98,
-   "kept": 30,
-   "added": 1,
+   "fetched": 100,
+   "kept": 32,
+   "added": 4,
    "error": "",
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
     "The ECB\u2019s Next Chief Better Brush Up on His French",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
     "Christine Lagarde set to be named as chair of Davos organiser WEF",
     "Christine Lagarde set to lead Davos, distances herself from French presidential bid",
+    "ECB chief economist tells Die Zeit he backs December rate hike By Reuters",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
     "Lagarde acknowledges the state\u2019s failure: Pensions should not depend solely on public finances",
-    "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
-    "Lagarde set to be named WEF chair; Nomura CEO says AI could make bankers\u2019 jobs harder",
-    "ECB Chief Economist Signals Support for December Rate Hike",
-    "Outgoing ECB president Christine Lagarde set to chair the World Economic Forum, reports say",
-    "Christine Lagarde poised to chair the World Economic Forum"
+    "The FOMC Is Repeating the ECB's 2011 Mistake | The Daily Spark"
    ]
   },
   {
@@ -124,11 +112,12 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
-   "kept": 13,
+   "fetched": 30,
+   "kept": 16,
    "added": 0,
    "error": "",
    "near_misses": [
+    "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
     "Asian Banker: ECB Plans India Payment Link and Pontes",
@@ -153,8 +142,8 @@
     "Bank of England launches defence of its independence",
     "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter",
     "Bank of England Signals Possible December Rate Rise",
-    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
     "Bank of England considers another rate hike in December \u2014 City A.M.",
+    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
     "Bank of England boss warns second interest rate rise is 'in play'"
    ]
   },
