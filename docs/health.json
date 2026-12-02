@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T13:22:01Z",
+ "built": "2026-12-02T13:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,8 +58,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 68,
-   "kept": 16,
+   "fetched": 56,
+   "kept": 13,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -68,10 +68,10 @@
     "The US Fed\u2019s grip on Asia is slipping",
     "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
     "The Fed\u2019s next meeting could end this selloff",
-    "Will the Fed raise interest rates this year? Divided economists weigh in",
     "Fed's Standing Repo Operations Is Back At Work With Usage Above USD 23 Billion For 3 Days",
     "Connecting the dots: Could a stronger dollar end up doing the Fed's work for it?",
     "Andrew Rechenberg: Tariffs aren\u2019t driving inflation; the Fed\u2019s numbers say so",
+    "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight",
     "BPI Comments on Fed\u2019s GENIUS Act Stablecoin Proposal"
    ]
   },
@@ -103,20 +103,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 32,
+   "kept": 34,
    "added": 1,
    "error": "",
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
     "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
+    "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
     "Christine Lagarde set to be named as chair of Davos organiser WEF",
     "Christine Lagarde set to lead Davos, distances herself from French presidential bid",
+    "Lagarde acknowledges the state\u2019s failure: Pensions should not depend solely on public finances",
     "The ECB\u2019s Next Chief Better Brush Up on His French",
     "Lagarde set to be named WEF chair; Nomura CEO says AI could make bankers\u2019 jobs harder",
     "Outgoing ECB president Christine Lagarde set to chair the World Economic Forum, reports say",
-    "Christine Lagarde poised to chair the World Economic Forum",
-    "Watch Lagarde Set to Take WEF Helm, US Gasoline Drops Below $3.50 Gallon",
-    "Christine Lagarde set to become WEF chairwoman this week after board rule change"
+    "Christine Lagarde poised to chair the World Economic Forum"
    ]
   },
   {
@@ -124,8 +124,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
-   "kept": 4,
+   "fetched": 17,
+   "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -142,8 +142,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 27,
-   "kept": 15,
+   "fetched": 35,
+   "kept": 16,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -152,7 +152,9 @@
     "Bank of England Signals Possible December Rate Rise",
     "Bank of England boss warns second interest rate rise is 'in play'",
     "Bank of England considers another rate hike in December \u2014 City A.M.",
-    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed"
+    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
+    "Bank of England Moves Bank Sepah Toward Administration",
+    "Boost for homeowners selling up in UK as Bank of England issues update"
    ]
   },
   {
@@ -160,7 +162,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 13,
+   "fetched": 21,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -172,7 +174,9 @@
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
     "The Bank of Canada\u2019s Plans to Pre-Emptively Hike",
-    "CIBC expects BoC rate hike in December"
+    "CIBC expects BoC rate hike in December",
+    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
+    "Oil is falling, yet CIBC moves up its BoC rate-hike forecast: Could borrowing costs rise before Christmas?"
    ]
   },
   {
@@ -334,7 +338,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
