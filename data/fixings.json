@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T07:08:21Z",
+ "built": "2026-12-02T11:50:33Z",
  "corra": {
   "2026-03-30": 2.27,
   "2026-03-31": 2.27,
@@ -1034,7 +1034,8 @@
   "2026-11-24": 3.9861,
   "2026-11-25": 3.9855,
   "2026-11-26": 3.9857,
-  "2026-11-27": 3.9859
+  "2026-11-27": 3.9859,
+  "2026-11-30": 3.9855
  },
  "status": {
   "corra": "ok, 134 fixings, latest 2026-11-30",
@@ -1042,6 +1043,6 @@
   "estr": "ok, 142 fixings, latest 2026-12-01",
   "saron": "ok, 139 fixings, latest 2026-11-27 via snb:snbgwdzid (2dp; SIX failed: hsrron.csv: no rows [<!doctype html><html lang=\"en\"><head><meta http-equiv=\"Content-Security-Policy\" content=\" default-src 'self'; script-src 'self' https://code.jquery.com https://cdn.cookielaw.org https://www.google.com]; h_saron.csv: no rows [<!doctype html><html lang=\"en\"><head><meta http-equiv=\"Content-Security-Policy\" content=\" default-src 'self'; script-src 'self' https://code.jquery.com https://cdn.cookielaw.org https://www.google.com]; saron.csv: no rows [<!doctype html><html lang=\"en\"><head><meta http-equiv=\"Content-Security-Policy\" content=\" default-src 'self'; script-src 'self' https://code.jquery.com https://cdn.cookielaw.org https://www.google.com]; links seen: )",
   "sofr": "ok, 134 fixings, latest 2026-11-30",
-  "sonia": "ok, 138 fixings, latest 2026-11-27"
+  "sonia": "ok, 139 fixings, latest 2026-11-30"
  }
 }
