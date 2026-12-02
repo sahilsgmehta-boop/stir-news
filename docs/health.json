@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T01:37:00Z",
+ "built": "2026-12-02T01:48:07Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 55,
+   "fetched": 54,
    "kept": 12,
    "added": 0,
    "error": "",
@@ -68,8 +68,8 @@
     "BPI Comments on Fed\u2019s GENIUS Act Stablecoin Proposal",
     "The Fed's Last Rate Hike Was Worth $20 a Year to a 70-Year-Old With $200,000 in the Average Savings Account. Traders See a 100% Chance of Another on Dec. 9",
     "Bond Traders Look to Jobs Data for Clues on Fed\u2019s Rate-Hike Path",
-    "Fed\u2019s December Rate Hike May Be Priced In, but the Bigger Risk Lies in 2027",
     "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight",
+    "Fed\u2019s December Rate Hike May Be Priced In, but the Bigger Risk Lies in 2027",
     "Steady US Job Growth Keeps Fed's Focus on Inflation"
    ]
   },
@@ -78,21 +78,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
-   "kept": 20,
-   "added": 8,
+   "fetched": 100,
+   "kept": 78,
+   "added": 30,
    "error": "",
    "near_misses": [
     "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
     "December Rate Hike By The Fed Would Be A \u2018Big Mistake,\u2019 Says Apollo\u2019s Chief Economist",
-    "Fed governor Waller muddies outlook on possible rate hike later this month",
+    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
+    "Barkin sees interest rate hikes ahead, but at a gradual pace",
+    "Gold may get a relief rally following the Fed, but Warsh\u2019s tone could still hammer prices lower \u2013 BubbleBubble Report\u2019s Colombo",
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar",
     "Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
-    "WATCH: Kevin Warsh testifies in Senate Banking confirmation hearing for Fed chair"
+    "Fed governor Waller muddies outlook on possible rate hike later this month",
+    "Boston Fed president: Local leaders key to addressing rural New England\u2019s challenges"
    ]
   },
   {
@@ -122,21 +122,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
-   "kept": 2,
+   "fetched": 22,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "ECB Digital Euro Initiative Draws Interest From 130 Institutions Ahead of 2029 Launch: 7 outlets compared",
-    "Cipollone proposes paying for stablecoin purchases with ECB money",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
+    "Cipollone proposes paying for stablecoin purchases with ECB money",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
+    "ECB digital euro initiative draws interest from 130 institutions",
+    "ECB Digital Euro Initiative Draws Interest From 130 Institutions Ahead of 2029 Launch: 7 outlets compared",
     "How the ECB is reshaping euro payments and settlement",
     "ECB chief Christine Lagarde set to take over as World Economic Forum chair",
-    "ECB digital euro initiative draws interest from 130 institutions",
     "Asian Banker: ECB Plans India Payment Link and Pontes",
-    "ECB Digital Euro Project Attracts 130 Institutions, Signal Growing Interest",
-    "Bank of Greece governor signals possible ECB interest rate rise in December"
+    "Bank of Greece governor signals possible ECB interest rate rise in December",
+    "ECB Draws 130 Expressions of Interest for Digital Euro"
    ]
   },
   {
@@ -166,19 +166,21 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 25,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
+    "Strong Q3 GDP Seen Sealing December Bank of Canada Rate Hike",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
-    "Bank of Canada not insulated from Fed\u2019s moves",
     "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
+    "Bank of Canada not insulated from Fed\u2019s moves",
     "Q3 GDP sets the stage for Bank of Canada rate hike: economists",
     "The Bank of Canada\u2019s Plans to Pre-Emptively Hike",
-    "CIBC expects BoC rate hike in December"
+    "CIBC expects BoC rate hike in December",
+    "Bank of Canada rate signals land differently by income, age and region, C.D. Howe study finds"
    ]
   },
   {
@@ -340,7 +342,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
