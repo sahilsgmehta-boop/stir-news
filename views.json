@@ -736,30 +736,28 @@
    "stance": "centre",
    "next": {
     "call": "+25",
-    "note": "A December hike is prudent if the data don't shift (Nov 10); conditional.",
     "how": "said",
-    "quote": "sees December hike as prudent if data don't shift",
-    "qsrc": "headline (Bloomberg), Nov 10"
+    "note": "Dec 2 (Die Zeit): it would be wise to raise rates at the next meeting; firmer than the conditional Nov 10 view.",
+    "quote": "wise to raise interest rates at the next meeting",
+    "qsrc": "headline (investingLive), Dec 2"
    },
    "following": {
     "call": "open",
-    "note": "Sets a very high bar for directional guidance; depends on wage and price spillovers.",
     "how": "said",
-    "quote": "the bar for directional rate guidance is high",
-    "qsrc": "headline, Nov 10"
+    "note": "Not named. Dec 2: inflation peaks early 2027 and tighter financial conditions may ease the need for further rises; high bar for guidance (Nov 10)."
    },
    "path": {
     "total": "",
     "by": "",
     "note": ""
    },
-   "view": "Underlying inflation may rise even as energy prices fall; how far inflation spreads decides the path.",
-   "shift": "More hawkish: Nov 6 was only 'gathering data' for December.",
-   "last": "2026-11-10",
-   "ev": "Remarks",
+   "view": "Backs a December hike, but sees inflation peaking in early 2027 and higher yields doing some of the work, so further hikes are less pressing.",
+   "shift": "Firmer on December: from a hike 'prudent if data don't shift' (Nov 10) to 'wise' to hike at the next meeting (Dec 2), while softer on hikes beyond.",
+   "last": "2026-12-02",
+   "ev": "Interview, Die Zeit",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-12-02"
+   "asof": "2026-12-03"
   },
   "ECB|Schnabel": {
    "votes": {

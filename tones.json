@@ -12935,6 +12935,141 @@
    "lead": "11a98cdb7f0a",
    "at": "2026-12-02T15:54:58Z",
    "by": "claude"
+  },
+  "1b80a6c8cbae": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Backs a December hike, already priced, but sees inflation peaking early 2027 and tighter conditions easing need.",
+   "sum": "Lane told Die Zeit it would be wise to hike at the December meeting, but with inflation peaking early 2027 and yields up, further hikes are less pressing.",
+   "pts": [
+    "Says it would be wise to raise rates at the next meeting (December 17).",
+    "Expects euro zone inflation to peak at the start of 2027 and improve afterwards.",
+    "Inflation expectations remain anchored; no sign of de-anchoring.",
+    "Tighter financial conditions and higher yields may reduce the need for further rate rises.",
+    "Spillovers from French debt stress described as limited."
+   ],
+   "rr": "Endorses the ~96% priced December 17 hike; offers little support for the second hike priced by mid-2027 and leans against pricing a third. Only news paraphrases were available.",
+   "ev": "Interview, Die Zeit",
+   "basis": "reports",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
+  },
+  "73fede66c8e4": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Chief economist says hiking at the next meeting would be wise; confirms December hike pricing.",
+   "lead": "1b80a6c8cbae",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
+  },
+  "382b195bdc53": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Lane backs another rate hike as inflation nears its peak.",
+   "lead": "1b80a6c8cbae",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
+  },
+  "7b08de757971": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Rewrite of Lane backing a further hike as inflation approaches its peak.",
+   "lead": "1b80a6c8cbae",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
+  },
+  "460cfc15aa89": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Anchored inflation expectations reduce pressure for aggressive tightening.",
+   "lead": "1b80a6c8cbae",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
+  },
+  "9d1cf1fbf803": {
+   "tone": "neutral",
+   "score": -2,
+   "read": "Expects inflation to peak early 2027 then improve, limiting need for many more hikes.",
+   "lead": "1b80a6c8cbae",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
+  },
+  "f3481d0a389c": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Says tighter financial conditions may ease the need for further rate rises.",
+   "lead": "1b80a6c8cbae",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
+  },
+  "6e8bdfd738c2": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Incoming president sees no need for a forceful response; meeting-by-meeting, current stance appropriate.",
+   "sum": "Incoming ECB President de Cos said the current policy response is appropriate and sees no need for a forceful response, backing a meeting-by-meeting approach.",
+   "pts": [
+    "Current ECB policy response is appropriate.",
+    "No need for a forceful response at this stage.",
+    "Supports the meeting-by-meeting approach.",
+    "The ECB's toolkit is broad and effective."
+   ],
+   "rr": "Does not challenge the December 17 hike but pushes back on pricing of a faster or larger tightening cycle in 2027. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
+  },
+  "63d63085faa9": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Speech on macroprudential policy and financial stability; nothing on rates.",
+   "sum": "Vujčić spoke on macroprudential policy in an uncertain world, warning that financial stability risks are rising; he said nothing new on interest rates.",
+   "pts": [
+    "Warned financial stability risks are rising.",
+    "Argued for effective macroprudential policy amid elevated uncertainty.",
+    "Echoes November FSR themes: AI valuations, sovereign debt and non-bank vulnerabilities."
+   ],
+   "rr": "No bearing on rates pricing; his December hike view (Nov 27-28) stands. Only news paraphrases were available.",
+   "ev": "Speech, macroprudential policy",
+   "basis": "reports",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
+  },
+  "036bcce5ca8f": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Financial stability warning, no monetary policy signal.",
+   "lead": "63d63085faa9",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
+  },
+  "773609d58a1b": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Remarks on growth sharing and extremism risk; no monetary policy content.",
+   "lead": "11a98cdb7f0a",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
+  },
+  "f72a0cf8b2b2": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Financial stability warning on AI market correction; no rates signal.",
+   "lead": "11a98cdb7f0a",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
+  },
+  "c4e87588e973": {
+   "drop": "recap",
+   "why": "Waller's 50bp call was made Nov 18; Fed in blackout since Nov 28",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
+  },
+  "f984d87d8db9": {
+   "drop": "not a remark",
+   "why": "Ackman commentary about Warsh, not Warsh's own words",
+   "at": "2026-12-02T20:55:10Z",
+   "by": "claude"
   }
  }
 }
