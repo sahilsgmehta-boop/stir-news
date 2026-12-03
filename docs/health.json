@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T11:52:00Z",
+ "built": "2026-12-03T12:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,8 +17,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 0,
-   "added": 0,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": [
     "ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage"
@@ -55,8 +55,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 67,
-   "kept": 15,
+   "fetched": 73,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -100,8 +100,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 31,
-   "added": 0,
+   "kept": 32,
+   "added": 1,
    "error": "",
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
@@ -121,16 +121,18 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 58,
-   "kept": 33,
+   "fetched": 71,
+   "kept": 41,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
+    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
+    "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB Official Urges EU Joint Treasury",
     "Bank of Greece governor signals possible ECB interest rate rise in December",
     "ECB Draws 130 Expressions of Interest for Digital Euro"
@@ -141,7 +143,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 36,
    "kept": 13,
    "added": 0,
    "error": "",
@@ -163,7 +165,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 18,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -171,13 +173,13 @@
     "Who Will Replace Bank of Canada Governor Macklem?",
     "Watch Who Will Replace Bank of Canada Governor Macklem?",
     "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
-    "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
-    "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
     "The Canadian Dollar Firmed As BoC Hike Bets Grew",
+    "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
     "Who Will Replace Bank of Canada Governor Macklem?",
     "Resilience in Q3 GDP sets the stage for another Bank of Canada rate hike: economists",
-    "CIBC expects BoC rate hike in December"
+    "CIBC expects BoC rate hike in December",
+    "RBC Economist Says Bank of Canada May Be Overestimating Rate Hikes"
    ]
   },
   {
