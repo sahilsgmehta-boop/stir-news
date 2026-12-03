@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T14:52:00Z",
+ "built": "2026-12-03T15:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,7 +55,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 73,
+   "fetched": 74,
    "kept": 17,
    "added": 0,
    "error": "",
@@ -69,7 +69,7 @@
     "Fed's overnight repo loans to banks hit $41.7 billion at month-end",
     "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?",
     "Fed to raise interest rates this month and again early next year",
-    "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge"
+    "AI Trade Rebounds After White House Intervention, But The Fed's December Guidance Looms Large"
    ]
   },
   {
@@ -77,21 +77,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 57,
-   "kept": 26,
+   "fetched": 100,
+   "kept": 68,
    "added": 9,
    "error": "",
    "near_misses": [
     "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
     "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next.",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
-    "Federal Reserve raises interest rates for the 1st time since 2023",
+    "Fed 'has some work to do on inflation,' Kansas City Fed chief says",
     "Fed set to finalize 'Basel' bank capital rules by end of year",
-    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
-    "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics"
+    "Federal Reserve raises interest rates for the 1st time since 2023",
+    "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
+    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
+    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d"
    ]
   },
   {
@@ -100,14 +100,14 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 36,
+   "kept": 37,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Factbox-Key quotes from ECB nominees ahead of confirmation hearings",
     "WEF board aims to elect Lagarde chair on Friday, source says",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
+    "Factbox-Key quotes from ECB nominees ahead of confirmation hearings",
     "European Central Bank chief urges Europe to speak with one voice on global trade",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "The ECB\u2019s Next Chief Better Brush Up on His French",
@@ -121,9 +121,9 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 75,
-   "kept": 49,
-   "added": 0,
+   "fetched": 73,
+   "kept": 48,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
@@ -141,20 +141,19 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
-   "kept": 4,
-   "added": 0,
+   "fetched": 22,
+   "kept": 5,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Bank of England keeps December rate hike on the table as inflation persists",
     "Economists urge broader expertise on Bank of England\u2019s rate-setting panel",
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
-    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
-    "Bank of England launches defence of its independence",
     "Bank of England boss warns second interest rate rise is 'in play'",
+    "Bank of England launches defence of its independence",
     "Bank of England Signals Possible December Rate Rise",
-    "Bank of England considers another rate hike in December \u2014 City A.M.",
     "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
+    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
    ]
   },
@@ -163,7 +162,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -171,7 +170,6 @@
     "Who Will Replace Bank of Canada Governor Macklem?",
     "Watch Who Will Replace Bank of Canada Governor Macklem?",
     "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
-    "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
     "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
     "The Canadian Dollar Firmed As BoC Hike Bets Grew",
     "Who Will Replace Bank of Canada Governor Macklem?",
@@ -341,7 +339,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
