@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T14:22:01Z",
+ "built": "2026-12-03T14:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,21 +55,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 73,
-   "kept": 17,
+   "fetched": 66,
+   "kept": 15,
    "added": 0,
    "error": "",
    "near_misses": [
     "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision",
+    "AI financial risks constrain Fed\u2019s rate path, says GlobalData TS Lombard",
     "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
     "Richmond Fed\u2019s CLT leader heads to UNC Charlotte",
-    "AI financial risks constrain Fed\u2019s rate path, says GlobalData TS Lombard",
     "The Fed's December Hike May Be The First Of Several",
-    "Why Underlying Inflation Is Stuck Above the Fed\u2019s Target",
+    "The Fed\u2019s Own Words Show the Limits of Its Mandate",
     "Fed's overnight repo loans to banks hit $41.7 billion at month-end",
     "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?",
     "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
-    "The Fed\u2019s Own Words Show the Limits of Its Mandate"
+    "Fed to raise interest rates this month and again early next year"
    ]
   },
   {
@@ -79,15 +79,15 @@
    "ok": true,
    "fetched": 100,
    "kept": 74,
-   "added": 26,
+   "added": 25,
    "error": "",
    "near_misses": [
     "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
     "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next.",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Fed 'has some work to do on inflation,' Kansas City Fed chief says",
-    "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
+    "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Federal Reserve raises interest rates for the 1st time since 2023",
     "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
@@ -99,38 +99,24 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 34,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Factbox-Key quotes from ECB nominees ahead of confirmation hearings",
-    "WEF board aims to elect Lagarde chair on Friday, source says",
-    "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
-    "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
-    "Christine Lagarde and the battle for the soul of the World Economic Forum",
-    "European Central Bank chief urges Europe to speak with one voice on global trade",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
-    "The ECB\u2019s Next Chief Better Brush Up on His French",
-    "Bank buffers still needed even in downturn, ECB VP says",
-    "World Economic Forum expected to elect Christine Lagarde as chair this Friday"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 71,
-   "kept": 44,
-   "added": 0,
+   "fetched": 62,
+   "kept": 40,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB Official Urges EU Joint Treasury",
     "Bank of Greece governor signals possible ECB interest rate rise in December",
     "ECB Draws 130 Expressions of Interest for Digital Euro"
@@ -141,7 +127,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 21,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -152,10 +138,10 @@
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Bank of England launches defence of its independence",
     "Bank of England boss warns second interest rate rise is 'in play'",
-    "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter",
     "Bank of England Signals Possible December Rate Rise",
     "Bank of England considers another rate hike in December \u2014 City A.M.",
-    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed"
+    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
+    "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
    ]
   },
   {
@@ -341,7 +327,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
