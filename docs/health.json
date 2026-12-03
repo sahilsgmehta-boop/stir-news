@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T19:07:01Z",
+ "built": "2026-12-03T19:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,43 +55,31 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 65,
-   "kept": 11,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Fed\u2019s Triennial Survey Shows State of Household Finances",
-    "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision",
-    "AI financial risks constrain Fed\u2019s rate path, says GlobalData TS Lombard",
-    "The Fed's December Hike May Be The First Of Several",
-    "Richmond Fed\u2019s CLT leader heads to UNC Charlotte",
-    "Iran Peace Deal No Silver Bullet for Fed\u2019s Inflation Dilemma: Mike Dolan",
-    "The Fed\u2019s Own Words Show the Limits of Its Mandate",
-    "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
-    "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
-    "Fed's overnight repo loans to banks hit $41.7 billion at month-end"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 67,
+   "fetched": 57,
+   "kept": 23,
    "added": 8,
    "error": "",
    "near_misses": [
     "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next.",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-    "Fed 'has some work to do on inflation,' Kansas City Fed chief says",
+    "Federal Reserve raises interest rates for the 1st time since 2023",
     "Fed set to finalize 'Basel' bank capital rules by end of year",
     "December Rate Hike By The Fed Would Be A \u2018Big Mistake,\u2019 Says Apollo\u2019s Chief Economist",
-    "Federal Reserve raises interest rates for the 1st time since 2023",
-    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
     "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
-    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says"
+    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
+    "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
+    "Fed officials are already saying they\u2019ll need to get back to hiking rates"
    ]
   },
   {
@@ -99,38 +87,24 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 37,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
-    "Key quotes from ECB nominees ahead of confirmation hearings",
-    "Italy ready to review tax hikes on banks following ECB criticism",
-    "Christine Lagarde and the battle for the soul of the World Economic Forum",
-    "European Central Bank chief urges Europe to speak with one voice on global trade",
-    "Thomas Nagel calls chatbot consciousness \u2018just ridiculous\u2019",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
-    "The ECB\u2019s Next Chief Better Brush Up on His French",
-    "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
-    "Bank buffers still needed even in downturn, ECB VP says"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 73,
-   "kept": 50,
+   "fetched": 59,
+   "kept": 40,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB Official Urges EU Joint Treasury"
    ]
   },
@@ -139,22 +113,10 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
-   "kept": 6,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of England keeps December rate hike on the table as inflation persists",
-    "Economists urge broader expertise on Bank of England\u2019s rate-setting panel",
-    "Economics is \u2018too male, too white\u2019, says Bank of England official",
-    "Bank of England launches defence of its independence",
-    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
-    "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
-    "BOE Warns Poor Understanding of QE Jeopardizes Use of Key Tool",
-    "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
-    "Pound to Dollar Forecast: Dovish BoE Remarks, Strong US Jobs Data Hit GBP",
-    "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
@@ -187,8 +149,8 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "USD/CHF Forecast: Fed Rates, Swiss Inflation & SNB",
     "The SNB is not expected to raise its policy rate before 2027",
+    "USD/CHF Forecast: Fed Rates, Swiss Inflation & SNB",
     "Goldman Sachs expects Swiss National Bank to hold interest rates at zero as inflation remains manageable"
    ]
   },
