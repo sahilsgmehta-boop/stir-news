@@ -13070,6 +13070,50 @@
    "why": "Ackman commentary about Warsh, not Warsh's own words",
    "at": "2026-12-02T20:55:10Z",
    "by": "claude"
+  },
+  "99c8ecfe3f0c": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Title of Lane's yield-curve remarks; the headline itself carries no rate signal.",
+   "lead": "9ff3cfa4d5d6",
+   "at": "2026-12-03T06:58:00Z",
+   "by": "claude"
+  },
+  "40d50b311b00": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Says hiking at the next meeting is prudent unless something surprising changes; backs December pricing.",
+   "lead": "1b80a6c8cbae",
+   "at": "2026-12-03T06:58:00Z",
+   "by": "claude"
+  },
+  "c5fdc5cba063": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Rewrite of Lane saying a 25bp December hike makes sense.",
+   "lead": "1b80a6c8cbae",
+   "at": "2026-12-03T06:58:00Z",
+   "by": "claude"
+  },
+  "e818a07653d1": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Backs priced December hike but sees inflation peaking early 2027, limiting further hikes.",
+   "lead": "1b80a6c8cbae",
+   "at": "2026-12-03T06:58:00Z",
+   "by": "claude"
+  },
+  "e5962a0cc39e": {
+   "drop": "not a remark",
+   "why": "Analyst (Apollo's Slok) commentary on Warsh, not his own words",
+   "at": "2026-12-03T06:58:00Z",
+   "by": "claude"
+  },
+  "766e96c40432": {
+   "drop": "not a remark",
+   "why": "Economist's view of Warsh's policy, not his own words",
+   "at": "2026-12-03T06:58:00Z",
+   "by": "claude"
   }
  }
 }
