@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T15:10:52Z",
+ "built": "2026-12-03T15:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,7 +55,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 66,
+   "fetched": 74,
    "kept": 15,
    "added": 0,
    "error": "",
@@ -64,12 +64,12 @@
     "AI financial risks constrain Fed\u2019s rate path, says GlobalData TS Lombard",
     "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
     "Richmond Fed\u2019s CLT leader heads to UNC Charlotte",
+    "Iran Peace Deal No Silver Bullet for Fed\u2019s Inflation Dilemma: Mike Dolan",
     "The Fed's December Hike May Be The First Of Several",
     "The Fed\u2019s Own Words Show the Limits of Its Mandate",
+    "Why Underlying Inflation Is Stuck Above the Fed\u2019s Target",
     "Fed's overnight repo loans to banks hit $41.7 billion at month-end",
-    "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?",
-    "Fed to raise interest rates this month and again early next year",
-    "AI Trade Rebounds After White House Intervention, But The Fed's December Guidance Looms Large"
+    "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?"
    ]
   },
   {
@@ -77,22 +77,10 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 57,
-   "kept": 26,
-   "added": 9,
-   "error": "",
-   "near_misses": [
-    "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-    "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next.",
-    "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "Federal Reserve raises interest rates for the 1st time since 2023",
-    "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
-    "Fed set to finalize 'Basel' bank capital rules by end of year",
-    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
-    "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
@@ -100,8 +88,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 36,
-   "added": 0,
+   "kept": 38,
+   "added": 1,
    "error": "",
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
@@ -109,8 +97,8 @@
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "European Central Bank chief urges Europe to speak with one voice on global trade",
     "Key quotes from ECB nominees ahead of confirmation hearings",
-    "The ECB\u2019s Next Chief Better Brush Up on His French",
     "ECB chief economist tells Die Zeit he backs December rate hike",
+    "The ECB\u2019s Next Chief Better Brush Up on His French",
     "Bank buffers still needed even in downturn, ECB VP says",
     "World Economic Forum expected to elect Christine Lagarde as chair this Friday",
     "ECB president nominee backs current Iran war response policy"
@@ -139,18 +127,19 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
-   "kept": 5,
+   "fetched": 26,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of England keeps December rate hike on the table as inflation persists",
     "Economists urge broader expertise on Bank of England\u2019s rate-setting panel",
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
-    "Bank of England boss warns second interest rate rise is 'in play'",
     "Bank of England launches defence of its independence",
+    "Bank of England boss warns second interest rate rise is 'in play'",
     "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
+    "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month",
     "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
    ]
   },
@@ -336,7 +325,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
