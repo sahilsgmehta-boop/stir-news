@@ -8,7 +8,7 @@
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcFV6enVpR19yLU9PSnBtZzlOekhQRC04MWVSdkcteUN4VVIxcGhXSUtOMXEweDJDZm96SEZFa1c4cUV2SnoyQ25pV0hZLWlhcW5rR0FROW1adU95RDFMR0ZUZzlUenp1UnQzLVozUjh0dk5sak9qSlhRRHFEN3Mya3hMb0RQVEtrYzI4enVvLWFoVkIwdm5zT1VpcXpkckY5MlJSaml3b29kMHpMeUZz?oc=5",
 "src": "Bloomberg.com",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
 "marketscreener.com",
 "FXStreet",
@@ -16,8 +16,8 @@
 ],
 "desc": "",
 "id": "7069498ea2af",
-"score": null,
-"read": "",
+"score": 2,
+"read": "December hike likely, but the open 2027 path offsets the hawkish signal.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -33,12 +33,12 @@
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDlibU90YXVyb3prNkFMc2kwc0lMYVRlM2NIQjZENWwxd0V5WW5JQ1o5WTI0Q2RteUZqd2d5Q2VRemk2X0Q1OXN1LWdpNDVmMkdHYlhmUUt3b3FTZmZpcEtvWlpHbHprNm1oaEV6TTBKQnoxcjhqelRmUS1XQ2pwYzlDVzlaZ091cXBmWUQ5aEdnam8tNC1HcjdaeC3SAaIBQVVfeXFMT2pjMExvYTA3eUVOV0Y5NVhfV0RhSnBWX01saHJ2WE1tbUVzaFoxaGVYVkhveG5IMFRRS1l1eW9MUnlTRngyLXNsV1FVa0JCODd0UmJuZlVYQjY5SWFRT2FUZ1ViY3MwYnV4UkJqUWRNRElaenJHTWNlbHE2MDNMLTEyNFdBR3FHbmkxZXVITEgwbXE3MjhSZEJFR1BsMlVmTU13?oc=5",
 "src": "Forex Factory",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "31cd5d71c616",
-"score": null,
-"read": "",
+"score": 3,
+"read": "A dovish-leaning governor calls a December hike highly probable, firming up December pricing.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -67,7 +67,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-03T08:02:25Z",
@@ -88,7 +88,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-03T07:51:00Z",
@@ -98,20 +98,25 @@
 "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOREtINzRwM3BQd0tPN0k0b0lkYnFTbDUzR1VSQW5pNFNQM2c3VWR4WGVGRTJmOUJ1QnNiMnhUeHBmeDFqQ3U5TnlQVTg1S0hCX1dsUFU5MmxrT2Y5bEprZ0JFcDJZVzZuSC1RSjJFXzd2eXA3VmdvVXFnQmR0eWhuQTRVcVRLbUdKSmh5Nk9vUF9UVXlNd3F3Mm9veGlRWDNCN1VaT2lielJWQWV5UHc?oc=5",
 "src": "Bloomberg.com",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "Forex Factory",
 "Breakingthenews.net"
 ],
 "desc": "",
 "id": "6075b394d37a",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
+"score": 3,
+"read": "A centrist non-voter signals the ECB may judge a December hike warranted.",
+"sum": "Rehn says the ECB may conclude in December that a rate hike is warranted, adding a centrist voice to the case for a December move.",
+"pts": [
+"Says the Governing Council may decide a December hike is warranted.",
+"Frames it as a possibility, not a firm call.",
+"Gives no view on size or on moves after December.",
+"Rehn does not vote at the December meeting under the rotation."
+],
+"rr": "Adds to support for the December hike priced in; says nothing about 2027, so little impact beyond the front meeting. Only news paraphrases were available.",
 "ev": "",
-"basis": "",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -135,7 +140,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-03T02:53:54Z",
@@ -212,17 +217,22 @@
 "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaVgtVEFOT3lWM0g3OGcxWDIwY3RyeG5Fd2hjZnIzVmdDYU9Nd0VlNnkyS2lDWUo5dXBNelRqM1FzZ05IUHpnei1VTTFuVmptN0J3Nk1mQmFGZE9vNkJDNFBkY1dvaHZYQk1KNHNhaU5tRFBxZmNEU0dyXy1GcnNVQl9wZHNTckJZTzd2cGpmVXdtNjVUM2F0dEV3R3pDRFgzVTVkYWdOc1o?oc=5",
 "src": "Bloomberg.com",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "db0e7e9be370",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 1,
+"read": "Sees a December hike as likely but says high uncertainty leaves the 2027 path open.",
+"sum": "Stournaras repeats that a December hike is likely but says high uncertainty means the ECB cannot commit to a rate path for 2027.",
+"pts": [
+"Sees a high probability of a rate hike at the December 17 meeting.",
+"Says uncertainty is high, so the path for 2027 is unclear.",
+"Gives no size for December and no commitment to further moves after it.",
+"Repeats his Dec 2 message rather than adding new hawkishness."
+],
+"rr": "Supports the December hike already priced but does nothing to add follow-up hikes in early 2027; mildly limits pricing of a second move. Only news paraphrases were available.",
+"ev": "Interview, Bloomberg",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -244,7 +254,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-03T00:00:00Z",
@@ -265,7 +275,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-03T00:00:00Z",
@@ -286,7 +296,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-02T19:07:59Z",
@@ -9706,7 +9716,8 @@
 "Investing.com",
 "US News Money",
 "Kitco",
-"The Lufkin Daily News"
+"The Lufkin Daily News",
+"Yahoo Finance"
 ],
 "desc": "",
 "id": "d4741a41c7c4",
