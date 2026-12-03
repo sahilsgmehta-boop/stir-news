@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T02:52:00Z",
+ "built": "2026-12-03T03:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,22 +56,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 59,
-   "kept": 14,
-   "added": 1,
-   "error": "",
-   "near_misses": [
-    "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
-    "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?",
-    "The Fed\u2019s Own Words Show the Limits of Its Mandate",
-    "The Fed's $99 Billion Warning: Something Is Breaking (SPX)",
-    "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
-    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
-    "The US Fed\u2019s grip on Asia is slipping",
-    "The Fed\u2019s next meeting could end this selloff",
-    "Santa Rally or Santa Crash? The Fed's December Decision Will Settle It",
-    "Citigroup adds January Fed hike after run of hawkish data"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -122,9 +110,9 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 23,
-   "added": 0,
+   "fetched": 46,
+   "kept": 24,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
@@ -142,8 +130,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
-   "kept": 16,
+   "fetched": 35,
+   "kept": 14,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -153,10 +141,10 @@
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Bank of England launches defence of its independence",
     "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter",
+    "Bank of England boss warns second interest rate rise is 'in play'",
     "Bank of England Signals Possible December Rate Rise",
     "Bank of England considers another rate hike in December \u2014 City A.M.",
-    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
-    "Bank of England boss warns second interest rate rise is 'in play'"
+    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed"
    ]
   },
   {
@@ -171,10 +159,10 @@
    "near_misses": [
     "Watch Who Will Replace Bank of Canada Governor Macklem?",
     "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
+    "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
     "The Canadian Dollar Firmed As BoC Hike Bets Grew",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
-    "Who Will Replace Bank of Canada Governor Macklem?",
     "Resilience in Q3 GDP sets the stage for another Bank of Canada rate hike: economists",
     "Bank of Canada not insulated from Fed\u2019s moves",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
