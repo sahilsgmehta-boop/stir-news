@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T06:07:00Z",
+ "built": "2026-12-03T06:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,8 +55,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 62,
-   "kept": 14,
+   "fetched": 61,
+   "kept": 13,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -121,8 +121,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
-   "kept": 24,
+   "fetched": 53,
+   "kept": 30,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -130,6 +130,7 @@
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
+    "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
     "ECB Official Urges EU Joint Treasury",
     "Bank of Greece governor signals possible ECB interest rate rise in December",
@@ -141,8 +142,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
-   "kept": 14,
+   "fetched": 35,
+   "kept": 15,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -163,7 +164,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -172,12 +173,12 @@
     "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
     "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
     "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
-    "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "The Canadian Dollar Firmed As BoC Hike Bets Grew",
-    "Resilience in Q3 GDP sets the stage for another Bank of Canada rate hike: economists",
-    "Bank of Canada not insulated from Fed\u2019s moves",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
-    "CIBC expects BoC rate hike in December"
+    "Resilience in Q3 GDP sets the stage for another Bank of Canada rate hike: economists",
+    "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
+    "CIBC expects BoC rate hike in December",
+    "RBC Economist Says Bank of Canada May Be Overestimating Rate Hikes"
    ]
   },
   {
