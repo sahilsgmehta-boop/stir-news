@@ -9,7 +9,13 @@
 "src": "investingLive",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Reuters",
+"101 WIXX",
+"US News Money",
+"marketscreener.com",
+"KELO-AM"
+],
 "desc": "U.S. President Donald Trump described his call with Fed Chair Warsh this morning and renewed his criticism of the central bank. Fed Chair Warsh called him this morning and told him the economy is unlike anything in 100 years: “I’m looking at numbers that we’ve never, ever seen before.” Job numbers are projected at things that haven’t happened. Says job numbers are projected at levels that haven’t happened before and plants are being built at a level that may never be seen again. “Now, the bad part is he’ll say, ‘Well, but now we have to raise interest rates.’” Says the Fed has the inflation \"y",
 "id": "594956b0134e",
 "score": null,
@@ -30450,27 +30456,6 @@
 "ev": "Interview, Die Presse",
 "basis": "reports",
 "drop": ""
-},
-{
-"t": "2026-10-19T21:11:38Z",
-"bank": "BoC",
-"speaker": "",
-"hl": "Bank of Canada preview: Scotiabank expects a 25 bp hike next week despite softer core CPI",
-"url": "https://investinglive.com/central-banks/bank-of-canada-preview-scotiabank-expects-a-25-bp-hike-next-week-despite-softer-core-cpi/",
-"src": "investingLive central banks",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"id": "12ff8d309e67",
-"score": 0,
-"read": "Not a policy remark.",
-"desc": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": "not a remark"
 }
 ]
 }
