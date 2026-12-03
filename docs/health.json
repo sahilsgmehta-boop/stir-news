@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T15:37:01Z",
+ "built": "2026-12-03T15:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,7 +55,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 74,
+   "fetched": 72,
    "kept": 15,
    "added": 0,
    "error": "",
@@ -100,7 +100,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 37,
+   "kept": 36,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -111,8 +111,8 @@
     "Key quotes from ECB nominees ahead of confirmation hearings",
     "The ECB\u2019s Next Chief Better Brush Up on His French",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Bank buffers still needed even in downturn, ECB VP says",
     "World Economic Forum expected to elect Christine Lagarde as chair this Friday",
+    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB president nominee backs current Iran war response policy"
    ]
   },
@@ -121,14 +121,16 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 59,
-   "kept": 39,
+   "fetched": 73,
+   "kept": 48,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
+    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
+    "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB Official Urges EU Joint Treasury",
     "Bank of Greece governor signals possible ECB interest rate rise in December",
     "ECB Draws 130 Expressions of Interest for Digital Euro"
@@ -139,7 +141,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 18,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -148,7 +150,6 @@
     "Economists urge broader expertise on Bank of England\u2019s rate-setting panel",
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
     "Bank of England launches defence of its independence",
-    "Bank of England boss warns second interest rate rise is 'in play'",
     "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
@@ -180,7 +181,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 4,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -336,7 +337,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
