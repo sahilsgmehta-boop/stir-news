@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T07:52:01Z",
+ "built": "2026-12-03T08:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,12 +55,13 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 65,
-   "kept": 15,
+   "fetched": 61,
+   "kept": 13,
    "added": 0,
    "error": "",
    "near_misses": [
     "Richmond Fed\u2019s CLT leader heads to UNC Charlotte",
+    "Iran Peace Deal No Silver Bullet for Fed\u2019s Inflation Dilemma: Mike Dolan",
     "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
     "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?",
     "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
@@ -68,8 +69,7 @@
     "The Fed's $99 Billion Warning: Something Is Breaking (SPX)",
     "The US Fed\u2019s grip on Asia is slipping",
     "The Fed\u2019s next meeting could end this selloff",
-    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
-    "Santa Rally or Santa Crash? The Fed's December Decision Will Settle It"
+    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d"
    ]
   },
   {
@@ -88,7 +88,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 28,
+   "kept": 31,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -97,11 +97,11 @@
     "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Christine Lagarde set to be named as chair of Davos organiser WEF",
-    "ECB president nominee backs current Iran war response policy",
-    "ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
+    "The ECB\u2019s Next Chief Better Brush Up on His French",
     "The FOMC Is Repeating the ECB's 2011 Mistake | The Daily Spark",
-    "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
-    "ECB chief economist tells Die Zeit he backs December rate hike"
+    "Bank buffers still needed even in downturn, ECB VP says",
+    "ECB president nominee backs current Iran war response policy"
    ]
   },
   {
@@ -109,9 +109,9 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
-   "kept": 29,
-   "added": 0,
+   "fetched": 49,
+   "kept": 25,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
@@ -119,7 +119,6 @@
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
     "ECB Official Urges EU Joint Treasury",
     "Bank of Greece governor signals possible ECB interest rate rise in December",
@@ -331,7 +330,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
