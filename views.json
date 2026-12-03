@@ -1115,27 +1115,29 @@
    "next": {
     "call": "hike",
     "how": "said",
-    "note": "Dec 2: a December rate hike is highly likely; size not stated.",
-    "quote": "December Rate Hike Highly Likely",
-    "qsrc": "headline (Forex Factory), Dec 2"
+    "note": "Dec 2-3: a December hike is highly likely; size not stated.",
+    "quote": "December Hike Likely",
+    "qsrc": "headline (Bloomberg), Dec 3"
    },
    "following": {
     "call": "open",
     "how": "said",
-    "note": "Dec 2: uncertain what follows the December move; sees little proof of second-round effects."
+    "note": "Dec 3: high uncertainty leaves the 2027 rate path unclear.",
+    "quote": "2027 Path Unsure",
+    "qsrc": "headline (Bloomberg), Dec 3"
    },
    "path": {
     "total": "",
     "by": "",
     "note": ""
    },
-   "view": "Sees a December hike as highly likely but is uncommitted on anything after it.",
+   "view": "Sees a December hike as highly likely but says high uncertainty leaves the 2027 path open.",
    "shift": "More hawkish: from no call (Nov 24, cannot wait for full energy effects) to a December hike highly likely (Dec 2).",
-   "last": "2026-12-02",
-   "ev": "",
+   "last": "2026-12-03",
+   "ev": "Interview, Bloomberg",
    "basis": "reports",
-   "conf": "medium",
-   "asof": "2026-12-02"
+   "conf": "high",
+   "asof": "2026-12-03"
   },
   "ECB|Kaasik": {
    "votes": {
@@ -1285,8 +1287,11 @@
    },
    "stance": "centre",
    "next": {
-    "call": "",
-    "note": "No view given on December."
+    "call": "hold or +25",
+    "how": "said",
+    "note": "Dec 3: the ECB may conclude a December hike is warranted; hedged, size not stated.",
+    "quote": "ECB May Conclude December Rate Hike Is Warranted",
+    "qsrc": "headline (Bloomberg), Dec 3"
    },
    "following": {
     "call": "",
@@ -1297,13 +1302,13 @@
     "by": "",
     "note": ""
    },
-   "view": "Growth and inflation outlook still very uncertain (Oct 30).",
-   "shift": "",
-   "last": "2026-10-30",
-   "ev": "Remarks",
+   "view": "Open to a December hike, saying the ECB may judge it warranted; no view beyond December.",
+   "shift": "More hawkish: from no December view (Oct 30) to a hike possibly warranted (Dec 3).",
+   "last": "2026-12-03",
+   "ev": "",
    "basis": "reports",
-   "conf": "low",
-   "asof": "2026-11-18"
+   "conf": "medium",
+   "asof": "2026-12-03"
   },
   "BoE|Bailey": {
    "votes": {

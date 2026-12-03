@@ -13114,6 +13114,92 @@
    "why": "Economist's view of Warsh's policy, not his own words",
    "at": "2026-12-03T06:58:00Z",
    "by": "claude"
+  },
+  "e4debfab55ae": {
+   "drop": "recap",
+   "why": "Lane's Die Zeit interview of Dec 2, reported Dec 3",
+   "at": "2026-12-03T11:48:40Z",
+   "by": "claude"
+  },
+  "bd8f9cadd635": {
+   "drop": "recap",
+   "why": "Lane's Die Zeit interview of Dec 2, reported Dec 3",
+   "at": "2026-12-03T11:48:40Z",
+   "by": "claude"
+  },
+  "ed434fb79886": {
+   "drop": "not a remark",
+   "why": "Market commentary about Warsh, not his own words",
+   "at": "2026-12-03T11:48:40Z",
+   "by": "claude"
+  },
+  "a722394c930a": {
+   "drop": "recap",
+   "why": "Speech of Nov 24 (Vienna), reposted by BIS Dec 3",
+   "at": "2026-12-03T11:48:40Z",
+   "by": "claude"
+  },
+  "23355f1e828c": {
+   "drop": "recap",
+   "why": "Remarks of Nov 23, reposted by BIS Dec 3",
+   "at": "2026-12-03T11:48:40Z",
+   "by": "claude"
+  },
+  "6ac9a708804a": {
+   "drop": "recap",
+   "why": "Speech of Nov 20 (Santiago), reposted by BIS Dec 3",
+   "at": "2026-12-03T11:48:40Z",
+   "by": "claude"
+  },
+  "db0e7e9be370": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Sees a December hike as likely but says high uncertainty leaves the 2027 path open.",
+   "sum": "Stournaras repeats that a December hike is likely but says high uncertainty means the ECB cannot commit to a rate path for 2027.",
+   "pts": [
+    "Sees a high probability of a rate hike at the December 17 meeting.",
+    "Says uncertainty is high, so the path for 2027 is unclear.",
+    "Gives no size for December and no commitment to further moves after it.",
+    "Repeats his Dec 2 message rather than adding new hawkishness."
+   ],
+   "rr": "Supports the December hike already priced but does nothing to add follow-up hikes in early 2027; mildly limits pricing of a second move. Only news paraphrases were available.",
+   "ev": "Interview, Bloomberg",
+   "basis": "reports",
+   "at": "2026-12-03T11:48:40Z",
+   "by": "claude"
+  },
+  "31cd5d71c616": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "A dovish-leaning governor calls a December hike highly probable, firming up December pricing.",
+   "lead": "db0e7e9be370",
+   "at": "2026-12-03T11:48:40Z",
+   "by": "claude"
+  },
+  "7069498ea2af": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "December hike likely, but the open 2027 path offsets the hawkish signal.",
+   "lead": "db0e7e9be370",
+   "at": "2026-12-03T11:48:40Z",
+   "by": "claude"
+  },
+  "6075b394d37a": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "A centrist non-voter signals the ECB may judge a December hike warranted.",
+   "sum": "Rehn says the ECB may conclude in December that a rate hike is warranted, adding a centrist voice to the case for a December move.",
+   "pts": [
+    "Says the Governing Council may decide a December hike is warranted.",
+    "Frames it as a possibility, not a firm call.",
+    "Gives no view on size or on moves after December.",
+    "Rehn does not vote at the December meeting under the rotation."
+   ],
+   "rr": "Adds to support for the December hike priced in; says nothing about 2027, so little impact beyond the front meeting. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-03T11:48:40Z",
+   "by": "claude"
   }
  }
 }
