@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T16:07:01Z",
+ "built": "2026-12-03T16:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -46,17 +46,15 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": [
-    "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?"
-   ]
+   "near_misses": []
   },
   {
    "id": "gn_fed",
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
-   "kept": 15,
+   "fetched": 66,
+   "kept": 14,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -77,21 +75,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 56,
-   "kept": 25,
+   "fetched": 100,
+   "kept": 67,
    "added": 9,
    "error": "",
    "near_misses": [
     "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
     "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next.",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "Federal Reserve raises interest rates for the 1st time since 2023",
-    "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
+    "Fed 'has some work to do on inflation,' Kansas City Fed chief says",
     "Fed set to finalize 'Basel' bank capital rules by end of year",
-    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
-    "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics"
+    "Federal Reserve raises interest rates for the 1st time since 2023",
+    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
+    "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
+    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d"
    ]
   },
   {
@@ -100,8 +98,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 36,
-   "added": 0,
+   "kept": 37,
+   "added": 1,
    "error": "",
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
@@ -139,7 +137,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 25,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -336,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
