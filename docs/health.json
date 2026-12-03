@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T11:22:00Z",
+ "built": "2026-12-03T11:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,8 +55,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 65,
-   "kept": 15,
+   "fetched": 74,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -68,8 +68,8 @@
     "Why Underlying Inflation Is Stuck Above the Fed\u2019s Target",
     "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?",
     "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
-    "Silver\u2019s Sharp Correction, Bank Stress, and the Fed\u2019s Policy Bind",
-    "The Fed's $99 Billion Warning: Something Is Breaking (SPX)"
+    "Fed to raise interest rates this month and again early next year",
+    "Silver\u2019s Sharp Correction, Bank Stress, and the Fed\u2019s Policy Bind"
    ]
   },
   {
@@ -77,21 +77,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 55,
+   "fetched": 56,
    "kept": 26,
    "added": 9,
    "error": "",
    "near_misses": [
+    "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next.",
     "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
-    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
     "Fed set to finalize 'Basel' bank capital rules by end of year",
+    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
     "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
     "Fed officials are already saying they\u2019ll need to get back to hiking rates",
     "Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "The Fed - Live Video"
+    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting"
    ]
   },
   {
@@ -100,7 +100,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 30,
+   "kept": 32,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -121,16 +121,18 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 58,
-   "kept": 33,
+   "fetched": 67,
+   "kept": 39,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
+    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
+    "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB Official Urges EU Joint Treasury",
     "Bank of Greece governor signals possible ECB interest rate rise in December",
     "ECB Draws 130 Expressions of Interest for Digital Euro"
@@ -141,7 +143,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 35,
    "kept": 14,
    "added": 0,
    "error": "",
@@ -163,7 +165,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 19,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -177,7 +179,7 @@
     "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
     "Who Will Replace Bank of Canada Governor Macklem?",
     "Resilience in Q3 GDP sets the stage for another Bank of Canada rate hike: economists",
-    "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027"
+    "CIBC expects BoC rate hike in December"
    ]
   },
   {
@@ -341,7 +343,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 20,
    "added": 1,
    "error": ""
   }
