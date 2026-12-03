@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T16:52:00Z",
+ "built": "2026-12-03T17:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -53,7 +53,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 66,
+   "fetched": 70,
    "kept": 15,
    "added": 0,
    "error": "",
@@ -62,12 +62,12 @@
     "AI financial risks constrain Fed\u2019s rate path, says GlobalData TS Lombard",
     "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
     "Richmond Fed\u2019s CLT leader heads to UNC Charlotte",
-    "Iran Peace Deal No Silver Bullet for Fed\u2019s Inflation Dilemma: Mike Dolan",
     "The Fed's December Hike May Be The First Of Several",
     "The Fed\u2019s Own Words Show the Limits of Its Mandate",
     "Fed's overnight repo loans to banks hit $41.7 billion at month-end",
+    "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?",
     "Fed to raise interest rates this month and again early next year",
-    "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?"
+    "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge"
    ]
   },
   {
@@ -76,8 +76,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 56,
-   "kept": 25,
-   "added": 9,
+   "kept": 23,
+   "added": 8,
    "error": "",
    "near_misses": [
     "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
@@ -98,20 +98,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 37,
+   "kept": 36,
    "added": 0,
    "error": "",
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
+    "Italy ready to review tax hikes on banks following ECB criticism",
     "European Central Bank chief urges Europe to speak with one voice on global trade",
     "Key quotes from ECB nominees ahead of confirmation hearings",
     "The ECB\u2019s Next Chief Better Brush Up on His French",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "World Economic Forum expected to elect Christine Lagarde as chair this Friday",
-    "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
-    "Bank buffers still needed even in downturn, ECB VP says"
+    "Christine Lagarde set to take charge of World Economic Forum after ECB exit"
    ]
   },
   {
@@ -119,16 +119,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 74,
-   "kept": 50,
+   "fetched": 60,
+   "kept": 40,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB Official Urges EU Joint Treasury",
     "Bank of Greece governor signals possible ECB interest rate rise in December"
    ]
@@ -143,16 +141,16 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
     "Bank of England keeps December rate hike on the table as inflation persists",
     "Economists urge broader expertise on Bank of England\u2019s rate-setting panel",
-    "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
     "Bank of England launches defence of its independence",
+    "BOE Hints Retail Chief, Data Scientist Should Join Rates Panel",
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "BOE Warns Poor Understanding of QE Jeopardizes Use of Key Tool",
     "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
-    "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month",
-    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed"
+    "Pound to Dollar Forecast: Dovish BoE Remarks, Strong US Jobs Data Hit GBP"
    ]
   },
   {
@@ -160,14 +158,15 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Who Will Replace Bank of Canada Governor Macklem?",
     "Watch Who Will Replace Bank of Canada Governor Macklem?",
+    "Who Will Replace Bank of Canada Governor Macklem?",
     "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
+    "Bank of Canada\u2019s New Forecast Model Risks Overstating Inflation, Economists Warn",
     "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
     "The Canadian Dollar Firmed As BoC Hike Bets Grew",
     "Who Will Replace Bank of Canada Governor Macklem?",
@@ -180,12 +179,11 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 4,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "USD/CHF Forecast: Fed Rates, Swiss Inflation & SNB",
     "Goldman Sachs expects Swiss National Bank to hold interest rates at zero as inflation remains manageable"
    ]
   },
@@ -337,7 +335,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
