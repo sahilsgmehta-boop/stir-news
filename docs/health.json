@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T08:07:01Z",
+ "built": "2026-12-03T08:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,32 +55,32 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 61,
-   "kept": 13,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Richmond Fed\u2019s CLT leader heads to UNC Charlotte",
-    "Iran Peace Deal No Silver Bullet for Fed\u2019s Inflation Dilemma: Mike Dolan",
-    "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
-    "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?",
-    "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
-    "The Fed\u2019s Own Words Show the Limits of Its Mandate",
-    "The Fed's $99 Billion Warning: Something Is Breaking (SPX)",
-    "The US Fed\u2019s grip on Asia is slipping",
-    "The Fed\u2019s next meeting could end this selloff",
-    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 67,
+   "added": 8,
+   "error": "",
+   "near_misses": [
+    "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+    "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
+    "Fed set to finalize 'Basel' bank capital rules by end of year",
+    "Fed 'has some work to do on inflation,' Kansas City Fed chief says",
+    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
+    "Fed set to finalize 'Basel' bank capital rules by end of year",
+    "December Rate Hike By The Fed Would Be A \u2018Big Mistake,\u2019 Says Apollo\u2019s Chief Economist",
+    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says"
+   ]
   },
   {
    "id": "gn_ecb",
@@ -88,7 +88,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 31,
+   "kept": 29,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -97,11 +97,11 @@
     "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Christine Lagarde set to be named as chair of Davos organiser WEF",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
-    "The ECB\u2019s Next Chief Better Brush Up on His French",
+    "ECB president nominee backs current Iran war response policy",
+    "ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage",
     "The FOMC Is Repeating the ECB's 2011 Mistake | The Daily Spark",
-    "Bank buffers still needed even in downturn, ECB VP says",
-    "ECB president nominee backs current Iran war response policy"
+    "ECB chief economist tells Die Zeit he backs December rate hike",
+    "The ECB\u2019s Next Chief Better Brush Up on His French"
    ]
   },
   {
@@ -109,8 +109,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
-   "kept": 25,
+   "fetched": 50,
+   "kept": 26,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -139,8 +139,8 @@
     "Bank of England keeps December rate hike on the table as inflation persists",
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
-    "Bank of England launches defence of its independence",
     "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter",
+    "Bank of England launches defence of its independence",
     "Bank of England boss warns second interest rate rise is 'in play'",
     "Bank of England Signals Possible December Rate Rise",
     "Bank of England considers another rate hike in December \u2014 City A.M.",
