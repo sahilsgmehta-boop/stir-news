@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T16:37:00Z",
+ "built": "2026-12-03T16:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,7 +54,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 66,
-   "kept": 14,
+   "kept": 15,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -119,8 +119,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 73,
-   "kept": 49,
+   "fetched": 74,
+   "kept": 50,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -130,8 +130,7 @@
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
     "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB Official Urges EU Joint Treasury",
-    "Bank of Greece governor signals possible ECB interest rate rise in December",
-    "ECB Draws 130 Expressions of Interest for Digital Euro"
+    "Bank of Greece governor signals possible ECB interest rate rise in December"
    ]
   },
   {
@@ -139,7 +138,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 42,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -152,7 +151,7 @@
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "BOE Warns Poor Understanding of QE Jeopardizes Use of Key Tool",
     "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
-    "4.5%: Deutsche Bank raises Bank of England peak rate forecast",
+    "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month",
     "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed"
    ]
   },
@@ -181,11 +180,12 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 4,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "USD/CHF Forecast: Fed Rates, Swiss Inflation & SNB",
     "Goldman Sachs expects Swiss National Bank to hold interest rates at zero as inflation remains manageable"
    ]
   },
@@ -337,7 +337,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
