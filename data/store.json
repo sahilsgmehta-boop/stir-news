@@ -196,7 +196,8 @@
 "Kansas City Star",
 "Euronext Markets: Real-time Stock Market Data | live",
 "Merced Sun-Star",
-"Investing.com"
+"Investing.com",
+"Rock Hill Herald"
 ],
 "desc": "",
 "id": "382b195bdc53",
@@ -29918,48 +29919,6 @@
 "ev": "",
 "basis": "reports",
 "drop": "recap"
-},
-{
-"t": "2026-10-19T00:00:00Z",
-"bank": "BoE",
-"speaker": "Bailey",
-"hl": "Financial resilience in an age of repeated shocks",
-"url": "https://www.bis.org/speeches/20261019-financial-resilience-age-repeated-shocks",
-"src": "BIS central bankers' speeches",
-"tier": "official",
-"tone": "neutral",
-"also": [],
-"id": "96745708f437",
-"score": 0,
-"read": "Financial-resilience theme; no rate signal.",
-"desc": "",
-"sum": "Bailey spoke on financial resilience in an age of repeated shocks.",
-"pts": [],
-"rr": "No implication for November MPC pricing. Only news paraphrases were available.",
-"ev": "Speech (via BIS)",
-"basis": "reports",
-"drop": ""
-},
-{
-"t": "2026-10-19T00:00:00Z",
-"bank": "ECB",
-"speaker": "Lane",
-"hl": "The AI opportunity for Europe",
-"url": "https://www.bis.org/speeches/20261019-ai-opportunity-europe",
-"src": "BIS central bankers' speeches",
-"tier": "official",
-"tone": "neutral",
-"also": [],
-"id": "d280b371dd5d",
-"score": 0,
-"read": "Structural AI theme; no rate signal.",
-"desc": "",
-"sum": "Lane spoke on the AI opportunity for Europe.",
-"pts": [],
-"rr": "No implication for ECB rate pricing. Only news paraphrases were available.",
-"ev": "Speech (via BIS)",
-"basis": "reports",
-"drop": ""
 }
 ]
 }

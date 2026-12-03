@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T23:52:00Z",
+ "built": "2026-12-03T00:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -21,8 +21,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage",
-    "Bitcoin remains under pressure near yearly lows as Fed rate hike bets increase amid strong US data"
+    "ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage"
    ]
   },
   {
@@ -57,8 +56,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 58,
-   "kept": 12,
+   "fetched": 57,
+   "kept": 11,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -79,21 +78,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
-   "kept": 24,
-   "added": 9,
+   "fetched": 100,
+   "kept": 73,
+   "added": 27,
    "error": "",
    "near_misses": [
     "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-    "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
     "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Fed set to finalize 'Basel' bank capital rules by end of year",
+    "Fed 'has some work to do on inflation,' Kansas City Fed chief says",
+    "Fed set to finalize 'Basel' bank capital rules by end of year",
     "December Rate Hike By The Fed Would Be A \u2018Big Mistake,\u2019 Says Apollo\u2019s Chief Economist",
-    "Fed governor Waller muddies outlook on possible rate hike later this month",
-    "Bill Ackman Warns: \u201cThe Fed Is About to Make Another Mistake\u201d as Fed Governor Pushes for 50 Basis Point Hike",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates"
+    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says"
    ]
   },
   {
@@ -112,10 +111,10 @@
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Christine Lagarde set to be named as chair of Davos organiser WEF",
     "ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
     "WEF board aims to elect Lagarde chair on Friday, source says",
-    "The ECB\u2019s Next Chief Better Brush Up on His French"
+    "The ECB\u2019s Next Chief Better Brush Up on His French",
+    "Bank buffers still needed even in downturn, ECB VP says",
+    "Christine Lagarde set to take charge of World Economic Forum after ECB exit"
    ]
   },
   {
@@ -123,8 +122,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
-   "kept": 26,
+   "fetched": 42,
+   "kept": 22,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -132,7 +131,6 @@
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
     "ECB Official Urges EU Joint Treasury",
     "Bank of Greece governor signals possible ECB interest rate rise in December",
@@ -144,7 +142,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 32,
    "kept": 15,
    "added": 0,
    "error": "",
@@ -155,10 +153,10 @@
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Bank of England launches defence of its independence",
     "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter",
-    "Bank of England boss warns second interest rate rise is 'in play'",
     "Bank of England Signals Possible December Rate Rise",
     "Bank of England considers another rate hike in December \u2014 City A.M.",
-    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed"
+    "Bank of England deputy says another rate hike \u2018in play\u2019 but not guaranteed",
+    "Bank of England boss warns second interest rate rise is 'in play'"
    ]
   },
   {
@@ -166,12 +164,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
+    "Watch Who Will Replace Bank of Canada Governor Macklem?",
     "The Canadian Dollar Firmed As BoC Hike Bets Grew",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
     "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
