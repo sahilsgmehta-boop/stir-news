@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T13:22:00Z",
+ "built": "2026-12-03T13:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,16 +58,16 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "The Fed\u2019s December Hike May Be the First of Several",
     "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision",
     "Richmond Fed\u2019s CLT leader heads to UNC Charlotte",
     "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
     "AI financial risks constrain Fed\u2019s rate path, says GlobalData TS Lombard",
-    "Why Underlying Inflation Is Stuck Above the Fed\u2019s Target",
+    "The Fed's December Hike May Be The First Of Several",
     "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?",
+    "Fed's overnight repo loans to banks hit $41.7 billion at month-end",
     "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
-    "Fed to raise interest rates this month and again early next year",
-    "The Fed's $99 Billion Warning: Something Is Breaking (SPX)"
+    "The Fed\u2019s Own Words Show the Limits of Its Mandate",
+    "Fed to raise interest rates this month and again early next year"
    ]
   },
   {
@@ -98,7 +98,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 33,
+   "kept": 34,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -106,12 +106,12 @@
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
     "Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting",
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
+    "Key quotes from ECB nominees ahead of confirmation hearings",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "The ECB\u2019s Next Chief Better Brush Up on His French",
     "Bank buffers still needed even in downturn, ECB VP says",
     "World Economic Forum expected to elect Christine Lagarde as chair this Friday",
-    "ECB president nominee backs current Iran war response policy",
-    "ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage"
+    "ECB president nominee backs current Iran war response policy"
    ]
   },
   {
@@ -121,7 +121,7 @@
    "ok": true,
    "fetched": 71,
    "kept": 44,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
@@ -139,8 +139,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
-   "kept": 13,
+   "fetched": 28,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -339,7 +339,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
