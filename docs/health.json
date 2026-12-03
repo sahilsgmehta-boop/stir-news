@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T03:07:00Z",
+ "built": "2026-12-03T03:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -36,8 +36,7 @@
    "near_misses": [
     "Spain\u2019s Pablo Hern\u00e1ndez de Cos set to lead European Central Bank",
     "Fed\u2019s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
-    "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "AI risks are the biggest threat to the financial system, Fed survey finds"
+    "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means"
    ]
   },
   {
@@ -56,10 +55,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 60,
+   "kept": 14,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Richmond Fed\u2019s CLT leader heads to UNC Charlotte",
+    "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
+    "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?",
+    "The Fed\u2019s Own Words Show the Limits of Its Mandate",
+    "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
+    "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
+    "The Fed's $99 Billion Warning: Something Is Breaking (SPX)",
+    "The US Fed\u2019s grip on Asia is slipping",
+    "The Fed\u2019s next meeting could end this selloff",
+    "Santa Rally or Santa Crash? The Fed's December Decision Will Settle It"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -67,15 +78,15 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 68,
-   "added": 9,
+   "kept": 75,
+   "added": 27,
    "error": "",
    "near_misses": [
     "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
     "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
     "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
-    "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Fed 'has some work to do on inflation,' Kansas City Fed chief says",
     "Fed set to finalize 'Basel' bank capital rules by end of year",
     "December Rate Hike By The Fed Would Be A \u2018Big Mistake,\u2019 Says Apollo\u2019s Chief Economist",
@@ -99,8 +110,8 @@
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Christine Lagarde set to be named as chair of Davos organiser WEF",
     "ECB president nominee backs current Iran war response policy",
-    "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
     "ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage",
+    "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "WEF board aims to elect Lagarde chair on Friday, source says"
    ]
@@ -110,15 +121,16 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
-   "kept": 24,
-   "added": 1,
+   "fetched": 54,
+   "kept": 30,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB weighs larger digital euro pilot ahead of expected 2029 launch",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
+    "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB says the digital euro could launch in 2029 if EU law passes this year",
     "ECB Official Urges EU Joint Treasury",
     "Bank of Greece governor signals possible ECB interest rate rise in December",
@@ -130,8 +142,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
-   "kept": 14,
+   "fetched": 33,
+   "kept": 15,
    "added": 0,
    "error": "",
    "near_misses": [
