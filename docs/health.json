@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T20:37:01Z",
+ "built": "2026-12-03T20:42:46Z",
  "sources": [
   {
    "id": "il_cb",
@@ -75,21 +75,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 57,
-   "kept": 25,
-   "added": 8,
+   "fetched": 100,
+   "kept": 69,
+   "added": 7,
    "error": "",
    "near_misses": [
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next.",
     "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+    "Fed 'has some work to do on inflation,' Kansas City Fed chief says",
     "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Federal Reserve raises interest rates for the 1st time since 2023",
-    "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
-    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
-    "Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics",
-    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting",
-    "The Fed - Live Video"
+    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
+    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
+    "Why would the Fed consider a half-percentage-point hike in December?",
+    "Trump talked with Fed chief, but there\u2019s no record of it on Warsh\u2019s calendar"
    ]
   },
   {
@@ -104,14 +104,14 @@
    "near_misses": [
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
-    "Italy ready to review tax hikes on banks following ECB criticism",
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "European Central Bank chief urges Europe to speak with one voice on global trade",
-    "Thomas Nagel calls chatbot consciousness \u2018just ridiculous\u2019",
     "Key quotes from ECB nominees ahead of confirmation hearings",
     "The ECB\u2019s Next Chief Better Brush Up on His French",
     "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
-    "Christine Lagarde set to lead Davos, distances herself from French presidential bid"
+    "Christine Lagarde set to lead Davos, distances herself from French presidential bid",
+    "Bank buffers still needed even in downturn, ECB VP says",
+    "ECB chief economist tells Die Zeit he backs December rate hike"
    ]
   },
   {
@@ -119,8 +119,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 58,
-   "kept": 39,
+   "fetched": 59,
+   "kept": 40,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -135,13 +135,13 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
-   "kept": 6,
+   "fetched": 40,
+   "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Economists urge broader expertise on Bank of England\u2019s rate-setting panel",
     "Bank of England keeps December rate hike on the table as inflation persists",
+    "Economists urge broader expertise on Bank of England\u2019s rate-setting panel",
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
     "Bank of England launches defence of its independence",
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
