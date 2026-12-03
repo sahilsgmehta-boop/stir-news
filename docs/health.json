@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T23:07:00Z",
+ "built": "2026-12-03T23:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -53,16 +53,16 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 78,
-   "kept": 20,
+   "fetched": 73,
+   "kept": 21,
    "added": 1,
    "error": "",
    "near_misses": [
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "Fed chair praises US economy, but may push for higher interest rates \u2014 Trump",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Fed\u2019s Triennial Survey Shows State of Household Finances",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Treasury yields steady as traders look ahead to jobs data, Fed's rates decision",
@@ -75,21 +75,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 63,
-   "added": 3,
+   "fetched": 72,
+   "kept": 28,
+   "added": 8,
    "error": "",
    "near_misses": [
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed chair praises US economy but may push for higher interest rates",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump says Fed chair Warsh called him ahead of rate decision",
     "Trump says Fed should lower interest rates, had call with Warsh",
-    "Fed chair praises US economy, but may push for higher interest rates \u2014 Trump",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next."
+    "Trump says Fed chair praises US economy but may push for higher interest rates",
+    "Fed chair praises US economy, but may push for higher interest rates \u2014 Trump"
    ]
   },
   {
@@ -103,15 +103,15 @@
    "error": "",
    "near_misses": [
     "Key quotes from ECB nominees ahead of confirmation hearings",
-    "Italy ready to review tax hikes on banks following ECB criticism",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
     "The ECB\u2019s Next Chief Better Brush Up on His French",
-    "Thomas Nagel calls chatbot consciousness \u2018just ridiculous\u2019",
     "European Central Bank chief urges Europe to speak with one voice on global trade",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Christine Lagarde set to take charge of World Economic Forum after ECB exit"
+    "ECB chief economist tells Die Zeit he backs December rate hike",
+    "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
+    "Christine Lagarde set to lead Davos, distances herself from French presidential bid",
+    "Bank buffers still needed even in downturn, ECB VP says"
    ]
   },
   {
@@ -119,7 +119,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
+   "fetched": 71,
    "kept": 49,
    "added": 0,
    "error": "",
@@ -145,10 +145,11 @@
    "near_misses": [
     "Bank of England keeps December rate hike on the table as inflation persists",
     "Economists urge broader expertise on Bank of England\u2019s rate-setting panel",
-    "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
     "Bank of England launches defence of its independence",
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
+    "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
+    "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month",
     "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
    ]
   },
