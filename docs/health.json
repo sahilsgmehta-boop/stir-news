@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T11:07:00Z",
+ "built": "2026-12-03T11:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,11 +55,12 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 64,
+   "fetched": 65,
    "kept": 15,
    "added": 0,
    "error": "",
    "near_misses": [
+    "The Fed\u2019s December Hike May Be the First of Several",
     "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision",
     "Richmond Fed\u2019s CLT leader heads to UNC Charlotte",
     "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
@@ -68,8 +69,7 @@
     "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?",
     "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
     "Silver\u2019s Sharp Correction, Bank Stress, and the Fed\u2019s Policy Bind",
-    "The Fed's $99 Billion Warning: Something Is Breaking (SPX)",
-    "The Fed\u2019s Own Words Show the Limits of Its Mandate"
+    "The Fed's $99 Billion Warning: Something Is Breaking (SPX)"
    ]
   },
   {
@@ -77,7 +77,7 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 54,
+   "fetched": 55,
    "kept": 26,
    "added": 9,
    "error": "",
@@ -100,8 +100,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 31,
-   "added": 1,
+   "kept": 30,
+   "added": 0,
    "error": "",
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
@@ -111,9 +111,9 @@
     "Christine Lagarde set to be named as chair of Davos organiser WEF",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "The ECB\u2019s Next Chief Better Brush Up on His French",
-    "The FOMC Is Repeating the ECB's 2011 Mistake | The Daily Spark",
     "Bank buffers still needed even in downturn, ECB VP says",
-    "World Economic Forum expected to elect Christine Lagarde as chair this Friday"
+    "World Economic Forum expected to elect Christine Lagarde as chair this Friday",
+    "ECB president nominee backs current Iran war response policy"
    ]
   },
   {
@@ -142,7 +142,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 37,
-   "kept": 13,
+   "kept": 14,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -203,6 +203,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
     "BoE needs a broader range of experience on rate-setting panel, say economists",
     "The real challenge for Hern\u00e1ndez de Cos at ECB",
     "The Fed should kill calendar-based forecasting, not forward guidance",
@@ -211,8 +212,7 @@
     "Bank of England to defy market pricing and stick with gradual tightening",
     "Pablo Hern\u00e1ndez de Cos wins race for ECB presidency",
     "Pablo Hern\u00e1ndez de Cos: the \u2018consensus-builder\u2019 taking over the ECB",
-    "The new ECB team is set for a baptism of fire",
-    "Further tightening to come from the ECB to prevent inflation persistence"
+    "The new ECB team is set for a baptism of fire"
    ]
   },
   {
@@ -341,7 +341,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 18,
    "added": 1,
    "error": ""
   }

@@ -245,6 +245,27 @@
 "drop": ""
 },
 {
+"t": "2026-12-03T00:00:00Z",
+"bank": "Fed",
+"speaker": "Williams",
+"hl": "The economic mixdown",
+"url": "https://www.bis.org/speeches/20261203-economic-mixdown",
+"src": "BIS central bankers' speeches",
+"tier": "official",
+"tone": "",
+"also": [],
+"desc": "Remarks by Mr John C Williams, President and Chief Executive Officer of the Federal Reserve Bank of New York, at the University of Mount Saint Vincent, New York City, 23 November 2026.",
+"id": "23355f1e828c",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-02T19:07:59Z",
 "bank": "ECB",
 "speaker": "Lagarde",
@@ -4195,7 +4216,9 @@
 "src": "Bank of Canada speeches",
 "tier": "official",
 "tone": "hawk",
-"also": [],
+"also": [
+"BIS central bankers' speeches"
+],
 "desc": "Governor Tiff Macklem discusses the renewal of Canada’s monetary policy framework. He explains why the Bank is keeping its 2% inflation target and why having a trusted target matters in a turbulent world.",
 "id": "65669cc5a107",
 "score": 3,
