@@ -9,7 +9,9 @@
 "src": "Bloomberg.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"marketscreener.com"
+],
 "desc": "",
 "id": "7069498ea2af",
 "score": null,
@@ -174,6 +176,27 @@
 "ev": "",
 "basis": "",
 "drop": "not a remark"
+},
+{
+"t": "2026-12-03T00:00:00Z",
+"bank": "ECB",
+"speaker": "Stournaras",
+"hl": "Watch 'High Uncertainty' Makes ECB's 2027 Rate Path Unsure, Yannis Stournaras Says",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaVgtVEFOT3lWM0g3OGcxWDIwY3RyeG5Fd2hjZnIzVmdDYU9Nd0VlNnkyS2lDWUo5dXBNelRqM1FzZ05IUHpnei1VTTFuVmptN0J3Nk1mQmFGZE9vNkJDNFBkY1dvaHZYQk1KNHNhaU5tRFBxZmNEU0dyXy1GcnNVQl9wZHNTckJZTzd2cGpmVXdtNjVUM2F0dEV3R3pDRFgzVTVkYWdOc1o?oc=5",
+"src": "Bloomberg.com",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "db0e7e9be370",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
 },
 {
 "t": "2026-12-02T19:07:59Z",

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T10:07:01Z",
+ "built": "2026-12-03T10:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -63,12 +63,12 @@
     "Richmond Fed\u2019s CLT leader heads to UNC Charlotte",
     "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
     "AI financial risks constrain Fed\u2019s rate path, says GlobalData TS Lombard",
+    "Why Underlying Inflation Is Stuck Above the Fed\u2019s Target",
     "Gold Price Forecast: How Will the Fed\u2019s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy?",
     "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
     "The Fed's $99 Billion Warning: Something Is Breaking (SPX)",
     "The Fed\u2019s Own Words Show the Limits of Its Mandate",
     "The US Fed\u2019s grip on Asia is slipping",
-    "The Fed\u2019s next meeting could end this selloff",
     "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d"
    ]
   },
@@ -77,21 +77,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 69,
+   "fetched": 55,
+   "kept": 26,
    "added": 9,
    "error": "",
    "near_misses": [
     "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+    "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
-    "Fed set to finalize 'Basel' bank capital rules by end of year",
-    "Fed 'has some work to do on inflation,' Kansas City Fed chief says",
-    "Fed set to finalize 'Basel' bank capital rules by end of year",
     "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
-    "Bill Ackman says the U.S. economy could be headed for another recession\u2014and is blaming Kevin Warsh\u2019s Fed",
-    "AI is fueling \"disturbingly high\" inflation, Chicago Fed president says",
-    "Why would the Fed consider a half-percentage-point hike in December?"
+    "Fed set to finalize 'Basel' bank capital rules by end of year",
+    "Focus on inflation, or the AI boom? Fed\u2019s \u2018good family fight\u2019 could turn ugly",
+    "Fed officials are already saying they\u2019ll need to get back to hiking rates",
+    "Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics",
+    "Statement from Federal Reserve Bank of Cleveland president Beth Hammack regarding her vote at the Federal Open Market Committee\u2019s July 28\u201329 meeting"
    ]
   },
   {
@@ -100,8 +100,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 29,
-   "added": 0,
+   "kept": 30,
+   "added": 1,
    "error": "",
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
@@ -121,9 +121,9 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 61,
-   "kept": 34,
-   "added": 1,
+   "fetched": 63,
+   "kept": 36,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
@@ -149,8 +149,8 @@
    "error": "",
    "near_misses": [
     "Economists urge broader expertise on Bank of England\u2019s rate-setting panel",
-    "Bank of England keeps December rate hike on the table as inflation persists",
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
+    "Bank of England keeps December rate hike on the table as inflation persists",
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Bank of England launches defence of its independence",
     "Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter",
@@ -175,8 +175,8 @@
     "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
     "Bank of Canada announces finalists for the twelfth annual Governor\u2019s Challenge",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027",
-    "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
     "The Canadian Dollar Firmed As BoC Hike Bets Grew",
+    "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
     "Who Will Replace Bank of Canada Governor Macklem?",
     "Resilience in Q3 GDP sets the stage for another Bank of Canada rate hike: economists",
     "Tiff Macklem admits the Bank of Canada was too slow on inflation \u2014 why it matters for Canadians renewing in 2027"
@@ -343,7 +343,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
