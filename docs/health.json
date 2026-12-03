@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T17:22:00Z",
+ "built": "2026-12-03T17:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -53,21 +53,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 66,
-   "kept": 14,
+   "fetched": 64,
+   "kept": 13,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fed\u2019s Triennial Survey Shows State of Household Finances",
     "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision",
     "AI financial risks constrain Fed\u2019s rate path, says GlobalData TS Lombard",
-    "BPI, ABA and FSF Comment on Fed\u2019s 2027 Stress Test Model Changes",
     "Richmond Fed\u2019s CLT leader heads to UNC Charlotte",
     "The Fed's December Hike May Be The First Of Several",
-    "Iran Peace Deal No Silver Bullet for Fed\u2019s Inflation Dilemma: Mike Dolan",
     "The Fed\u2019s Own Words Show the Limits of Its Mandate",
     "Fed's overnight repo loans to banks hit $41.7 billion at month-end",
-    "Fed to raise interest rates this month and again early next year"
+    "Fed to raise interest rates this month and again early next year",
+    "Payrolls should be good but not great, keeping the Fed\u2019s focus on inflation \u2013 Natixis\u2019 Hodge",
+    "AI Trade Rebounds After White House Intervention, But The Fed's December Guidance Looms Large"
    ]
   },
   {
@@ -80,8 +80,8 @@
    "added": 8,
    "error": "",
    "near_misses": [
-    "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
     "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next.",
+    "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
     "Federal Reserve raises interest rates for the 1st time since 2023",
     "Reg Wrap: ECB executive says strengthening banks\u2019 resilience \u2018first priority\u2019",
@@ -98,20 +98,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 38,
+   "kept": 36,
    "added": 0,
    "error": "",
    "near_misses": [
     "WEF board aims to elect Lagarde chair on Friday, source says",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
-    "Italy ready to review tax hikes on banks following ECB criticism",
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "European Central Bank chief urges Europe to speak with one voice on global trade",
     "Key quotes from ECB nominees ahead of confirmation hearings",
     "The ECB\u2019s Next Chief Better Brush Up on His French",
     "ECB chief economist tells Die Zeit he backs December rate hike",
+    "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
     "World Economic Forum expected to elect Christine Lagarde as chair this Friday",
-    "Christine Lagarde set to take charge of World Economic Forum after ECB exit"
+    "Christine Lagarde set to lead Davos, distances herself from French presidential bid"
    ]
   },
   {
@@ -119,16 +119,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 74,
-   "kept": 50,
+   "fetched": 60,
+   "kept": 40,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB Official Urges EU Joint Treasury",
     "Bank of Greece governor signals possible ECB interest rate rise in December"
    ]
@@ -138,7 +136,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -151,7 +149,7 @@
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "BOE Warns Poor Understanding of QE Jeopardizes Use of Key Tool",
     "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
-    "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month",
+    "4.5%: Deutsche Bank raises Bank of England peak rate forecast",
     "Pound to Dollar Forecast: Dovish BoE Remarks, Strong US Jobs Data Hit GBP"
    ]
   },
@@ -181,13 +179,11 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 6,
+   "fetched": 4,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "The SNB is not expected to raise its policy rate before 2027",
-    "USD/CHF Forecast: Fed Rates, Swiss Inflation & SNB",
     "Goldman Sachs expects Swiss National Bank to hold interest rates at zero as inflation remains manageable"
    ]
   },
