@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T12:52:00Z",
+ "built": "2026-12-04T13:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -53,13 +53,12 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 93,
-   "kept": 27,
-   "added": 3,
+   "fetched": 76,
+   "kept": 25,
+   "added": 2,
    "error": "",
    "near_misses": [
     "The Fed's job test: Hiring and pay in focus ahead of next week's decision",
-    "Fed holds interest rates steady as inflation hits 3-year high",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "Fed\u2019s Triennial Survey Shows State of Household Finances",
@@ -67,7 +66,8 @@
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump says Fed chair called him to praise strong US economy",
     "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
-    "Trump says Fed chair Kevin Warsh called him to praise strong US economy"
+    "Trump says Fed chair Kevin Warsh called him to praise strong US economy",
+    "Trump says Fed chair Warsh called him ahead of rate decision"
    ]
   },
   {
@@ -75,21 +75,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 82,
-   "kept": 26,
+   "fetched": 84,
+   "kept": 27,
    "added": 9,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump says Fed chief Kevin Warsh called to praise US economy",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
-    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Fed chair Warsh called him ahead of rate decision",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump says Fed should lower interest rates, had call with Warsh",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+    "Trump says Fed chair praises US economy but may push for higher interest rates"
    ]
   },
   {
@@ -98,16 +98,16 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 39,
+   "kept": 38,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Christine Lagarde\u2019s next big job in Davos",
     "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
+    "Christine Lagarde\u2019s next big job in Davos",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Key quotes from ECB nominees ahead of confirmation hearings",
+    "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "Italy ready to review tax hikes on banks following ECB criticism",
     "Thomas Nagel calls chatbot consciousness \u2018just ridiculous\u2019",
@@ -119,8 +119,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
-   "kept": 48,
+   "fetched": 71,
+   "kept": 47,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -140,7 +140,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 27,
-   "kept": 5,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -336,11 +336,11 @@
    "id": "bis",
    "name": "BIS central bankers' speeches",
    "kind": "official",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
+   "ok": true,
+   "fetched": 50,
+   "kept": 17,
    "added": 0,
-   "error": "HTTPError: HTTP Error 502: Bad Gateway"
+   "error": ""
   }
  ]
 }
