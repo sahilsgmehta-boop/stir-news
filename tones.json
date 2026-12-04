@@ -13296,6 +13296,56 @@
    "lead": "6075b394d37a",
    "at": "2026-12-04T06:58:00Z",
    "by": "claude"
+  },
+  "0037135e14e8": {
+   "drop": "recap",
+   "why": "Story on Warsh's Jackson Hole (Wyoming) remarks from August, recirculated Dec 4; Fed blackout",
+   "at": "2026-12-04T11:49:01Z",
+   "by": "claude"
+  },
+  "b268fe05affa": {
+   "drop": "recap",
+   "why": "Repeats Breeden's Dec 1 speech message ('not assured'); no new appearance found, reported Dec 4",
+   "at": "2026-12-04T11:49:01Z",
+   "by": "claude"
+  },
+  "c686a9d59ae6": {
+   "drop": "not a remark",
+   "why": "Photo caption of a Berlin press conference; no remarks reported",
+   "at": "2026-12-04T11:49:01Z",
+   "by": "claude"
+  },
+  "d3e802161b47": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Structural call to invest savings, from her Dec 2 financial-literacy speech; no rate signal.",
+   "lead": "11a98cdb7f0a",
+   "at": "2026-12-04T11:49:01Z",
+   "by": "claude"
+  },
+  "3b09511e0005": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Speech on AI and euro-area productivity; nothing on the December rate decision.",
+   "sum": "Vujčić argued AI adoption could lift euro-area productivity sharply and is an opportunity for the ECB, without addressing the December rate decision.",
+   "pts": [
+    "Says AI adoption could boost euro-area productivity sharply.",
+    "Frames AI as an opportunity for both the euro-area economy and the ECB's own work.",
+    "No reported comment on inflation or the path of rates."
+   ],
+   "rr": "No bearing on December 17 pricing; his Nov 27-28 call to hike now to avoid falling behind the curve stands. A productivity boost is a medium-term supply story, not a near-term rate signal. Only news paraphrases were available.",
+   "ev": "Speech on AI and the euro area",
+   "basis": "reports",
+   "at": "2026-12-04T11:49:01Z",
+   "by": "claude"
+  },
+  "76d656e5808b": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "AI productivity upside is a long-run supply theme; no rate guidance.",
+   "lead": "3b09511e0005",
+   "at": "2026-12-04T11:49:01Z",
+   "by": "claude"
   }
  }
 }
