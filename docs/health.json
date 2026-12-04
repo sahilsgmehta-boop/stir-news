@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T23:37:00Z",
+ "built": "2026-12-04T23:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,21 +54,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 93,
-   "kept": 31,
+   "fetched": 95,
+   "kept": 32,
    "added": 2,
    "error": "",
    "near_misses": [
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
     "Fed should still hike 25 basis points, says fmr. Dallas Fed President Richard Fisher",
     "Slower jobs growth won't thwart Fed's rate plans",
+    "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand",
     "Fed holds interest rates steady as inflation hits 3-year high",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "US job growth stalls, complicating Fed\u2019s inflation fight",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
-    "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
-    "Fed\u2019s Triennial Survey Shows State of Household Finances"
+    "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several"
    ]
   },
   {
@@ -77,8 +77,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 55,
-   "added": 0,
+   "kept": 56,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -90,7 +90,7 @@
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump says Fed chair Warsh called him ahead of rate decision",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
+    "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next."
    ]
   },
   {
@@ -112,7 +112,7 @@
     "Christine Lagarde will chair World Economic Forum",
     "Switzerland Lagarde",
     "World Economic Forum board backs Christine Lagarde as next president after unanimous vote",
-    "Lagarde to take helm of Davos forum after leaving top job at ECB"
+    "World Economic Forum Names Christine Lagarde Next Chair, Handing Davos Role: 12 outlets compared"
    ]
   },
   {
@@ -135,7 +135,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 45,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -334,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
