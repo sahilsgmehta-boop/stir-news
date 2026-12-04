@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T16:22:00Z",
+ "built": "2026-12-04T16:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,20 +54,20 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 99,
-   "kept": 32,
+   "fetched": 78,
+   "kept": 27,
    "added": 2,
    "error": "",
    "near_misses": [
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
     "The Fed's job test: Hiring and pay in focus ahead of next week's decision",
-    "Fed holds interest rates steady as inflation hits 3-year high",
     "US job growth stalls, complicating Fed\u2019s inflation fight",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
-    "Trump says Fed chair praises US economy but may push for higher interest rates",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+    "Banking groups drop lawsuit challenging Fed's stress test (JPM:NYSE)",
+    "Trump says Fed chair Kevin Warsh called him to praise strong US economy",
     "Fed\u2019s Triennial Survey Shows State of Household Finances"
    ]
   },
@@ -90,7 +90,7 @@
     "Trump says Fed chair Warsh called him ahead of rate decision",
     "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November. The Last Time Payrolls Fell, Kevin Warsh's Fed Raised Rates Anyway",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed chair Kevin Warsh called him to praise strong US economy"
+    "Trump says Fed chair praises US economy but may push for higher interest rates"
    ]
   },
   {
@@ -98,8 +98,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 79,
-   "kept": 34,
+   "fetched": 100,
+   "kept": 42,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -109,7 +109,7 @@
     "Key quotes from ECB nominees ahead of confirmation hearings",
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Bank buffers still needed even in downturn, ECB VP says",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
+    "Italy ready to review tax hikes on banks following ECB criticism",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "Heat Wave Risks Push Climate-Driven Inflation onto ECB's Radar",
     "Lagarde sets condition for heading World Economic Forum"
@@ -120,14 +120,13 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 47,
    "kept": 35,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
-    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
     "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB Says AI Could Lift Euro Zone Productivity",
@@ -139,18 +138,19 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 41,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "OECD: Bank of England will keep interest rates higher for longer",
-    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
-    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
+    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
-    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
+    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
+    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
+    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
     "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
    ]
   },
