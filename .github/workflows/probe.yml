@@ -3,9 +3,11 @@ on: { workflow_dispatch: {} }
 jobs:
   p:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: python -u probe_credit.py
-        timeout-minutes: 12
+      - run: |
+          for ua in "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36" "curl/8.5"; do
+            for u in "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2" "https://fred.stlouisfed.org/series/BAMLH0A0HYM2" "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=BAMLH0A0HYM2" "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"; do
+              s=$(date +%s); c=$(curl -s -m 60 -A "$ua" -o out.txt -w "%{http_code}" "$u"); echo "CURL $c $(( $(date +%s)-s ))s $(wc -c < out.txt)B [$ua] $u :: $(tail -c 80 out.txt | tr '\n' ' ')"
+            done
+          done
