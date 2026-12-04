@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T09:22:01Z",
+ "built": "2026-12-04T09:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -53,8 +53,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 70,
-   "kept": 20,
+   "fetched": 95,
+   "kept": 29,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -62,12 +62,12 @@
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Fed\u2019s Triennial Survey Shows State of Household Finances",
-    "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
+    "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
+    "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
     "Trump says Fed chair Kevin Warsh called him to praise strong US economy",
     "Why Underlying Inflation Is Stuck Above the Fed\u2019s Target",
-    "Trump says Fed chair Warsh called him ahead of rate decision",
-    "Trump says Fed chair called him to praise strong US economy"
+    "Trump says Fed chair Warsh called him ahead of rate decision"
    ]
   },
   {
@@ -76,7 +76,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 55,
+   "kept": 54,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -87,9 +87,9 @@
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Fed chair Warsh called him ahead of rate decision",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump says Fed should lower interest rates, had call with Warsh",
-    "Trump says Fed chair praises US economy but may push for higher interest rates",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
+    "Trump says Fed chair praises US economy but may push for higher interest rates"
    ]
   },
   {
@@ -97,18 +97,30 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 38,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "New ECB leadership, old problems",
+    "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
+    "Key quotes from ECB nominees ahead of confirmation hearings",
+    "Christine Lagarde and the battle for the soul of the World Economic Forum",
+    "Italy ready to review tax hikes on banks following ECB criticism",
+    "Thomas Nagel calls chatbot consciousness \u2018just ridiculous\u2019",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
+    "European Central Bank chief urges Europe to speak with one voice on global trade",
+    "Christine Lagarde set to take charge of World Economic Forum after ECB exit"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 62,
-   "kept": 41,
+   "fetched": 60,
+   "kept": 39,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -124,8 +136,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
-   "kept": 7,
+   "fetched": 26,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -136,9 +148,8 @@
     "Bank of England launches defence of its independence",
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
-    "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
-    "Bank of England submission to the Treasury Committee Inquiry:"
+    "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
    ]
   },
   {
