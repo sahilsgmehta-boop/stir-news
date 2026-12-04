@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T01:07:00Z",
+ "built": "2026-12-04T01:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -53,8 +53,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 85,
-   "kept": 25,
+   "fetched": 73,
+   "kept": 22,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -76,8 +76,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
-   "added": 1,
+   "kept": 56,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -88,8 +88,8 @@
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed chair Warsh called him ahead of rate decision"
+    "Trump says Fed chair Warsh called him ahead of rate decision",
+    "Trump says Fed should lower interest rates, had call with Warsh"
    ]
   },
   {
@@ -119,17 +119,15 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 69,
-   "kept": 46,
+   "fetched": 57,
+   "kept": 37,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "The chief economist of the ECB leans toward raising interest rates in December",
     "ECB Official Urges EU Joint Treasury"
    ]
   },
@@ -149,6 +147,7 @@
     "Bank of England launches defence of its independence",
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
+    "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month",
     "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
     "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
    ]
@@ -177,7 +176,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 6,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
    "error": "",
