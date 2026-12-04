@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T17:22:01Z",
+ "built": "2026-12-04T17:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,8 +54,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 96,
-   "kept": 31,
+   "fetched": 98,
+   "kept": 33,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -99,20 +99,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 41,
+   "kept": 40,
    "added": 0,
    "error": "",
    "near_misses": [
     "Christine Lagarde\u2019s next big job in Davos",
     "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
-    "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Key quotes from ECB nominees ahead of confirmation hearings",
-    "Bank buffers still needed even in downturn, ECB VP says",
+    "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Italy ready to review tax hikes on banks following ECB criticism",
     "Heat Wave Risks Push Climate-Driven Inflation onto ECB's Radar",
+    "Lagarde sets condition for heading World Economic Forum",
     "Thomas Nagel calls chatbot consciousness \u2018just ridiculous\u2019",
-    "ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage"
+    "World Economic Forum expected to elect Christine Lagarde as chair this Friday"
    ]
   },
   {
@@ -120,16 +120,16 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
-   "kept": 31,
+   "fetched": 37,
+   "kept": 28,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Bank buffers still needed even in downturn, ECB VP says",
     "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
+    "Bank buffers still needed even in downturn, ECB VP says",
+    "ECB should raise rates this month - Lane",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "ECB Says AI Could Lift Euro Zone Productivity",
-    "ECB Official Urges EU Joint Treasury"
+    "ECB Says AI Could Lift Euro Zone Productivity"
    ]
   },
   {
@@ -137,19 +137,20 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 29,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "OECD: Bank of England will keep interest rates higher for longer",
-    "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
-    "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
-    "Bank of England urges post-quantum protection for lenders",
-    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
-    "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
     "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
     "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
+    "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
+    "Bank of England turns to AI and real-time mortgage data",
+    "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
+    "Bank of England urges post-quantum protection for lenders",
+    "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
+    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
     "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
    ]
   },
@@ -179,12 +180,13 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 4,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Swiss National Bank preview: Inflation offers no case for a rate hike"
+    "Swiss National Bank preview: Inflation offers no case for a rate hike",
+    "The SNB is not expected to raise its policy rate before 2027"
    ]
   },
   {
@@ -335,7 +337,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
