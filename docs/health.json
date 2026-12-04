@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T15:22:00Z",
+ "built": "2026-12-04T15:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,21 +54,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 32,
+   "fetched": 78,
+   "kept": 27,
    "added": 2,
    "error": "",
    "near_misses": [
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
     "The Fed's job test: Hiring and pay in focus ahead of next week's decision",
-    "Fed holds interest rates steady as inflation hits 3-year high",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "US job growth stalls, complicating Fed\u2019s inflation fight",
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
-    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Banking groups drop lawsuit challenging Fed's stress test (JPM:NYSE)",
+    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Fed\u2019s Triennial Survey Shows State of Household Finances",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+    "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several"
    ]
   },
   {
@@ -76,7 +76,7 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 81,
+   "fetched": 82,
    "kept": 29,
    "added": 9,
    "error": "",
@@ -84,13 +84,13 @@
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed chief Kevin Warsh called to praise US economy",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+    "Trump says Fed chief Kevin Warsh called to praise US economy",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump says Fed chair Warsh called him ahead of rate decision",
+    "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November. The Last Time Payrolls Fell, Kevin Warsh's Fed Raised Rates Anyway",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed chair praises US economy but may push for higher interest rates",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
+    "Trump says Fed chair Kevin Warsh called him to praise strong US economy"
    ]
   },
   {
@@ -99,20 +99,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 41,
+   "kept": 39,
    "added": 0,
    "error": "",
    "near_misses": [
     "Christine Lagarde\u2019s next big job in Davos",
     "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
     "Ecb's Nagel: inflation too high, rate hike likely needed",
-    "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Key quotes from ECB nominees ahead of confirmation hearings",
+    "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Heat Wave Risks Push Climate-Driven Inflation onto ECB's Radar",
-    "Bank buffers still needed even in downturn, ECB VP says"
+    "Bank buffers still needed even in downturn, ECB VP says",
+    "ECB chief economist tells Die Zeit he backs December rate hike"
    ]
   },
   {
@@ -120,8 +120,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 67,
-   "kept": 44,
+   "fetched": 65,
+   "kept": 42,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -141,7 +141,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
+   "fetched": 45,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -151,8 +151,8 @@
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
     "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
     "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
-    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
+    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Bank of England launches defence of its independence",
     "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
     "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
@@ -163,15 +163,15 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Who Will Replace Bank of Canada Governor Macklem?",
     "Who Will Replace Bank of Canada Governor Macklem?",
-    "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
     "What the Bank of Canada\u2019s expected rate hike next week means for mortgage rates",
+    "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
     "The Canadian Dollar Firmed As BoC Hike Bets Grew",
     "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
     "RBC Economist Says Bank of Canada May Be Overestimating Rate Hikes",
@@ -183,7 +183,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 4,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
    "error": "",
