@@ -8,4 +8,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: python -u credit.py --full; ls -la docs/credit.js; head -c 600 docs/credit.js
+      - run: |
+          python -u - <<'PY'
+          import credit
+          for n, p in [("f3", r"\bA-rated bonds - Yield - 5 year"), ("f2.1", r"(Australian|Commonwealth) Government.*\b5 year")]:
+              rows, title = credit._rba_table(n)
+              print("PRB", n, "titles:", title[:10])
+              d = credit._rba_col(n, p); k = sorted(d); print("PRB", n, len(k), k[:2], k[-3:], [d[x] for x in k[-3:]])
+          PY
