@@ -1,6 +1,6 @@
 import urllib.request, json, re, sys
 UA = "Mozilla/5.0 (compatible; stir-news/1.0)"
-def get(u, t=60):
+def get(u, t=25):
     with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA, "Accept": "*/*"}), timeout=t) as r:
         return r.read().decode("utf-8", "replace")
 def tryit(name, u, show=lambda t: t[-300:]):
