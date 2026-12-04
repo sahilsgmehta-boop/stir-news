@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T14:37:01Z",
+ "built": "2026-12-04T14:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "ok": true,
    "fetched": 79,
    "kept": 27,
-   "added": 3,
+   "added": 2,
    "error": "",
    "near_misses": [
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
@@ -76,9 +76,9 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 55,
-   "added": 2,
+   "fetched": 80,
+   "kept": 28,
+   "added": 9,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -98,7 +98,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
+   "fetched": 97,
    "kept": 38,
    "added": 1,
    "error": "",
@@ -107,12 +107,12 @@
     "Christine Lagarde\u2019s next big job in Davos",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
     "ECB chief economist tells Die Zeit he backs December rate hike",
+    "Ecb's Nagel: inflation too high, rate hike likely needed",
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Key quotes from ECB nominees ahead of confirmation hearings",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Thomas Nagel calls chatbot consciousness \u2018just ridiculous\u2019",
     "Heat Wave Risks Push Climate-Driven Inflation onto ECB's Radar",
-    "Italy ready to review tax hikes on banks following ECB criticism"
+    "Bank buffers still needed even in downturn, ECB VP says"
    ]
   },
   {
@@ -141,10 +141,22 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 26,
+   "kept": 5,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "OECD: Bank of England will keep interest rates higher for longer",
+    "Economics is \u2018too male, too white\u2019, says Bank of England official",
+    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
+    "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
+    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
+    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
+    "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
+    "Bank of England launches defence of its independence",
+    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
+    "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
+   ]
   },
   {
    "id": "gn_boc",
@@ -171,14 +183,13 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 4,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Swiss National Bank preview: Inflation offers no case for a rate hike",
-    "The SNB is not expected to raise its policy rate before 2027",
-    "Goldman Sachs expects Swiss National Bank to hold interest rates at zero as inflation remains manageable"
+    "The SNB is not expected to raise its policy rate before 2027"
    ]
   },
   {
@@ -329,7 +340,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
