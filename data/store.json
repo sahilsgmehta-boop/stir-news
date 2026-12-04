@@ -40,7 +40,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-04T15:05:11Z",
@@ -50,15 +50,15 @@
 "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXNPenQwaUY1Q2Q3cFI3NGRFcFYxcGdpN3JhZktGOUF5dXVSdFFXUWJjYmE5YUdnZW1uak5tMms2ZHhFeHFaRXpSNFNQSkQxUzE1UEtETzRVVVl4QmRjNWxKUGF3bFNtTWdWUld6c01KWkZOMF9GeEhabG4yTEJ1bVVSUmRkcFJJV2dYZWJYdzNhQl9tT3ZDWW51RXpTRURvVlB2UU5uWnIwZzN4aHY3LUxJS1I3eDA?oc=5",
 "src": "Investing.com Canada",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "Investing.com India",
 "Investing.com"
 ],
 "desc": "",
 "id": "ffacfa58593b",
-"score": null,
-"read": "",
+"score": 5,
+"read": "Wants rates raised into restrictive territory, beyond a single further move.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -74,14 +74,14 @@
 "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDhodDAtVHBzNXYySmxndWU3aHNZMm0zbEVjRWRVQXNEY2N3cV9mZkJrNVBTTm41cVllOVhZRW0zY2VjeGdjbFlvTGlqRnlRRUtQWk1hRVFWMHdkY3E1T2N4TEhjR0JRWEQ4d190N2ctcEhyMXJ0aVpjWU02dXRIdWpFdTlKS1JUQjhPcFp1eV9yb25UcFhwSzV0djRmbmtqNlFtMVRSNFlvWGs?oc=5",
 "src": "FXStreet",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "www.tmgm.com"
 ],
 "desc": "",
 "id": "0457c0a79100",
-"score": null,
-"read": "",
+"score": 6,
+"read": "Calls for more hikes as inflation stays too high.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -97,12 +97,12 @@
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT1pfSF9yUzdoMERtZmlBNk5RMVA2SnV0R2htZTlPV1BkY0RoMWNwcEhLZC1JdlBCT3RPbERxNU52cFpPdzR3LTVoU05TZUxBNUdSZmtjMlRicjRacGgxMEJqUExiZUR1b1hBeHdqeEhWRFdwdndZU1g4dWF6enRjLXZ4Ulo0bnJnVHA2OHZHRks4MEYxQ29pWFZDVGFHel9XZUM3eXdCa2t4VmJoOFA0?oc=5",
 "src": "Bloomberg.com",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "1fd84c5cdbb0",
-"score": null,
-"read": "",
+"score": 6,
+"read": "Accepts hiking to a growth-squeezing level, signalling a higher terminal rate.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -118,17 +118,22 @@
 "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPenFfcDBCYkZkX09qaG12V3lSd29hQzJWT2tyMDNSUV9nVHE0SE5WX2NsaHJrRG5sZl9KQW9iSm55dEtiVUNaSFJhb2g0cEVyTFNRakVHZXhXVkNya3FjNEdaWUYxZy1SNVdHLXBXc1JpTHRRcENvT3hZMTNiYXh6SFE5Slh3X21tZzR2bFptUFFUcGdHUVMtTFFyRVktczhySlRuMEdxRTJnRGVGci1LX3pZUWs5cG5VWWZEYkY4cUc2Nkc4d2cxRzZ0aHkzY2oyV2dfdzk4QVd0TkYwY0VYeWg2cVVBUlhm?oc=5",
 "src": "www.marketscreener.com",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "52e85fa18232",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 5,
+"read": "Says further tightening may be needed, beyond the December hike already signalled.",
+"sum": "Nagel says the ECB may need to keep tightening, lifting rates into restrictive territory even to a level that weighs on growth, as inflation stays too high.",
+"pts": [
+"Inflation remains too high, so further monetary tightening may be necessary.",
+"Rates may need to rise to a level that squeezes growth.",
+"Policy should move into restrictive territory.",
+"Repeats the call for more hikes made on Nov 20 and Nov 27."
+],
+"rr": "Supports the 25bp hike priced for Dec 17 and leans against pricing that stops there; a restrictive endpoint argues for more in early 2027. Only news paraphrases were available.",
+"ev": "Remarks (reported by Reuters, Bloomberg)",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -152,7 +157,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-04T10:00:00Z",
@@ -162,17 +167,17 @@
 "url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261204~7d92320b0c.en.html",
 "src": "ECB blog",
 "tier": "official",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "ad3d5c22da6d",
-"score": null,
-"read": "",
-"sum": "",
+"score": 0,
+"read": "Blog on European tech firms; no monetary policy signal.",
+"sum": "ECB blog on Europe's lesser-known technology leaders; no message on monetary policy.",
 "pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"rr": "No bearing on December or 2027 rate pricing. Only news paraphrases were available.",
+"ev": "ECB blog",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -286,7 +291,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-04T01:51:50Z",
@@ -360,7 +365,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-03T22:04:00Z",
