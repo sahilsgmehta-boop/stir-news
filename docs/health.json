@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T11:22:01Z",
+ "built": "2026-12-04T11:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -53,21 +53,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 97,
-   "kept": 30,
+   "fetched": 73,
+   "kept": 21,
    "added": 2,
    "error": "",
    "near_misses": [
-    "Fed holds interest rates steady as inflation hits 3-year high",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Fed\u2019s Triennial Survey Shows State of Household Finances",
-    "Trump says Fed chair praises US economy but may push for higher interest rates",
+    "Trump says Fed chair called him to praise strong US economy",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
     "Trump says Fed chair Kevin Warsh called him to praise strong US economy",
-    "Trump says Fed chair Warsh called him ahead of rate decision"
+    "Trump says Fed chair Warsh called him ahead of rate decision",
+    "Why Underlying Inflation Is Stuck Above the Fed\u2019s Target"
    ]
   },
   {
@@ -75,16 +75,16 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 83,
-   "kept": 26,
+   "fetched": 84,
+   "kept": 27,
    "added": 9,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Trump says Fed chief Kevin Warsh called to praise US economy",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump says Fed chair Warsh called him ahead of rate decision",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
@@ -97,12 +97,13 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 95,
+   "fetched": 96,
    "kept": 36,
    "added": 0,
    "error": "",
    "near_misses": [
     "Christine Lagarde\u2019s next big job in Davos",
+    "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "Key quotes from ECB nominees ahead of confirmation hearings",
@@ -110,8 +111,7 @@
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "Heat Wave Risks Push Climate-Driven Inflation onto ECB's Radar",
     "Bank buffers still needed even in downturn, ECB VP says",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
-    "ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage"
+    "ECB chief economist tells Die Zeit he backs December rate hike"
    ]
   },
   {
@@ -119,19 +119,16 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 74,
-   "kept": 50,
+   "fetched": 60,
+   "kept": 41,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "The chief economist of the ECB leans toward raising interest rates in December",
-    "ECB Says AI Could Lift Euro Zone Productivity",
-    "ECB Official Urges EU Joint Treasury"
+    "ECB Says AI Could Lift Euro Zone Productivity"
    ]
   },
   {
@@ -139,7 +136,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 43,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -181,7 +178,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 3,
+   "fetched": 4,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -338,7 +335,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
