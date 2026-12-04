@@ -40,7 +40,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-04T08:43:45Z",
@@ -61,7 +61,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-04T08:20:35Z",
@@ -71,15 +71,15 @@
 "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0ZVRUQwMHl4Y0xKZjZoS2txTmdIaXhITnRaX1ZvWk9uTXhYQ3phOU0xN2FxMEE1Yk9nSjJoMGFNN0VPUFRROEpTeGNwMnp3MTFJLUJ3SC1PS21lZksxRVZkNXJYRk9yekpSZklNQ3pEc0xZcy04bVRxX3NlQmZsN04xR3h4MEgxeTlrRjVFaUsxMmIxdmZCRDFvenhHV0s1UlJDdXRMZGFrWkZVTUdGY29IWVROYUNfdWc?oc=5",
 "src": "Reuters",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
 "The Lufkin Daily News",
 "Tri-City Herald"
 ],
 "desc": "",
 "id": "76d656e5808b",
-"score": null,
-"read": "",
+"score": 0,
+"read": "AI productivity upside is a long-run supply theme; no rate guidance.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -95,10 +95,35 @@
 "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOG9TTTcwdU9MTGpacm8xZVlZRnViUkNXenVMdU5yQzBlU3hrV01mQmhPd1drOFEtOEZJMDdJN2pQOGs2d0d6UFp0aEZoN3NDcnJ3UXpQc3prSlpFUHZfRTM1a29TSzVQZHBTRXBTVm14cVNBNlpobVU2SUpZcFd1Q3N5bDhGRTc2bzN0QU9CV2R0clY3OGpJNw?oc=5",
 "src": "Zprávy Kurzy.cz",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "3b09511e0005",
+"score": 0,
+"read": "Speech on AI and euro-area productivity; nothing on the December rate decision.",
+"sum": "Vujčić argued AI adoption could lift euro-area productivity sharply and is an opportunity for the ECB, without addressing the December rate decision.",
+"pts": [
+"Says AI adoption could boost euro-area productivity sharply.",
+"Frames AI as an opportunity for both the euro-area economy and the ECB's own work.",
+"No reported comment on inflation or the path of rates."
+],
+"rr": "No bearing on December 17 pricing; his Nov 27-28 call to hike now to avoid falling behind the curve stands. A productivity boost is a medium-term supply story, not a near-term rate signal. Only news paraphrases were available.",
+"ev": "Speech on AI and the euro area",
+"basis": "reports",
+"drop": ""
+},
+{
+"t": "2026-12-04T02:32:04Z",
+"bank": "BoE",
+"speaker": "Greene",
+"hl": "BoE’s Greene warns policy lags inflation, flags wage risks and calls for tighter stance",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVFlVTUwxQXhGb1JmelhnQ3dyMEt3OWVMRFhyUUJ5VWlzazhYcmVOX3gxVWNvRVdUUG01WFpCSV9kSVZjUnpITndHS3ZXc2xGdG93eDl5S1RLR01EZC1ibW1xR0RnNEQ1ekNmaGtTTGhsVVJXOTJrZXBxb3VMM3VxeTNJd09RNFpxMGhOdUY2cjlleXZpUk81OW1jSi1WNXJqd19TMU9wTndsdG53dFROUExaU2MyaW1GYm05d09tWm50UEk4U1VkUlZqSQ?oc=5",
+"src": "VT Markets",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "00f23f2686a4",
 "score": null,
 "read": "",
 "sum": "",
@@ -157,7 +182,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-03T22:04:00Z",
@@ -841,12 +866,12 @@
 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPXzVJRzJDMWFnTDFxQUdmRUt6VUhJOTk5YWkzR1R6MmcxcEo1bHVzV0NGQzlPRmNsMmZ6empLVUFULXplWFU4cEwyaVhSNnd1Sm1HcjJvNVdLU1prRVl4XzFJMHFpN2g5N1puNS14dG1pamg5SlQwbFpOQTd3a2V1LTI2dG9MYkU0cWNaUXVLZks?oc=5",
 "src": "Wisevoter",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "d3e802161b47",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Structural call to invest savings, from her Dec 2 financial-literacy speech; no rate signal.",
 "sum": "",
 "pts": [],
 "rr": "",
