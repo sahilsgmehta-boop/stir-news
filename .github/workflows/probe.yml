@@ -14,5 +14,5 @@ jobs:
           for n, p in [("f3", r"\bA-rated bonds - Yield - 5 year"), ("f2.1", r"(Australian|Commonwealth) Government.*\b5 year")]:
               rows, title = credit._rba_table(n)
               print("PRB", n, "titles:", title[:10])
-              d = credit._rba_col(n, p); k = sorted(d); print("PRB", n, len(k), k[:2], k[-3:], [d[x] for x in k[-3:]])
+              print("PRB rows", [r[0] for r in rows[-3:]]); d = credit._rba_col(n, p); k = sorted(d); print("PRB", n, len(k), k[:2], k[-3:], [d[x] for x in k[-3:]])
           PY

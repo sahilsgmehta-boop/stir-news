@@ -152,10 +152,18 @@ def _rba_col(name, pattern):
         raise ValueError("%s column not found (%s): %s" % (name, pattern, " | ".join(title[:14])))
     out = {}
     for r in rows:
-        if len(r) > pick and re.match(r"\d{1,2}-[A-Za-z]{3}-\d{4}$", r[0].strip()):
-            v = num(r[pick])
-            if v is not None:
-                out[datetime.strptime(r[0].strip(), "%d-%b-%Y").strftime("%Y-%m")] = v
+        if len(r) <= pick or not r[0].strip() or not r[0].strip()[0].isdigit() and not r[0].strip()[:3].isalpha():
+            continue
+        d = None
+        for fmt in ("%d-%b-%Y", "%d/%m/%Y", "%b-%Y", "%Y-%m-%d", "%d-%b-%y", "%b %Y"):
+            try:
+                d = datetime.strptime(r[0].strip(), fmt).strftime("%Y-%m")
+                break
+            except ValueError:
+                pass
+        v = num(r[pick])
+        if d and v is not None:
+            out[d] = v
     return out
 
 
