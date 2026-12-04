@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T17:07:00Z",
+ "built": "2026-12-04T17:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,21 +54,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 77,
-   "kept": 25,
+   "fetched": 96,
+   "kept": 31,
    "added": 2,
    "error": "",
    "near_misses": [
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
     "The Fed's job test: Hiring and pay in focus ahead of next week's decision",
+    "Fed holds interest rates steady as inflation hits 3-year high",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "US job growth stalls, complicating Fed\u2019s inflation fight",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
-    "Banking groups drop lawsuit challenging Fed's stress test (JPM:NYSE)",
-    "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
-    "Fed\u2019s Triennial Survey Shows State of Household Finances"
+    "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
+    "Banking groups drop lawsuit challenging Fed's stress test (JPM:NYSE)",
+    "November Jobs Report: Payrolls Miss Sharply, Complicating The Fed's Outlook (NYSEARCA:SPY)"
    ]
   },
   {
@@ -76,21 +76,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 83,
-   "kept": 30,
-   "added": 9,
+   "fetched": 100,
+   "kept": 60,
+   "added": 11,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Fed chief Kevin Warsh called to praise US economy",
+    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump says Fed chair Warsh called him ahead of rate decision",
     "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November. The Last Time Payrolls Fell, Kevin Warsh's Fed Raised Rates Anyway",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed chair Kevin Warsh called him to praise strong US economy"
+    "Trump says Fed chair praises US economy but may push for higher interest rates"
    ]
   },
   {
@@ -106,13 +106,13 @@
     "Christine Lagarde\u2019s next big job in Davos",
     "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
-    "Key quotes from ECB nominees ahead of confirmation hearings",
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
+    "Key quotes from ECB nominees ahead of confirmation hearings",
     "Bank buffers still needed even in downturn, ECB VP says",
     "Italy ready to review tax hikes on banks following ECB criticism",
     "Heat Wave Risks Push Climate-Driven Inflation onto ECB's Radar",
-    "Lagarde sets condition for heading World Economic Forum",
-    "Italy ready to review tax hikes on banks following ECB criticism"
+    "Thomas Nagel calls chatbot consciousness \u2018just ridiculous\u2019",
+    "ECB\u2019s incoming president de Cos sees no need for a forceful response at this stage"
    ]
   },
   {
@@ -120,15 +120,16 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
-   "kept": 30,
-   "added": 1,
+   "fetched": 42,
+   "kept": 31,
+   "added": 0,
    "error": "",
    "near_misses": [
-    "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
     "Bank buffers still needed even in downturn, ECB VP says",
+    "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "ECB Says AI Could Lift Euro Zone Productivity"
+    "ECB Says AI Could Lift Euro Zone Productivity",
+    "ECB Official Urges EU Joint Treasury"
    ]
   },
   {
@@ -178,13 +179,12 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 4,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Swiss National Bank preview: Inflation offers no case for a rate hike",
-    "The SNB is not expected to raise its policy rate before 2027"
+    "Swiss National Bank preview: Inflation offers no case for a rate hike"
    ]
   },
   {
@@ -286,7 +286,7 @@
    "ok": true,
    "fetched": 50,
    "kept": 37,
-   "added": 27,
+   "added": 28,
    "error": ""
   },
   {
