@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T21:37:01Z",
+ "built": "2026-12-04T21:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,8 +54,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 95,
-   "kept": 32,
+   "fetched": 96,
+   "kept": 33,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -67,8 +67,8 @@
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "November Jobs Report: Payrolls Miss Sharply, Complicating The Fed's Outlook (NYSEARCA:SPY)"
+    "November Jobs Report: Payrolls Miss Sharply, Complicating The Fed's Outlook (NYSEARCA:SPY)",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
    ]
   },
   {
@@ -99,20 +99,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 14,
+   "kept": 12,
    "added": 1,
    "error": "",
    "near_misses": [
     "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
     "Christine Lagarde Lands a New Job Running the Davos Forum",
     "World Economic Forum Selects Christine Lagarde as Next Chair",
+    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
     "WEF votes to offer position of chair to Christine Lagarde",
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Christine Lagarde will chair World Economic Forum",
-    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
-    "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Switzerland Lagarde",
-    "Lagarde to take helm of Davos forum after leaving top job at ECB"
+    "Lagarde to take helm of Davos forum after leaving top job at ECB",
+    "Lagarde elected next World Economic Forum chair in unanimous vote"
    ]
   },
   {
@@ -142,14 +142,14 @@
    "near_misses": [
     "OECD: Bank of England will keep interest rates higher for longer",
     "Bank of England urges post-quantum protection for lenders",
+    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
     "Bank of England turns to AI and real-time mortgage data",
+    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
     "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
-    "4.5%: Deutsche Bank raises Bank of England peak rate forecast",
-    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
-    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England"
+    "4.5%: Deutsche Bank raises Bank of England peak rate forecast"
    ]
   },
   {
@@ -157,21 +157,21 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 36,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of Canada to raise interest rates on December 9 and again next year",
     "Who Will Replace Bank of Canada Governor Macklem?",
+    "What\u2019s behind Bank of Canada\u2019s hawkish turn? A new economic model and playbook",
     "Who Will Replace Bank of Canada Governor Macklem?",
     "Bank of Canada\u2019s New Forecast Model Risks Overstating Inflation, Economists Warn",
-    "What the Bank of Canada\u2019s expected rate hike next week means for mortgage rates",
     "Bank of Canada's Prima Model Faces Skepticism as Rate Hikes Resume",
     "Bank of Canada: Final hike to 2.75% expected in December - TD Securities",
     "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
-    "Christine Lagarde elected as next World Economic Forum chair",
-    "November jobs rebound gives BoC room to hike next week, economists say"
+    "What the Bank of Canada\u2019s expected rate hike next week means for mortgage rates",
+    "Christine Lagarde elected as next World Economic Forum chair"
    ]
   },
   {
@@ -335,7 +335,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
