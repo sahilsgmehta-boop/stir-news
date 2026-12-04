@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T13:37:00Z",
+ "built": "2026-12-04T13:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -53,18 +53,18 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 98,
-   "kept": 32,
+   "fetched": 77,
+   "kept": 26,
    "added": 2,
    "error": "",
    "near_misses": [
     "The Fed's job test: Hiring and pay in focus ahead of next week's decision",
-    "Fed holds interest rates steady as inflation hits 3-year high",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "Fed\u2019s Triennial Survey Shows State of Household Finances",
-    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
+    "Banking groups drop lawsuit challenging Fed's stress test (JPM:NYSE)",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump says Fed chair called him to praise strong US economy",
     "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
     "Trump says Fed chair Kevin Warsh called him to praise strong US economy"
@@ -75,16 +75,16 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 81,
-   "kept": 27,
-   "added": 9,
+   "fetched": 100,
+   "kept": 54,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump says Fed chief Kevin Warsh called to praise US economy",
-    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump says Fed chair Warsh called him ahead of rate decision",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
@@ -97,7 +97,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 92,
+   "fetched": 93,
    "kept": 35,
    "added": 0,
    "error": "",
@@ -106,11 +106,11 @@
     "Christine Lagarde\u2019s next big job in Davos",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Key quotes from ECB nominees ahead of confirmation hearings",
+    "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Heat Wave Risks Push Climate-Driven Inflation onto ECB's Radar",
     "Bank buffers still needed even in downturn, ECB VP says",
+    "Heat Wave Risks Push Climate-Driven Inflation onto ECB's Radar",
     "ECB chief economist tells Die Zeit he backs December rate hike"
    ]
   },
@@ -120,7 +120,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 70,
-   "kept": 45,
+   "kept": 46,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -139,21 +139,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 44,
    "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
     "OECD: Bank of England will keep interest rates higher for longer",
-    "Economists urge broader expertise on Bank of England\u2019s rate-setting panel",
-    "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
     "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
     "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
     "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "Bank of England launches defence of its independence",
-    "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%"
+    "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
+    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
+    "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
    ]
   },
   {
@@ -161,7 +161,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 18,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -339,7 +339,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
