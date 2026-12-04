@@ -207,7 +207,7 @@ SERIES = [
     dict(id="us_ccc", eco="US", grp="High yield", name="US CCC and lower", short="US CCC", unit="bp", freq="D",
          src="FRED / ICE BofA", url="https://fred.stlouisfed.org/series/BAMLH0A3HYC", w=1, f=lambda: fred_bp("BAMLH0A3HYC")),
     dict(id="us_cp", eco="US", grp="Funding", name="US AA financial CP 3M minus 3M T-bill", short="US CP–bill", unit="bp", freq="D",
-         src="FRED / Federal Reserve", url="https://fred.stlouisfed.org/series/DCPF3M", w=1, f=lambda: fred_diff_bp("DCPF3M", "DTB3")),
+         src="FRED / Fed", url="https://fred.stlouisfed.org/series/DCPF3M", w=1, f=lambda: fred_diff_bp("DCPF3M", "DTB3")),
     dict(id="us_ciss", eco="US", grp="Stress index", name="US systemic stress (ECB CISS for the US)", short="US CISS", unit="idx", freq="D",
          src="ECB", url="https://data.ecb.europa.eu/data/datasets/CISS", w=1, f=lambda: ecb("CISS/D.US.Z0Z.4F.EC.SS_CIN.IDX")),
     # Euro area
