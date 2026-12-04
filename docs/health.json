@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T03:52:01Z",
+ "built": "2026-12-04T04:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -53,8 +53,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 83,
-   "kept": 23,
+   "fetched": 84,
+   "kept": 24,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -75,9 +75,9 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 55,
-   "added": 0,
+   "fetched": 81,
+   "kept": 26,
+   "added": 8,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -89,7 +89,7 @@
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed should lower interest rates, had call with Warsh"
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
    ]
   },
   {
@@ -97,28 +97,37 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 99,
+   "kept": 33,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB chief economist tells Die Zeit he backs December rate hike",
+    "The ECB\u2019s Next Chief Better Brush Up on His French",
+    "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
+    "Christine Lagarde and the battle for the soul of the World Economic Forum",
+    "European Central Bank chief urges Europe to speak with one voice on global trade",
+    "Key quotes from ECB nominees ahead of confirmation hearings",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
+    "Lagarde sets condition for heading World Economic Forum",
+    "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
+    "Christine Lagarde set to lead Davos, distances herself from French presidential bid"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 70,
-   "kept": 45,
+   "fetched": 57,
+   "kept": 37,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Bank buffers still needed even in downturn, ECB VP says",
-    "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "The chief economist of the ECB leans toward raising interest rates in December",
-    "ECB Official Urges EU Joint Treasury"
+    "ECB Lane Supports December Rate Hike as Inflation Risks Rise"
    ]
   },
   {
@@ -126,8 +135,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
-   "kept": 6,
+   "fetched": 39,
+   "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -136,9 +145,11 @@
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Bank of England launches defence of its independence",
+    "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
-    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
-    "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
+    "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
+    "Pound to Dollar Forecast: Dovish BoE Remarks, Strong US Jobs Data Hit GBP",
+    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank"
    ]
   },
   {
