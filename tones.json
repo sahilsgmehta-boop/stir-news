@@ -13422,6 +13422,28 @@
    "basis": "reports",
    "at": "2026-12-04T15:53:56Z",
    "by": "claude"
+  },
+  "e2e086336b89": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Kocher says November's inflation dip doesn't alter the case for another hike.",
+   "lead": "358fb37347b7",
+   "at": "2026-12-04T20:48:17Z",
+   "by": "claude"
+  },
+  "7bd7bbe0a437": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Nagel accepts hikes may need to reach growth-restraining levels to tame inflation.",
+   "lead": "52e85fa18232",
+   "at": "2026-12-04T20:48:17Z",
+   "by": "claude"
+  },
+  "9fe07a0956e6": {
+   "drop": "not a remark",
+   "why": "Story on Lagarde's WEF chair move, not policy remarks",
+   "at": "2026-12-04T20:48:17Z",
+   "by": "claude"
   }
  }
 }
