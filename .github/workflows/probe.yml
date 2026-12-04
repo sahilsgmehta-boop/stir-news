@@ -7,12 +7,10 @@ jobs:
     steps:
       - shell: bash {0}
         run: |
-          for u in "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=BAMLH0A0HYM2&vintage_date=2026-03-01" \
-                   "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&vintage_date=2026-03-01" \
-                   "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=BAMLH0A0HYM2_20260301" \
-                   "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=BAMLHE00EHYIOAS&vintage_date=2026-03-01" \
-                   "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=BAMLC0A0CM&vintage_date=2026-03-01&cosd=1996-01-01" \
-                   "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCPF3M"; do
+          for u in "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=BAMLH0A0HYM2&vintage_date=2024-01-02" \
+                   "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=BAMLH0A0HYM2&vintage_date=2023-06-01" \
+                   "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=BAMLHE00EHYIOAS&vintage_date=2024-01-02" \
+                   "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=BAMLC0A4CBBB&vintage_date=2024-01-02"; do
             c=$(curl -s -m 60 -A "curl/8.5" -o out.txt -w "%{http_code}" "$u" || echo ERR)
             echo "PRB $c $(wc -l < out.txt) lines | $(head -c 120 out.txt | tr '\n' ' ') ... $(tail -c 60 out.txt | tr '\n' ' ') :: $u"
           done
