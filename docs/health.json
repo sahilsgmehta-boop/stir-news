@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T13:13:05Z",
+ "built": "2026-12-04T13:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -53,21 +53,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 96,
-   "kept": 30,
+   "fetched": 76,
+   "kept": 25,
    "added": 2,
    "error": "",
    "near_misses": [
     "The Fed's job test: Hiring and pay in focus ahead of next week's decision",
-    "Fed holds interest rates steady as inflation hits 3-year high",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
-    "Fed\u2019s Triennial Survey Shows State of Household Finances",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+    "Fed\u2019s Triennial Survey Shows State of Household Finances",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
+    "Trump says Fed chair Kevin Warsh called him to praise strong US economy",
     "Trump says Fed chair called him to praise strong US economy",
     "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
-    "Trump says Fed chair Kevin Warsh called him to praise strong US economy"
+    "Trump says Fed chair Warsh called him ahead of rate decision"
    ]
   },
   {
@@ -75,9 +75,9 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 53,
-   "added": 1,
+   "fetched": 82,
+   "kept": 27,
+   "added": 9,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -87,9 +87,9 @@
     "Trump says Fed chief Kevin Warsh called to praise US economy",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump says Fed chair Warsh called him ahead of rate decision",
-    "Trump says Fed should lower interest rates, had call with Warsh",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed chair praises US economy but may push for higher interest rates"
+    "Trump says Fed chair praises US economy but may push for higher interest rates",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
    ]
   },
   {
@@ -97,8 +97,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 38,
+   "fetched": 93,
+   "kept": 35,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -109,9 +109,9 @@
     "Key quotes from ECB nominees ahead of confirmation hearings",
     "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Italy ready to review tax hikes on banks following ECB criticism",
-    "Thomas Nagel calls chatbot consciousness \u2018just ridiculous\u2019",
-    "Bank buffers still needed even in downturn, ECB VP says"
+    "Bank buffers still needed even in downturn, ECB VP says",
+    "Heat Wave Risks Push Climate-Driven Inflation onto ECB's Radar",
+    "ECB chief economist tells Die Zeit he backs December rate hike"
    ]
   },
   {
@@ -119,16 +119,19 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 60,
-   "kept": 40,
+   "fetched": 70,
+   "kept": 46,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB chief economist tells Die Zeit he backs December rate hike",
+    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "ECB Says AI Could Lift Euro Zone Productivity"
+    "The chief economist of the ECB leans toward raising interest rates in December",
+    "ECB Says AI Could Lift Euro Zone Productivity",
+    "ECB Official Urges EU Joint Treasury"
    ]
   },
   {
@@ -142,13 +145,13 @@
    "error": "",
    "near_misses": [
     "OECD: Bank of England will keep interest rates higher for longer",
-    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
-    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "Bank of England launches defence of its independence",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
     "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
+    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
+    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
     "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
    ]
   },
@@ -335,7 +338,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
