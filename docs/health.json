@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T16:52:00Z",
+ "built": "2026-12-04T17:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,21 +54,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 33,
+   "fetched": 77,
+   "kept": 25,
    "added": 2,
    "error": "",
    "near_misses": [
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
     "The Fed's job test: Hiring and pay in focus ahead of next week's decision",
-    "Fed holds interest rates steady as inflation hits 3-year high",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "US job growth stalls, complicating Fed\u2019s inflation fight",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
+    "Banking groups drop lawsuit challenging Fed's stress test (JPM:NYSE)",
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
-    "Trump says Fed chair praises US economy but may push for higher interest rates"
+    "Fed\u2019s Triennial Survey Shows State of Household Finances"
    ]
   },
   {
@@ -90,7 +90,7 @@
     "Trump says Fed chair Warsh called him ahead of rate decision",
     "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November. The Last Time Payrolls Fell, Kevin Warsh's Fed Raised Rates Anyway",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed chair praises US economy but may push for higher interest rates"
+    "Trump says Fed chair Kevin Warsh called him to praise strong US economy"
    ]
   },
   {
@@ -98,19 +98,31 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 41,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Christine Lagarde\u2019s next big job in Davos",
+    "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
+    "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
+    "Key quotes from ECB nominees ahead of confirmation hearings",
+    "Christine Lagarde and the battle for the soul of the World Economic Forum",
+    "Bank buffers still needed even in downturn, ECB VP says",
+    "Italy ready to review tax hikes on banks following ECB criticism",
+    "Heat Wave Risks Push Climate-Driven Inflation onto ECB's Radar",
+    "Lagarde sets condition for heading World Economic Forum",
+    "Italy ready to review tax hikes on banks following ECB criticism"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
-   "kept": 29,
-   "added": 0,
+   "fetched": 40,
+   "kept": 30,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
@@ -125,7 +137,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 28,
-   "kept": 5,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -133,8 +145,8 @@
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "Bank of England urges post-quantum protection for lenders",
-    "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
     "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
+    "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
     "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
     "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
     "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
