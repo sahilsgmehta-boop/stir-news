@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T08:37:01Z",
+ "built": "2026-12-04T08:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,18 +54,18 @@
    "kind": "news",
    "ok": true,
    "fetched": 70,
-   "kept": 20,
-   "added": 1,
+   "kept": 21,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Fed\u2019s Triennial Survey Shows State of Household Finances",
-    "Trump says Fed chair Kevin Warsh called him to praise strong US economy",
     "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Why Underlying Inflation Is Stuck Above the Fed\u2019s Target",
+    "Trump says Fed chair Kevin Warsh called him to praise strong US economy",
     "Trump says Fed chair Warsh called him ahead of rate decision",
     "Trump says Fed chair called him to praise strong US economy"
    ]
@@ -75,9 +75,9 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 81,
-   "kept": 25,
-   "added": 8,
+   "fetched": 100,
+   "kept": 56,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -98,15 +98,15 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 40,
+   "kept": 41,
    "added": 1,
    "error": "",
    "near_misses": [
     "New ECB leadership, old problems",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
-    "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "Key quotes from ECB nominees ahead of confirmation hearings",
+    "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Italy ready to review tax hikes on banks following ECB criticism",
     "Thomas Nagel calls chatbot consciousness \u2018just ridiculous\u2019",
     "ECB chief economist tells Die Zeit he backs December rate hike",
@@ -119,18 +119,15 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 74,
-   "kept": 50,
+   "fetched": 59,
+   "kept": 39,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Bank buffers still needed even in downturn, ECB VP says",
-    "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "The chief economist of the ECB leans toward raising interest rates in December",
-    "ECB Official Urges EU Joint Treasury"
+    "ECB Lane Supports December Rate Hike as Inflation Risks Rise"
    ]
   },
   {
@@ -138,18 +135,20 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 26,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of England keeps December rate hike on the table as inflation persists",
+    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
-    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Bank of England launches defence of its independence",
+    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
-    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
+    "A Pre-Christmas BOE Rate Hike Comes Into Focus for Economists",
+    "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month",
     "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
    ]
   },

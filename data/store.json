@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-04T08:43:45Z",
+"bank": "ECB",
+"speaker": "Lagarde",
+"hl": "ECB President Lagarde holds a press conference, in Berlin",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcTNWbXBia25ldERYZE5iSk9zWU9LenlDdGZqMVBtNnZiYndndVJKc1ota1dHSjhkTzN0VFNQVlUxU3didmY3c2NsbDlORzViOVJ3ZC1ibGRRVWdTM2Q4QnBzbGE3T0xDUFJEcjhmbzhTTUw3eDJFRllsVjllSGpwNXVsWHduRkFsc01QX29UZmhUcnI2SGx2QVp4NWxPQXdqUUVrYWY0VEhlbktncmNRaVZfTkNMZHd5cXdobTdTeXJJZlh0TFdWRTEybG1saEFLdXB0RFBsYWd4bHhZTmF2RUdvU2hUUQ?oc=5",
+"src": "The Daily News | Texas' Oldest Newspaper",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "c686a9d59ae6",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-04T08:20:35Z",
 "bank": "ECB",
 "speaker": "Vujcic",
@@ -9,7 +30,9 @@
 "src": "Reuters",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"The Lufkin Daily News"
+],
 "desc": "",
 "id": "76d656e5808b",
 "score": null,
@@ -172,7 +195,8 @@
 "101 WIXX",
 "KELO-AM",
 "The Hindu",
-"PrimeXBT"
+"PrimeXBT",
+"Benzinga"
 ],
 "desc": "",
 "id": "c97c3919b310",
@@ -1293,7 +1317,9 @@
 "src": "Zprávy Kurzy.cz",
 "tier": "comment",
 "tone": "neutral",
-"also": [],
+"also": [
+"EIN News"
+],
 "desc": "",
 "id": "11a98cdb7f0a",
 "score": 0,
