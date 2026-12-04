@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T18:41:09Z",
+ "built": "2026-12-04T18:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,19 +54,19 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 98,
-   "kept": 33,
+   "fetched": 78,
+   "kept": 24,
    "added": 2,
    "error": "",
    "near_misses": [
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
     "Slower jobs growth won't thwart Fed's rate plans",
     "The Fed's job test: Hiring and pay in focus ahead of next week's decision",
-    "Fed holds interest rates steady as inflation hits 3-year high",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "US job growth stalls, complicating Fed\u2019s inflation fight",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "November Jobs Report: Payrolls Miss Sharply, Complicating The Fed's Outlook (NYSEARCA:SPY)",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "Banking groups drop lawsuit challenging Fed's stress test (JPM:NYSE)"
    ]
@@ -77,7 +77,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 56,
+   "kept": 55,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -98,21 +98,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 94,
-   "kept": 25,
+   "fetched": 97,
+   "kept": 26,
    "added": 0,
    "error": "",
    "near_misses": [
-    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
-    "World Economic Forum Selects Christine Lagarde as Next Chair",
     "Christine Lagarde Lands a New Job Running the Davos Forum",
+    "World Economic Forum Selects Christine Lagarde as Next Chair",
+    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
     "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
+    "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
     "Christine Lagarde elected as next World Economic Forum chair",
-    "Christine Lagarde named chief of World Economic Forum",
-    "Outgoing ECB chief Lagarde to chair World Economic Forum"
+    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year"
    ]
   },
   {
@@ -135,17 +135,16 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 27,
+   "fetched": 26,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "OECD: Bank of England will keep interest rates higher for longer",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
-    "Bank of England turns to AI and real-time mortgage data",
+    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "Bank of England urges post-quantum protection for lenders",
-    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
     "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
     "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
     "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
@@ -156,10 +155,20 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 18,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of Canada to raise interest rates on December 9 and again next year",
+    "Who Will Replace Bank of Canada Governor Macklem?",
+    "Who Will Replace Bank of Canada Governor Macklem?",
+    "What the Bank of Canada\u2019s expected rate hike next week means for mortgage rates",
+    "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
+    "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
+    "Economists Question Bank of Canada Inflation Model",
+    "RBC Economist Says Bank of Canada May Be Overestimating Rate Hikes"
+   ]
   },
   {
    "id": "gn_snb",
