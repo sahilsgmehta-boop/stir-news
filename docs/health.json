@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T09:52:00Z",
+ "built": "2026-12-04T10:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -53,8 +53,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 94,
-   "kept": 29,
+   "fetched": 72,
+   "kept": 21,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -62,12 +62,12 @@
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Fed\u2019s Triennial Survey Shows State of Household Finances",
-    "Trump says Fed chair praises US economy but may push for higher interest rates",
+    "Trump says Fed chair Kevin Warsh called him to praise strong US economy",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
-    "Trump says Fed chair Kevin Warsh called him to praise strong US economy",
     "Trump says Fed chair Warsh called him ahead of rate decision",
-    "Why Underlying Inflation Is Stuck Above the Fed\u2019s Target"
+    "Why Underlying Inflation Is Stuck Above the Fed\u2019s Target",
+    "New Fed Data vs. Schwab: Boomers Want $943K, Retirees Hold $431K Median"
    ]
   },
   {
@@ -87,8 +87,8 @@
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Fed chair Warsh called him ahead of rate decision",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump says Fed should lower interest rates, had call with Warsh",
+    "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
    ]
   },
@@ -97,11 +97,12 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 95,
+   "fetched": 96,
    "kept": 36,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
+    "Christine Lagarde\u2019s next big job in Davos",
     "New ECB leadership, old problems",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
     "ECB chief economist tells Die Zeit he backs December rate hike",
@@ -110,7 +111,6 @@
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "Heat Wave Risks Push Climate-Driven Inflation onto ECB's Radar",
     "Christine Lagarde set to take charge of World Economic Forum after ECB exit",
-    "Lagarde sets condition for heading World Economic Forum",
     "Bank buffers still needed even in downturn, ECB VP says"
    ]
   },
@@ -120,7 +120,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 74,
-   "kept": 49,
+   "kept": 48,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -139,21 +139,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
-   "kept": 6,
+   "fetched": 47,
+   "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
     "A Pre-Christmas BOE Rate Hike Comes Into Focus for Economists",
+    "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
+    "OECD: Bank of England will keep interest rates higher for longer",
     "Bank of England keeps December rate hike on the table as inflation persists",
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
     "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
-    "Bank of England launches defence of its independence",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
-    "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
-    "Sterling holds near 20-month low ahead of BoE, Fed rate decisions this month",
-    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
-    "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
+    "Bank of England launches defence of its independence",
+    "BOE Hints Retail Chief, Data Scientist Should Join Rates Panel",
+    "Bank of England submission to the Treasury Committee Inquiry:"
    ]
   },
   {
@@ -161,18 +161,19 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Who Will Replace Bank of Canada Governor Macklem?",
     "What the Bank of Canada\u2019s expected rate hike next week means for mortgage rates",
     "Who Will Replace Bank of Canada Governor Macklem?",
     "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
     "The Canadian Dollar Firmed As BoC Hike Bets Grew",
     "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
-    "Economists Question Bank of Canada Inflation Model",
-    "RBC Economist Says Bank of Canada May Be Overestimating Rate Hikes"
+    "RBC Economist Says Bank of Canada May Be Overestimating Rate Hikes",
+    "Economists Question Bank of Canada Inflation Model"
    ]
   },
   {
@@ -338,7 +339,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
