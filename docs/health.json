@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T14:52:00Z",
+ "built": "2026-12-04T15:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -64,8 +64,8 @@
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "Fed\u2019s Triennial Survey Shows State of Household Finances",
-    "Banking groups drop lawsuit challenging Fed's stress test (JPM:NYSE)",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
+    "Banking groups drop lawsuit challenging Fed's stress test (JPM:NYSE)",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
     "Trump says Fed chair called him to praise strong US economy"
@@ -76,9 +76,9 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 80,
-   "kept": 28,
-   "added": 9,
+   "fetched": 100,
+   "kept": 60,
+   "added": 12,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -98,13 +98,13 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 97,
+   "fetched": 100,
    "kept": 38,
-   "added": 1,
+   "added": 2,
    "error": "",
    "near_misses": [
-    "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
     "Christine Lagarde\u2019s next big job in Davos",
+    "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "Ecb's Nagel: inflation too high, rate hike likely needed",
@@ -120,20 +120,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
-   "kept": 46,
+   "fetched": 59,
+   "kept": 39,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Bank buffers still needed even in downturn, ECB VP says",
     "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
     "Bank buffers still needed even in downturn, ECB VP says",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "The chief economist of the ECB leans toward raising interest rates in December",
-    "ECB Says AI Could Lift Euro Zone Productivity",
-    "ECB Official Urges EU Joint Treasury"
+    "ECB Says AI Could Lift Euro Zone Productivity"
    ]
   },
   {
@@ -141,21 +138,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 41,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "OECD: Bank of England will keep interest rates higher for longer",
     "Economics is \u2018too male, too white\u2019, says Bank of England official",
-    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
-    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
-    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
-    "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
-    "Bank of England launches defence of its independence",
     "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
-    "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
+    "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
+    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
+    "Bank of England launches defence of its independence",
+    "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
+    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
+    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England"
    ]
   },
   {
@@ -300,8 +297,8 @@
    "kind": "official",
    "ok": true,
    "fetched": 10,
-   "kept": 9,
-   "added": 0,
+   "kept": 10,
+   "added": 1,
    "error": ""
   },
   {
