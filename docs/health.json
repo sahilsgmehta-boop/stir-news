@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T22:07:00Z",
+ "built": "2026-12-04T22:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,8 +54,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 97,
-   "kept": 34,
+   "fetched": 95,
+   "kept": 33,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -78,19 +78,19 @@
    "ok": true,
    "fetched": 100,
    "kept": 58,
-   "added": 1,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
-    "Fed rate hike all but certain, but Warsh's tone is the wild card",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Fed rate hike all but certain, but Warsh's tone is the wild card",
+    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
+    "Trump says Fed chair Warsh called him ahead of rate decision",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed chair Kevin Warsh called him to praise strong US economy",
-    "Trump says Fed chair Warsh called him ahead of rate decision"
+    "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means"
    ]
   },
   {
@@ -99,16 +99,16 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 13,
+   "kept": 14,
    "added": 1,
    "error": "",
    "near_misses": [
     "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
     "Christine Lagarde Lands a New Job Running the Davos Forum",
     "World Economic Forum Selects Christine Lagarde as Next Chair",
-    "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
-    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
     "WEF votes to offer position of chair to Christine Lagarde",
+    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
+    "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Christine Lagarde will chair World Economic Forum",
     "Switzerland Lagarde",
     "Lagarde to take helm of Davos forum after leaving top job at ECB",
@@ -120,8 +120,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
-   "kept": 26,
+   "fetched": 32,
+   "kept": 25,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -140,16 +140,15 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "OECD: Bank of England will keep interest rates higher for longer",
     "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
+    "OECD: Bank of England will keep interest rates higher for longer",
     "Bank of England urges post-quantum protection for lenders",
-    "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
-    "BoE fails to underpin GBP despite warning about rate rise",
-    "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
-    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
-    "4.5%: Deutsche Bank raises Bank of England peak rate forecast",
     "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
-    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England"
+    "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
+    "Bank of England turns to AI and real-time mortgage data",
+    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
+    "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
+    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M."
    ]
   },
   {
@@ -335,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
