@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T19:37:01Z",
+ "built": "2026-12-04T19:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -64,10 +64,10 @@
     "The Fed's job test: Hiring and pay in focus ahead of next week's decision",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "US job growth stalls, complicating Fed\u2019s inflation fight",
-    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
+    "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "November Jobs Report: Payrolls Miss Sharply, Complicating The Fed's Outlook (NYSEARCA:SPY)",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
+    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several"
    ]
   },
@@ -76,21 +76,21 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 57,
-   "added": 0,
+   "fetched": 83,
+   "kept": 31,
+   "added": 10,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Fed rate hike all but certain, but Warsh's tone is the wild card",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Fed chief Kevin Warsh called to praise US economy",
+    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump says Fed chair Warsh called him ahead of rate decision",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
+    "Trump says Fed chair Kevin Warsh called him to praise strong US economy"
    ]
   },
   {
@@ -100,18 +100,18 @@
    "ok": true,
    "fetched": 92,
    "kept": 16,
-   "added": 0,
+   "added": 1,
    "error": "",
    "near_misses": [
     "World Economic Forum Selects Christine Lagarde as Next Chair",
     "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
     "Christine Lagarde Lands a New Job Running the Davos Forum",
     "Christine Lagarde will chair World Economic Forum",
+    "Lagarde to take helm of Davos forum after leaving top job at ECB",
     "Lagarde elected next World Economic Forum chair in unanimous vote",
-    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
-    "Christine Lagarde elected as head of World Economic Forum",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
+    "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year"
    ]
   },
@@ -120,8 +120,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
-   "kept": 26,
+   "fetched": 35,
+   "kept": 27,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -135,20 +135,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 44,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "OECD: Bank of England will keep interest rates higher for longer",
+    "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
+    "Bank of England urges post-quantum protection for lenders",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
     "Bank of England turns to AI and real-time mortgage data",
-    "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
-    "Bank of England urges post-quantum protection for lenders",
     "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
+    "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
+    "4.5%: Deutsche Bank raises Bank of England peak rate forecast",
     "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
-    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
-    "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
+    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England"
    ]
   },
   {
@@ -156,7 +157,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 24,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -165,11 +166,12 @@
     "Who Will Replace Bank of Canada Governor Macklem?",
     "Christine Lagarde elected as next World Economic Forum chair",
     "Who Will Replace Bank of Canada Governor Macklem?",
+    "Bank of Canada set for rate hike after November broke 'ugly streak' for jobs: BMO",
     "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
     "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
     "What the Bank of Canada\u2019s expected rate hike next week means for mortgage rates",
-    "RBC Economist Says Bank of Canada May Be Overestimating Rate Hikes",
-    "Economists Question Bank of Canada Inflation Model"
+    "Stournaras: Energy crisis keeps inflation high",
+    "RBC Economist Says Bank of Canada May Be Overestimating Rate Hikes"
    ]
   },
   {
@@ -333,7 +335,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
