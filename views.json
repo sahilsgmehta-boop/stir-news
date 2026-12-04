@@ -847,30 +847,30 @@
    "stance": "hawk",
    "next": {
     "call": "+25",
-    "note": "Nov 27: signalled another hike is needed in December; earlier wanted rates in restrictive territory (Nov 20).",
     "how": "said",
+    "note": "Nov 27: signalled another hike is needed in December; Dec 4: further tightening may be necessary.",
     "quote": "Signals Need for Another Rate Hike in December",
     "qsrc": "headline (Bloomberg), Nov 27"
    },
    "following": {
     "call": "open",
-    "note": "Further rate adjustments may be needed (Nov 19); another hike 'highly probable' (Nov 13-18). No meeting named.",
     "how": "said",
-    "quote": "further tightening possible, sees no wage-price spiral",
-    "qsrc": "headline (Bloomberg), Nov 18"
+    "note": "Dec 4: rates may need to rise into restrictive territory; no meeting after December named.",
+    "quote": "may need to raise rates into restrictive territory",
+    "qsrc": "headline (Investing.com), Dec 4"
    },
    "path": {
     "total": "into restrictive territory",
     "by": "",
-    "note": "Wants policy in restrictive territory (Nov 20); sees inflation durably above 3% in 2027 (Nov 27)."
+    "note": "Dec 4: ready to lift rates to a level that squeezes growth; sees inflation durably above 3% in 2027 (Nov 27)."
    },
-   "view": "A December hike is needed, with inflation seen durably above 3% in 2027, so policy should move into restrictive territory.",
-   "shift": "",
-   "last": "2026-11-27",
-   "ev": "Remarks",
+   "view": "Inflation is still too high; wants a December hike and further tightening into restrictive territory, even at some cost to growth.",
+   "shift": "Slightly more hawkish: from a December hike into restrictive territory (Nov 20-27) to accepting a growth-squeezing rate level (Dec 4).",
+   "last": "2026-12-04",
+   "ev": "Remarks (reported by Reuters, Bloomberg)",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-11-27"
+   "asof": "2026-12-04"
   },
   "ECB|Panetta": {
    "votes": {

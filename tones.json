@@ -13346,6 +13346,82 @@
    "lead": "3b09511e0005",
    "at": "2026-12-04T11:49:01Z",
    "by": "claude"
+  },
+  "394e7ce5ac5b": {
+   "drop": "not a remark",
+   "why": "Trump's account of a call with Warsh, not Warsh's own words",
+   "at": "2026-12-04T15:53:56Z",
+   "by": "claude"
+  },
+  "e2ac1abfd928": {
+   "drop": "not a remark",
+   "why": "Trump's account of a call with Warsh, not Warsh's own words",
+   "at": "2026-12-04T15:53:56Z",
+   "by": "claude"
+  },
+  "00f23f2686a4": {
+   "drop": "recap",
+   "why": "Remarks of Nov 24, reported Dec 4 by an aggregator",
+   "at": "2026-12-04T15:53:56Z",
+   "by": "claude"
+  },
+  "c12c762bcad3": {
+   "drop": "not a remark",
+   "why": "Listing for the Dec 9 decision press conference; nothing said yet",
+   "at": "2026-12-04T15:53:56Z",
+   "by": "claude"
+  },
+  "52e85fa18232": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Says further tightening may be needed, beyond the December hike already signalled.",
+   "sum": "Nagel says the ECB may need to keep tightening, lifting rates into restrictive territory even to a level that weighs on growth, as inflation stays too high.",
+   "pts": [
+    "Inflation remains too high, so further monetary tightening may be necessary.",
+    "Rates may need to rise to a level that squeezes growth.",
+    "Policy should move into restrictive territory.",
+    "Repeats the call for more hikes made on Nov 20 and Nov 27."
+   ],
+   "rr": "Supports the 25bp hike priced for Dec 17 and leans against pricing that stops there; a restrictive endpoint argues for more in early 2027. Only news paraphrases were available.",
+   "ev": "Remarks (reported by Reuters, Bloomberg)",
+   "basis": "reports",
+   "at": "2026-12-04T15:53:56Z",
+   "by": "claude"
+  },
+  "1fd84c5cdbb0": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Accepts hiking to a growth-squeezing level, signalling a higher terminal rate.",
+   "lead": "52e85fa18232",
+   "at": "2026-12-04T15:53:56Z",
+   "by": "claude"
+  },
+  "0457c0a79100": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Calls for more hikes as inflation stays too high.",
+   "lead": "52e85fa18232",
+   "at": "2026-12-04T15:53:56Z",
+   "by": "claude"
+  },
+  "ffacfa58593b": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Wants rates raised into restrictive territory, beyond a single further move.",
+   "lead": "52e85fa18232",
+   "at": "2026-12-04T15:53:56Z",
+   "by": "claude"
+  },
+  "ad3d5c22da6d": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Blog on European tech firms; no monetary policy signal.",
+   "sum": "ECB blog on Europe's lesser-known technology leaders; no message on monetary policy.",
+   "rr": "No bearing on December or 2027 rate pricing. Only news paraphrases were available.",
+   "ev": "ECB blog",
+   "basis": "reports",
+   "at": "2026-12-04T15:53:56Z",
+   "by": "claude"
   }
  }
 }
