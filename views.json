@@ -1113,11 +1113,11 @@
    },
    "stance": "lean dove",
    "next": {
-    "call": "hike",
+    "call": "+25",
     "how": "said",
-    "note": "Dec 2-3: a December hike is highly likely; size not stated.",
-    "quote": "December Hike Likely",
-    "qsrc": "headline (Bloomberg), Dec 3"
+    "note": "Dec 2-3: a December hike is highly likely; Dec 3 Bloomberg interview put the size at 25bp (one headline misprinted it as a cut).",
+    "quote": "high probability of a 25 basis point rate",
+    "qsrc": "headline (MarketScreener, citing Bloomberg), Dec 3"
    },
    "following": {
     "call": "open",
@@ -1131,13 +1131,13 @@
     "by": "",
     "note": ""
    },
-   "view": "Sees a December hike as highly likely but says high uncertainty leaves the 2027 path open.",
-   "shift": "More hawkish: from no call (Nov 24, cannot wait for full energy effects) to a December hike highly likely (Dec 2).",
+   "view": "Sees a 25bp December hike as highly likely but says high uncertainty leaves the 2027 path open.",
+   "shift": "More hawkish: from no call (Nov 24, cannot wait for full energy effects) to a 25bp December hike highly likely (Dec 2-3).",
    "last": "2026-12-03",
    "ev": "Interview, Bloomberg",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-12-03"
+   "asof": "2026-12-04"
   },
   "ECB|Kaasik": {
    "votes": {
