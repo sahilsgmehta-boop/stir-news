@@ -15,7 +15,8 @@ Free, public sources only, no keys:
   Bank of Canada (Valet)    Canadian financial stress index (monthly).
   SNB data portal           CHF bond spot rates by borrower category vs the Confederation curve
                             (monthly): bank, corporate A and BBB, canton spreads, 5 years.
-  RBA (table F3)            Australian non-financial corporate A and BBB spreads (monthly).
+  RBA (tables F3, F2.1)     Australian non-financial corporate A and BBB 5y yields less the 5y
+                            government bond yield (monthly).
 
 Each series keeps its last good data if a source does not answer (for up to 3 days).
 The script paces itself: a full refresh every 3 hours, otherwise it exits.
@@ -90,7 +91,7 @@ def ecb(key, start=START):
     rows = list(csv.reader(io.StringIO(t)))
     h = rows[0]
     it, iv = h.index("TIME_PERIOD"), h.index("OBS_VALUE")
-    out = [(r[it], num(r[iv])) for r in rows[1:] if len(r) > iv and num(r[iv]) is not None]
+    out = [(r[it], round(num(r[iv]), 4)) for r in rows[1:] if len(r) > iv and num(r[iv]) is not None]
     if not out:
         raise ValueError("no data")
     return sorted(out)
@@ -135,34 +136,37 @@ def snb_spread(cat, mat="5J"):
 
 
 _rba = {}
-def rba_f3(rating):
-    """RBA table F3: non-financial corporate bond spread to CGS, 5-year target tenor, A or BBB."""
-    if "cols" not in _rba:
-        t = get("https://www.rba.gov.au/statistics/tables/csv/f3-data.csv", timeout=60)
+def _rba_table(name):
+    if name not in _rba:
+        t = get("https://www.rba.gov.au/statistics/tables/csv/%s-data.csv" % name, timeout=60)
         rows = list(csv.reader(io.StringIO(t)))
         title = next(r for r in rows if r and r[0].strip() == "Title")
-        units = next((r for r in rows if r and r[0].strip() == "Units"), [""] * len(title))
-        _rba["cols"] = (rows, title, units)
-    rows, title, units = _rba["cols"]
-    pick = None
-    for i, c in enumerate(title):
-        c2 = c.replace("–", "-")
-        if re.search(r"\b%s-rated" % rating, c2) and "Spread to CGS" in c2 and "5 year" in c2:
-            pick = i
-            break
+        _rba[name] = (rows, [c.replace("\u2013", "-") for c in title])
+    return _rba[name]
+
+
+def _rba_col(name, pattern):
+    rows, title = _rba_table(name)
+    pick = next((i for i, c in enumerate(title) if re.search(pattern, c)), None)
     if pick is None:
-        raise ValueError("F3 column not found for " + rating + ": " + " | ".join(title[:12]))
-    mult = 100.0 if "per cent" in (units[pick] if pick < len(units) else "").lower() else 1.0
-    out = []
+        raise ValueError("%s column not found (%s): %s" % (name, pattern, " | ".join(title[:14])))
+    out = {}
     for r in rows:
         if len(r) > pick and re.match(r"\d{1,2}-[A-Za-z]{3}-\d{4}$", r[0].strip()):
             v = num(r[pick])
             if v is not None:
-                d = datetime.strptime(r[0].strip(), "%d-%b-%Y").strftime("%Y-%m")
-                if d >= START_M[:7]:
-                    out.append((d, round(v * mult, 1)))
+                out[datetime.strptime(r[0].strip(), "%d-%b-%Y").strftime("%Y-%m")] = v
+    return out
+
+
+def rba_f3(rating):
+    """RBA F3 non-financial corporate 5-year yield (A or BBB) minus the 5-year Australian Government
+    bond yield (F2.1), both monthly, in bp. F3 itself carries yields, not spreads."""
+    y = _rba_col("f3", r"\b%s-rated bonds - Yield - 5 year" % rating)
+    g = _rba_col("f2.1", r"(Australian|Commonwealth) Government.*\b5 year")
+    out = [(d, round((y[d] - g[d]) * 100, 1)) for d in sorted(y) if d in g and d >= START_M[:7]]
     if not out:
-        raise ValueError("no data")
+        raise ValueError("no overlapping data")
     return out
 
 
@@ -203,9 +207,6 @@ SERIES = [
          src="FRED / ICE BofA", url="https://fred.stlouisfed.org/series/BAMLHE00EHYIOAS", w=2, f=lambda: fred_bp("BAMLHE00EHYIOAS")),
     dict(id="ea_ciss", eco="EA", grp="Stress index", name="Euro area systemic stress (CISS)", short="EA CISS", unit="idx", freq="D",
          src="ECB", url="https://data.ecb.europa.eu/data/datasets/CISS", w=2, f=lambda: ecb("CISS/D.U2.Z0Z.4F.EC.SS_CIN.IDX")),
-    dict(id="ea_bm", eco="EA", grp="Stress index", name="Euro area bond-market stress (CISS bond sub-index: A-rated corporate vs government spread, swap spread, Bund volatility)",
-         short="EA bond stress", unit="idx", freq="D", src="ECB", url="https://data.ecb.europa.eu/data/datasets/CISS", w=1,
-         f=lambda: ecb("CISS/D.U2.Z0Z.4F.EC.SS_BM.CON")),
     dict(id="it_sov", eco="EA", grp="Sovereign stress", name="Italy sovereign stress (SovCISS)", short="IT sov", unit="idx", freq="D",
          src="ECB", url="https://data.ecb.europa.eu/data/datasets/CISS", w=1, f=lambda: ecb("CISS/D.IT.Z0Z.4F.EC.SOV_CIN.IDX")),
     dict(id="fr_sov", eco="EA", grp="Sovereign stress", name="France sovereign stress (SovCISS)", short="FR sov", unit="idx", freq="D",
@@ -236,9 +237,9 @@ SERIES = [
     dict(id="ch_canton", eco="CH", grp="Sub-sovereign", name="CHF cantons AA vs Confederation, 5y", short="CH cantons", unit="bp", freq="M",
          src="SNB", url="https://data.snb.ch/en/topics/ziredev/cube/rendeiduebm", w=0, f=lambda: snb_spread("KTB")),
     # Australia
-    dict(id="au_a", eco="AU", grp="Corporate IG", name="Australian non-financial corporates A vs CGS, 5y", short="AU A", unit="bp", freq="M",
+    dict(id="au_a", eco="AU", grp="Corporate IG", name="Australian non-financial corporates A, 5y yield vs 5y Australian Government bond", short="AU A", unit="bp", freq="M",
          src="RBA (F3)", url="https://www.rba.gov.au/statistics/tables/#interest-rates", w=1, f=lambda: rba_f3("A")),
-    dict(id="au_bbb", eco="AU", grp="Corporate IG", name="Australian non-financial corporates BBB vs CGS, 5y", short="AU BBB", unit="bp", freq="M",
+    dict(id="au_bbb", eco="AU", grp="Corporate IG", name="Australian non-financial corporates BBB, 5y yield vs 5y Australian Government bond", short="AU BBB", unit="bp", freq="M",
          src="RBA (F3)", url="https://www.rba.gov.au/statistics/tables/#interest-rates", w=1, f=lambda: rba_f3("BBB")),
     # Global context
     dict(id="em_corp", eco="GL", grp="Emerging markets", name="EM corporates (ICE BofA EM Corporate Plus)", short="EM corp", unit="bp", freq="D",
