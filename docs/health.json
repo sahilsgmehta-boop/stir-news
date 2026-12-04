@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T10:22:01Z",
+ "built": "2026-12-04T10:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -53,8 +53,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 99,
-   "kept": 31,
+   "fetched": 71,
+   "kept": 21,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -62,12 +62,12 @@
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Fed\u2019s Triennial Survey Shows State of Household Finances",
-    "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
-    "Trump says Fed chair Kevin Warsh called him to praise strong US economy",
     "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
+    "Trump says Fed chair Kevin Warsh called him to praise strong US economy",
     "Trump says Fed chair Warsh called him ahead of rate decision",
-    "Why Underlying Inflation Is Stuck Above the Fed\u2019s Target"
+    "Why Underlying Inflation Is Stuck Above the Fed\u2019s Target",
+    "New Fed Data vs. Schwab: Boomers Want $943K, Retirees Hold $431K Median"
    ]
   },
   {
@@ -76,7 +76,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 53,
+   "kept": 54,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -119,19 +119,16 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 74,
-   "kept": 49,
+   "fetched": 60,
+   "kept": 40,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank buffers still needed even in downturn, ECB VP says",
     "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB chief economist tells Die Zeit he backs December rate hike",
-    "Bank buffers still needed even in downturn, ECB VP says",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "The chief economist of the ECB leans toward raising interest rates in December",
-    "ECB Says AI Could Lift Euro Zone Productivity",
-    "ECB Official Urges EU Joint Treasury"
+    "ECB Says AI Could Lift Euro Zone Productivity"
    ]
   },
   {
@@ -139,21 +136,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 47,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "A Pre-Christmas BOE Rate Hike Comes Into Focus for Economists",
     "OECD: Bank of England will keep interest rates higher for longer",
-    "Bank of England keeps December rate hike on the table as inflation persists",
-    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
-    "Economics is \u2018too male, too white\u2019, says Bank of England official",
-    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
-    "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
-    "Bank of England launches defence of its independence",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
-    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M."
+    "Bank of England keeps December rate hike on the table as inflation persists",
+    "Economics is \u2018too male, too white\u2019, says Bank of England official",
+    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
+    "Bank of England submission to the Treasury Committee Inquiry:",
+    "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
+    "BOE Hints Retail Chief, Data Scientist Should Join Rates Panel",
+    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank"
    ]
   },
   {
@@ -338,7 +335,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
