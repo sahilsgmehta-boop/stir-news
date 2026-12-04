@@ -139,7 +139,12 @@ def dbn(sid):
 
 def fred(sid):
     """FRED's public CSV (no key) - same BEA/BLS numbers; used when DBnomics doesn't answer"""
-    t = get("https://fred.stlouisfed.org/graph/fredgraph.csv?id=" + sid, accept="text/csv", timeout=90)
+    # FRED drops requests with a browser-like or bot user agent from cloud machines (they hang until the
+    # timeout - seen 4 Dec 2026) but answers a plain curl one at once
+    health["requests"] += 1
+    with urllib.request.urlopen(urllib.request.Request("https://fred.stlouisfed.org/graph/fredgraph.csv?id=" + sid,
+                                headers={"User-Agent": "curl/8.5", "Accept": "text/csv"}), timeout=90) as r:
+        t = r.read().decode("utf-8", "replace")
     out = {}
     for line in t.splitlines()[1:]:
         p = line.split(",")
