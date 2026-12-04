@@ -3,6 +3,8 @@ Credit spreads collector -> docs/credit.js (the dashboard's Credit page)
 
 Free, public sources only, no keys:
 
+  FRED (Moody's)            Baa and Aaa corporate yields minus the 10y Treasury, daily since the 1980s.
+  Federal Reserve           GZ credit spread and excess bond premium, monthly since 1973.
   FRED (ICE BofA indices)   US investment grade + by rating, US high yield + by rating,
                             euro high yield, EM corporates (OAS, daily, about 3 years of history -
                             ICE limits FRED to 3 years since April 2026). US AA financial
@@ -18,7 +20,9 @@ Free, public sources only, no keys:
   RBA (tables F3, F2.1)     Australian non-financial corporate A and BBB 5y yields less the 5y
                             government bond yield (monthly).
 
-Each series keeps its last good data if a source does not answer (for up to 3 days).
+Each series keeps its last good data if a source does not answer (for up to 3 days). History goes back
+to 1997 where the source has it; credit.js carries daily points for the last ~3 years and weekly before.
+The ICE series are only served for 3 years, so every day fetched is kept and their history grows.
 The script paces itself: a full refresh every 3 hours, otherwise it exits.
 
     python credit.py           # normal (paced) run
@@ -38,11 +42,13 @@ from datetime import datetime, timedelta, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "docs", "credit.js")
 STORE = os.path.join(HERE, "data", "credit_store.json")
-VERSION = 1
+VERSION = 2
 EVERY_HOURS = 3
 NOW = datetime.now(timezone.utc)
-START = (NOW - timedelta(days=3 * 365 + 40)).strftime("%Y-%m-%d")       # daily history kept
-START_M = (NOW - timedelta(days=8 * 365)).strftime("%Y-%m-%d")          # monthly history kept
+HIST = "1997-01-01"                                                       # history fetched where the source has it
+START = HIST
+START_M = HIST
+DAILY_FULL = (NOW - timedelta(days=3 * 365 + 40)).strftime("%Y-%m-%d")    # daily points kept daily; older ones weekly in credit.js
 UA_FRED = "curl/8.5"
 UA = "Mozilla/5.0 (compatible; stir-news/1.0; +https://github.com)"
 health = {"requests": 0, "errors": []}
@@ -178,6 +184,19 @@ def rba_f3(rating):
     return out
 
 
+_ebp = {}
+def fed_ebp(col):
+    """Federal Reserve: Gilchrist-Zakrajsek credit spread and excess bond premium (monthly, %, since 1973)."""
+    if "rows" not in _ebp:
+        t = get("https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv", timeout=60)
+        _ebp["rows"] = list(csv.DictReader(io.StringIO(t)))
+    out = [(r["date"][:7], round(num(r[col]) * 100, 1)) for r in _ebp["rows"]
+           if num(r.get(col)) is not None and r["date"][:10] >= START_M]
+    if not out:
+        raise ValueError("no data")
+    return out
+
+
 def fred_bp(sid):
     return [(d, round(v * 100, 1)) for d, v in fred(sid)]
 
@@ -193,26 +212,34 @@ def fred_diff_bp(a, b):
 SERIES = [
     # United States
     dict(id="us_ig", eco="US", grp="Corporate IG", name="US investment grade (ICE BofA US Corporate)", short="US IG", unit="bp", freq="D",
-         src="FRED / ICE BofA", url="https://fred.stlouisfed.org/series/BAMLC0A0CM", w=2, f=lambda: fred_bp("BAMLC0A0CM")),
+         src="FRED / ICE BofA", acc=True, url="https://fred.stlouisfed.org/series/BAMLC0A0CM", w=2, f=lambda: fred_bp("BAMLC0A0CM")),
     dict(id="us_a", eco="US", grp="Corporate IG", name="US single-A corporates", short="US A", unit="bp", freq="D",
-         src="FRED / ICE BofA", url="https://fred.stlouisfed.org/series/BAMLC0A3CA", w=0, f=lambda: fred_bp("BAMLC0A3CA")),
+         src="FRED / ICE BofA", acc=True, url="https://fred.stlouisfed.org/series/BAMLC0A3CA", w=0, f=lambda: fred_bp("BAMLC0A3CA")),
     dict(id="us_bbb", eco="US", grp="Corporate IG", name="US BBB corporates", short="US BBB", unit="bp", freq="D",
-         src="FRED / ICE BofA", url="https://fred.stlouisfed.org/series/BAMLC0A4CBBB", w=1, f=lambda: fred_bp("BAMLC0A4CBBB")),
+         src="FRED / ICE BofA", acc=True, url="https://fred.stlouisfed.org/series/BAMLC0A4CBBB", w=1, f=lambda: fred_bp("BAMLC0A4CBBB")),
     dict(id="us_hy", eco="US", grp="High yield", name="US high yield (ICE BofA US HY)", short="US HY", unit="bp", freq="D",
-         src="FRED / ICE BofA", url="https://fred.stlouisfed.org/series/BAMLH0A0HYM2", w=2, f=lambda: fred_bp("BAMLH0A0HYM2")),
+         src="FRED / ICE BofA", acc=True, url="https://fred.stlouisfed.org/series/BAMLH0A0HYM2", w=2, f=lambda: fred_bp("BAMLH0A0HYM2")),
     dict(id="us_bb", eco="US", grp="High yield", name="US BB high yield", short="US BB", unit="bp", freq="D",
-         src="FRED / ICE BofA", url="https://fred.stlouisfed.org/series/BAMLH0A1HYBB", w=0, f=lambda: fred_bp("BAMLH0A1HYBB")),
+         src="FRED / ICE BofA", acc=True, url="https://fred.stlouisfed.org/series/BAMLH0A1HYBB", w=0, f=lambda: fred_bp("BAMLH0A1HYBB")),
     dict(id="us_b", eco="US", grp="High yield", name="US single-B high yield", short="US B", unit="bp", freq="D",
-         src="FRED / ICE BofA", url="https://fred.stlouisfed.org/series/BAMLH0A2HYB", w=0, f=lambda: fred_bp("BAMLH0A2HYB")),
+         src="FRED / ICE BofA", acc=True, url="https://fred.stlouisfed.org/series/BAMLH0A2HYB", w=0, f=lambda: fred_bp("BAMLH0A2HYB")),
     dict(id="us_ccc", eco="US", grp="High yield", name="US CCC and lower", short="US CCC", unit="bp", freq="D",
-         src="FRED / ICE BofA", url="https://fred.stlouisfed.org/series/BAMLH0A3HYC", w=1, f=lambda: fred_bp("BAMLH0A3HYC")),
+         src="FRED / ICE BofA", acc=True, url="https://fred.stlouisfed.org/series/BAMLH0A3HYC", w=1, f=lambda: fred_bp("BAMLH0A3HYC")),
+    dict(id="us_baa", eco="US", grp="Long history", name="Moody's Baa corporate yield minus 10y Treasury", short="US Baa–10y", unit="bp", freq="D",
+         src="FRED / Moody's", url="https://fred.stlouisfed.org/series/BAA10Y", w=1, f=lambda: fred_bp("BAA10Y")),
+    dict(id="us_aaa", eco="US", grp="Long history", name="Moody's Aaa corporate yield minus 10y Treasury", short="US Aaa–10y", unit="bp", freq="D",
+         src="FRED / Moody's", url="https://fred.stlouisfed.org/series/AAA10Y", w=0, f=lambda: fred_bp("AAA10Y")),
+    dict(id="us_gz", eco="US", grp="Long history", name="GZ credit spread (Fed, Gilchrist-Zakrajsek)", short="US GZ spread", unit="bp", freq="M",
+         src="Federal Reserve", url="https://www.federalreserve.gov/econres/notes/feds-notes/updating-the-recession-risk-and-the-excess-bond-premium-20161006.html", w=0, f=lambda: fed_ebp("gz_spread")),
+    dict(id="us_ebp", eco="US", grp="Long history", name="Excess bond premium (Fed): the part of the GZ spread not explained by default risk", short="US EBP", unit="bp", freq="M",
+         src="Federal Reserve", url="https://www.federalreserve.gov/econres/notes/feds-notes/updating-the-recession-risk-and-the-excess-bond-premium-20161006.html", w=0, f=lambda: fed_ebp("ebp")),
     dict(id="us_cp", eco="US", grp="Funding", name="US AA financial CP 3M minus 3M T-bill", short="US CP–bill", unit="bp", freq="D",
          src="FRED / Fed", url="https://fred.stlouisfed.org/series/DCPF3M", w=1, f=lambda: fred_diff_bp("DCPF3M", "DTB3")),
     dict(id="us_ciss", eco="US", grp="Stress index", name="US systemic stress (ECB CISS for the US)", short="US CISS", unit="idx", freq="D",
          src="ECB", url="https://data.ecb.europa.eu/data/datasets/CISS", w=1, f=lambda: ecb("CISS/D.US.Z0Z.4F.EC.SS_CIN.IDX")),
     # Euro area
     dict(id="eu_hy", eco="EA", grp="High yield", name="Euro high yield (ICE BofA Euro HY)", short="EUR HY", unit="bp", freq="D",
-         src="FRED / ICE BofA", url="https://fred.stlouisfed.org/series/BAMLHE00EHYIOAS", w=2, f=lambda: fred_bp("BAMLHE00EHYIOAS")),
+         src="FRED / ICE BofA", acc=True, url="https://fred.stlouisfed.org/series/BAMLHE00EHYIOAS", w=2, f=lambda: fred_bp("BAMLHE00EHYIOAS")),
     dict(id="ea_ciss", eco="EA", grp="Stress index", name="Euro area systemic stress (CISS)", short="EA CISS", unit="idx", freq="D",
          src="ECB", url="https://data.ecb.europa.eu/data/datasets/CISS", w=2, f=lambda: ecb("CISS/D.U2.Z0Z.4F.EC.SS_CIN.IDX")),
     dict(id="it_sov", eco="EA", grp="Sovereign stress", name="Italy sovereign stress (SovCISS)", short="IT sov", unit="idx", freq="D",
@@ -251,7 +278,7 @@ SERIES = [
          src="RBA (F3)", url="https://www.rba.gov.au/statistics/tables/#interest-rates", w=1, f=lambda: rba_f3("BBB")),
     # Global context
     dict(id="em_corp", eco="GL", grp="Emerging markets", name="EM corporates (ICE BofA EM Corporate Plus)", short="EM corp", unit="bp", freq="D",
-         src="FRED / ICE BofA", url="https://fred.stlouisfed.org/series/BAMLEMCBPIOAS", w=0, f=lambda: fred_bp("BAMLEMCBPIOAS")),
+         src="FRED / ICE BofA", acc=True, url="https://fred.stlouisfed.org/series/BAMLEMCBPIOAS", w=0, f=lambda: fred_bp("BAMLEMCBPIOAS")),
 ]
 
 ECOS = [
@@ -277,11 +304,22 @@ def main():
             print("credit: fresh (%.1fh), skipping" % age)
             return
     old = store.get("series", {})
+    keep = store.get("keep", {})          # full daily history of the series FRED truncates
+    if not keep:
+        for sid, o in old.items():
+            if o.get("src") == "FRED / ICE BofA" and o.get("d"):
+                keep[sid] = {"d": o["d"], "v": o["v"]}
     out_series, errs = [], 0
     for s in SERIES:
-        meta = {k: v for k, v in s.items() if k != "f"}
+        meta = {k: v for k, v in s.items() if k not in ("f", "acc")}
         try:
             pts = s["f"]()
+            if s.get("acc"):
+                # FRED only serves the last 3 years of ICE indices: keep every day ever fetched, so history grows
+                hist = dict(zip(keep.get(s["id"], {}).get("d", []), keep.get(s["id"], {}).get("v", [])))
+                hist.update(dict(pts))
+                pts = sorted(hist.items())
+                keep[s["id"]] = {"d": [p[0] for p in pts], "v": [p[1] for p in pts]}
             meta.update(d=[p[0] for p in pts], v=[p[1] for p in pts], fetched=NOW.strftime("%Y-%m-%dT%H:%MZ"))
             print("credit: %-12s %4d pts, last %s %s" % (s["id"], len(pts), pts[-1][0], pts[-1][1]))
         except Exception as e:
@@ -296,10 +334,28 @@ def main():
                     meta.update(d=o["d"], v=o["v"], fetched=o.get("fetched"), stale=True, fail_since=fs)
         if meta.get("d"):
             out_series.append(meta)
+
+    # credit.js: daily points for the last ~3 years, one point per week (the week's last) before that
+    def thin(m):
+        if m["freq"] != "D":
+            return m
+        d2, v2 = [], []
+        n = len(m["d"])
+        for i, (d, v) in enumerate(zip(m["d"], m["v"])):
+            if d >= DAILY_FULL or i == n - 1:
+                d2.append(d); v2.append(v)
+                continue
+            nxt = m["d"][i + 1]
+            if datetime.strptime(nxt, "%Y-%m-%d").isocalendar()[:2] != datetime.strptime(d, "%Y-%m-%d").isocalendar()[:2] or nxt >= DAILY_FULL:
+                d2.append(d); v2.append(v)
+        m2 = dict(m); m2["d"], m2["v"] = d2, v2
+        return m2
     built = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
-    out = {"built": built, "version": VERSION, "ecos": ECOS, "series": out_series, "health": health}
+    out = {"built": built, "version": VERSION, "ecos": ECOS, "series": [thin(m) for m in out_series], "health": health}
     open(OUT, "w", encoding="utf-8").write("window.CREDIT = " + json.dumps(out, separators=(",", ":"), ensure_ascii=False) + ";\n")
-    json.dump({"built": built, "version": VERSION, "errors": errs, "series": {s["id"]: s for s in out_series}},
+    # the store keeps the last good copy of each series (for a source that stops answering) and the
+    # accumulated ICE history; the copies are thinned like credit.js to keep the file small
+    json.dump({"built": built, "version": VERSION, "errors": errs, "keep": keep, "series": {m["id"]: thin(m) for m in out_series}},
               open(STORE, "w", encoding="utf-8"), separators=(",", ":"))
     print("credit: wrote %d series, %d errors" % (len(out_series), errs))
 
