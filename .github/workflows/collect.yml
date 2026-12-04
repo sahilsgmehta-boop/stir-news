@@ -52,6 +52,7 @@ jobs:
       #   rmp.py          NY Fed bill purchases: planned RMP/reinvestment per period, results
       #                   (paces itself, every 3 hours)
       #   commod_news.py  commodity news for commodities.html (paces itself, at most every 12 minutes)
+      #   credit.py       credit spreads + stress indices for the Credit page (paces itself, every 3 hours)
       - name: Collect (loop)
         env:
           TWELVE_DATA_KEY: ${{ secrets.TWELVE_DATA_KEY }}
@@ -67,7 +68,7 @@ jobs:
             # never stay stuck: clear any half-finished rebase, then start the pass from the latest main
             git rebase --abort 2>/dev/null || true
             git fetch -q origin main && git reset -q --hard origin/main || echo "fetch failed"
-            for s in collect.py fixings.py oi.py oi_intl.py calendar_feed.py curves.py markets.py repo.py fx.py cftc.py econ.py debtlimit.py rmp.py commod_news.py; do
+            for s in collect.py fixings.py oi.py oi_intl.py calendar_feed.py curves.py markets.py repo.py fx.py cftc.py econ.py debtlimit.py rmp.py commod_news.py credit.py; do
               timeout 600 python "$s" || echo "$s failed"
             done
             git add docs data
