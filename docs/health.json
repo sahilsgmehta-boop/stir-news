@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T20:22:00Z",
+ "built": "2026-12-04T20:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,8 +54,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 97,
-   "kept": 33,
+   "fetched": 99,
+   "kept": 34,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -65,10 +65,10 @@
     "The Fed's job test: Hiring and pay in focus ahead of next week's decision",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "US job growth stalls, complicating Fed\u2019s inflation fight",
+    "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
     "November Jobs Report: Payrolls Miss Sharply, Complicating The Fed's Outlook (NYSEARCA:SPY)",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates"
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
    ]
   },
   {
@@ -98,21 +98,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
+   "fetched": 92,
    "kept": 16,
    "added": 1,
    "error": "",
    "near_misses": [
     "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
+    "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "World Economic Forum Selects Christine Lagarde as Next Chair",
     "Christine Lagarde Lands a New Job Running the Davos Forum",
-    "WEF votes to offer position of chair to Christine Lagarde",
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
+    "WEF votes to offer position of chair to Christine Lagarde",
     "Christine Lagarde will chair World Economic Forum",
-    "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Lagarde to take helm of Davos forum after leaving top job at ECB",
     "Lagarde elected next World Economic Forum chair in unanimous vote",
-    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year"
+    "Outgoing ECB chief Lagarde named World Economic Forum chief"
    ]
   },
   {
@@ -120,8 +120,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
-   "kept": 26,
+   "fetched": 35,
+   "kept": 27,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -142,6 +142,7 @@
    "near_misses": [
     "OECD: Bank of England will keep interest rates higher for longer",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
+    "Bank of England turns to AI and real-time mortgage data",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "Bank of England urges post-quantum protection for lenders",
     "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
@@ -155,21 +156,21 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Who Will Replace Bank of Canada Governor Macklem?",
-    "Christine Lagarde elected as next World Economic Forum chair",
     "Bank of Canada to raise interest rates on December 9 and again next year",
     "Who Will Replace Bank of Canada Governor Macklem?",
+    "Christine Lagarde elected as next World Economic Forum chair",
+    "Who Will Replace Bank of Canada Governor Macklem?",
+    "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
+    "Bank of Canada set for rate hike after November broke 'ugly streak' for jobs: BMO",
     "Bank of Canada too hawkish as tariffs hit, RBC\u2019s Lascelles says",
     "What the Bank of Canada\u2019s expected rate hike next week means for mortgage rates",
-    "Stournaras: Energy crisis keeps inflation high",
-    "Canadian dollar hits six-day high as investors raise BoC rate hike bets",
-    "November jobs rebound gives BoC room to hike next week, economists say",
-    "RBC Economist Says Bank of Canada May Be Overestimating Rate Hikes"
+    "RBC Economist Says Bank of Canada May Be Overestimating Rate Hikes",
+    "Economists Question Bank of Canada Inflation Model"
    ]
   },
   {
@@ -333,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
