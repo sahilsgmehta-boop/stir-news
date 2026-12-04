@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T16:07:00Z",
+ "built": "2026-12-04T16:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,21 +54,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 76,
-   "kept": 26,
+   "fetched": 99,
+   "kept": 32,
    "added": 2,
    "error": "",
    "near_misses": [
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
     "The Fed's job test: Hiring and pay in focus ahead of next week's decision",
-    "Trump says Fed chair praises US economy but may push for higher interest rates",
+    "Fed holds interest rates steady as inflation hits 3-year high",
     "US job growth stalls, complicating Fed\u2019s inflation fight",
+    "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump reveals morning phone call with Fed chair, pushes for lower interest rates",
-    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Banking groups drop lawsuit challenging Fed's stress test (JPM:NYSE)",
-    "Fed\u2019s Triennial Survey Shows State of Household Finances",
-    "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several"
+    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
+    "Trump says Fed chair praises US economy but may push for higher interest rates",
+    "Fed\u2019s Triennial Survey Shows State of Household Finances"
    ]
   },
   {
@@ -76,9 +76,9 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 54,
-   "added": 2,
+   "fetched": 83,
+   "kept": 30,
+   "added": 9,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -98,21 +98,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 42,
+   "fetched": 79,
+   "kept": 34,
    "added": 0,
    "error": "",
    "near_misses": [
     "Christine Lagarde\u2019s next big job in Davos",
     "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
     "3 Top Takeaways from the ECB\u2019s Progress Report on the Digital Euro",
-    "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Key quotes from ECB nominees ahead of confirmation hearings",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
+    "Christine Lagarde and the battle for the soul of the World Economic Forum",
     "Bank buffers still needed even in downturn, ECB VP says",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
+    "ECB chief economist tells Die Zeit he backs December rate hike",
     "Heat Wave Risks Push Climate-Driven Inflation onto ECB's Radar",
-    "Italy ready to review tax hikes on banks following ECB criticism"
+    "Lagarde sets condition for heading World Economic Forum"
    ]
   },
   {
@@ -120,17 +120,18 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
-   "kept": 34,
+   "fetched": 49,
+   "kept": 35,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Bank buffers still needed even in downturn, ECB VP says",
     "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
     "Bank buffers still needed even in downturn, ECB VP says",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
-    "ECB chief economist tells Die Zeit he backs December rate hike",
     "ECB Lane Supports December Rate Hike as Inflation Risks Rise",
-    "ECB Says AI Could Lift Euro Zone Productivity"
+    "The chief economist of the ECB leans toward raising interest rates in December",
+    "ECB Says AI Could Lift Euro Zone Productivity",
+    "ECB Official Urges EU Joint Treasury"
    ]
   },
   {
@@ -138,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 28,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -146,12 +147,10 @@
     "OECD: Bank of England will keep interest rates higher for longer",
     "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
-    "Bank of England turns to AI and real-time mortgage data",
     "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
-    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "Bank of England: Deutsche Bank lifts peak rate forecast to 4.5%",
-    "Bank of England: Rate peak forecast raised to 4.5% - Deutsche Bank",
+    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
     "Bank of England Signals Possible Rate Hike Amid Iran Energy Shock"
    ]
   },
