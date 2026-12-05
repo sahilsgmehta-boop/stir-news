@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T14:52:00Z",
+ "built": "2026-12-05T15:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,7 +54,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 78,
+   "fetched": 77,
    "kept": 24,
    "added": 2,
    "error": "",
@@ -77,7 +77,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
+   "kept": 58,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -98,10 +98,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 8,
+   "added": 1,
+   "error": "",
+   "near_misses": [
+    "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
+    "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
+    "Outgoing ECB chief Lagarde named World Economic Forum chief",
+    "Christine Lagarde Lands a New Job Running the Davos Forum",
+    "Christine Lagarde elected president of World Economic Forum",
+    "World Economic Forum Selects Christine Lagarde as Next Chair",
+    "World Economic Forum board votes to offer Christine Lagarde its chair, with a start planned for late March, WEF says",
+    "WEF votes to offer position of chair to Christine Lagarde",
+    "Christine Lagarde elected as next World Economic Forum chair",
+    "Christine Lagarde elected as head of World Economic Forum"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -130,21 +142,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 47,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
     "Treasury urged to look beyond the usual CVs for Bank of England rate setters",
     "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
-    "Deutsche Bank raises Bank of England rate peak forecast to 4.5% as neutral rate estimate rises",
+    "BoE fails to underpin GBP despite warning about rate rise",
     "Bank of England says firms pay expectations hold steady",
-    "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "OECD: Bank of England will keep interest rates higher for longer",
     "Bank of England urges post-quantum protection for lenders",
-    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
     "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
-    "Bank of England Rate Debate Intensifies Ahead of December Decision"
+    "Bank of England Rate Debate Intensifies Ahead of December Decision",
+    "Deutsche Bank raises Bank of England rate peak forecast to 4.5% as neutral rate estimate rises"
    ]
   },
   {
@@ -152,7 +164,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 33,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -162,11 +174,11 @@
     "A complete guide to the Bank of Canada and interest rates",
     "What\u2019s behind Bank of Canada\u2019s hawkish turn? A new economic model and playbook",
     "What the Bank of Canada\u2019s expected rate hike next week means for mortgage rates",
-    "Bank of Canada's Prima Model Faces Skepticism as Rate Hikes Resume",
     "Christine Lagarde elected as next World Economic Forum chair",
     "Bank of Canada: Final hike to 2.75% expected in December - TD Securities",
     "Bank of Canada\u2019s New Forecast Model Risks Overstating Inflation, Economists Warn",
-    "November jobs rebound gives BoC room to hike next week, economists say"
+    "November jobs rebound gives BoC room to hike next week, economists say",
+    "CANADA FX DEBT-Canadian dollar weakens as investors weigh prospects of a hawkish Fed"
    ]
   },
   {
