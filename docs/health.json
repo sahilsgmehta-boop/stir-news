@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T13:52:00Z",
+ "built": "2026-12-05T14:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,7 +54,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 79,
+   "fetched": 77,
    "kept": 23,
    "added": 2,
    "error": "",
@@ -120,8 +120,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
-   "kept": 10,
+   "fetched": 31,
+   "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -133,8 +133,8 @@
     "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
     "Factbox-Key quotes from ECB nominees ahead of confirmation hearings",
     "ECB to reuse European Payments Council standards for digital euro",
-    "ECB leadership reshuffle heads to Parliament as MEPs prepare to grill nominees",
-    "ECB Says AI Could Lift Euro Zone Productivity"
+    "Hawkish Fed expectations keep euro close to 20-month lows",
+    "Euro hovers near 20-month lows as hawkish Fed expectations dominate"
    ]
   },
   {
@@ -142,12 +142,13 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 6,
+   "fetched": 44,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "Treasury urged to look beyond the usual CVs for Bank of England rate setters",
+    "Deutsche Bank raises Bank of England rate peak forecast to 4.5% as neutral rate estimate rises",
     "Bank of England urges post-quantum protection for lenders",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "OECD: Bank of England will keep interest rates higher for longer",
@@ -155,7 +156,6 @@
     "Bank of England Rate Debate Intensifies Ahead of December Decision",
     "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
     "Bank of England says firms pay expectations hold steady",
-    "Deutsche Bank raises Bank of England rate peak forecast to 4.5% as neutral rate estimate rises",
     "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England"
    ]
   },
@@ -343,7 +343,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
