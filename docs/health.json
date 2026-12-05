@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T11:37:00Z",
+ "built": "2026-12-05T11:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,8 +54,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 81,
-   "kept": 24,
+   "fetched": 80,
+   "kept": 23,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -67,7 +67,7 @@
     "Prime Rate \u2013 The Fed\u2019s Top Rate Plus 3, and Your Card & HELOC Follow",
     "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
     "Fed\u2019s Triennial Survey Shows State of Household Finances",
-    "Fed holds interest rates steady as inflation hits 3-year high",
+    "US job growth stalls, complicating Fed\u2019s inflation fight",
     "Labor Department delivers \u2018shocking\u2019 jobs report ahead of Fed\u2019s last meeting of the year"
    ]
   },
@@ -77,8 +77,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 64,
-   "added": 13,
+   "kept": 63,
+   "added": 12,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -88,8 +88,8 @@
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
-    "Trump says Fed chair Warsh called him ahead of rate decision",
     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next.",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
    ]
   },
@@ -121,20 +121,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 31,
-   "kept": 14,
+   "kept": 15,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
-    "AI: ECB Estimates Potential Productivity Gains",
-    "AI could add 0.3\u20130.4 percentage points to euro-area productivity growth, ECB says",
-    "Central bank money, the anchor of tokenization according to the ECB",
     "The AI opportunity for the euro area and the ECB",
-    "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
+    "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
     "ECB to reuse European Payments Council standards for digital euro",
+    "AI: ECB Estimates Potential Productivity Gains",
+    "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
     "Factbox-Key quotes from ECB nominees ahead of confirmation hearings",
     "Digital Euro: ECB Report Drops 2029 Goal, Ties Issuance to Adopted EU Law",
-    "ECB leadership reshuffle heads to Parliament as MEPs prepare to grill nominees"
+    "AI could add 0.3\u20130.4 percentage points to euro-area productivity growth, ECB says",
+    "ECB leadership reshuffle heads to Parliament as MEPs prepare to grill nominees",
+    "Central bank money, the anchor of tokenization according to the ECB"
    ]
   },
   {
@@ -142,8 +142,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 5,
+   "fetched": 45,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -342,7 +342,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
