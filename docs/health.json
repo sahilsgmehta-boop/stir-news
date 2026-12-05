@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T06:07:00Z",
+ "built": "2026-12-05T06:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,7 +54,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 92,
+   "fetched": 90,
    "kept": 26,
    "added": 2,
    "error": "",
@@ -66,9 +66,9 @@
     "Prime Rate \u2013 The Fed\u2019s Top Rate Plus 3, and Your Card & HELOC Follow",
     "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
-    "US job growth stalls, complicating Fed\u2019s inflation fight",
     "Fed holds interest rates steady as inflation hits 3-year high",
-    "Labor Department delivers \u2018shocking\u2019 jobs report ahead of Fed\u2019s last meeting of the year"
+    "Labor Department delivers \u2018shocking\u2019 jobs report ahead of Fed\u2019s last meeting of the year",
+    "US job growth stalls, complicating Fed\u2019s inflation fight"
    ]
   },
   {
@@ -77,14 +77,14 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
-   "added": 3,
+   "kept": 58,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Fed rate hike all but certain, but Warsh's tone is the wild card",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
@@ -145,6 +145,7 @@
     "Bank of England Presses Lenders to Upgrade Quantum Security Urgently",
     "OECD: Bank of England will keep interest rates higher for longer",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
+    "Bank of England turns to AI and real-time mortgage data",
     "Bank of England urges post-quantum protection for lenders",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "Bank of England says firms pay expectations hold steady",
@@ -158,7 +159,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 37,
    "kept": 0,
    "added": 0,
    "error": "",
