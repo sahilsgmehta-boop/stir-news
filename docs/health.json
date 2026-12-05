@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T01:07:00Z",
+ "built": "2026-12-05T01:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,8 +54,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 92,
-   "kept": 31,
+   "fetched": 91,
+   "kept": 30,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -64,11 +64,11 @@
     "Slower jobs growth won't thwart Fed's rate plans",
     "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand",
     "Fed holds interest rates steady as inflation hits 3-year high",
+    "US job growth stalls, complicating Fed\u2019s inflation fight",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
-    "US job growth stalls, complicating Fed\u2019s inflation fight",
-    "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
-    "Fed\u2019s Triennial Survey Shows State of Household Finances"
+    "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
+    "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several"
    ]
   },
   {
@@ -78,7 +78,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 58,
-   "added": 1,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -120,12 +120,13 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 32,
    "kept": 22,
    "added": 0,
    "error": "",
    "near_misses": [
     "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
+    "AI: ECB Estimates Potential Productivity Gains",
     "Central bank money, the anchor of tokenization according to the ECB",
     "The AI opportunity for the euro area and the ECB",
     "ECB Says AI Could Lift Euro Zone Productivity"
@@ -157,7 +158,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -335,7 +336,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
