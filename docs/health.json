@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T00:37:00Z",
+ "built": "2026-12-05T00:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,19 +54,19 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 89,
+   "fetched": 90,
    "kept": 30,
    "added": 2,
    "error": "",
    "near_misses": [
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
     "Fed should still hike 25 basis points, says fmr. Dallas Fed President Richard Fisher",
+    "Slower jobs growth won't thwart Fed's rate plans",
     "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand",
     "Fed holds interest rates steady as inflation hits 3-year high",
-    "US job growth stalls, complicating Fed\u2019s inflation fight",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
-    "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
+    "US job growth stalls, complicating Fed\u2019s inflation fight",
     "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
     "Fed\u2019s Triennial Survey Shows State of Household Finances"
    ]
@@ -77,8 +77,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 56,
-   "added": 1,
+   "kept": 58,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -99,7 +99,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 11,
+   "kept": 12,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -111,8 +111,8 @@
     "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
     "Christine Lagarde will chair World Economic Forum",
     "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
-    "Switzerland Lagarde",
-    "World Economic Forum Names Christine Lagarde Next Chair, Handing Davos Role: 12 outlets compared"
+    "Outgoing ECB chief Lagarde named World Economic Forum chief",
+    "Switzerland Lagarde"
    ]
   },
   {
@@ -120,14 +120,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
-   "kept": 22,
+   "fetched": 32,
+   "kept": 23,
    "added": 0,
    "error": "",
    "near_misses": [
     "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
+    "AI: ECB Estimates Potential Productivity Gains",
     "Central bank money, the anchor of tokenization according to the ECB",
-    "The AI opportunity for the euro area and the ECB",
     "ECB Says AI Could Lift Euro Zone Productivity"
    ]
   },
@@ -143,8 +143,8 @@
    "near_misses": [
     "Bank of England Presses Lenders to Upgrade Quantum Security Urgently",
     "OECD: Bank of England will keep interest rates higher for longer",
-    "Bank of England urges post-quantum protection for lenders",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
+    "Bank of England urges post-quantum protection for lenders",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
     "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
@@ -156,7 +156,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 39,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -334,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
