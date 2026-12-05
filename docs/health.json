@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T10:07:00Z",
+ "built": "2026-12-05T10:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,21 +54,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 83,
-   "kept": 25,
+   "fetched": 85,
+   "kept": 27,
    "added": 2,
    "error": "",
    "near_misses": [
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
     "Fed should still hike 25 basis points, says fmr. Dallas Fed President Richard Fisher",
     "Slower jobs growth won't thwart Fed's rate plans",
-    "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
+    "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand",
     "Prime Rate \u2013 The Fed\u2019s Top Rate Plus 3, and Your Card & HELOC Follow",
     "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
     "US job growth stalls, complicating Fed\u2019s inflation fight",
-    "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several",
-    "Labor Department delivers \u2018shocking\u2019 jobs report ahead of Fed\u2019s last meeting of the year"
+    "Fed\u2019s Triennial Survey Shows State of Household Finances",
+    "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several"
    ]
   },
   {
@@ -77,15 +77,15 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
-   "added": 11,
+   "kept": 63,
+   "added": 13,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Fed rate hike all but certain, but Warsh's tone is the wild card",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump says Fed chair Warsh called him ahead of rate decision",
@@ -105,13 +105,13 @@
    "near_misses": [
     "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
-    "Christine Lagarde Lands a New Job Running the Davos Forum",
     "World Economic Forum Selects Christine Lagarde as Next Chair",
+    "Christine Lagarde Lands a New Job Running the Davos Forum",
     "World Economic Forum board votes to offer Christine Lagarde its chair, with a start planned for late March, WEF says",
     "WEF votes to offer position of chair to Christine Lagarde",
-    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
     "Christine Lagarde elected as next World Economic Forum chair",
     "Christine Lagarde elected president of World Economic Forum",
+    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
     "Christine Lagarde elected president of World Economic Forum"
    ]
   },
@@ -120,8 +120,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
-   "kept": 17,
+   "fetched": 29,
+   "kept": 15,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -129,11 +129,12 @@
     "AI: ECB Estimates Potential Productivity Gains",
     "Central bank money, the anchor of tokenization according to the ECB",
     "The AI opportunity for the euro area and the ECB",
+    "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
     "Digital Euro: ECB Report Drops 2029 Goal, Ties Issuance to Adopted EU Law",
     "AI could add 0.3\u20130.4 percentage points to euro-area productivity growth, ECB says",
-    "ECB Says AI Could Lift Euro Zone Productivity",
+    "Eurozone bond yields steady as investors assess ECB rate outlook, French politics",
     "Athens Economy Forum: ECB officials leave door open to December rate rise as ministers debate joint EU borrowing",
-    "Three Key Appointments to Reshape ECB Leadership \u1409 News from Fakti.bg - Business"
+    "ECB Says AI Could Lift Euro Zone Productivity"
    ]
   },
   {
@@ -142,19 +143,18 @@
    "kind": "news",
    "ok": true,
    "fetched": 45,
-   "kept": 4,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "OECD: Bank of England will keep interest rates higher for longer",
-    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
     "Bank of England urges post-quantum protection for lenders",
-    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
-    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
     "Bank of England Rate Debate Intensifies Ahead of December Decision",
+    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
     "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
-    "Bank of England says firms pay expectations hold steady"
+    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
+    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England"
    ]
   },
   {
@@ -162,10 +162,22 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 36,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of Canada to raise interest rates on December 9 and again next year",
+    "A Strong Employment Report Just Made the Bank of Canada\u2019s Job Easier",
+    "Bank of Canada's Prima Model Faces Skepticism as Rate Hikes Resume",
+    "What\u2019s behind Bank of Canada\u2019s hawkish turn? A new economic model and playbook",
+    "Bank of Canada: Final hike to 2.75% expected in December - TD Securities",
+    "Bank of Canada\u2019s New Forecast Model Risks Overstating Inflation, Economists Warn",
+    "Christine Lagarde elected as next World Economic Forum chair",
+    "What the Bank of Canada\u2019s expected rate hike next week means for mortgage rates",
+    "November jobs rebound gives BoC room to hike next week, economists say",
+    "Bank of Canada Raises Rate, Unveils Prima Model"
+   ]
   },
   {
    "id": "gn_snb",
