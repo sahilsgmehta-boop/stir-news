@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T18:22:01Z",
+ "built": "2026-12-05T18:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,12 +60,12 @@
    "error": "",
    "near_misses": [
     "Fed holds interest rates steady as inflation hits 3-year high",
-    "Slower jobs growth won't thwart Fed's rate plans",
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
     "Fed should still hike 25 basis points, says fmr. Dallas Fed President Richard Fisher",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand",
+    "Slower jobs growth won't thwart Fed's rate plans",
     "Prime Rate \u2013 The Fed\u2019s Top Rate Plus 3, and Your Card & HELOC Follow",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "The Fed's job test: Hiring and pay in focus ahead of next week's decision"
@@ -78,7 +78,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 57,
-   "added": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -106,13 +106,13 @@
     "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
+    "Christine Lagarde will step down as president of the ECB to lead the Davos Forum: A new career move without having to run for office",
     "Christine Lagarde elected president of World Economic Forum",
     "Christine Lagarde Lands a New Job Running the Davos Forum",
     "World Economic Forum Selects Christine Lagarde as Next Chair",
     "World Economic Forum board votes to offer Christine Lagarde its chair, with a start planned for late March, WEF says",
-    "Christine Lagarde elected as next World Economic Forum chair",
     "WEF votes to offer position of chair to Christine Lagarde",
-    "World Economic Forum Names Christine Lagarde Next Chair, Handing Davos Role: 12 outlets compared"
+    "Christine Lagarde elected as next World Economic Forum chair"
    ]
   },
   {
@@ -120,8 +120,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
-   "kept": 7,
+   "fetched": 32,
+   "kept": 8,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -151,12 +151,12 @@
     "Treasury urged to look beyond the usual CVs for Bank of England rate setters",
     "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
-    "Deutsche Bank raises Bank of England rate peak forecast to 4.5% as neutral rate estimate rises",
     "BoE fails to underpin GBP despite warning about rate rise",
     "Bank of England says firms pay expectations hold steady",
     "OECD: Bank of England will keep interest rates higher for longer",
-    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
-    "Bank of England urges post-quantum protection for lenders"
+    "Bank of England urges post-quantum protection for lenders",
+    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
+    "Market outlook: FTSE 100 hits milestone as Fed interest rate decision looms"
    ]
   },
   {
@@ -164,7 +164,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 31,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -342,7 +342,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
