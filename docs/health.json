@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T04:52:01Z",
+ "built": "2026-12-05T05:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,8 +54,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 92,
-   "kept": 26,
+   "fetched": 95,
+   "kept": 29,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -64,11 +64,11 @@
     "Slower jobs growth won't thwart Fed's rate plans",
     "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand",
     "Prime Rate \u2013 The Fed\u2019s Top Rate Plus 3, and Your Card & HELOC Follow",
-    "US job growth stalls, complicating Fed\u2019s inflation fight",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
     "Fed holds interest rates steady as inflation hits 3-year high",
     "Labor Department delivers \u2018shocking\u2019 jobs report ahead of Fed\u2019s last meeting of the year",
-    "The Fed's job test: Hiring and pay in focus ahead of next week's decision"
+    "US job growth stalls, complicating Fed\u2019s inflation fight",
+    "The Fed\u2019s (Likely) December Rate Hike May Be the First of Several"
    ]
   },
   {
@@ -99,16 +99,16 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 12,
+   "kept": 13,
    "added": 1,
    "error": "",
    "near_misses": [
     "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
     "Christine Lagarde Lands a New Job Running the Davos Forum",
     "World Economic Forum Selects Christine Lagarde as Next Chair",
-    "Christine Lagarde elected as next World Economic Forum chair",
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "WEF votes to offer position of chair to Christine Lagarde",
+    "Christine Lagarde elected as next World Economic Forum chair",
     "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
     "Christine Lagarde will chair World Economic Forum",
     "Switzerland Lagarde",
@@ -335,7 +335,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
