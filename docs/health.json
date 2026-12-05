@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T05:37:01Z",
+ "built": "2026-12-05T05:41:06Z",
  "sources": [
   {
    "id": "il_cb",
@@ -55,7 +55,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 92,
-   "kept": 26,
+   "kept": 27,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -66,9 +66,9 @@
     "Prime Rate \u2013 The Fed\u2019s Top Rate Plus 3, and Your Card & HELOC Follow",
     "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
     "Trump says Fed chair praises US economy but may push for higher interest rates",
+    "US job growth stalls, complicating Fed\u2019s inflation fight",
     "Fed holds interest rates steady as inflation hits 3-year high",
-    "Labor Department delivers \u2018shocking\u2019 jobs report ahead of Fed\u2019s last meeting of the year",
-    "US job growth stalls, complicating Fed\u2019s inflation fight"
+    "Labor Department delivers \u2018shocking\u2019 jobs report ahead of Fed\u2019s last meeting of the year"
    ]
   },
   {
@@ -145,12 +145,11 @@
     "Bank of England Presses Lenders to Upgrade Quantum Security Urgently",
     "OECD: Bank of England will keep interest rates higher for longer",
     "Bank of England FPC review of capital framework for UK banks: PRA consults on approach to implementing O-SII capital buffer",
-    "Bank of England turns to AI and real-time mortgage data",
     "Bank of England urges post-quantum protection for lenders",
-    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
-    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
-    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M."
+    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
+    "Bank of England rate peak forecast rises to 4.5% at Deutsche Bank",
+    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England"
    ]
   },
   {
@@ -158,22 +157,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "A Strong Employment Report Just Made the Bank of Canada\u2019s Job Easier",
-    "Bank of Canada to raise interest rates on December 9 and again next year",
-    "What\u2019s behind Bank of Canada\u2019s hawkish turn? A new economic model and playbook",
-    "Who Will Replace Bank of Canada Governor Macklem?",
-    "Bank of Canada's Prima Model Faces Skepticism as Rate Hikes Resume",
-    "Bank of Canada: Final hike to 2.75% expected in December - TD Securities",
-    "Bank of Canada\u2019s New Forecast Model Risks Overstating Inflation, Economists Warn",
-    "Christine Lagarde elected as next World Economic Forum chair",
-    "What the Bank of Canada\u2019s expected rate hike next week means for mortgage rates",
-    "November jobs rebound gives BoC room to hike next week, economists say"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
