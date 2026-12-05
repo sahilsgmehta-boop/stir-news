@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T08:07:00Z",
+ "built": "2026-12-05T08:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,7 +54,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 90,
+   "fetched": 88,
    "kept": 27,
    "added": 2,
    "error": "",
@@ -77,8 +77,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
-   "added": 3,
+   "kept": 62,
+   "added": 12,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -111,8 +111,8 @@
     "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
     "Christine Lagarde elected as next World Economic Forum chair",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
-    "World Economic Forum board backs Christine Lagarde as next president after unanimous vote",
-    "Switzerland Lagarde"
+    "Christine Lagarde elected president of World Economic Forum",
+    "World Economic Forum board backs Christine Lagarde as next president after unanimous vote"
    ]
   },
   {
@@ -120,8 +120,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
-   "kept": 19,
+   "fetched": 30,
+   "kept": 18,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -146,7 +146,6 @@
    "near_misses": [
     "Bank of England Presses Lenders to Upgrade Quantum Security Urgently",
     "OECD: Bank of England will keep interest rates higher for longer",
-    "BoE fails to underpin GBP despite warning about rate rise",
     "Bank of England urges post-quantum protection for lenders",
     "Could Further BoE Tightening Follow Greene\u2019s Warning That the Bank Is Behind the Curve?",
     "Bank of England says firms pay expectations hold steady",
@@ -338,7 +337,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
