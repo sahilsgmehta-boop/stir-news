@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T03:41:04Z",
+ "built": "2026-12-06T03:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -76,10 +76,22 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 57,
+   "added": 3,
+   "error": "",
+   "near_misses": [
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+    "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Fed rate hike all but certain, but Warsh's tone is the wild card",
+    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
+    "Trump says Fed chair Warsh called him ahead of rate decision",
+    "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
+   ]
   },
   {
    "id": "gn_ecb",
@@ -94,10 +106,10 @@
     "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "Christine Lagarde Lands a New Job Running the Davos Forum",
-    "World Economic Forum Selects Christine Lagarde as Next Chair",
-    "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
+    "World Economic Forum Selects Christine Lagarde as Next Chair",
     "WEF votes to offer position of chair to Christine Lagarde",
+    "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Christine Lagarde elected president of World Economic Forum",
     "Christine Lagarde elected as head of World Economic Forum",
     "World Economic Forum board votes to offer Christine Lagarde its chair, with a start planned for late March, WEF says"
