@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T06:52:01Z",
+ "built": "2026-12-06T07:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,8 +54,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 9,
+   "fetched": 44,
+   "kept": 8,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -77,7 +77,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 59,
+   "kept": 60,
    "added": 4,
    "error": "",
    "near_misses": [
@@ -98,62 +98,38 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 11,
-   "added": 1,
-   "error": "",
-   "near_misses": [
-    "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
-    "ECB chief Christine Lagarde chosen to chair World Economic Forum",
-    "World Economic Forum Selects Christine Lagarde as Next Chair",
-    "Christine Lagarde Lands a New Job Running the Davos Forum",
-    "WEF votes to offer position of chair to Christine Lagarde",
-    "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
-    "Outgoing ECB chief Lagarde named World Economic Forum chief",
-    "Christine Lagarde elected president of World Economic Forum",
-    "Christine Lagarde elected as head of World Economic Forum",
-    "Lagarde elected next World Economic Forum chair in unanimous vote"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
-   "kept": 7,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
-    "AI: ECB Estimates Potential Productivity Gains",
-    "AI could add 0.3\u20130.4 percentage points to euro-area productivity growth, ECB says",
-    "Central bank money, the anchor of tokenization according to the ECB",
-    "The AI opportunity for the euro area and the ECB",
-    "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
-    "ECB to reuse European Payments Council standards for digital euro",
-    "The Week Ahead Key Central Bank Decisions BoJ ECB in Focus",
-    "ECB and EPC Partner to Standardize Digital Euro Payments via Existing SEPA Infrastructure",
-    "ECB leadership reshuffle heads to Parliament as MEPs prepare to grill nominees"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 44,
    "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
-    "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
     "Treasury urged to look beyond the usual CVs for Bank of England rate setters",
+    "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
     "Bank of England says firms pay expectations hold steady",
+    "BoE preview falling real wages remain sticking point",
     "BoE fails to underpin GBP despite warning about rate rise",
-    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
     "Bank of England urges post-quantum protection for lenders",
     "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
     "Market outlook: FTSE 100 hits milestone as Fed interest rate decision looms"
@@ -173,8 +149,8 @@
     "A Strong Employment Report Just Made the Bank of Canada\u2019s Job Easier",
     "A complete guide to the Bank of Canada and interest rates",
     "What\u2019s behind Bank of Canada\u2019s hawkish turn? A new economic model and playbook",
-    "Christine Lagarde elected as next World Economic Forum chair",
     "CAD rallies on bullish Poloz but should market trust the BOC head",
+    "Christine Lagarde elected as next World Economic Forum chair",
     "November jobs rebound gives BoC room to hike next week, economists say",
     "Bank of Canada Raises Rate, Unveils Prima Model",
     "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists",
@@ -342,7 +318,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
