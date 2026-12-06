@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T03:52:00Z",
+ "built": "2026-12-06T04:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,17 +54,17 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 46,
    "kept": 9,
    "added": 2,
    "error": "",
    "near_misses": [
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
-    "Slower jobs growth won't thwart Fed's rate plans",
     "Fed holds interest rates steady as inflation hits 3-year high",
     "Fed should still hike 25 basis points, says fmr. Dallas Fed President Richard Fisher",
     "Democratic Congress could shape Fed's January 2027 rate decision, Reuters NEXT discussion suggests",
     "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force The Fed\u2019s Hand",
+    "Slower jobs growth won't thwart Fed's rate plans",
     "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
     "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand",
     "3 Regional Bank Stocks Facing The Fed\u2019s Higher For Longer Rate Test",
@@ -78,7 +78,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 57,
-   "added": 3,
+   "added": 4,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -341,7 +341,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
