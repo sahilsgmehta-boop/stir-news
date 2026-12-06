@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T15:22:00Z",
+ "built": "2026-12-06T15:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,22 +56,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
-   "kept": 2,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
-    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-    "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity",
-    "Fed should still hike 25 basis points, says fmr. Dallas Fed President Richard Fisher",
-    "Fed holds interest rates steady as inflation hits 3-year high",
-    "Democratic Congress could shape Fed's January 2027 rate decision, Reuters NEXT discussion suggests",
-    "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
-    "Slower jobs growth won't thwart Fed's rate plans",
-    "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand",
-    "Prime Rate \u2013 The Fed\u2019s Top Rate Plus 3, and Your Card & HELOC Follow"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -79,7 +67,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 59,
+   "kept": 60,
    "added": 7,
    "error": "",
    "near_misses": [
@@ -92,7 +80,7 @@
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Fed rate hike all but certain, but Warsh's tone is the wild card",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
-    "Trump says Fed chair Warsh called him ahead of rate decision"
+    "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means"
    ]
   },
   {
@@ -101,7 +89,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 8,
+   "kept": 7,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -110,11 +98,11 @@
     "Christine Lagarde Lands a New Job Running the Davos Forum",
     "World Economic Forum Selects Christine Lagarde as Next Chair",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
+    "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "WEF votes to offer position of chair to Christine Lagarde",
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
-    "ECB chief Christine Lagarde chosen to chair World Economic Forum",
-    "Lagarde elected next World Economic Forum chair in unanimous vote",
-    "Christine Lagarde\u2019s next big job in Davos"
+    "Christine Lagarde\u2019s next big job in Davos",
+    "Lagarde elected next World Economic Forum chair in unanimous vote"
    ]
   },
   {
@@ -122,8 +110,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 55,
-   "kept": 6,
+   "fetched": 53,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -136,7 +124,7 @@
     "EURUSD Spotlight on Draghi as ECB holds policy unchanged",
     "China imports rise boosts commodities while ECB QE report hits euro",
     "Idea of the Day European stocks at risk ahead of the ECB",
-    "EURGBP arrives at key support ahead of ECB"
+    "DAX Will a dovish ECB trigger EU stocks rally"
    ]
   },
   {
@@ -174,6 +162,7 @@
     "What\u2019s behind Bank of Canada\u2019s hawkish turn? A new economic model and playbook",
     "Bank of Canada set for rate hike after November broke 'ugly streak' for jobs: BMO",
     "Christine Lagarde elected as next World Economic Forum chair",
+    "CAD rallies on bullish Poloz but should market trust the BOC head",
     "Bank of Canada Raises Rate, Unveils Prima Model",
     "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists",
     "Fed Rate Decision Scheduled for December 9"
@@ -184,7 +173,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -338,7 +327,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
