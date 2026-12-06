@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T08:07:00Z",
+ "built": "2026-12-06T08:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,7 +54,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 44,
    "kept": 8,
    "added": 2,
    "error": "",
@@ -77,7 +77,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 59,
+   "kept": 60,
    "added": 4,
    "error": "",
    "near_misses": [
@@ -109,10 +109,10 @@
     "World Economic Forum Selects Christine Lagarde as Next Chair",
     "WEF votes to offer position of chair to Christine Lagarde",
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
+    "Christine Lagarde\u2019s next big job in Davos",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Christine Lagarde elected as head of World Economic Forum",
-    "Christine Lagarde offered WEF chair position | The Business Guardian - newspaper",
-    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year"
+    "Christine Lagarde offered WEF chair position | The Business Guardian - newspaper"
    ]
   },
   {
@@ -120,30 +120,18 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
-   "kept": 6,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
-    "AI: ECB Estimates Potential Productivity Gains",
-    "AI could add 0.3\u20130.4 percentage points to euro-area productivity growth, ECB says",
-    "Central bank money, the anchor of tokenization according to the ECB",
-    "The AI opportunity for the euro area and the ECB",
-    "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
-    "ECB to reuse European Payments Council standards for digital euro",
-    "The Week Ahead Key Central Bank Decisions BoJ ECB in Focus",
-    "ECB and EPC Partner to Standardize Digital Euro Payments via Existing SEPA Infrastructure",
-    "Video EURUSD breaks lower ahead of ECB"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 1,
+   "fetched": 43,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -164,7 +152,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 32,
    "kept": 0,
    "added": 0,
    "error": "",
