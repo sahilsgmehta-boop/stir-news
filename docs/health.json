@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T17:07:00Z",
+ "built": "2026-12-06T17:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,10 +56,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 34,
+   "kept": 2,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
+    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
+    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
+    "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity",
+    "Fed should still hike 25 basis points, says fmr. Dallas Fed President Richard Fisher",
+    "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
+    "Democratic Congress could shape Fed's January 2027 rate decision, Reuters NEXT discussion suggests",
+    "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand",
+    "Prime Rate \u2013 The Fed\u2019s Top Rate Plus 3, and Your Card & HELOC Follow",
+    "Labor Department delivers \u2018shocking\u2019 jobs report ahead of Fed\u2019s last meeting of the year"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -97,8 +109,8 @@
     "Christine Lagarde Lands a New Job Running the Davos Forum",
     "Christine Lagarde elected as head of World Economic Forum",
     "World Economic Forum Selects Christine Lagarde as Next Chair",
-    "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "WEF votes to offer position of chair to Christine Lagarde",
+    "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Christine Lagarde\u2019s next big job in Davos",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
@@ -110,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
+   "fetched": 52,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -118,13 +130,13 @@
     "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
     "Early AI adoption could lift euro zone productivity growth by 0.4% points annually, says ECB vice president",
     "EUR JPY maintains strength ahead of BoJ ECB",
-    "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
     "ECB Recap Better late than never for euro bears",
-    "ECB recap damp squib",
     "EURUSD Spotlight on Draghi as ECB holds policy unchanged",
     "China imports rise boosts commodities while ECB QE report hits euro",
     "DAX Will a dovish ECB trigger EU stocks rally",
-    "EURGBP arrives at key support ahead of ECB"
+    "EURGBP arrives at key support ahead of ECB",
+    "Video EURUSD breaks lower ahead of ECB",
+    "Spotlight on Draghi as ECB holds policy unchanged"
    ]
   },
   {
@@ -132,7 +144,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -143,8 +155,7 @@
     "BoE preview falling real wages remain sticking point",
     "BoE fails to underpin GBP despite warning about rate rise",
     "BoE fails to underpin GBP despite warning about rate rise",
-    "Market outlook: FTSE 100 hits milestone as Fed interest rate decision looms",
-    "Christine Lagarde selected as next World Economic Forum chair after announcing ECB departure"
+    "Market outlook: FTSE 100 hits milestone as Fed interest rate decision looms"
    ]
   },
   {
@@ -161,6 +172,7 @@
     "A complete guide to the Bank of Canada and interest rates",
     "What\u2019s behind Bank of Canada\u2019s hawkish turn? A new economic model and playbook",
     "Bank of Canada set for rate hike after November broke 'ugly streak' for jobs: BMO",
+    "CAD rallies on bullish Poloz but should market trust the BOC head",
     "Christine Lagarde elected as next World Economic Forum chair",
     "Bank of Canada Raises Rate, Unveils Prima Model",
     "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists",
@@ -326,7 +338,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
