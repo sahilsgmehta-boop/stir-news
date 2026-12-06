@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T11:37:00Z",
+ "built": "2026-12-06T11:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,7 +54,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 41,
    "kept": 7,
    "added": 1,
    "error": "",
@@ -65,8 +65,8 @@
     "Fed holds interest rates steady as inflation hits 3-year high",
     "Democratic Congress could shape Fed's January 2027 rate decision, Reuters NEXT discussion suggests",
     "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
-    "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
     "3 Regional Bank Stocks Facing The Fed\u2019s Higher For Longer Rate Test",
+    "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
     "Slower jobs growth won't thwart Fed's rate plans",
     "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand"
    ]
@@ -130,11 +130,11 @@
     "EUR JPY maintains strength ahead of BoJ ECB",
     "ECB to reuse European Payments Council standards for digital euro",
     "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
+    "ECB Recap Better late than never for euro bears",
     "EURUSD Spotlight on Draghi as ECB holds policy unchanged",
     "China imports rise boosts commodities while ECB QE report hits euro",
     "The Week Ahead Key Central Bank Decisions BoJ ECB in Focus",
-    "AI: ECB Estimates Potential Productivity Gains",
-    "Video EURUSD breaks lower ahead of ECB"
+    "AI: ECB Estimates Potential Productivity Gains"
    ]
   },
   {
@@ -142,9 +142,9 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 38,
    "kept": 2,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
@@ -342,7 +342,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
