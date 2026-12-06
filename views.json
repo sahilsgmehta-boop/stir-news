@@ -905,10 +905,13 @@
    "votes": {
     "2026-12-17": true
    },
-   "stance": "lean dove",
+   "stance": "centre",
    "next": {
-    "call": "",
-    "note": "No view given on December."
+    "call": "hike",
+    "how": "said",
+    "note": "Dec 6: a December rate hike is probably necessary; size not given.",
+    "quote": "December rate hike 'probably necessary'",
+    "qsrc": "headline (Investing.com), Dec 6"
    },
    "following": {
     "call": "",
@@ -919,13 +922,13 @@
     "by": "",
     "note": ""
    },
-   "view": "Calls policy measured and most prices stable (Oct 30); banks can handle higher rates.",
-   "shift": "",
-   "last": "2026-11-04",
-   "ev": "Remarks",
+   "view": "Now sees a December hike as probably necessary, despite earlier calling policy measured.",
+   "shift": "More hawkish: from no December view and calling policy measured (Oct 30) to a hike probably necessary (Dec 6).",
+   "last": "2026-12-06",
+   "ev": "Remarks reported by Investing.com",
    "basis": "reports",
-   "conf": "low",
-   "asof": "2026-11-18"
+   "conf": "medium",
+   "asof": "2026-12-07"
   },
   "ECB|Escriva": {
    "votes": {

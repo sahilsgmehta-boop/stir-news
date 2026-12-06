@@ -13492,6 +13492,28 @@
    "why": "Market preview of the Fed decision, no policymaker remarks",
    "at": "2026-12-06T15:47:58Z",
    "by": "claude"
+  },
+  "ccc25af9894f": {
+   "drop": "recap",
+   "why": "Repeats Lane's Dec 2 Die Zeit headline (MarketScreener, Dec 2), reported Dec 6",
+   "at": "2026-12-06T20:48:30Z",
+   "by": "claude"
+  },
+  "22998244c6d5": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "A usually dovish governor now backs the December hike, firming up the priced move.",
+   "sum": "Banque de France's Moulin said a December ECB rate hike is probably necessary, joining the majority backing a move at the Dec 17 meeting.",
+   "pts": [
+    "Said a rate hike at the December meeting is probably necessary.",
+    "Did not specify the size of the move in the reports available.",
+    "Marks a firmer tone than his earlier description of policy as measured (Oct 30)."
+   ],
+   "rr": "Supports the hike priced for Dec 17 and adds to the broad consensus for it; says nothing about February or beyond. Only news paraphrases were available.",
+   "ev": "Remarks reported by Investing.com",
+   "basis": "reports",
+   "at": "2026-12-06T20:48:30Z",
+   "by": "claude"
   }
  }
 }
