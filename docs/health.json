@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T16:52:00Z",
+ "built": "2026-12-06T17:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,22 +56,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
-   "kept": 2,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
-    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
-    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-    "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity",
-    "Fed should still hike 25 basis points, says fmr. Dallas Fed President Richard Fisher",
-    "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
-    "Democratic Congress could shape Fed's January 2027 rate decision, Reuters NEXT discussion suggests",
-    "Slower jobs growth won't thwart Fed's rate plans",
-    "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand",
-    "Prime Rate \u2013 The Fed\u2019s Top Rate Plus 3, and Your Card & HELOC Follow"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -79,7 +67,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 59,
+   "kept": 60,
    "added": 7,
    "error": "",
    "near_misses": [
@@ -87,8 +75,8 @@
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
-    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
+    "To curb price increases, Trump\u2019s Fed chief must defy Trump\u2019s wishes",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Fed rate hike all but certain, but Warsh's tone is the wild card",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
@@ -130,13 +118,13 @@
     "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
     "Early AI adoption could lift euro zone productivity growth by 0.4% points annually, says ECB vice president",
     "EUR JPY maintains strength ahead of BoJ ECB",
+    "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
     "ECB Recap Better late than never for euro bears",
     "ECB recap damp squib",
     "EURUSD Spotlight on Draghi as ECB holds policy unchanged",
     "China imports rise boosts commodities while ECB QE report hits euro",
     "DAX Will a dovish ECB trigger EU stocks rally",
-    "EURGBP arrives at key support ahead of ECB",
-    "Video EURUSD breaks lower ahead of ECB"
+    "EURGBP arrives at key support ahead of ECB"
    ]
   },
   {
@@ -144,7 +132,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 33,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -155,7 +143,8 @@
     "BoE preview falling real wages remain sticking point",
     "BoE fails to underpin GBP despite warning about rate rise",
     "BoE fails to underpin GBP despite warning about rate rise",
-    "Market outlook: FTSE 100 hits milestone as Fed interest rate decision looms"
+    "Market outlook: FTSE 100 hits milestone as Fed interest rate decision looms",
+    "Christine Lagarde selected as next World Economic Forum chair after announcing ECB departure"
    ]
   },
   {
@@ -163,7 +152,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 21,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -172,7 +161,6 @@
     "A complete guide to the Bank of Canada and interest rates",
     "What\u2019s behind Bank of Canada\u2019s hawkish turn? A new economic model and playbook",
     "Bank of Canada set for rate hike after November broke 'ugly streak' for jobs: BMO",
-    "CAD rallies on bullish Poloz but should market trust the BOC head",
     "Christine Lagarde elected as next World Economic Forum chair",
     "Bank of Canada Raises Rate, Unveils Prima Model",
     "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists",
