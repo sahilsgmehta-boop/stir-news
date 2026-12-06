@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T21:22:01Z",
+ "built": "2026-12-06T21:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,21 +54,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 36,
    "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
     "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
-    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
     "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
+    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
     "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity",
+    "Trump Demands 'Giant' Rate Cut Days Before Expected Fed Hike",
     "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
     "December FOMC Meeting 2026: Dec. 8-9 Rate Hike, 25 or 50 Bps?",
-    "Democratic Congress could shape Fed's January 2027 rate decision, Reuters NEXT discussion suggests",
-    "Will the Fed raise interest rates this year? Divided economists weigh in"
+    "Democratic Congress could shape Fed's January 2027 rate decision, Reuters NEXT discussion suggests"
    ]
   },
   {
@@ -77,8 +77,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 61,
-   "added": 8,
+   "kept": 60,
+   "added": 7,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -87,10 +87,10 @@
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
+    "Trump lashes out at Federal Reserve over interest rate hike expected this week",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Fed rate hike all but certain, but Warsh's tone is the wild card",
-    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates"
+    "Fed rate hike all but certain, but Warsh's tone is the wild card"
    ]
   },
   {
@@ -98,7 +98,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 90,
+   "fetched": 89,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -120,7 +120,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 35,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -334,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
