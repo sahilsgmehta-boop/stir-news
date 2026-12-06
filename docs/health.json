@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T09:22:00Z",
+ "built": "2026-12-06T09:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,8 +60,8 @@
    "error": "",
    "near_misses": [
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
-    "Fed holds interest rates steady as inflation hits 3-year high",
     "Fed should still hike 25 basis points, says fmr. Dallas Fed President Richard Fisher",
+    "Fed holds interest rates steady as inflation hits 3-year high",
     "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force The Fed\u2019s Hand",
     "Democratic Congress could shape Fed's January 2027 rate decision, Reuters NEXT discussion suggests",
     "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
@@ -104,15 +104,15 @@
    "error": "",
    "near_misses": [
     "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
-    "Christine Lagarde Lands a New Job Running the Davos Forum",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
+    "Christine Lagarde Lands a New Job Running the Davos Forum",
     "World Economic Forum Selects Christine Lagarde as Next Chair",
     "WEF votes to offer position of chair to Christine Lagarde",
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Christine Lagarde\u2019s next big job in Davos",
+    "Lagarde elected next World Economic Forum chair in unanimous vote",
     "Christine Lagarde elected as head of World Economic Forum",
-    "Outgoing ECB chief Lagarde named World Economic Forum chief",
-    "Lagarde elected next World Economic Forum chair in unanimous vote"
+    "Outgoing ECB chief Lagarde named World Economic Forum chief"
    ]
   },
   {
@@ -120,22 +120,10 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 52,
-   "kept": 9,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "ECB to reuse European Payments Council standards for digital euro",
-    "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
-    "AI: ECB Estimates Potential Productivity Gains",
-    "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
-    "AI could add 0.3\u20130.4 percentage points to euro-area productivity growth, ECB says",
-    "The Week Ahead Key Central Bank Decisions BoJ ECB in Focus",
-    "ECB leadership reshuffle heads to Parliament as MEPs prepare to grill nominees",
-    "Video EURUSD breaks lower ahead of ECB",
-    "Christine Lagarde Takes Helm of World Economic Forum",
-    "Why a New ECB Leader Now?"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
