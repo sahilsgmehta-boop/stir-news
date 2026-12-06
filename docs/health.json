@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T12:07:00Z",
+ "built": "2026-12-06T12:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,7 +54,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "kept": 6,
    "added": 1,
    "error": "",
@@ -63,12 +63,12 @@
     "Fed should still hike 25 basis points, says fmr. Dallas Fed President Richard Fisher",
     "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force The Fed\u2019s Hand",
     "Fed holds interest rates steady as inflation hits 3-year high",
-    "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
     "Democratic Congress could shape Fed's January 2027 rate decision, Reuters NEXT discussion suggests",
+    "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
     "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
     "3 Regional Bank Stocks Facing The Fed\u2019s Higher For Longer Rate Test",
     "Slower jobs growth won't thwart Fed's rate plans",
-    "US Federal Reserve expected to raise rates as inflation bites"
+    "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand"
    ]
   },
   {
@@ -99,7 +99,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 10,
+   "kept": 12,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -130,11 +130,11 @@
     "EUR JPY maintains strength ahead of BoJ ECB",
     "ECB to reuse European Payments Council standards for digital euro",
     "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
+    "AI: ECB Estimates Potential Productivity Gains",
     "ECB Recap Better late than never for euro bears",
     "EURUSD Spotlight on Draghi as ECB holds policy unchanged",
     "China imports rise boosts commodities while ECB QE report hits euro",
-    "The Week Ahead Key Central Bank Decisions BoJ ECB in Focus",
-    "AI: ECB Estimates Potential Productivity Gains"
+    "The Week Ahead Key Central Bank Decisions BoJ ECB in Focus"
    ]
   },
   {
@@ -142,21 +142,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 37,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
-    "Treasury urged to look beyond the usual CVs for Bank of England rate setters",
+    "BoE preview falling real wages remain sticking point",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
     "Bank of England urges post-quantum protection for lenders",
     "Bank of England Rate Debate Intensifies Ahead of December Decision",
-    "BoE preview falling real wages remain sticking point",
     "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
     "BoE fails to underpin GBP despite warning about rate rise",
     "Is Bank of England Monetary Policy Independence Still Fit For Purpose?",
-    "BoE fails to underpin GBP despite warning about rate rise"
+    "BoE fails to underpin GBP despite warning about rate rise",
+    "Market outlook: FTSE 100 hits milestone as Fed interest rate decision looms"
    ]
   },
   {
@@ -174,10 +174,11 @@
     "A complete guide to the Bank of Canada and interest rates",
     "What\u2019s behind Bank of Canada\u2019s hawkish turn? A new economic model and playbook",
     "Bank of Canada set for rate hike after November broke 'ugly streak' for jobs: BMO",
+    "CAD rallies on bullish Poloz but should market trust the BOC head",
+    "Christine Lagarde elected as next World Economic Forum chair",
     "Bank of Canada Raises Rate, Unveils Prima Model",
     "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists",
-    "CAD rallies on bullish Poloz but should market trust the BOC head",
-    "Christine Lagarde elected as next World Economic Forum chair"
+    "Canadian Dollar Firms as Unemployment Falls Ahead of Bank of Canada Decision"
    ]
   },
   {
@@ -201,6 +202,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Will the Fed drop any hints about the path of interest rates in 2027?",
     "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
     "BoE needs a broader range of experience on rate-setting panel, say economists",
     "The real challenge for Hern\u00e1ndez de Cos at ECB",
@@ -209,8 +211,7 @@
     "The new ECB team could quickly be tested",
     "Bank of England to defy market pricing and stick with gradual tightening",
     "Pablo Hern\u00e1ndez de Cos wins race for ECB presidency",
-    "Pablo Hern\u00e1ndez de Cos: the \u2018consensus-builder\u2019 taking over the ECB",
-    "The new ECB team is set for a baptism of fire"
+    "Pablo Hern\u00e1ndez de Cos: the \u2018consensus-builder\u2019 taking over the ECB"
    ]
   },
   {
@@ -339,7 +340,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
