@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T01:37:00Z",
+ "built": "2026-12-06T01:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,13 +54,13 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
-   "kept": 10,
-   "added": 3,
+   "fetched": 49,
+   "kept": 9,
+   "added": 2,
    "error": "",
    "near_misses": [
-    "Slower jobs growth won't thwart Fed's rate plans",
     "US job growth stalls in November, muddying the Fed\u2019s outlook",
+    "Slower jobs growth won't thwart Fed's rate plans",
     "Fed holds interest rates steady as inflation hits 3-year high",
     "Democratic Congress could shape Fed's January 2027 rate decision, Reuters NEXT discussion suggests",
     "Fed should still hike 25 basis points, says fmr. Dallas Fed President Richard Fisher",
@@ -78,7 +78,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 58,
-   "added": 4,
+   "added": 3,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -99,7 +99,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 8,
+   "kept": 9,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -107,8 +107,8 @@
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Christine Lagarde Lands a New Job Running the Davos Forum",
-    "Christine Lagarde elected president of World Economic Forum",
     "World Economic Forum Selects Christine Lagarde as Next Chair",
+    "Christine Lagarde elected president of World Economic Forum",
     "WEF votes to offer position of chair to Christine Lagarde",
     "World Economic Forum board votes to offer Christine Lagarde its chair, with a start planned for late March, WEF says",
     "Christine Lagarde elected as head of World Economic Forum",
@@ -120,7 +120,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 31,
    "kept": 7,
    "added": 0,
    "error": "",
@@ -142,7 +142,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 44,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -153,10 +153,10 @@
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
     "Bank of England says firms pay expectations hold steady",
     "BoE fails to underpin GBP despite warning about rate rise",
+    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
     "Bank of England urges post-quantum protection for lenders",
     "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
-    "Market outlook: FTSE 100 hits milestone as Fed interest rate decision looms",
-    "Bank of England Rate Debate Intensifies Ahead of December Decision"
+    "Market outlook: FTSE 100 hits milestone as Fed interest rate decision looms"
    ]
   },
   {
@@ -341,7 +341,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
