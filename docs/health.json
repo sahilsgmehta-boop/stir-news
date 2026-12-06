@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T11:22:00Z",
+ "built": "2026-12-06T11:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -105,8 +105,8 @@
    "near_misses": [
     "World Economic Forum Selects Christine Lagarde as Next Chair",
     "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
-    "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "Christine Lagarde Lands a New Job Running the Davos Forum",
+    "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "WEF votes to offer position of chair to Christine Lagarde",
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
@@ -120,21 +120,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 52,
+   "fetched": 53,
    "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
     "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
     "Early AI adoption could lift euro zone productivity growth by 0.4% points annually, says ECB vice president",
+    "EUR JPY maintains strength ahead of BoJ ECB",
     "ECB to reuse European Payments Council standards for digital euro",
     "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
-    "AI: ECB Estimates Potential Productivity Gains",
     "EURUSD Spotlight on Draghi as ECB holds policy unchanged",
     "China imports rise boosts commodities while ECB QE report hits euro",
     "The Week Ahead Key Central Bank Decisions BoJ ECB in Focus",
-    "Video EURUSD breaks lower ahead of ECB",
-    "AI could add 0.3\u20130.4 percentage points to euro-area productivity growth, ECB says"
+    "AI: ECB Estimates Potential Productivity Gains",
+    "Video EURUSD breaks lower ahead of ECB"
    ]
   },
   {
@@ -142,9 +142,9 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
-   "kept": 1,
-   "added": 0,
+   "fetched": 40,
+   "kept": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
@@ -164,7 +164,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 27,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -342,7 +342,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
