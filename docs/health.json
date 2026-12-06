@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T07:07:01Z",
+ "built": "2026-12-06T07:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,7 +54,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 46,
    "kept": 8,
    "added": 2,
    "error": "",
@@ -98,20 +98,44 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 9,
+   "added": 1,
+   "error": "",
+   "near_misses": [
+    "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
+    "ECB chief Christine Lagarde chosen to chair World Economic Forum",
+    "World Economic Forum Selects Christine Lagarde as Next Chair",
+    "Christine Lagarde Lands a New Job Running the Davos Forum",
+    "WEF votes to offer position of chair to Christine Lagarde",
+    "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
+    "Outgoing ECB chief Lagarde named World Economic Forum chief",
+    "Christine Lagarde will step down as president of the ECB to lead the Davos Forum: A new career move without having to run for office",
+    "Christine Lagarde elected president of World Economic Forum",
+    "Lagarde elected next World Economic Forum chair in unanimous vote"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 27,
+   "kept": 7,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
+    "AI: ECB Estimates Potential Productivity Gains",
+    "AI could add 0.3\u20130.4 percentage points to euro-area productivity growth, ECB says",
+    "Central bank money, the anchor of tokenization according to the ECB",
+    "The AI opportunity for the euro area and the ECB",
+    "ECB\u2019s Radev Says Another Rate Hike Is a Real Possibility",
+    "ECB to reuse European Payments Council standards for digital euro",
+    "The Week Ahead Key Central Bank Decisions BoJ ECB in Focus",
+    "ECB and EPC Partner to Standardize Digital Euro Payments via Existing SEPA Infrastructure",
+    "ECB leadership reshuffle heads to Parliament as MEPs prepare to grill nominees"
+   ]
   },
   {
    "id": "gn_boe",
@@ -124,15 +148,15 @@
    "error": "",
    "near_misses": [
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
-    "Treasury urged to look beyond the usual CVs for Bank of England rate setters",
     "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
+    "Treasury urged to look beyond the usual CVs for Bank of England rate setters",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
     "Bank of England says firms pay expectations hold steady",
     "BoE preview falling real wages remain sticking point",
     "BoE fails to underpin GBP despite warning about rate rise",
+    "Naira holds festive ground near N1,796/\u00a31 as remittance surge meets Hawkish Bank of England",
     "Bank of England urges post-quantum protection for lenders",
-    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M.",
-    "Market outlook: FTSE 100 hits milestone as Fed interest rate decision looms"
+    "OECD forecasts Bank of England rate rise to 4.25% \u2014 City A.M."
    ]
   },
   {
@@ -162,13 +186,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 4,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Swiss National Bank preview: Inflation offers no case for a rate hike"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
@@ -318,7 +339,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
