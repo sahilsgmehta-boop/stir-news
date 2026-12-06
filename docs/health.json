@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T00:52:00Z",
+ "built": "2026-12-06T01:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,7 +54,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 51,
    "kept": 10,
    "added": 2,
    "error": "",
@@ -78,7 +78,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 58,
-   "added": 2,
+   "added": 4,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -107,12 +107,12 @@
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Christine Lagarde Lands a New Job Running the Davos Forum",
-    "Christine Lagarde will step down as president of the ECB to lead the Davos Forum: A new career move without having to run for office",
-    "World Economic Forum Selects Christine Lagarde as Next Chair",
     "Christine Lagarde elected president of World Economic Forum",
+    "World Economic Forum Selects Christine Lagarde as Next Chair",
     "WEF votes to offer position of chair to Christine Lagarde",
     "World Economic Forum board votes to offer Christine Lagarde its chair, with a start planned for late March, WEF says",
-    "Christine Lagarde elected as head of World Economic Forum"
+    "Christine Lagarde elected as head of World Economic Forum",
+    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year"
    ]
   },
   {
@@ -120,7 +120,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 31,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -341,7 +341,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
