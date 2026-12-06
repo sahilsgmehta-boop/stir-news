@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T15:37:01Z",
+ "built": "2026-12-06T15:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,10 +56,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 35,
+   "kept": 2,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
+    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
+    "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity",
+    "Fed should still hike 25 basis points, says fmr. Dallas Fed President Richard Fisher",
+    "Democratic Congress could shape Fed's January 2027 rate decision, Reuters NEXT discussion suggests",
+    "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
+    "Slower jobs growth won't thwart Fed's rate plans",
+    "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed\u2019s Hand",
+    "Prime Rate \u2013 The Fed\u2019s Top Rate Plus 3, and Your Card & HELOC Follow",
+    "Labor Department delivers \u2018shocking\u2019 jobs report ahead of Fed\u2019s last meeting of the year"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -80,7 +92,7 @@
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Fed rate hike all but certain, but Warsh's tone is the wild card",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
-    "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means"
+    "Trump says Fed chair Warsh called him ahead of rate decision"
    ]
   },
   {
@@ -98,9 +110,9 @@
     "Christine Lagarde Lands a New Job Running the Davos Forum",
     "World Economic Forum Selects Christine Lagarde as Next Chair",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
-    "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "WEF votes to offer position of chair to Christine Lagarde",
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
+    "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "Christine Lagarde\u2019s next big job in Davos",
     "Lagarde elected next World Economic Forum chair in unanimous vote"
    ]
@@ -110,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
+   "fetched": 56,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -118,7 +130,7 @@
     "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
     "Early AI adoption could lift euro zone productivity growth by 0.4% points annually, says ECB vice president",
     "EUR JPY maintains strength ahead of BoJ ECB",
-    "DAX Will a dovish ECB trigger EU stocks rally",
+    "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
     "ECB recap damp squib",
     "ECB Recap Better late than never for euro bears",
     "EURUSD Spotlight on Draghi as ECB holds policy unchanged",
@@ -258,7 +270,7 @@
    "ok": true,
    "fetched": 50,
    "kept": 15,
-   "added": 8,
+   "added": 9,
    "error": ""
   },
   {
