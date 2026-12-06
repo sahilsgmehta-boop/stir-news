@@ -1379,10 +1379,10 @@
     "2026": true,
     "2027": true
    },
-   "stance": "hawk",
+   "stance": "lean hawk",
    "next": {
-    "call": "+25",
-    "note": "Nov 23: action needed now to keep inflation credibility; Nov 14: one 25bp hike unlikely to be enough, more near-term tightening probably needed.",
+    "call": "hold or +25",
+    "note": "Dec 6: says rates not far from a good place; Nov 23 had urged action now to keep inflation credibility.",
     "how": "implied",
     "quote": "we have further to go",
     "qsrc": "interview, Financial Times, Nov 14"
@@ -1395,17 +1395,17 @@
     "qsrc": "interview, Financial Times, Nov 14, as reported"
    },
    "path": {
-    "total": "~90bp, in line with market pricing",
-    "by": "end-2027",
-    "note": "Called the ~90bp of tightening priced by end-2027 'not outrageous'; rates probably rise further in 2027; 'we waited too long'."
+    "total": "limited, size not given",
+    "by": "",
+    "note": "Dec 6: rates not far from a good place, softer than Nov 14 view that ~90bp priced by end-2027 was not outrageous."
    },
-   "view": "Second-round wage effects from the energy shock are the main worry; says the BoE must act now and cannot take its credibility for granted.",
-   "shift": "More hawkish: Nov 6 said rates could hold or even fall if growth stalls; Nov 14 sees further rises into 2027; Nov 23 urges action now.",
-   "last": "2026-11-23",
-   "ev": "Speech, OeNB conference (Vienna)",
+   "view": "Still worried about inflation persistence but now says Bank Rate at 4.00% is close to where it needs to be.",
+   "shift": "Less hawkish: Nov 23 urged action now; Dec 6 says rates not far from a good place.",
+   "last": "2026-12-06",
+   "ev": "Newspaper interview (UK weekend press)",
    "basis": "reports",
-   "conf": "high",
-   "asof": "2026-11-23"
+   "conf": "medium",
+   "asof": "2026-12-06"
   },
   "BoE|Greene": {
    "votes": {
