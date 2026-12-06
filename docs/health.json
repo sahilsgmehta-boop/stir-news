@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T11:07:00Z",
+ "built": "2026-12-06T11:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -78,7 +78,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 60,
-   "added": 5,
+   "added": 6,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -103,10 +103,10 @@
    "added": 1,
    "error": "",
    "near_misses": [
+    "World Economic Forum Selects Christine Lagarde as Next Chair",
     "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "Christine Lagarde Lands a New Job Running the Davos Forum",
-    "World Economic Forum Selects Christine Lagarde as Next Chair",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "WEF votes to offer position of chair to Christine Lagarde",
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
@@ -120,10 +120,22 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 52,
+   "kept": 9,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
+    "Early AI adoption could lift euro zone productivity growth by 0.4% points annually, says ECB vice president",
+    "ECB to reuse European Payments Council standards for digital euro",
+    "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
+    "AI: ECB Estimates Potential Productivity Gains",
+    "EURUSD Spotlight on Draghi as ECB holds policy unchanged",
+    "China imports rise boosts commodities while ECB QE report hits euro",
+    "The Week Ahead Key Central Bank Decisions BoJ ECB in Focus",
+    "Video EURUSD breaks lower ahead of ECB",
+    "AI could add 0.3\u20130.4 percentage points to euro-area productivity growth, ECB says"
+   ]
   },
   {
    "id": "gn_boe",
@@ -143,8 +155,8 @@
     "BoE preview falling real wages remain sticking point",
     "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
     "BoE fails to underpin GBP despite warning about rate rise",
-    "BoE fails to underpin GBP despite warning about rate rise",
-    "Market outlook: FTSE 100 hits milestone as Fed interest rate decision looms"
+    "Is Bank of England Monetary Policy Independence Still Fit For Purpose?",
+    "BoE fails to underpin GBP despite warning about rate rise"
    ]
   },
   {
@@ -174,10 +186,13 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 2,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Swiss National Bank preview: Inflation offers no case for a rate hike"
+   ]
   },
   {
    "id": "ft_cb",
