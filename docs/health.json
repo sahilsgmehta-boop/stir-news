@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T10:52:00Z",
+ "built": "2026-12-06T11:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -78,7 +78,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 60,
-   "added": 6,
+   "added": 5,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -86,11 +86,11 @@
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Fed rate hike all but certain, but Warsh's tone is the wild card",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
     "Trump says Fed chair Warsh called him ahead of rate decision",
-    "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
+    "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means"
    ]
   },
   {
@@ -120,30 +120,18 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 55,
-   "kept": 9,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Early AI adoption could lift euro zone productivity growth by 0.4% points annually, says ECB vice president",
-    "ECB to reuse European Payments Council standards for digital euro",
-    "Early AI Adoption Could Significantly Boost Euro Zone Productivity, ECB Vice President Says",
-    "AI: ECB Estimates Potential Productivity Gains",
-    "EURUSD Spotlight on Draghi as ECB holds policy unchanged",
-    "China imports rise boosts commodities while ECB QE report hits euro",
-    "The Week Ahead Key Central Bank Decisions BoJ ECB in Focus",
-    "Video EURUSD breaks lower ahead of ECB",
-    "Spotlight on Draghi as ECB holds policy unchanged",
-    "AI could add 0.3\u20130.4 percentage points to euro-area productivity growth, ECB says"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
-   "kept": 0,
+   "fetched": 39,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -164,7 +152,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 28,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -186,13 +174,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 3,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Swiss National Bank preview: Inflation offers no case for a rate hike"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
@@ -342,7 +327,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
