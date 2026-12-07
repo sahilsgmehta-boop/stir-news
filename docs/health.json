@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T10:07:01Z",
+ "built": "2026-12-07T10:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,17 +56,17 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 52,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
-    "U.S. Treasury Yields Edge Up, Fed\u2019s Wednesday Policy Decision Awaited",
+    "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
     "The Fed\u2019s $400 Emergency Test Is Showing Its Age",
     "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
-    "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
+    "Danske Bank: Fed's rate forecast could set the tone for markets - weekly letter",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Fed expected to raise rates despite Trump pressure for cuts",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
@@ -79,14 +79,14 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 61,
-   "added": 12,
+   "kept": 60,
+   "added": 10,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound",
     "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
-    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Fed rate hike all but certain, but Warsh's tone is the wild card",
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 50,
    "kept": 7,
    "added": 0,
    "error": "",
@@ -122,8 +122,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
-   "kept": 9,
+   "fetched": 20,
+   "kept": 8,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -141,8 +141,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
-   "kept": 2,
+   "fetched": 33,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -154,7 +154,8 @@
     "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
-    "FCA and Bank of England commit to 18 steps for tokenised markets"
+    "FCA and Bank of England commit to 18 steps for tokenised markets",
+    "UBS sees earlier BoE rate hike, expects move in December"
    ]
   },
   {
@@ -162,7 +163,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
+   "fetched": 19,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -335,7 +336,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
