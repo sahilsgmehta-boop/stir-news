@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T21:22:00Z",
+ "built": "2026-12-07T21:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -65,13 +65,13 @@
    "near_misses": [
     "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
     "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
+    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
     "What to Expect from the Fed\u2019s Last Meeting of 2026",
-    "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "The Scoop: The new Fed chair is paring back communications. That\u2019s causing problems.",
     "Fed\u2019s meeting will be bullish for stocks, says Morgan Stanley's Michael Wilson (SP500:)",
     "Will the S&P 500 Survive the Fed\u2019s Next Surprise?",
-    "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
     "The Fed\u2019s December Hike Is Not Free Money For Brokers",
+    "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
     "The Fed's Last Hike May Be Closer Than the Bond Market Thinks: Goldman Maps the Road Through 2027"
    ]
   },
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 59,
    "added": 14,
    "error": "",
    "near_misses": [
@@ -89,12 +89,12 @@
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "Trump Says Housing Market Is \u2018Dead\u2019 as He Calls for Fed Interest Rate Cuts",
-    "Trump slams Fed for housing slump as rate hike looms",
     "Kevin Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void",
+    "Trump slams Fed for housing slump as rate hike looms",
+    "\u2018The AI bubble topped\u2019: A Toronto trader warns the Fed could be hiking rates right into a recession",
     "Trump lashes out at Federal Reserve over interest rate hike expected this week",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
-    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound"
+    "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace"
    ]
   },
   {
@@ -143,7 +143,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -152,12 +152,12 @@
     "Right time to examine Bank of England\u2019s remit",
     "Inflation expectations rise again, piling pressure on the Bank of England",
     "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
+    "FCA and Bank of England launch joint tokenisation roadmap",
     "Will the Bank of England raise interest rates before Christmas?",
     "BoE Governor Unveils Tokenisation Roadmap: UK Targets Digitally Native Government Bonds by 2027",
     "FCA and Bank of England unveil tokenisation roadmap",
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
-    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "UK Finance Backs FCA and Bank of England Tokenisation Roadmap to Reshape Markets"
+    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
    ]
   },
   {
@@ -172,14 +172,14 @@
    "near_misses": [
     "All signs point to Bank of Canada raising interest rates this week",
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
-    "CANADA FX DEBT-Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
     "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
+    "CANADA FX DEBT-Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
     "Bank of Canada looks set for second consecutive rate hike",
     "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent",
     "Bank of Canada seems set to hike interest rates Wednesday, economists say",
     "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
-    "CAD rallies on bullish Poloz but should market trust the BOC head",
-    "Bank of Canada Set to Deliver Second Straight Rate Hike on Solid Growth"
+    "Bank of Canada Set to Deliver Second Straight Rate Hike on Solid Growth",
+    "Dollar gives back some gains as traders look to the Fed"
    ]
   },
   {
@@ -187,10 +187,11 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 1,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": []
   },
   {
    "id": "ft_cb",
