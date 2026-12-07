@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T23:52:00Z",
+ "built": "2026-12-07T00:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,7 +57,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -81,17 +81,17 @@
    "ok": true,
    "fetched": 100,
    "kept": 59,
-   "added": 7,
+   "added": 6,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
+    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
-    "Trump lashes out at Federal Reserve over interest rate hike expected this week",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
+    "Trump lashes out at Federal Reserve over interest rate hike expected this week",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Fed rate hike all but certain, but Warsh's tone is the wild card"
    ]
@@ -101,7 +101,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 85,
+   "fetched": 80,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -110,12 +110,12 @@
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "Christine Lagarde\u2019s next big job in Davos",
-    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
-    "Christine Lagarde will step down as president of the ECB to lead the Davos Forum: A new career move without having to run for office",
     "Christine Lagarde elected president of World Economic Forum",
-    "Christine Lagarde elected as next World Economic Forum chair"
+    "Christine Lagarde elected as next World Economic Forum chair",
+    "World Economic Forum board votes to offer Christine Lagarde its chair, with a start planned for late March, WEF says",
+    "Christine Lagarde offered WEF chair position | The Business Guardian - newspaper"
    ]
   },
   {
@@ -145,11 +145,12 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 35,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
+    "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
     "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
@@ -164,7 +165,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
