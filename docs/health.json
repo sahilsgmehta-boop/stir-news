@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T08:52:00Z",
+ "built": "2026-12-07T09:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,21 +56,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 49,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
     "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
+    "The Fed\u2019s $400 Emergency Test Is Showing Its Age",
     "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
     "Indian Rupee trades higher against US Dollar at start of Fed\u2019s policy week",
     "U.S. Treasury Yields Edge Up, Fed\u2019s Wednesday Policy Decision Awaited",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
-    "Fed expected to raise rates despite Trump pressure for cuts",
-    "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity"
+    "Fed expected to raise rates despite Trump pressure for cuts"
    ]
   },
   {
@@ -78,32 +78,32 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 61,
+   "added": 12,
+   "error": "",
+   "near_misses": [
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
+    "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
+    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week",
+    "Fed rate hike all but certain, but Warsh's tone is the wild card",
+    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
+    "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 57,
-   "kept": 7,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
-    "Christine Lagarde Named New World Economic Forum Chief",
-    "Lagarde to lead troubled Davos forum",
-    "Christine Lagarde elected president of World Economic Forum",
-    "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
-    "ECB chief Christine Lagarde chosen to chair World Economic Forum",
-    "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
-    "Christine Lagarde elected as head of World Economic Forum",
-    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
-    "Christine Lagarde unanimously elected as the new WEF President"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -154,6 +154,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "ANALYSIS | All signs point to Bank of Canada raising interest rates",
     "Bank of Canada looks set for second consecutive rate hike",
     "A complete guide to the Bank of Canada and interest rates",
     "CAD rallies on bullish Poloz but should market trust the BOC head",
@@ -184,7 +185,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Economists expect back-to-back rate hikes from Fed, FT poll shows",
+    "Economists expect back-to-back rate rises from Fed, FT poll shows",
     "Will the Fed drop any hints about the path of interest rates in 2027?",
     "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
     "BoE needs a broader range of experience on rate-setting panel, say economists",
