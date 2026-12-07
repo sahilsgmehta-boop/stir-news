@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T03:22:00Z",
+ "built": "2026-12-07T03:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 9,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 37,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -81,19 +81,19 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
-   "added": 6,
+   "kept": 57,
+   "added": 5,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
-    "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
+    "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
-    "Fed rate hike all but certain, but Warsh's tone is the wild card",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Fed rate hike all but certain, but Warsh's tone is the wild card",
     "Trump lashes out at Federal Reserve over interest rate hike expected this week"
    ]
   },
@@ -102,20 +102,20 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 81,
-   "kept": 7,
+   "fetched": 79,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
     "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
     "Lagarde to lead troubled Davos forum",
-    "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Christine Lagarde\u2019s next big job in Davos",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
+    "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
-    "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
     "Christine Lagarde elected president of World Economic Forum",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
+    "Christine Lagarde will step down as president of the ECB to lead the Davos Forum: A new career move without having to run for office",
     "Christine Lagarde elected as next World Economic Forum chair"
    ]
   },
@@ -124,8 +124,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
-   "kept": 6,
+   "fetched": 16,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -153,9 +153,9 @@
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
     "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
-    "BoE preview falling real wages remain sticking point",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
-    "Interest rates close to a \u2018good place\u2019, says Bank of England economist"
+    "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
+    "BoE preview falling real wages remain sticking point"
    ]
   },
   {
@@ -163,7 +163,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -313,21 +313,21 @@
    "id": "snb_sp",
    "name": "Swiss National Bank speeches",
    "kind": "official",
-   "ok": true,
-   "fetched": 10,
-   "kept": 7,
-   "added": 5,
-   "error": ""
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "HTTPError: HTTP Error 504: OK"
   },
   {
    "id": "snb",
    "name": "Swiss National Bank news",
    "kind": "official",
-   "ok": true,
-   "fetched": 20,
-   "kept": 5,
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 504: OK"
   },
   {
    "id": "bis",
