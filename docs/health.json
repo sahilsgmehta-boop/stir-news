@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T18:52:01Z",
+ "built": "2026-12-07T19:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,13 +60,13 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
+   "fetched": 71,
    "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
     "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
-    "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
+    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
     "The Scoop: The new Fed chair is paring back communications. That\u2019s causing problems.",
     "Will the S&P 500 Survive the Fed\u2019s Next Surprise?",
     "The Fed\u2019s December Hike Is Not Free Money For Brokers",
@@ -83,19 +83,19 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
-   "added": 14,
+   "kept": 60,
+   "added": 13,
    "error": "",
    "near_misses": [
+    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound",
     "Trump slams Fed for housing slump as rate hike looms",
     "Trump lashes out at Federal Reserve over interest rate hike expected this week",
+    "Trump Says the Housing Market Is \u2018Dead\u2019 Because of the Fed as He Calls for Rate Cuts",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Apollo\u2019s Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a \u201cBig Mistake\u201d",
-    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
     "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace"
    ]
   },
@@ -104,8 +104,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 66,
-   "kept": 11,
+   "fetched": 67,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -341,11 +341,11 @@
    "id": "bis",
    "name": "BIS central bankers' speeches",
    "kind": "official",
-   "ok": true,
-   "fetched": 50,
-   "kept": 18,
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": ""
+   "error": "URLError: <urlopen error timed out>"
   }
  ]
 }
