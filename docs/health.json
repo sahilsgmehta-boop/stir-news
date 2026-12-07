@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T03:37:00Z",
+ "built": "2026-12-07T03:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -63,13 +63,13 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
+    "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
     "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
-    "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
+    "Gold Steadies as Traders Assess Fed\u2019s Appetite for Rate Hikes",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-    "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
+    "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity",
     "Gold steadies as traders assess Fed\u2019s appetite for rate hikes",
     "Gold climbs as traders assess Fed\u2019s appetite for rate hikes",
     "Democratic Congress could shape Fed's January 2027 rate decision, Reuters NEXT discussion suggests"
@@ -102,21 +102,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 79,
-   "kept": 6,
+   "fetched": 81,
+   "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
     "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
     "Lagarde to lead troubled Davos forum",
+    "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Christine Lagarde\u2019s next big job in Davos",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
-    "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
-    "Christine Lagarde elected president of World Economic Forum",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
+    "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
     "Christine Lagarde will step down as president of the ECB to lead the Davos Forum: A new career move without having to run for office",
-    "Christine Lagarde elected as next World Economic Forum chair"
+    "Christine Lagarde elected president of World Economic Forum"
    ]
   },
   {
@@ -124,8 +124,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
-   "kept": 5,
+   "fetched": 17,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -153,9 +153,9 @@
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
     "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
+    "BoE preview falling real wages remain sticking point",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
-    "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
-    "BoE preview falling real wages remain sticking point"
+    "Interest rates close to a \u2018good place\u2019, says Bank of England economist"
    ]
   },
   {
@@ -163,7 +163,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 18,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -313,21 +313,21 @@
    "id": "snb_sp",
    "name": "Swiss National Bank speeches",
    "kind": "official",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "HTTPError: HTTP Error 504: OK"
+   "ok": true,
+   "fetched": 10,
+   "kept": 7,
+   "added": 5,
+   "error": ""
   },
   {
    "id": "snb",
    "name": "Swiss National Bank news",
    "kind": "official",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
+   "ok": true,
+   "fetched": 20,
+   "kept": 5,
    "added": 0,
-   "error": "HTTPError: HTTP Error 504: OK"
+   "error": ""
   },
   {
    "id": "bis",
