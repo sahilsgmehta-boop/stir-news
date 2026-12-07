@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T08:37:01Z",
+ "built": "2026-12-07T08:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -66,11 +66,11 @@
     "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
     "Indian Rupee trades higher against US Dollar at start of Fed\u2019s policy week",
+    "U.S. Treasury Yields Edge Up, Fed\u2019s Wednesday Policy Decision Awaited",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
     "Fed expected to raise rates despite Trump pressure for cuts",
-    "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity",
-    "U.S. Treasury Yields Edge Up, Fed\u2019s Wednesday Policy Decision Awaited"
+    "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity"
    ]
   },
   {
@@ -78,29 +78,17 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 59,
-   "added": 10,
-   "error": "",
-   "near_misses": [
-    "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
-    "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
-    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
-    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week",
-    "Fed rate hike all but certain, but Warsh's tone is the wild card",
-    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
-    "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 58,
+   "fetched": 57,
    "kept": 7,
    "added": 0,
    "error": "",
@@ -108,13 +96,13 @@
     "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
     "Christine Lagarde Named New World Economic Forum Chief",
     "Lagarde to lead troubled Davos forum",
-    "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "Christine Lagarde elected president of World Economic Forum",
+    "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
-    "World Economic Forum board votes to offer Christine Lagarde its chair, with a start planned for late March, WEF says",
     "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
     "Christine Lagarde elected as head of World Economic Forum",
-    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde"
+    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
+    "Christine Lagarde unanimously elected as the new WEF President"
    ]
   },
   {
@@ -122,7 +110,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 19,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -133,9 +121,7 @@
     "ECB likely to need a rate hike at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
-    "Early AI adoption could lift euro zone productivity growth by 0.4% points annually, says ECB vice president",
-    "ECB Likely to Raise Rates Again This Month",
-    "Athens Economy Forum: ECB officials leave door open to December rate rise as ministers debate joint EU borrowing"
+    "ECB Likely to Raise Rates Again This Month"
    ]
   },
   {
@@ -198,7 +184,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Economists expect back-to-back rate rises from Fed, FT poll shows",
+    "Economists expect back-to-back rate hikes from Fed, FT poll shows",
     "Will the Fed drop any hints about the path of interest rates in 2027?",
     "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
     "BoE needs a broader range of experience on rate-setting panel, say economists",
