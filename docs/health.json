@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T21:07:00Z",
+ "built": "2026-12-07T21:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,21 +58,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 77,
+   "fetched": 79,
    "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
-    "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
     "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
+    "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
+    "What to Expect from the Fed\u2019s Last Meeting of 2026",
+    "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "The Scoop: The new Fed chair is paring back communications. That\u2019s causing problems.",
     "Fed\u2019s meeting will be bullish for stocks, says Morgan Stanley's Michael Wilson (SP500:)",
     "Will the S&P 500 Survive the Fed\u2019s Next Surprise?",
-    "The Fed\u2019s December Hike Is Not Free Money For Brokers",
-    "The Fed's Last Hike May Be Closer Than the Bond Market Thinks: Goldman Maps the Road Through 2027",
     "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
-    "Traders Guessing Fed's Path into 2027 Cast a Wide Net"
+    "The Fed\u2019s December Hike Is Not Free Money For Brokers",
+    "The Fed's Last Hike May Be Closer Than the Bond Market Thinks: Goldman Maps the Road Through 2027"
    ]
   },
   {
@@ -81,20 +81,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 61,
-   "added": 15,
+   "kept": 60,
+   "added": 14,
    "error": "",
    "near_misses": [
-    "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "Trump Says Housing Market Is \u2018Dead\u2019 as He Calls for Fed Interest Rate Cuts",
-    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound",
     "Trump slams Fed for housing slump as rate hike looms",
+    "Kevin Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void",
     "Trump lashes out at Federal Reserve over interest rate hike expected this week",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
-    "Kevin Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void"
+    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound"
    ]
   },
   {
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
+   "fetched": 71,
    "kept": 12,
    "added": 0,
    "error": "",
@@ -113,8 +113,8 @@
     "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
     "ECB President nominee De Cos: Must monitor inflation situation very closely",
     "Next ECB chief backs joint debt for EU projects, tells debt-laden member states to fix their own finances",
-    "Incoming ECB chief stresses need for sound fiscal policies",
     "ECB\u2019s next chief economist calls for \"worry-free inflation\"",
+    "Incoming ECB chief stresses need for sound fiscal policies",
     "ECB\u2019s Brunnermeier says inflation must return to 2% in a timely manner",
     "Christine Lagarde Named New World Economic Forum Chief"
    ]
@@ -165,15 +165,15 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 33,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "All signs point to Bank of Canada raising interest rates this week",
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
-    "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
     "CANADA FX DEBT-Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
+    "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
     "Bank of Canada looks set for second consecutive rate hike",
     "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent",
     "Bank of Canada seems set to hike interest rates Wednesday, economists say",
@@ -187,11 +187,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": []
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
