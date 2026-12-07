@@ -13625,6 +13625,30 @@
    "lead": "a6a13e7a41c2",
    "at": "2026-12-07T15:52:00Z",
    "by": "claude"
+  },
+  "693fc3a39462": {
+   "drop": "not a remark",
+   "why": "Story about Trump's demand on Warsh, not Warsh's own remarks",
+   "at": "2026-12-07T20:48:00Z",
+   "by": "claude"
+  },
+  "1e0173996f4e": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Stresses timely return to 2% but gives no signal on the rate path.",
+   "sum": "ECB Board nominee Brunnermeier says inflation must return to 2% in a timely manner, with policy kept agile and no single-model reliance.",
+   "pts": [
+    "Inflation must come back to 2% in a timely manner; aims for 'worry-free inflation'.",
+    "Households and firms need price stability; affordability will test the euro area's resilience.",
+    "ECB must stay agile and has a broad toolkit available.",
+    "Relying on a single model would be a mistake.",
+    "Gave no indication on the next rate decision."
+   ],
+   "rr": "No new signal for the Dec 17 meeting; a firm price-stability tone from an incoming Board member mildly supports holding at 2.50% rather than easing. Only news paraphrases were available.",
+   "ev": "Remarks as Executive Board nominee",
+   "basis": "reports",
+   "at": "2026-12-07T20:48:00Z",
+   "by": "claude"
   }
  }
 }
