@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T04:52:00Z",
+ "built": "2026-12-07T05:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -22,8 +22,7 @@
    "error": "",
    "near_misses": [
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
-    "ECB hike probably necessary in December with inflation at 3.7%, says Moulin",
-    "Trump wants a giant Fed rate cut, but markets see 95%-plus odds of a hike this week"
+    "ECB hike probably necessary in December with inflation at 3.7%, says Moulin"
    ]
   },
   {
@@ -58,7 +57,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 38,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -70,8 +69,8 @@
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
     "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity",
-    "Gold steadies as traders assess Fed\u2019s appetite for rate hikes",
     "Gold, Silver Prices Fall Ahead of Fed\u2019s Last Rate Action for 2026 - SPDR Gold Shares (ARCA:GLD)",
+    "Gold steadies as traders assess Fed\u2019s appetite for rate hikes",
     "Gold climbs as traders assess Fed\u2019s appetite for rate hikes"
    ]
   },
@@ -82,19 +81,19 @@
    "ok": true,
    "fetched": 100,
    "kept": 59,
-   "added": 8,
+   "added": 7,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
-    "White House demands giant Fed rate cuts as Warsh faces another hike",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
     "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Fed rate hike all but certain, but Warsh's tone is the wild card"
+    "Fed rate hike all but certain, but Warsh's tone is the wild card",
+    "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says"
    ]
   },
   {
@@ -102,7 +101,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 78,
+   "fetched": 77,
    "kept": 7,
    "added": 0,
    "error": "",
@@ -112,11 +111,11 @@
     "Christine Lagarde\u2019s next big job in Davos",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
-    "ECB chief Christine Lagarde chosen to chair World Economic Forum",
-    "Christine Lagarde will step down as president of the ECB to lead the Davos Forum: A new career move without having to run for office",
     "Christine Lagarde elected president of World Economic Forum",
-    "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
-    "World Economic Forum board votes to offer Christine Lagarde its chair, with a start planned for late March, WEF says"
+    "ECB chief Christine Lagarde chosen to chair World Economic Forum",
+    "World Economic Forum board votes to offer Christine Lagarde its chair, with a start planned for late March, WEF says",
+    "Christine Lagarde offered position of World Economic Forum chair",
+    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde"
    ]
   },
   {
@@ -124,27 +123,37 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 17,
+   "kept": 6,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+    "ECB hike probably necessary in December with inflation at 3.7%, says Moulin",
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
+    "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
+    "Early AI adoption could lift euro zone productivity growth by 0.4% points annually, says ECB vice president",
+    "Athens Economy Forum: ECB officials leave door open to December rate rise as ministers debate joint EU borrowing",
+    "ECB Likely to Raise Rates Again This Month"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 26,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
-    "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
     "BoE preview falling real wages remain sticking point",
-    "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
-    "Interest rates close to a \u2018good place\u2019, says Bank of England economist"
+    "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
+    "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government"
    ]
   },
   {
