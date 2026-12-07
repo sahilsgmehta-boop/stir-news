@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T09:22:01Z",
+ "built": "2026-12-07T09:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -18,7 +18,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 1,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Markets price a December BoE hike, economists don't: can Bailey settle it?"
@@ -61,16 +61,16 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
     "U.S. Treasury Yields Edge Up, Fed\u2019s Wednesday Policy Decision Awaited",
-    "The Fed\u2019s $400 Emergency Test Is Showing Its Age",
     "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
+    "The Fed\u2019s $400 Emergency Test Is Showing Its Age",
     "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
-    "Indian Rupee trades higher against US Dollar at start of Fed\u2019s policy week",
     "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Fed expected to raise rates despite Trump pressure for cuts",
-    "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says"
+    "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
+    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
+    "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity"
    ]
   },
   {
@@ -79,8 +79,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
-   "added": 13,
+   "kept": 61,
+   "added": 12,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -100,8 +100,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 57,
-   "kept": 8,
+   "fetched": 51,
+   "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -113,8 +113,8 @@
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
-    "Christine Lagarde elected as head of World Economic Forum",
-    "Christine Lagarde unanimously elected as the new WEF President"
+    "Christine Lagarde offered WEF chair position | The Business Guardian - newspaper",
+    "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report"
    ]
   },
   {
@@ -146,13 +146,14 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+    "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "FCA and Bank of England unveil tokenisation roadmap",
     "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
     "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
+    "FCA and Bank of England target 2028 to take tokenised assets mainstream",
     "BoE preview falling real wages remain sticking point",
     "FCA and Bank of England commit to 18 steps for tokenised markets"
    ]
@@ -162,7 +163,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 19,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -335,7 +336,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
