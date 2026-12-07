@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T08:22:00Z",
+ "built": "2026-12-07T08:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,21 +56,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 45,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
     "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
-    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
     "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
+    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
     "Indian Rupee trades higher against US Dollar at start of Fed\u2019s policy week",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-    "Fed expected to raise rates despite Trump pressure for cuts",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
-    "U.S. Treasury Yields Edge Up, Fed\u2019s Wednesday Policy Decision Awaited",
-    "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity"
+    "Fed expected to raise rates despite Trump pressure for cuts",
+    "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity",
+    "U.S. Treasury Yields Edge Up, Fed\u2019s Wednesday Policy Decision Awaited"
    ]
   },
   {
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 60,
+   "fetched": 58,
    "kept": 7,
    "added": 0,
    "error": "",
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 20,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -133,6 +133,7 @@
     "ECB likely to need a rate hike at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
+    "Early AI adoption could lift euro zone productivity growth by 0.4% points annually, says ECB vice president",
     "ECB Likely to Raise Rates Again This Month",
     "Athens Economy Forum: ECB officials leave door open to December rate rise as ministers debate joint EU borrowing"
    ]
@@ -142,12 +143,13 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 33,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
+    "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
     "FCA and Bank of England unveil tokenisation roadmap",
     "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
     "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
@@ -196,7 +198,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Economists expect back-to-back rate hikes from Fed, FT poll shows",
+    "Economists expect back-to-back rate rises from Fed, FT poll shows",
     "Will the Fed drop any hints about the path of interest rates in 2027?",
     "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
     "BoE needs a broader range of experience on rate-setting panel, say economists",
@@ -264,8 +266,8 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 15,
-   "added": 9,
+   "kept": 14,
+   "added": 8,
    "error": ""
   },
   {
