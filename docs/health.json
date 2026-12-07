@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T07:52:00Z",
+ "built": "2026-12-07T08:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,20 +56,20 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 45,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
     "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
-    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
     "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
+    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
     "Indian Rupee trades higher against US Dollar at start of Fed\u2019s policy week",
     "U.S. Treasury Yields Edge Up, Fed's Wednesday Policy Decision Awaited",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-    "Fed expected to raise rates despite Trump pressure for cuts",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
+    "Fed expected to raise rates despite Trump pressure for cuts",
     "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity"
    ]
   },
@@ -79,7 +79,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 59,
    "added": 10,
    "error": "",
    "near_misses": [
@@ -88,8 +88,8 @@
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-    "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week",
     "Fed rate hike all but certain, but Warsh's tone is the wild card",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates"
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 63,
+   "fetched": 61,
    "kept": 7,
    "added": 0,
    "error": "",
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 19,
    "kept": 7,
    "added": 0,
    "error": "",
@@ -133,7 +133,9 @@
     "ECB likely to need a rate hike at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
-    "ECB Likely to Raise Rates Again This Month"
+    "Early AI adoption could lift euro zone productivity growth by 0.4% points annually, says ECB vice president",
+    "ECB Likely to Raise Rates Again This Month",
+    "Athens Economy Forum: ECB officials leave door open to December rate rise as ministers debate joint EU borrowing"
    ]
   },
   {
@@ -160,7 +162,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 20,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -168,6 +170,7 @@
     "Bank of Canada looks set for second consecutive rate hike",
     "A complete guide to the Bank of Canada and interest rates",
     "CAD rallies on bullish Poloz but should market trust the BOC head",
+    "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
     "Week ahead: Fed, RBA, Bank of Canada decisions and Dec. 11 deadlines",
     "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists",
     "Fed Rate Decision Scheduled for December 9"
@@ -322,7 +325,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 20,
-   "kept": 5,
+   "kept": 3,
    "added": 0,
    "error": ""
   },
@@ -332,7 +335,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
