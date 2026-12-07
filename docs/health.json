@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T13:22:01Z",
+ "built": "2026-12-07T13:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,9 +61,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 62,
-   "kept": 7,
-   "added": 1,
+   "fetched": 61,
+   "kept": 6,
+   "added": 0,
    "error": "",
    "near_misses": [
     "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
@@ -75,7 +75,7 @@
     "U.S. Treasury Yields Edge Up, Fed's Wednesday Policy Decision Awaited",
     "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
     "Fed expected to raise rates despite Trump pressure for cuts",
-    "Danske Bank: Fed's rate forecast could set the tone for markets - weekly letter"
+    "EUR/USD Struggles to Sustain Gains as Markets Await the Fed\u2019s Policy Outlook"
    ]
   },
   {
@@ -83,17 +83,29 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 59,
+   "added": 10,
+   "error": "",
+   "near_misses": [
+    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound",
+    "Trump lashes out at Federal Reserve over interest rate hike expected this week",
+    "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
+    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
+    "Apollo\u2019s Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a \u201cBig Mistake\u201d",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Fed rate hike all but certain, but Warsh's tone is the wild card",
+    "Is the US Federal Reserve behind the curve?"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 52,
+   "fetched": 48,
    "kept": 9,
    "added": 0,
    "error": "",
@@ -103,10 +115,10 @@
     "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
     "Lagarde to lead troubled Davos forum",
     "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
-    "The ECB\u2019s next chief calls himself an \u2018owl.\u2019 Europe is about to see how he handles inflation",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
+    "Christine Lagarde picked to head World Economic Forum",
     "Christine Lagarde offered WEF chair position | The Business Guardian - newspaper"
    ]
   },
@@ -115,8 +127,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
-   "kept": 9,
+   "fetched": 22,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -156,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 25,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -165,12 +177,12 @@
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
     "Bank of Canada Set to Deliver Second Straight Rate Hike on Solid Growth",
+    "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent",
     "Bank of Canada looks set for second consecutive rate hike",
-    "Bank of Canada seems set to hike interest rates Wednesday, economists say",
     "CAD rallies on bullish Poloz but should market trust the BOC head",
+    "Bank of Canada seems set to hike interest rates Wednesday, economists say",
     "Week ahead: Fed, RBA, Bank of Canada decisions and Dec. 11 deadlines",
-    "US Dollar Falls Early Monday, Focus on FOMC Meeting This Week",
-    "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists"
+    "US Dollar Falls Early Monday, Focus on FOMC Meeting This Week"
    ]
   },
   {
@@ -332,7 +344,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
