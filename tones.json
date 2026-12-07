@@ -13556,6 +13556,51 @@
    "lead": "22998244c6d5",
    "at": "2026-12-07T07:00:00Z",
    "by": "claude"
+  },
+  "e3b4d63aa863": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Repeats Moulin's view that another ECB hike is probably needed, backing December pricing.",
+   "lead": "22998244c6d5",
+   "at": "2026-12-07T11:48:35Z",
+   "by": "claude"
+  },
+  "adf5a687cb42": {
+   "drop": "not a remark",
+   "why": "Gold market wrap previewing the FOMC; no policymaker remark",
+   "at": "2026-12-07T11:48:35Z",
+   "by": "claude"
+  },
+  "273d32e0f8a9": {
+   "drop": "not a remark",
+   "why": "FOMC preview of a likely hike; Fed in blackout, no Warsh remark",
+   "at": "2026-12-07T11:48:35Z",
+   "by": "claude"
+  },
+  "8c7e31ba61b1": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Comments on the UK tokenization roadmap; nothing on rates or inflation.",
+   "sum": "Bailey called the UK's tokenization roadmap a milestone rather than an end goal, urging the City to lead a digital-markets shift; no comment on monetary policy.",
+   "pts": [
+    "Described the tokenization roadmap as a milestone on the way, not the final goal.",
+    "Argued the City of London should drive a digital market revolution.",
+    "Remarks were about market infrastructure and innovation, not rates.",
+    "Gave no signal on the Dec 17 MPC decision."
+   ],
+   "rr": "No read-across for Bank Rate; leaves December hike pricing to data and the MPC's earlier guidance. Only news paraphrases were available.",
+   "ev": "Remarks on UK tokenization roadmap; City AM article",
+   "basis": "reports",
+   "at": "2026-12-07T11:48:35Z",
+   "by": "claude"
+  },
+  "4416095c779c": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Bailey piece on digital markets in the City; no monetary policy content.",
+   "lead": "8c7e31ba61b1",
+   "at": "2026-12-07T11:48:35Z",
+   "by": "claude"
   }
  }
 }
