@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T09:07:00Z",
+ "built": "2026-12-07T09:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,8 +17,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 0,
-   "added": 0,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Markets price a December BoE hike, economists don't: can Bailey settle it?"
@@ -56,21 +56,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 50,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
-    "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
+    "U.S. Treasury Yields Edge Up, Fed\u2019s Wednesday Policy Decision Awaited",
     "The Fed\u2019s $400 Emergency Test Is Showing Its Age",
     "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
     "Indian Rupee trades higher against US Dollar at start of Fed\u2019s policy week",
-    "U.S. Treasury Yields Edge Up, Fed\u2019s Wednesday Policy Decision Awaited",
+    "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-    "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
-    "Fed expected to raise rates despite Trump pressure for cuts"
+    "Fed expected to raise rates despite Trump pressure for cuts",
+    "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says"
    ]
   },
   {
@@ -79,8 +79,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 61,
-   "added": 12,
+   "kept": 62,
+   "added": 13,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -89,10 +89,10 @@
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week",
     "Fed rate hike all but certain, but Warsh's tone is the wild card",
+    "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates",
-    "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says"
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
    ]
   },
   {
@@ -100,10 +100,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 57,
+   "kept": 8,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
+    "Christine Lagarde Named New World Economic Forum Chief",
+    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
+    "Lagarde to lead troubled Davos forum",
+    "Christine Lagarde elected president of World Economic Forum",
+    "ECB chief Christine Lagarde chosen to chair World Economic Forum",
+    "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
+    "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
+    "Christine Lagarde elected as head of World Economic Forum",
+    "Christine Lagarde unanimously elected as the new WEF President"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -129,7 +141,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -141,7 +153,8 @@
     "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
-    "BoE preview falling real wages remain sticking point"
+    "BoE preview falling real wages remain sticking point",
+    "FCA and Bank of England commit to 18 steps for tokenised markets"
    ]
   },
   {
@@ -156,7 +169,6 @@
    "near_misses": [
     "ANALYSIS | All signs point to Bank of Canada raising interest rates",
     "Bank of Canada looks set for second consecutive rate hike",
-    "A complete guide to the Bank of Canada and interest rates",
     "CAD rallies on bullish Poloz but should market trust the BOC head",
     "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
     "Week ahead: Fed, RBA, Bank of Canada decisions and Dec. 11 deadlines",
@@ -273,7 +285,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 37,
+   "kept": 36,
    "added": 28,
    "error": ""
   },
