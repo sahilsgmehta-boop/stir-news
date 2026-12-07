@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T01:52:01Z",
+ "built": "2026-12-07T02:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,16 +57,16 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 38,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
-    "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
-    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
-    "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data",
     "Gold Climbs as Traders Assess Fed\u2019s Appetite for Rate Hikes",
+    "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
+    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
+    "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
+    "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
     "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity",
@@ -80,13 +80,13 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
+   "kept": 57,
    "added": 5,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
@@ -101,7 +101,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 82,
+   "fetched": 80,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -111,11 +111,11 @@
     "Christine Lagarde chosen as next chair of World Economic Forum in Davos as ECB stint wraps up",
     "Christine Lagarde\u2019s next big job in Davos",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
-    "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
-    "ECB chief Christine Lagarde chosen to chair World Economic Forum",
-    "Christine Lagarde will step down as president of the ECB to lead the Davos Forum: A new career move without having to run for office",
-    "Christine Lagarde elected president of World Economic Forum"
+    "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
+    "Christine Lagarde elected president of World Economic Forum",
+    "Christine Lagarde elected as next World Economic Forum chair",
+    "ECB chief Christine Lagarde chosen to chair World Economic Forum"
    ]
   },
   {
@@ -123,8 +123,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
-   "kept": 4,
+   "fetched": 17,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -144,12 +144,13 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 29,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
+    "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
     "BoE preview falling real wages remain sticking point",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist"
@@ -166,8 +167,8 @@
    "error": "",
    "near_misses": [
     "Bank of Canada looks set for second consecutive rate hike",
+    "CAD rallies on bullish Poloz but should market trust the BOC head",
     "A complete guide to the Bank of Canada and interest rates",
-    "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
     "Week ahead: Fed, RBA, Bank of Canada decisions and Dec. 11 deadlines",
     "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists",
     "Fed Rate Decision Scheduled for December 9"
