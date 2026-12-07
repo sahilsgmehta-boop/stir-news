@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T07:07:00Z",
+ "built": "2026-12-07T07:11:19Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 40,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -79,7 +79,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 61,
    "added": 10,
    "error": "",
    "near_misses": [
@@ -92,7 +92,7 @@
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Fed rate hike all but certain, but Warsh's tone is the wild card",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
-    "Trump lashes out at Federal Reserve over interest rate hike expected this week"
+    "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates"
    ]
   },
   {
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
+   "fetched": 71,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -123,16 +123,18 @@
    "kind": "news",
    "ok": true,
    "fetched": 17,
-   "kept": 9,
+   "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB hike probably necessary in December with inflation at 3.7%, says Moulin",
+    "ECB likely to need a rate hike at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
-    "ECB Likely to Raise Rates Again This Month"
+    "ECB Likely to Raise Rates Again This Month",
+    "Athens Economy Forum: ECB officials leave door open to December rate rise as ministers debate joint EU borrowing"
    ]
   },
   {
@@ -147,6 +149,7 @@
    "near_misses": [
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
+    "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
     "BoE preview falling real wages remain sticking point"
