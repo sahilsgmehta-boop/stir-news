@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T16:52:01Z",
+ "built": "2026-12-07T17:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -21,6 +21,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "NY Fed survey: One-year inflation expectations slide to 3.5% from 3.9%",
     "EUR/USD rebounds after the soft US NFP report, but a less hawkish Fed is needed for a sustained rally",
     "Eurozone Q3 GDP holds up but the ECB has little to cheer about going into 2027"
    ]
@@ -59,8 +60,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 70,
-   "kept": 6,
+   "fetched": 69,
+   "kept": 8,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -69,11 +70,11 @@
     "The Scoop: The new Fed chair is paring back communications. That\u2019s causing problems.",
     "Will the S&P 500 Survive the Fed\u2019s Next Surprise?",
     "The Fed's Last Hike May Be Closer Than the Bond Market Thinks: Goldman Maps the Road Through 2027",
+    "Traders Guessing Fed's Path into 2027 Cast a Wide Net",
+    "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
     "Strong Growth Meets Stubborn Inflation: What Key Signals Did the Fed\u2019s December Meeting Send?",
     "The Fed\u2019s $400 Emergency Test Is Showing Its Age",
-    "5 Things Gold Investors Should Watch at the Fed's Final Meeting",
-    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
-    "OpenAI, Anthropic Say No Immediate Quantum Threat, Yet Fast-Track Security Upgrades; Fed Chair's Dilemma"
+    "5 Things Gold Investors Should Watch at the Fed's Final Meeting"
    ]
   },
   {
@@ -82,20 +83,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
-   "added": 13,
+   "kept": 63,
+   "added": 14,
    "error": "",
    "near_misses": [
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
-    "Trump slams Fed for housing slump as rate hike looms",
     "Kevin Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void",
-    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
+    "Trump slams Fed for housing slump as rate hike looms",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
     "Apollo\u2019s Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a \u201cBig Mistake\u201d",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
+    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound"
    ]
   },
   {
@@ -104,7 +105,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 57,
-   "kept": 11,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
