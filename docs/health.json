@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T13:07:00Z",
+ "built": "2026-12-07T13:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,21 +61,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 60,
-   "kept": 6,
-   "added": 0,
+   "fetched": 62,
+   "kept": 7,
+   "added": 1,
    "error": "",
    "near_misses": [
     "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
-    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
-    "Will the S&P 500 Survive the Fed\u2019s Next Surprise?",
-    "Treasury Yields Broadly Stable Ahead of Fed Meeting; Eurozone Yields Mixed",
-    "The Fed\u2019s $400 Emergency Test Is Showing Its Age",
     "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
-    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
-    "Danske Bank: Fed's rate forecast could set the tone for markets - weekly letter",
+    "Will the S&P 500 Survive the Fed\u2019s Next Surprise?",
     "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
-    "Fed expected to raise rates despite Trump pressure for cuts"
+    "The Fed\u2019s $400 Emergency Test Is Showing Its Age",
+    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
+    "U.S. Treasury Yields Edge Up, Fed's Wednesday Policy Decision Awaited",
+    "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
+    "Fed expected to raise rates despite Trump pressure for cuts",
+    "Danske Bank: Fed's rate forecast could set the tone for markets - weekly letter"
    ]
   },
   {
@@ -83,29 +83,17 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 59,
-   "added": 10,
-   "error": "",
-   "near_misses": [
-    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
-    "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
-    "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
-    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound",
-    "Trump lashes out at Federal Reserve over interest rate hike expected this week",
-    "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
-    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
-    "Apollo\u2019s Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a \u201cBig Mistake\u201d",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 52,
    "kept": 9,
    "added": 0,
    "error": "",
@@ -119,7 +107,7 @@
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
-    "Greenwich makes cricket history with the ECB\u2019s first English\u2013Tamil umpiring workshop"
+    "Christine Lagarde offered WEF chair position | The Business Guardian - newspaper"
    ]
   },
   {
@@ -155,8 +143,8 @@
     "UBS sees earlier BoE rate hike, expects move in December",
     "FCA and Bank of England unveil tokenisation roadmap",
     "Bailey: UK's first digital bond could be issued in early 2027",
-    "Bailey says UK tokenization must shift from experiments to adoption",
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
+    "Bailey says UK tokenization must shift from experiments to adoption",
     "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
     "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
     "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
@@ -181,8 +169,8 @@
     "Bank of Canada seems set to hike interest rates Wednesday, economists say",
     "CAD rallies on bullish Poloz but should market trust the BOC head",
     "Week ahead: Fed, RBA, Bank of Canada decisions and Dec. 11 deadlines",
-    "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists",
-    "Bank of Canada Poised to Hike Rates to 2.75% as Jobs Data Surges"
+    "US Dollar Falls Early Monday, Focus on FOMC Meeting This Week",
+    "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists"
    ]
   },
   {
@@ -344,7 +332,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
