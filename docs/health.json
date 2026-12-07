@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T12:22:00Z",
+ "built": "2026-12-07T12:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -51,6 +51,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
     "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?"
    ]
   },
@@ -59,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 55,
+   "fetched": 56,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -87,6 +88,7 @@
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
@@ -94,7 +96,6 @@
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Fed rate hike all but certain, but Warsh's tone is the wild card",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-    "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week",
     "Trump calls out Fed's \u2018inflation yips,\u2019 says strong economy demands lower rates"
    ]
   },
@@ -103,9 +104,9 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 52,
    "kept": 9,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
@@ -166,7 +167,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 21,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -342,7 +343,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
