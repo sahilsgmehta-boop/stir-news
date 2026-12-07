@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T06:52:00Z",
+ "built": "2026-12-07T07:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -21,8 +21,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Markets price a December BoE hike, economists don't: can Bailey settle it?",
-    "ECB hike probably necessary in December with inflation at 3.7%, says Moulin"
+    "Markets price a December BoE hike, economists don't: can Bailey settle it?"
    ]
   },
   {
@@ -57,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 38,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -81,7 +80,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 60,
-   "added": 9,
+   "added": 10,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -101,16 +100,16 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 74,
+   "fetched": 72,
    "kept": 8,
    "added": 0,
    "error": "",
    "near_misses": [
     "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
+    "Christine Lagarde Named New World Economic Forum Chief",
     "Lagarde to lead troubled Davos forum",
     "Christine Lagarde\u2019s next big job in Davos",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
-    "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "Christine Lagarde will step down as president of the ECB to lead the Davos Forum: A new career move without having to run for office",
     "Christine Lagarde elected president of World Economic Forum",
@@ -123,8 +122,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
-   "kept": 7,
+   "fetched": 17,
+   "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -141,16 +140,15 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 30,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
-    "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
-    "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
+    "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
     "BoE preview falling real wages remain sticking point"
    ]
   },
@@ -165,8 +163,8 @@
    "error": "",
    "near_misses": [
     "Bank of Canada looks set for second consecutive rate hike",
-    "CAD rallies on bullish Poloz but should market trust the BOC head",
     "A complete guide to the Bank of Canada and interest rates",
+    "CAD rallies on bullish Poloz but should market trust the BOC head",
     "Week ahead: Fed, RBA, Bank of Canada decisions and Dec. 11 deadlines",
     "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists",
     "Fed Rate Decision Scheduled for December 9"
