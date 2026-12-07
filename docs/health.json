@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T02:37:00Z",
+ "built": "2026-12-07T02:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,7 +57,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 37,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -65,13 +65,13 @@
     "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
     "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
-    "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data",
     "Gold Steadies as Traders Assess Fed\u2019s Appetite for Rate Hikes",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
     "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity",
     "Gold steadies as traders assess Fed\u2019s appetite for rate hikes",
-    "Gold climbs as traders assess Fed\u2019s appetite for rate hikes"
+    "Gold climbs as traders assess Fed\u2019s appetite for rate hikes",
+    "Democratic Congress could shape Fed's January 2027 rate decision, Reuters NEXT discussion suggests"
    ]
   },
   {
@@ -81,7 +81,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 58,
-   "added": 7,
+   "added": 5,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -102,8 +102,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 80,
-   "kept": 4,
-   "added": 0,
+   "kept": 5,
+   "added": 1,
    "error": "",
    "near_misses": [
     "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
@@ -124,8 +124,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 16,
-   "kept": 4,
-   "added": 0,
+   "kept": 5,
+   "added": 1,
    "error": "",
    "near_misses": [
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
@@ -149,8 +149,8 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
-    "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
     "BoE preview falling real wages remain sticking point",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist"
@@ -161,14 +161,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of Canada looks set for second consecutive rate hike",
+    "CAD rallies on bullish Poloz but should market trust the BOC head",
     "A complete guide to the Bank of Canada and interest rates",
-    "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
     "Week ahead: Fed, RBA, Bank of Canada decisions and Dec. 11 deadlines",
     "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists",
     "Fed Rate Decision Scheduled for December 9"
