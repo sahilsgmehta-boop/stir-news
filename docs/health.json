@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T07:37:01Z",
+ "built": "2026-12-07T07:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,20 +56,20 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
     "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
-    "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
+    "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "Indian Rupee trades higher against US Dollar at start of Fed\u2019s policy week",
-    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "U.S. Treasury Yields Edge Up, Fed's Wednesday Policy Decision Awaited",
-    "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
+    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Fed expected to raise rates despite Trump pressure for cuts",
+    "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
     "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity"
    ]
   },
@@ -86,8 +86,8 @@
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
-    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Fed rate hike all but certain, but Warsh's tone is the wild card",
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 65,
+   "fetched": 63,
    "kept": 7,
    "added": 0,
    "error": "",
@@ -108,13 +108,13 @@
     "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
     "Christine Lagarde Named New World Economic Forum Chief",
     "Lagarde to lead troubled Davos forum",
-    "Christine Lagarde\u2019s next big job in Davos",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "Christine Lagarde elected president of World Economic Forum",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "World Economic Forum board votes to offer Christine Lagarde its chair, with a start planned for late March, WEF says",
     "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
-    "Christine Lagarde elected president of World Economic Forum"
+    "Christine Lagarde elected president of World Economic Forum",
+    "Christine Lagarde elected as head of World Economic Forum"
    ]
   },
   {
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 18,
    "kept": 7,
    "added": 0,
    "error": "",
@@ -147,7 +147,9 @@
    "error": "",
    "near_misses": [
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
+    "FCA and Bank of England unveil tokenisation roadmap",
     "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
+    "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
     "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
     "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
     "BoE preview falling real wages remain sticking point"
@@ -330,7 +332,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
