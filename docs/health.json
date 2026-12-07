@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T23:41:26Z",
+ "built": "2026-12-07T23:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,21 +57,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 83,
-   "kept": 6,
+   "fetched": 82,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
     "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
+    "Trump pressures his hand-picked Fed chair to lower interest rates",
     "What to Expect from the Fed\u2019s Last Meeting of 2026",
     "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
-    "Trump pressures his hand-picked Fed chair to lower interest rates",
     "Fed\u2019s Try to Sell Spine Surgeon\u2019s $7+ Million Home",
     "Gold and silver ease ahead of the Fed's final meeting of the year",
+    "Trump: \u2018housing market is dead because of the Fed\u2019 ahead of likely hike",
     "The Scoop: The new Fed chair is paring back communications. That\u2019s causing problems.",
-    "Fed\u2019s meeting will be bullish for stocks, says Morgan Stanley's Michael Wilson (SP500:)",
-    "Trump: \u2018housing market is dead because of the Fed\u2019 ahead of likely hike"
+    "Fed\u2019s meeting will be bullish for stocks, says Morgan Stanley's Michael Wilson (SP500:)"
    ]
   },
   {
@@ -80,14 +80,14 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
+   "kept": 59,
    "added": 14,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
-    "Trump Says the Housing Market Is \u2018Dead\u2019 Because of the Fed as He Calls for Rate Cuts",
+    "Trump Says Housing Market Is \u2018Dead\u2019 as He Calls for Fed Interest Rate Cuts",
     "\u2018The AI bubble topped\u2019: A Toronto trader warns the Fed could be hiking rates right into a recession",
     "Kevin Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void",
     "Trump slams Fed for housing slump as rate hike looms",
@@ -101,10 +101,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 73,
+   "kept": 13,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB's next boss de Cos backs 'measured' tightening",
+    "De Cos Backed by European Lawmakers to Become ECB President",
+    "ECB\u2019s next president pressed on climate action",
+    "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
+    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs",
+    "ECB\u2019s next chief economist calls for \"worry-free inflation\"",
+    "ECB President nominee De Cos: Must monitor inflation situation very closely",
+    "Next ECB chief backs joint debt for EU projects, tells debt-laden member states to fix their own finances",
+    "ECB\u2019s Brunnermeier says inflation must return to 2% in a timely manner",
+    "Christine Lagarde Named New World Economic Forum Chief"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -130,7 +142,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 35,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -138,8 +150,8 @@
     "UBS sees Bank of England raising rates in December as market pressure builds",
     "Right time to examine Bank of England\u2019s remit",
     "Inflation expectations rise again, piling pressure on the Bank of England",
-    "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
     "FCA and Bank of England launch joint tokenisation roadmap",
+    "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
     "Will the Bank of England raise interest rates before Christmas?",
     "BoE Governor Unveils Tokenisation Roadmap: UK Targets Digitally Native Government Bonds by 2027",
     "FCA and Bank of England unveil tokenisation roadmap",
@@ -161,12 +173,12 @@
     "Opinion: A more hawkish Bank of Canada for a more fragile world",
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
-    "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
     "A Bank of Canada Interest Rate Hike Is Seen as a Done Deal This Week",
+    "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
     "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent",
     "Bank of Canada seems set to hike interest rates Wednesday, economists say",
     "CANADA FX DEBT-Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
-    "Bank of Canada looks set for second consecutive rate hike"
+    "Canadian Stocks Slide As Investors Await Interest Rate Decisions By BoC, Fed"
    ]
   },
   {
