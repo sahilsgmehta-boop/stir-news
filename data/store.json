@@ -8,15 +8,15 @@
 "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWRUSEYtTE1VOE5WNU42SlVXTmpxNkNxTGVVc0Q1Wl9zZW4wYkRJQml1OEotbmp0NlBNZldORVdmbG9OMzZtQWxuM3RPR25VSl9adHdYU3JDMHoxLVhCRndTX2ltaWJSZVVfUmJZWWt1Y21jQk0wZnVZYzJJVXNhdy1xSGtRdVNlbW1mdFZ6N05sQ1laRDB4dXZCMXJqc1l4MTIwdmYxZw?oc=5",
 "src": "Investing.com Canada",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "Investing.com",
 "Investing.com India"
 ],
 "desc": "",
 "id": "7de58a808c9c",
-"score": null,
-"read": "",
+"score": 4,
+"read": "Says the ECB is likely to raise rates again, supporting the December hike priced.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -43,7 +43,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-07T00:47:46Z",
@@ -53,14 +53,14 @@
 "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSGNWOEYtRnByVldvWGxTRDR0YXpkVjBDTXJOSTBaS20yb25yeFlWdVFvaFRUN2h6VFJoVU9xNjhyV2VuNlRjWnBsNUw1NU5SRWxYMlU0QTBTaldaVVVLZ0M0dnBOVks0a2NzcWtvaWVYVWxNUjJXdklXWDdjcElmUEhrMUwtOU92U3NwX2tuUHVmZ0R0cnhqNnJQUThZNWt0SUFOd0tEX0U5ZGVSUkFfM2UxNFlUQ0lBVkVvR3BtZ08?oc=5",
 "src": "FXStreet",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "www.tmgm.com"
 ],
 "desc": "",
 "id": "0990e9313b99",
-"score": null,
-"read": "",
+"score": 4,
+"read": "Says the ECB will likely need to hike at the December meeting, backing priced move.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -76,12 +76,12 @@
 "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTV2SFVjYUM5UHk5YjlEbFNsdGZJaHhkOVhBV25jR2czeTFXWFYtNUJ5X050UVY3THJVaDNaTTc2SVhnVmwweTFTekYwamNLbjE3MVJ0cmJ5SHpaSGpwdzgyaXVieE9jVVhXb0p0bXNndkNWSHFhMkc0blh6a2VfN3F5VnVBSTNvSEMxVjZFWU0zaGs5MUN6NVBRY1Z6Nm9vOW5fb1FLT2JsX2h2dDNNWFlB?oc=5",
 "src": "IndexBox",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "bd9ac2401ada",
-"score": null,
-"read": "",
+"score": 3,
+"read": "Signals another measured ECB hike this month; follow-up report of the Dec 6 remarks.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -108,7 +108,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-06T19:49:37Z",
@@ -296,7 +296,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-04T18:07:00Z",
