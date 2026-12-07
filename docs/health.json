@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T12:07:00Z",
+ "built": "2026-12-07T12:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -50,14 +50,16 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?"
+   ]
   },
   {
    "id": "gn_fed",
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 56,
+   "fetched": 55,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -102,8 +104,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 51,
-   "kept": 8,
-   "added": 0,
+   "kept": 9,
+   "added": 1,
    "error": "",
    "near_misses": [
     "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
@@ -142,21 +144,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 24,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "UBS sees Bank of England raising rates in December as market pressure builds",
+    "UBS sees earlier BoE rate hike, expects move in December",
     "FCA and Bank of England unveil tokenisation roadmap",
-    "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "Bailey: UK's first digital bond could be issued in early 2027",
+    "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "Bailey says UK tokenization must shift from experiments to adoption",
     "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
     "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
     "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
-    "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
-    "UBS sees earlier BoE rate hike, expects move in December"
+    "Interest rates close to a \u2018good place\u2019, says Bank of England economist"
    ]
   },
   {
@@ -164,7 +166,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
+   "fetched": 22,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -172,13 +174,13 @@
     "All signs point to Bank of Canada raising interest rates this week",
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
+    "Bank of Canada Set to Deliver Second Straight Rate Hike on Solid Growth",
     "Bank of Canada looks set for second consecutive rate hike",
     "CAD rallies on bullish Poloz but should market trust the BOC head",
     "Bank of Canada seems set to hike interest rates Wednesday, economists say",
     "Week ahead: Fed, RBA, Bank of Canada decisions and Dec. 11 deadlines",
     "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists",
-    "Bank of Canada Poised to Hike Rates to 2.75% as Jobs Data Surges",
-    "Fed Rate Decision Scheduled for December 9"
+    "Bank of Canada Poised to Hike Rates to 2.75% as Jobs Data Surges"
    ]
   },
   {
