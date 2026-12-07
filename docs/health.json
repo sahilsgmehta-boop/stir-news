@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T11:07:01Z",
+ "built": "2026-12-07T11:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -21,6 +21,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Eurozone Q3 GDP holds up but the ECB has little to cheer about going into 2027",
     "Markets price a December BoE hike, economists don't: can Bailey settle it?"
    ]
   },
@@ -58,17 +59,17 @@
    "ok": true,
    "fetched": 54,
    "kept": 5,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
     "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
     "The Fed\u2019s $400 Emergency Test Is Showing Its Age",
-    "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
+    "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "Danske Bank: Fed's rate forecast could set the tone for markets - weekly letter",
-    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Fed expected to raise rates despite Trump pressure for cuts",
+    "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
     "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity"
    ]
@@ -79,8 +80,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
-   "added": 10,
+   "kept": 61,
+   "added": 12,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -100,9 +101,9 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
-   "kept": 7,
-   "added": 0,
+   "fetched": 50,
+   "kept": 8,
+   "added": 1,
    "error": "",
    "near_misses": [
     "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
@@ -142,8 +143,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 34,
-   "kept": 1,
-   "added": 0,
+   "kept": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
@@ -175,6 +176,7 @@
     "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
     "Week ahead: Fed, RBA, Bank of Canada decisions and Dec. 11 deadlines",
     "Fed and Bank of Canada Expected to Raise Rates as Inflation Persists",
+    "Bank of Canada Poised to Hike Rates to 2.75% as Jobs Data Surges",
     "Fed Rate Decision Scheduled for December 9",
     "ECB Likely to Raise Rates Again This Month"
    ]
@@ -338,7 +340,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
