@@ -13514,6 +13514,48 @@
    "basis": "reports",
    "at": "2026-12-06T20:48:30Z",
    "by": "claude"
+  },
+  "1859ac2ebb86": {
+   "drop": "not a remark",
+   "why": "Story about a WEF job offer to Lagarde, not her remarks",
+   "at": "2026-12-07T07:00:00Z",
+   "by": "claude"
+  },
+  "f497cbfcbeb1": {
+   "drop": "not a remark",
+   "why": "Market commentary on Trump and Fed pricing, no policymaker remark",
+   "at": "2026-12-07T07:00:00Z",
+   "by": "claude"
+  },
+  "47c141c2f9c2": {
+   "drop": "not a remark",
+   "why": "Preview of Bailey Q&A, not his remarks",
+   "at": "2026-12-07T07:00:00Z",
+   "by": "claude"
+  },
+  "bd9ac2401ada": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Signals another measured ECB hike this month; follow-up report of the Dec 6 remarks.",
+   "lead": "22998244c6d5",
+   "at": "2026-12-07T07:00:00Z",
+   "by": "claude"
+  },
+  "0990e9313b99": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Says the ECB will likely need to hike at the December meeting, backing priced move.",
+   "lead": "22998244c6d5",
+   "at": "2026-12-07T07:00:00Z",
+   "by": "claude"
+  },
+  "7de58a808c9c": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Says the ECB is likely to raise rates again, supporting the December hike priced.",
+   "lead": "22998244c6d5",
+   "at": "2026-12-07T07:00:00Z",
+   "by": "claude"
   }
  }
 }
