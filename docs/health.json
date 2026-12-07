@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T15:52:00Z",
+ "built": "2026-12-07T16:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -50,27 +50,29 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "Buy any dip following the Fed meeting: The market has already done the central bank\u2019s job, analyst says"
+   ]
   },
   {
    "id": "gn_fed",
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 66,
-   "kept": 6,
-   "added": 1,
+   "fetched": 68,
+   "kept": 7,
+   "added": 0,
    "error": "",
    "near_misses": [
     "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
     "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "The Scoop: The new Fed chair is paring back communications. That\u2019s causing problems.",
     "Will the S&P 500 Survive the Fed\u2019s Next Surprise?",
+    "The Fed's Last Hike May Be Closer Than the Bond Market Thinks: Goldman Maps the Road Through 2027",
     "Strong Growth Meets Stubborn Inflation: What Key Signals Did the Fed\u2019s December Meeting Send?",
     "The Fed\u2019s $400 Emergency Test Is Showing Its Age",
     "5 Things Gold Investors Should Watch at the Fed's Final Meeting",
     "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
-    "RSM says tighter financial conditions won't deter Fed hikes (SP500:)",
     "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates"
    ]
   },
@@ -80,8 +82,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
-   "added": 13,
+   "kept": 61,
+   "added": 10,
    "error": "",
    "near_misses": [
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
@@ -101,21 +103,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 52,
-   "kept": 11,
+   "fetched": 57,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB's next boss de Cos backs 'measured' tightening",
     "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
     "Christine Lagarde Named New World Economic Forum Chief",
+    "Pablo Hern\u00e1ndez de Cos is set to succeed Lagarde at the ECB",
     "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
+    "Next ECB President Hern\u00e1ndez de Cos Says Ready to Act 'Decisively' to Defend Price Stability",
     "Lagarde to lead troubled Davos forum",
     "Christine Lagarde Nominated to Lead World Economic Forum",
-    "ECB's next chief de Cos will await staff analysis before changing reserves",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
-    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
-    "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties"
+    "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year"
    ]
   },
   {
@@ -142,21 +144,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 27,
+   "fetched": 29,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "UBS sees Bank of England raising rates in December as market pressure builds",
     "Inflation expectations rise again, piling pressure on the Bank of England",
+    "Right time to examine Bank of England\u2019s remit",
+    "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
     "UK Finance Backs FCA and Bank of England Tokenisation Roadmap to Reshape Markets",
-    "UBS sees earlier BoE rate hike, expects move in December",
     "FCA and Bank of England unveil tokenisation roadmap",
+    "Bank of England targets faster mortgage settlements",
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
-    "Bailey: UK's first digital bond could be issued in early 2027",
-    "Bailey says UK tokenization must shift from experiments to adoption",
-    "Bailey Urges UK Markets to Adopt Tokenisation at Scale",
-    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
+    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "Bailey: UK's first digital bond could be issued in early 2027"
    ]
   },
   {
@@ -173,11 +175,11 @@
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
     "Bank of Canada Set to Deliver Second Straight Rate Hike on Solid Growth",
-    "Bank of Canada seems set to hike interest rates Wednesday, economists say",
     "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent",
+    "Bank of Canada seems set to hike interest rates Wednesday, economists say",
     "Bank of Canada looks set for second consecutive rate hike",
-    "Bank of Canada expected to raise interest rate to 2.75% after jobs and GDP data",
     "CAD rallies on bullish Poloz but should market trust the BOC head",
+    "Dollar gives back some gains as traders look to the Fed",
     "US Dollar Falls Early Monday, Focus on FOMC Meeting This Week"
    ]
   },
