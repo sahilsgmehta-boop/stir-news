@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T13:37:00Z",
+ "built": "2026-12-07T13:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -90,14 +90,14 @@
    "near_misses": [
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound",
+    "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
+    "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+    "Kevin Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void",
     "Trump lashes out at Federal Reserve over interest rate hike expected this week",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
     "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
     "Apollo\u2019s Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a \u201cBig Mistake\u201d",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Fed rate hike all but certain, but Warsh's tone is the wild card",
-    "Is the US Federal Reserve behind the curve?"
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent"
    ]
   },
   {
@@ -105,21 +105,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
-   "kept": 9,
+   "fetched": 51,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
+    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
     "Christine Lagarde Named New World Economic Forum Chief",
     "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
-    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
     "Lagarde to lead troubled Davos forum",
     "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "Davos woman Christine Lagarde needs to prove Alpine bash is more than just deals and parties",
     "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
-    "Christine Lagarde picked to head World Economic Forum",
-    "Christine Lagarde offered WEF chair position | The Business Guardian - newspaper"
+    "Christine Lagarde offered WEF chair position | The Business Guardian - newspaper",
+    "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report"
    ]
   },
   {
@@ -127,8 +127,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
-   "kept": 10,
+   "fetched": 21,
+   "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 23,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -168,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 24,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -344,7 +344,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
