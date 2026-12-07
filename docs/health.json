@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T04:37:01Z",
+ "built": "2026-12-07T04:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 37,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -66,7 +66,7 @@
     "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
     "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
     "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
-    "Gold Steadies as Traders Assess Fed\u2019s Appetite for Rate Hikes",
+    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Investors expect the Fed to pencil in about 2 hikes for 2027 \u2014 more would be \u2018a hawkish signal,\u2019 a top economist says",
     "3 Stocks That Could Turn the Fed\u2019s December Rate Hike Into an Opportunity",
@@ -81,20 +81,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
-   "added": 5,
+   "kept": 59,
+   "added": 8,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+    "White House demands giant Fed rate cuts as Warsh faces another hike",
     "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
     "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Fed rate hike all but certain, but Warsh's tone is the wild card",
-    "Trump lashes out at Federal Reserve over interest rate hike expected this week"
+    "Fed rate hike all but certain, but Warsh's tone is the wild card"
    ]
   },
   {
@@ -103,7 +103,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 78,
-   "kept": 6,
+   "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -114,8 +114,8 @@
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "Christine Lagarde will step down as president of the ECB to lead the Davos Forum: A new career move without having to run for office",
-    "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
     "Christine Lagarde elected president of World Economic Forum",
+    "International Monetary Fund Director Lagarde Speaks At Federal Reserve Bank Of New York On Personal Accountability In The Financial Services Industry",
     "World Economic Forum board votes to offer Christine Lagarde its chair, with a start planned for late March, WEF says"
    ]
   },
@@ -124,36 +124,27 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
-   "kept": 6,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-    "ECB hike probably necessary in December with inflation at 3.7%, says Moulin",
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
-    "Early AI adoption could lift euro zone productivity growth by 0.4% points annually, says ECB vice president",
-    "Athens Economy Forum: ECB officials leave door open to December rate rise as ministers debate joint EU borrowing",
-    "ECB Likely to Raise Rates Again This Month"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 29,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "FCA and Bank of England Unveil 18-Point Roadmap to Transform UK Wholesale Markets via Tokenisation",
+    "Bank of England: Hold stance extended as inflation risks linger \u2013 TD Securities",
     "BoE preview falling real wages remain sticking point",
-    "Interest rates close to a \u2018good place\u2019, says Bank of England economist",
-    "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government"
+    "Bank Job: A Short Book on How the Bank of England Broke the Bond Market and Brought Down the Government",
+    "Interest rates close to a \u2018good place\u2019, says Bank of England economist"
    ]
   },
   {
