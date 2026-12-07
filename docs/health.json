@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T14:52:00Z",
+ "built": "2026-12-07T15:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,8 +60,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 65,
-   "kept": 7,
+   "fetched": 64,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -73,8 +73,8 @@
     "Stocks face two big headaches: fresh AI doubts and the Fed\u2019s next decision on interest rates",
     "RSM says tighter financial conditions won't deter Fed hikes (SP500:)",
     "U.S. Treasury Yields Edge Up, Fed's Wednesday Policy Decision Awaited",
-    "EUR/USD Struggles to Sustain Gains as Markets Await the Fed\u2019s Policy Outlook",
-    "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank"
+    "Opinion | How the Fed\u2019s Regulators Failed at Silicon Valley Bank",
+    "EUR/USD Struggles to Sustain Gains as Markets Await the Fed\u2019s Policy Outlook"
    ]
   },
   {
@@ -83,8 +83,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
-   "added": 10,
+   "kept": 61,
+   "added": 13,
    "error": "",
    "near_misses": [
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
@@ -92,10 +92,10 @@
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
     "Kevin Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void",
-    "Fed rate hike looms as Trump blames Fed for housing slump",
+    "Trump slams Fed for housing slump as rate hike looms",
     "Trump lashes out at Federal Reserve over interest rate hike expected this week",
-    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
     "Apollo\u2019s Slok Says Inflation Has Peaked and a Fed Rate Hike Would Be a \u201cBig Mistake\u201d",
+    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent"
    ]
   },
@@ -112,8 +112,8 @@
     "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
     "Christine Lagarde Named New World Economic Forum Chief",
     "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
+    "Pablo Hern\u00e1ndez de Cos is set to succeed Lagarde at the ECB",
     "Lagarde to lead troubled Davos forum",
-    "Christine Lagarde Nominated to Lead World Economic Forum",
     "ECB's next chief de Cos will await staff analysis before changing reserves",
     "ECB chief Christine Lagarde chosen to chair World Economic Forum",
     "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year",
@@ -126,8 +126,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
-   "kept": 9,
+   "fetched": 22,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -145,7 +145,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 27,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -153,10 +153,10 @@
     "UBS sees Bank of England raising rates in December as market pressure builds",
     "Inflation expectations rise again, piling pressure on the Bank of England",
     "UK Finance Backs FCA and Bank of England Tokenisation Roadmap to Reshape Markets",
-    "UBS sees earlier BoE rate hike, expects move in December",
     "FCA and Bank of England unveil tokenisation roadmap",
-    "Markets price a December BoE hike, economists don't: can Bailey settle it?",
+    "UBS sees earlier BoE rate hike, expects move in December",
     "Bailey: UK's first digital bond could be issued in early 2027",
+    "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "Bailey says UK tokenization must shift from experiments to adoption",
     "Bailey Urges UK Markets to Adopt Tokenisation at Scale",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
@@ -167,7 +167,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 25,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -176,9 +176,9 @@
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
     "Bank of Canada Set to Deliver Second Straight Rate Hike on Solid Growth",
+    "Bank of Canada seems set to hike interest rates Wednesday, economists say",
     "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent",
     "Bank of Canada looks set for second consecutive rate hike",
-    "Bank of Canada seems set to hike interest rates Wednesday, economists say",
     "CAD rallies on bullish Poloz but should market trust the BOC head",
     "Week ahead: Fed, RBA, Bank of Canada decisions and Dec. 11 deadlines",
     "Dollar gives back some gains as traders look to the Fed"
@@ -343,7 +343,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
