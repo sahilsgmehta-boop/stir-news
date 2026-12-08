@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-08T20:34:05Z",
+"bank": "Fed",
+"speaker": "Warsh",
+"hl": "Why markets are frozen ahead of Fed Chair Warsh: Bitcoin slips 2.3% to $46,283 while Gold defends $3,793",
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSmtwVVo3NTFOUjhtYUtwVUZ4ZldZR2Ewbi01NkhyMDA3djI4VlloRDR6VWthSkdNUGNBN01ZZU1MQWxCc2lUaGJjQ1g1NUI3alhjVFd4LXBpWFVyRmZjMk9MMTZkaTlyLW9VUGx0ZEZ0YTRhQ2dJdF84OWVNT0JUTDNOZWZ2aXJBbW9SVXdJRzIwd2JwNU1haWNrdlpnQWhvcmppNV9YeS15Qjc0QU5fM0dUQ2Uta05IYmdRcXJsS0JmNGhJX05STGhLWVNwQXFPMXZHVVVhOEJycGpjMGpR?oc=5",
+"src": "FXStreet",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "65976aa747ad",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-08T20:10:59Z",
 "bank": "ECB",
 "speaker": "Vujcic",
@@ -8,14 +29,14 @@
 "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2lqSk9JOTgzMjkxUzloT2dvQ3YxSnRSaTN0RDZLMno5a29zMDk1QUhMQ1FkZDdLTWxmQWpCZGdxcFYwZEJCX2RRd1dkM0FPZ1NnaVl1TWJsVDEwQ0JwcGczTnNnSEhNNnRScUZhV2ZwZWpKdFNSeDdKbWlrUzRtT2JQajItdDE0Zk0xYkg3UTJkOEpQZVV5UmU4SVQwcDAta0ZjQXNvZEZGUTFjZGhnX25SMVhPeGVfaGxUbVJ2NHdVbEts?oc=5",
 "src": "Euronews.com",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
 "Newswav"
 ],
 "desc": "",
 "id": "09d372bb3e13",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Political and fiscal comments on fringe parties and France; nothing new on rates.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -31,17 +52,23 @@
 "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1JfNFBmc0duaFROWXIyR2tXNzBJNjhmbW8yUmowcTN0QUh6MXVXeTNBeFptMFQwYjRrdG1KY3E0WGx3NHpPWTZab255YUl3QWJtQ19Ucy1kUmhLSEZpWVpkOVAzazREMEhVbWdwci0xSDJhenVmRjN4ZDNNZ2V4eUhsY19sUC1lUVpMaUhhWnlFT0l2aDZ4aWZFbXJUZmIzQWlPTlU5bWdpUWRuRVpnYWxFaFI?oc=5",
 "src": "Bloomberg.com",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "63a176fd60e5",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": -1,
+"read": "Calls measured hikes appropriate and sufficient, softer than his earlier 'act now' urgency.",
+"sum": "Vujčić told Euronews the ECB's measured rate increases are appropriate and should be enough to bring inflation back under control.",
+"pts": [
+"Says the ECB's measured pace of rate increases is appropriate.",
+"Sees the hikes as sufficient to tame inflation, per Bloomberg's report.",
+"Says the euro-area economy has proved more resilient than expected.",
+"On France, the situation is manageable but the government must get fiscal policy right.",
+"Warns that Europe is too valuable to be put in question as fringe parties gain."
+],
+"rr": "Consistent with the 25bp December hike that is priced, but 'measured' and 'sufficient' lean against pricing an accelerated pace or a long run of 2027 hikes. Only news paraphrases were available.",
+"ev": "Interview, Euronews",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -63,7 +90,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-08T16:54:00Z",
@@ -84,7 +111,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-08T15:18:00Z",
@@ -507,7 +534,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-07T19:59:46Z",
