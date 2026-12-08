@@ -703,7 +703,7 @@
    "stance": "lean hawk",
    "next": {
     "call": "+25",
-    "note": "Nov 27-28 (Kurier): December hike pricing fits current conditions; must act now to avoid falling behind the curve. Nov 18: December hike 'very likely'.",
+    "note": "Dec 8 (Euronews): measured rate increases appropriate and seen as sufficient to tame inflation. Nov 27-28: December hike pricing fits; act now to avoid falling behind. Nov 18: December hike 'very likely'.",
     "how": "said",
     "quote": "ECB has to act now so we don't fall behind",
     "qsrc": "headline (Breakingthenews.net), Nov 27"
@@ -718,15 +718,15 @@
    "path": {
     "total": "more in 2027",
     "by": "",
-    "note": "Market bets on further tightening next year 'don't seem unreasonable' (Nov 16)."
+    "note": "Measured increases seen as enough to tame inflation (Dec 8); earlier said bets on more tightening next year 'don't seem unreasonable' (Nov 16)."
    },
-   "view": "The ECB must hike now to avoid falling behind the curve as energy prices push inflation up.",
-   "shift": "Firmer: from a December hike 'very likely' (Nov 18) to 'act now' to avoid falling behind the curve (Nov 27).",
-   "last": "2026-11-28",
-   "ev": "Interview, Kurier",
+   "view": "Backs continued measured hikes, including December, and now presents them as sufficient to bring inflation down.",
+   "shift": "Softer tone: from 'act now' to avoid falling behind the curve (Nov 27) to measured hikes being sufficient (Dec 8).",
+   "last": "2026-12-08",
+   "ev": "Interview, Euronews",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-11-28"
+   "asof": "2026-12-08"
   },
   "ECB|Lane": {
    "votes": {

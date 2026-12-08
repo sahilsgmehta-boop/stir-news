@@ -13797,6 +13797,50 @@
    "lead": "cdc8c07c0b02",
    "at": "2026-12-08T15:48:14Z",
    "by": "claude"
+  },
+  "0465577a7ef7": {
+   "drop": "not a remark",
+   "why": "Profile of Jefferson (Phemex), not his remarks",
+   "at": "2026-12-08T20:48:51Z",
+   "by": "claude"
+  },
+  "cd2053232a31": {
+   "drop": "not a remark",
+   "why": "Kalkine explainer on Lane's Dec 8 Le Monde remarks, market commentary",
+   "at": "2026-12-08T20:48:51Z",
+   "by": "claude"
+  },
+  "c549c13d7444": {
+   "drop": "not a remark",
+   "why": "JPMorgan analyst Herr on Warsh and Fed communications",
+   "at": "2026-12-08T20:48:51Z",
+   "by": "claude"
+  },
+  "63a176fd60e5": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Calls measured hikes appropriate and sufficient, softer than his earlier 'act now' urgency.",
+   "sum": "Vujčić told Euronews the ECB's measured rate increases are appropriate and should be enough to bring inflation back under control.",
+   "pts": [
+    "Says the ECB's measured pace of rate increases is appropriate.",
+    "Sees the hikes as sufficient to tame inflation, per Bloomberg's report.",
+    "Says the euro-area economy has proved more resilient than expected.",
+    "On France, the situation is manageable but the government must get fiscal policy right.",
+    "Warns that Europe is too valuable to be put in question as fringe parties gain."
+   ],
+   "rr": "Consistent with the 25bp December hike that is priced, but 'measured' and 'sufficient' lean against pricing an accelerated pace or a long run of 2027 hikes. Only news paraphrases were available.",
+   "ev": "Interview, Euronews",
+   "basis": "reports",
+   "at": "2026-12-08T20:48:51Z",
+   "by": "claude"
+  },
+  "09d372bb3e13": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Political and fiscal comments on fringe parties and France; nothing new on rates.",
+   "lead": "63a176fd60e5",
+   "at": "2026-12-08T20:48:51Z",
+   "by": "claude"
   }
  }
 }
