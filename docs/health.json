@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T17:07:01Z",
+ "built": "2026-12-08T17:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,20 +59,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 7,
-   "added": 0,
+   "kept": 8,
+   "added": 1,
    "error": "",
    "near_misses": [
-    "Gold edges up as traders brace for Fed's final rate decision of the year",
-    "Treasury yields are little changed ahead of Fed\u2019s December meeting",
+    "Gold steadies as traders brace for Fed's final rate decision of the year",
     "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
+    "Treasury yields are little changed ahead of Fed\u2019s December meeting",
     "Inflation Expectations Defy Fed's Concerns - RIA",
     "Raising Interest Rates Demonstrates The Fed\u2019s Ignorance Of Inflation",
     "What to Expect from the Fed\u2019s Last Meeting of 2026",
     "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
+    "Fed poised to raise interest rates despite Trump's demands for cuts",
     "Inflation Expectations Defy Fed\u2019s Concerns",
-    "U.S. stocks are mixed as investors turn cautious before Fed's decision (SP500:)",
-    "Peterson: Why this could be the last boring Fed meeting"
+    "U.S. stocks are mixed as investors turn cautious before Fed's decision (SP500:)"
    ]
   },
   {
@@ -80,19 +80,31 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 56,
+   "added": 13,
+   "error": "",
+   "near_misses": [
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
+    "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+    "Jay Hatfield on S&P 500 9,000, the Fed and stock picks",
+    "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
+    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+    "Fed Expected To Hike Interest Rates Despite Trump\u2019s Latest Call for a \u2018Giant\u2019 Cut",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 91,
-   "kept": 22,
-   "added": 0,
+   "fetched": 92,
+   "kept": 23,
+   "added": 1,
    "error": "",
    "near_misses": [
     "ECB's next boss de Cos backs 'measured' tightening",
@@ -112,16 +124,16 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
-   "kept": 23,
+   "fetched": 43,
+   "kept": 24,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-    "ECB to intervene in French bond market only in case of panic: Lane",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
+    "ECB to intervene in French bond market only in case of panic: Lane",
     "ECB likely to need a rate hike at upcoming meeting, says Moulin",
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB Says It Will Act on French Bonds Only in Panic",
@@ -133,29 +145,17 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 2,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Will the Bank of England Keep Raising Interest Rates Next Year?",
-    "UBS sees Bank of England raising rates in December as market pressure builds",
-    "Bailey urges City firms to turn tokenisation trials into markets",
-    "Inflation expectations rise again, piling pressure on the Bank of England",
-    "Right time to examine Bank of England\u2019s remit",
-    "Markets price a December BoE hike, economists don't: can Bailey settle it?",
-    "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
-    "FCA and Bank of England launch joint tokenisation roadmap",
-    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "FCA and Bank of England unveil tokenisation roadmap"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -167,9 +167,9 @@
     "All signs point to Bank of Canada raising interest rates this week",
     "Opinion: A more hawkish Bank of Canada for a more fragile world",
     "Bank of Canada to hike again despite muted inflation",
+    "Bank of Canada likely to push interest rates higher Wednesday to keep inflation within target range",
     "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
-    "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
-    "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent"
+    "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week"
    ]
   },
   {
