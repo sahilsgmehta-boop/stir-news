@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T15:07:01Z",
+ "built": "2026-12-08T15:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -48,8 +48,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 10,
-   "kept": 0,
-   "added": 0,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": []
   },
@@ -58,22 +58,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 7,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Treasury yields are little changed ahead of Fed\u2019s December meeting",
-    "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
-    "Gold edges up as traders brace for Fed's final rate decision of the year",
-    "Raising Interest Rates Demonstrates The Fed\u2019s Ignorance Of Inflation",
-    "Inflation Expectations Defy Fed\u2019s Concerns",
-    "What to Expect from the Fed\u2019s Last Meeting of 2026",
-    "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
-    "Inflation Expectations Defy Fed\u2019s Concerns",
-    "Peterson: Why this could be the last boring Fed meeting",
-    "The Fed's looming interest rate increase is the easy part. What comes next will be harder"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -94,7 +82,7 @@
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
-    "As Fed Kicks Off Meeting Today, Trump Demands 'Giant' Rate Cut, But Most Expect Rate Increase and Ongoing High Mortgage Rates"
+    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike"
    ]
   },
   {
@@ -102,22 +90,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 93,
-   "kept": 21,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "ECB's next boss de Cos backs 'measured' tightening",
-    "Christine Lagarde is right not to stand to be French president",
-    "ECB\u2019s next president pressed on climate action",
-    "Will the ECB Raise Interest Rates Again in 2027?",
-    "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
-    "De Cos Backed by European Lawmakers to Become ECB President",
-    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
-    "ECB's likely next chief backs gradual pace of interest rate hikes",
-    "ECB President nominee De Cos: Must monitor inflation situation very closely",
-    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -156,10 +132,10 @@
     "Inflation expectations rise again, piling pressure on the Bank of England",
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
-    "Will the Bank of England raise interest rates before Christmas?",
     "Bank of England targets faster mortgage settlements",
     "FCA and Bank of England launch joint tokenisation roadmap",
-    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
+    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "Will the Bank of England raise interest rates before Christmas?"
    ]
   },
   {
@@ -167,7 +143,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 40,
    "kept": 0,
    "added": 0,
    "error": "",
