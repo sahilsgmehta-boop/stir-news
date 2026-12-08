@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T11:07:00Z",
+ "built": "2026-12-08T11:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,21 +54,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 95,
-   "kept": 6,
-   "added": 0,
+   "fetched": 97,
+   "kept": 7,
+   "added": 1,
    "error": "",
    "near_misses": [
-    "Treasury yields little changed ahead of Fed\u2019s December meeting",
+    "Raising Interest Rates Demonstrates The Fed\u2019s Ignorance Of Inflation",
     "Inflation Expectations Defy Fed\u2019s Concerns",
     "What to Expect from the Fed\u2019s Last Meeting of 2026",
     "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
     "U.S. Treasury Yields Little Changed as Market Ponders Fed\u2019s Rate Path Beyond Expected Hike",
+    "Treasury yields little changed ahead of Fed\u2019s December meeting",
     "Trump pressures his hand-picked Fed chair to lower interest rates",
-    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
     "Fed's December Rate Hike Is Priced In. Projections for 2027 Are the Real Test",
     "Gold and silver ease ahead of the Fed's final meeting of the year",
-    "Fed\u2019s Try to Sell Spine Surgeon\u2019s $7+ Million Home"
+    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes"
    ]
   },
   {
@@ -85,8 +85,8 @@
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump Says the Housing Market Is \u2018Dead\u2019 Because of the Fed as He Calls for Rate Cuts",
-    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "\u2018The AI bubble topped\u2019: A Toronto trader warns the Fed could be hiking rates right into a recession",
     "As Fed Kicks Off Meeting Today, Trump Demands 'Giant' Rate Cut, But Most Expect Rate Increase and Ongoing High Mortgage Rates",
@@ -98,8 +98,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 86,
-   "kept": 16,
+   "fetched": 88,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -125,13 +125,13 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "ECB to intervene in French bond market only in case of panic: Lane",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-    "ECB likely to need a rate hike at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
+    "ECB likely to need a rate hike at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
-    "ECB to intervene in French bond market only in case of panic: Lane",
     "ECB Says It Will Act on French Bonds Only in Panic",
     "ECB Likely to Raise Rates Again This Month"
    ]
@@ -152,8 +152,8 @@
     "Inflation expectations rise again, piling pressure on the Bank of England",
     "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
     "Will the Bank of England raise interest rates before Christmas?",
-    "Bank of England targets faster mortgage settlements",
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
+    "Bank of England targets faster mortgage settlements",
     "FCA and Bank of England launch joint tokenisation roadmap",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
    ]
@@ -163,7 +163,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 35,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -189,9 +189,7 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": [
-    "US Dollar strengthens against Swiss Franc as Fed-SNB policy decisions approach"
-   ]
+   "near_misses": []
   },
   {
    "id": "ft_cb",
