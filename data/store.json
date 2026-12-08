@@ -8,17 +8,21 @@
 "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNV1dFVVE2dkl2R3I4c01XNGVpZzhadm9KdzZQbmEzbjlHZFZNZW5qd0NpZUFFd1poMXpLd1ZSZnRoR0FQOXBkNWlua2hWVG5GVnRaQ3pEanlyeE5mVVQ2Uk1uNUhpWmcwMDFFZjRqZU80d0NkMzJUWm03VzUwcFdNSzRJaURKa00wX2tiSUFpbHhpaWppazhwTVBacnppREprV0hCNnIwbjNiXzVJRDVYdFFocnVFUTFaakZQMWRrRVk3Z1BhZGl1YVZZemY1bF90WlNPeFJya1JfZjJqU3F3Qm96cVUzNHZmWVRHclRTM0FxUFljZzVtZ09IWUJJaHFGS0t5MW02OXM?oc=5",
 "src": "Le Monde.fr",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "28b54cd84929",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 1,
+"read": "Rules out a no-strings TPI backstop for France; no new signal on the rate path.",
+"sum": "Lane says ECB intervention to support French bonds would not be justified unless France has a sound budget plan.",
+"pts": [
+"Any ECB bond intervention for France depends on France presenting a sound budgetary plan.",
+"Signals the TPI is no unconditional backstop for French spreads.",
+"No new comment on the December rate decision reported in the headline."
+],
+"rr": "Little direct effect on ECB rate pricing; his Dec 2 call for a December hike stands. Conditional backstop may keep OAT-Bund spreads under pressure. Only news paraphrases were available.",
+"ev": "Interview, Le Monde",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -40,7 +44,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-08T00:26:00Z",
@@ -61,7 +65,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-07T19:59:46Z",
@@ -82,7 +86,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-07T17:50:33Z",
