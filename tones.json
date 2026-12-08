@@ -13757,6 +13757,46 @@
    "why": "Staffing story about a Warsh adviser, not a remark",
    "at": "2026-12-08T11:48:26Z",
    "by": "claude"
+  },
+  "3b7650e7d819": {
+   "drop": "recap",
+   "why": "Aggregator item during Fed pre-FOMC blackout; no wire or official remark by Warsh Dec 8",
+   "at": "2026-12-08T15:48:14Z",
+   "by": "claude"
+  },
+  "459722464488": {
+   "drop": "not a remark",
+   "why": "Crypto market wrap ahead of the FOMC, no policymaker remark",
+   "at": "2026-12-08T15:48:14Z",
+   "by": "claude"
+  },
+  "d2f41dd03d88": {
+   "drop": "not a remark",
+   "why": "European news wrap awaiting the FOMC, no policymaker remark",
+   "at": "2026-12-08T15:48:14Z",
+   "by": "claude"
+  },
+  "aa32d80e884d": {
+   "drop": "not a remark",
+   "why": "Strategist market commentary before the Fed decision",
+   "at": "2026-12-08T15:48:14Z",
+   "by": "claude"
+  },
+  "a68b01e9020d": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Rewrite of Le Monde interview: December hike case still holds despite softer inflation.",
+   "lead": "cdc8c07c0b02",
+   "at": "2026-12-08T15:48:14Z",
+   "by": "claude"
+  },
+  "e197b928338f": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Rewrite of Le Monde interview on growth, AI investment and conditional French backstop; no new rate signal.",
+   "lead": "cdc8c07c0b02",
+   "at": "2026-12-08T15:48:14Z",
+   "by": "claude"
   }
  }
 }
