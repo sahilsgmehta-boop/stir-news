@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T16:22:01Z",
+ "built": "2026-12-08T16:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -81,8 +81,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 55,
-   "added": 13,
+   "kept": 56,
+   "added": 14,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 93,
+   "fetched": 92,
    "kept": 22,
    "added": 0,
    "error": "",
@@ -115,8 +115,8 @@
     "De Cos Backed by European Lawmakers to Become ECB President",
     "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
     "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs",
-    "ECB President nominee De Cos: Must monitor inflation situation very closely",
-    "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics"
+    "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics",
+    "ECB President nominee De Cos: Must monitor inflation situation very closely"
    ]
   },
   {
@@ -130,10 +130,10 @@
    "error": "",
    "near_misses": [
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB to intervene in French bond market only in case of panic: Lane",
-    "ECB likely to need a rate hike at upcoming meeting, says Moulin",
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
+    "ECB likely to need a rate hike at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB Says It Will Act on French Bonds Only in Panic",
@@ -145,11 +145,12 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Will the Bank of England Keep Raising Interest Rates Next Year?",
     "UBS sees Bank of England raising rates in December as market pressure builds",
     "Bailey urges City firms to turn tokenisation trials into markets",
     "Inflation expectations rise again, piling pressure on the Bank of England",
@@ -158,8 +159,7 @@
     "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
     "FCA and Bank of England launch joint tokenisation roadmap",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "Bank of England targets faster mortgage settlements",
-    "Will the Bank of England raise interest rates before Christmas?"
+    "Bank of England targets faster mortgage settlements"
    ]
   },
   {
@@ -167,7 +167,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -175,13 +175,13 @@
     "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
     "Bank of Canada expected to announce new interest rate hike",
     "Bank of Canada rate decision December 9: what time is it, and will rates go up?",
-    "Bank of Canada likely to push interest rates to 2.75% Wednesday as inflation fears loom",
+    "Bank of Canada likely to push interest rates higher Wednesday to keep inflation within target range",
     "All signs point to Bank of Canada raising interest rates this week",
     "Opinion: A more hawkish Bank of Canada for a more fragile world",
-    "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "Bank of Canada to hike again despite muted inflation",
     "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
-    "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week"
+    "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
+    "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent"
    ]
   },
   {
@@ -346,7 +346,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
