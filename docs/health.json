@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T00:52:01Z",
+ "built": "2026-12-08T01:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -20,9 +20,7 @@
    "kept": 1,
    "added": 0,
    "error": "",
-   "near_misses": [
-    "NY Fed survey: One-year inflation expectations slide to 3.5% from 3.9%"
-   ]
+   "near_misses": []
   },
   {
    "id": "cnbc",
@@ -56,9 +54,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 83,
+   "fetched": 85,
    "kept": 5,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
@@ -68,9 +66,9 @@
     "Trump pressures his hand-picked Fed chair to lower interest rates",
     "Fed\u2019s Try to Sell Spine Surgeon\u2019s $7+ Million Home",
     "Gold and silver ease ahead of the Fed's final meeting of the year",
-    "Will the S&P 500 Survive the Fed\u2019s Next Surprise?",
-    "Trump: \u2018housing market is dead because of the Fed\u2019 ahead of likely hike",
-    "The Scoop: The new Fed chair is paring back communications. That\u2019s causing problems."
+    "The Scoop: The new Fed chair is paring back communications. That\u2019s causing problems.",
+    "Gold falls 0.8% as traders await Fed\u2019s Dec 9 rate decision",
+    "Gold Ticks Lower As Investors Focus On Fed's Upcoming Interest Rate Decision"
    ]
   },
   {
@@ -79,8 +77,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 59,
-   "added": 14,
+   "kept": 58,
+   "added": 13,
    "error": "",
    "near_misses": [
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
@@ -91,8 +89,8 @@
     "Kevin Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void",
     "Trump slams Fed for housing slump as rate hike looms",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Trump lashes out at Federal Reserve over interest rate hike expected this week",
-    "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace"
+    "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound"
    ]
   },
   {
@@ -100,8 +98,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 75,
-   "kept": 13,
+   "fetched": 76,
+   "kept": 14,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -141,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 35,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -149,13 +147,13 @@
     "UBS sees Bank of England raising rates in December as market pressure builds",
     "Right time to examine Bank of England\u2019s remit",
     "Inflation expectations rise again, piling pressure on the Bank of England",
-    "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
     "FCA and Bank of England launch joint tokenisation roadmap",
+    "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
     "Will the Bank of England raise interest rates before Christmas?",
     "BoE Governor Unveils Tokenisation Roadmap: UK Targets Digitally Native Government Bonds by 2027",
     "FCA and Bank of England unveil tokenisation roadmap",
-    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "Markets price a December BoE hike, economists don't: can Bailey settle it?"
+    "Markets price a December BoE hike, economists don't: can Bailey settle it?",
+    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
    ]
   },
   {
@@ -163,7 +161,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 34,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -172,12 +170,12 @@
     "Opinion: A more hawkish Bank of Canada for a more fragile world",
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
-    "A Bank of Canada Interest Rate Hike Is Seen as a Done Deal This Week",
     "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
     "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent",
     "Bank of Canada seems set to hike interest rates Wednesday, economists say",
-    "Canadian Stocks Slide As Investors Await Interest Rate Decisions By BoC, Fed",
-    "CANADA FX DEBT-Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week"
+    "CANADA FX DEBT-Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
+    "Bank of Canada looks set for second consecutive rate hike",
+    "CAD rallies on bullish Poloz but should market trust the BOC head"
    ]
   },
   {
