@@ -13683,6 +13683,80 @@
    "basis": "reports",
    "at": "2026-12-08T07:05:00Z",
    "by": "claude"
+  },
+  "cdc8c07c0b02": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Rules out debt cancellation and monetary financing for France; no new rate signal in this headline.",
+   "sum": "Lane, in Le Monde, called a December quarter-point hike a proportionate response and said the ECB would only backstop France in a disorderly, unwarranted market panic.",
+   "pts": [
+    "Described a 25bp hike in December, to 2.75% on the deposit rate, as a measured response after the June and September hikes.",
+    "Gave no guidance on moves beyond December.",
+    "Warned higher energy costs could spread into food, goods and services prices; inflation eased to 3.7% in November.",
+    "ECB would intervene in French bonds only in a disorderly and unwarranted panic; Paris must fix its budget credibility itself.",
+    "Rejected Mélenchon's call for the ECB to cancel debt as a disaster that would undermine the 2% target."
+   ],
+   "rr": "Reaffirms the December hike already signalled on Dec 2 and largely priced; 'proportionate' language and no comment on further moves add little to pricing for February and beyond. No support for a French spread backstop short of panic. Only news paraphrases were available.",
+   "ev": "Interview, Le Monde",
+   "basis": "reports",
+   "at": "2026-12-08T11:48:26Z",
+   "by": "claude"
+  },
+  "1eaa6d779c6a": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Growth to continue at a moderate pace; descriptive, no rate signal.",
+   "lead": "cdc8c07c0b02",
+   "at": "2026-12-08T11:48:26Z",
+   "by": "claude"
+  },
+  "80c30c2e55ae": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Repeats the ECB may hike again in December; confirms the signalled move.",
+   "lead": "cdc8c07c0b02",
+   "at": "2026-12-08T11:48:26Z",
+   "by": "claude"
+  },
+  "9013b45b396a": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Calls a December hike proportionate, endorsing priced tightening without urging more.",
+   "lead": "cdc8c07c0b02",
+   "at": "2026-12-08T11:48:26Z",
+   "by": "claude"
+  },
+  "8018a065815f": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Only a panic would trigger French bond support; fiscal, not rate-path, message.",
+   "lead": "cdc8c07c0b02",
+   "at": "2026-12-08T11:48:26Z",
+   "by": "claude"
+  },
+  "e92329b0ebae": {
+   "drop": "not a remark",
+   "why": "Gold market wrap ahead of the FOMC, no policymaker remark",
+   "at": "2026-12-08T11:48:26Z",
+   "by": "claude"
+  },
+  "e8c3c7eecbd3": {
+   "drop": "not a remark",
+   "why": "Ackman commentary on Warsh, not Warsh speaking",
+   "at": "2026-12-08T11:48:26Z",
+   "by": "claude"
+  },
+  "566ab3009ff6": {
+   "drop": "not a remark",
+   "why": "Op-ed/analysis about Warsh, not his own words",
+   "at": "2026-12-08T11:48:26Z",
+   "by": "claude"
+  },
+  "faa3af4814ab": {
+   "drop": "not a remark",
+   "why": "Staffing story about a Warsh adviser, not a remark",
+   "at": "2026-12-08T11:48:26Z",
+   "by": "claude"
   }
  }
 }

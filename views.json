@@ -737,27 +737,27 @@
    "next": {
     "call": "+25",
     "how": "said",
-    "note": "Dec 2 (Die Zeit): it would be wise to raise rates at the next meeting; firmer than the conditional Nov 10 view.",
-    "quote": "wise to raise interest rates at the next meeting",
-    "qsrc": "headline (investingLive), Dec 2"
+    "note": "Dec 8 (Le Monde): a quarter-point December hike to 2.75% would be a proportionate response; repeats Dec 2 view.",
+    "quote": "hike this month would be proportionate response",
+    "qsrc": "headline (Bloomberg), Dec 8"
    },
    "following": {
     "call": "open",
     "how": "said",
-    "note": "Not named. Dec 2: inflation peaks early 2027 and tighter financial conditions may ease the need for further rises; high bar for guidance (Nov 10)."
+    "note": "Not addressed Dec 8. Dec 2: inflation peaks early 2027 and tighter financial conditions may ease the need for further rises."
    },
    "path": {
     "total": "",
     "by": "",
     "note": ""
    },
-   "view": "Backs a December hike, but sees inflation peaking in early 2027 and higher yields doing some of the work, so further hikes are less pressing.",
-   "shift": "Firmer on December: from a hike 'prudent if data don't shift' (Nov 10) to 'wise' to hike at the next meeting (Dec 2), while softer on hikes beyond.",
-   "last": "2026-12-02",
-   "ev": "Interview, Die Zeit",
+   "view": "Backs a 25bp December hike as proportionate, after June and September; gives no guidance beyond and sees inflation peaking in early 2027.",
+   "shift": "Firmer on December since Nov 10 ('prudent if data don't shift') to 'wise' (Dec 2) and 'proportionate' (Dec 8); no change on hikes beyond.",
+   "last": "2026-12-08",
+   "ev": "Interview, Le Monde",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-12-03"
+   "asof": "2026-12-08"
   },
   "ECB|Schnabel": {
    "votes": {
