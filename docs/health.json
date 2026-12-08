@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T18:52:00Z",
+ "built": "2026-12-08T19:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,10 +60,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 8,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Gold steadies as traders brace for Fed's final rate decision of the year",
+    "Treasury yields are little changed ahead of Fed\u2019s December meeting",
+    "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
+    "Raising Interest Rates Demonstrates The Fed\u2019s Ignorance Of Inflation",
+    "Inflation Expectations Defy Fed's Concerns - RIA",
+    "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
+    "What to Expect from the Fed\u2019s Last Meeting of 2026",
+    "Inflation Expectations Defy Fed\u2019s Concerns",
+    "U.S. indexes move past choppiness, rising as Wall Street awaits Fed's decision (SP500:)",
+    "Peterson: Why this could be the last boring Fed meeting"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -71,20 +83,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
-   "added": 14,
+   "kept": 56,
+   "added": 13,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
-    "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
     "Jay Hatfield on S&P 500 9,000, the Fed and stock picks",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
-    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
-    "Fed Expected To Hike Interest Rates Despite Trump\u2019s Latest Call for a \u2018Giant\u2019 Cut"
+    "Fed Expected To Hike Interest Rates Despite Trump\u2019s Latest Call for a \u2018Giant\u2019 Cut",
+    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike"
    ]
   },
   {
@@ -114,16 +126,16 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
-   "kept": 24,
+   "fetched": 42,
+   "kept": 23,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-    "ECB to intervene in French bond market only in case of panic: Lane",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
+    "ECB to intervene in French bond market only in case of panic: Lane",
     "ECB likely to need a rate hike at upcoming meeting, says Moulin",
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB Says It Will Act on French Bonds Only in Panic",
@@ -135,7 +147,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 45,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -166,8 +178,8 @@
     "Bank of Canada expected to announce new interest rate hike",
     "Macquarie Bank Expects Bank of Canada to Hike Rates on Wednesday, Three More Times in 2027",
     "Bank of Canada rate decision December 9: what time is it, and will rates go up?",
-    "Bank of Canada likely to push interest rates higher Wednesday to keep inflation within target range",
     "All signs point to Bank of Canada raising interest rates this week",
+    "Bank of Canada likely to push interest rates higher Wednesday to keep inflation within target range",
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "Opinion: A more hawkish Bank of Canada for a more fragile world",
     "Bank of Canada likely to push interest rates higher Wednesday to keep inflation within target range",
