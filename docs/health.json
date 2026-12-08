@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T23:07:01Z",
+ "built": "2026-12-08T23:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,7 +7,7 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 6,
+   "kept": 5,
    "added": 0,
    "error": ""
   },
@@ -88,11 +88,11 @@
    "added": 14,
    "error": "",
    "near_misses": [
-    "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Federal Reserve likely to raise rates to keep up inflation fight",
     "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
+    "Federal Reserve likely to raise rates to keep up inflation fight",
+    "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
@@ -105,7 +105,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 85,
+   "fetched": 84,
    "kept": 19,
    "added": 0,
    "error": "",
@@ -117,9 +117,9 @@
     "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
     "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
     "De Cos Backed by European Lawmakers to Become ECB President",
-    "World Economic Forum Offers Christine Lagarde Its Chairwoman Role After Board Vote",
+    "De Cos Says He\u2019s Ready to Act Decisively on Inflation at ECB",
     "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics",
-    "De Cos Says He\u2019s Ready to Act Decisively on Inflation at ECB"
+    "ECB President nominee De Cos: Must monitor inflation situation very closely"
    ]
   },
   {
@@ -133,9 +133,9 @@
    "error": "",
    "near_misses": [
     "ECB to intervene in French bond market only in case of panic: Lane",
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB likely to need a rate hike at upcoming meeting, says Moulin",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB Says It Will Act on French Bonds Only in Panic"
    ]
   },
@@ -166,7 +166,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 36,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -346,7 +346,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
