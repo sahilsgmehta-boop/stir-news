@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T15:22:00Z",
+ "built": "2026-12-08T15:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -49,7 +49,7 @@
    "ok": true,
    "fetched": 10,
    "kept": 1,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": []
   },
@@ -58,10 +58,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 7,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Treasury yields are little changed ahead of Fed\u2019s December meeting",
+    "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
+    "Gold edges up as traders brace for Fed's final rate decision of the year",
+    "Raising Interest Rates Demonstrates The Fed\u2019s Ignorance Of Inflation",
+    "Inflation Expectations Defy Fed's Concerns - RIA",
+    "What to Expect from the Fed\u2019s Last Meeting of 2026",
+    "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
+    "Inflation Expectations Defy Fed\u2019s Concerns",
+    "Peterson: Why this could be the last boring Fed meeting",
+    "The Fed's looming interest rate increase is the easy part. What comes next will be harder"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -82,7 +94,7 @@
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
-    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike"
+    "As Fed Kicks Off Meeting Today, Trump Demands 'Giant' Rate Cut, But Most Expect Rate Increase and Ongoing High Mortgage Rates"
    ]
   },
   {
@@ -322,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
