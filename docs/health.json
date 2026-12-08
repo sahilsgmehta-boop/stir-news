@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T02:52:00Z",
+ "built": "2026-12-08T03:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,8 +54,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 82,
-   "kept": 5,
+   "fetched": 81,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -77,8 +77,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 61,
-   "added": 15,
+   "kept": 59,
+   "added": 14,
    "error": "",
    "near_misses": [
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
@@ -89,8 +89,8 @@
     "Kevin Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void",
     "Trump slams Fed for housing slump as rate hike looms",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
-    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound"
+    "Trump lashes out at Federal Reserve over interest rate hike expected this week",
+    "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace"
    ]
   },
   {
@@ -98,14 +98,14 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 77,
-   "kept": 15,
+   "fetched": 78,
+   "kept": 14,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB's next boss de Cos backs 'measured' tightening",
-    "ECB\u2019s next president pressed on climate action",
     "De Cos Backed by European Lawmakers to Become ECB President",
+    "ECB\u2019s next president pressed on climate action",
     "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
     "ECB President nominee De Cos: Must monitor inflation situation very closely",
     "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs",
@@ -140,29 +140,17 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
-   "kept": 2,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "UBS sees Bank of England raising rates in December as market pressure builds",
-    "Inflation expectations rise again, piling pressure on the Bank of England",
-    "Right time to examine Bank of England\u2019s remit",
-    "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
-    "FCA and Bank of England launch joint tokenisation roadmap",
-    "Will the Bank of England raise interest rates before Christmas?",
-    "BoE Governor Unveils Tokenisation Roadmap: UK Targets Digitally Native Government Bonds by 2027",
-    "FCA and Bank of England unveil tokenisation roadmap",
-    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "UK Finance Backs FCA and Bank of England Tokenisation Roadmap to Reshape Markets"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 35,
    "kept": 0,
    "added": 0,
    "error": "",
