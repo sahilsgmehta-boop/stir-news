@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T09:37:01Z",
+ "built": "2026-12-08T09:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,7 +54,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 89,
+   "fetched": 90,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -83,8 +83,8 @@
    "near_misses": [
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump Says the Housing Market Is \u2018Dead\u2019 Because of the Fed as He Calls for Rate Cuts",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
@@ -98,8 +98,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 80,
-   "kept": 15,
+   "fetched": 82,
+   "kept": 18,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -121,15 +121,15 @@
    "kind": "news",
    "ok": true,
    "fetched": 34,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB hike probably necessary in December with inflation at 3.7%, says Moulin",
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
     "ECB likely to need a rate hike at upcoming meeting, says Moulin",
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB Likely to Raise Rates Again This Month"
@@ -147,13 +147,13 @@
    "near_misses": [
     "UBS sees Bank of England raising rates in December as market pressure builds",
     "Right time to examine Bank of England\u2019s remit",
+    "Bailey urges City firms to turn tokenisation trials into markets",
     "Inflation expectations rise again, piling pressure on the Bank of England",
     "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
-    "FCA and Bank of England launch joint tokenisation roadmap",
     "Will the Bank of England raise interest rates before Christmas?",
-    "Bank of England targets faster mortgage settlements",
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "BoE Governor Unveils Tokenisation Roadmap: UK Targets Digitally Native Government Bonds by 2027",
+    "FCA and Bank of England launch joint tokenisation roadmap",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
    ]
   },
