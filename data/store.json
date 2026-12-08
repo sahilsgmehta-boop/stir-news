@@ -1,6 +1,29 @@
 {
 "items": [
 {
+"t": "2026-12-08T10:00:01Z",
+"bank": "Fed",
+"speaker": "Warsh",
+"hl": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+"url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+"src": "CNBC Economy",
+"tier": "comment",
+"tone": "",
+"also": [
+"CNBC"
+],
+"desc": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+"id": "566ab3009ff6",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-08T09:50:02Z",
 "bank": "Fed",
 "speaker": "Warsh",
@@ -9,7 +32,9 @@
 "src": "Yahoo Finance",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"The Globe and Mail"
+],
 "desc": "",
 "id": "e8c3c7eecbd3",
 "score": null,
@@ -75,7 +100,9 @@
 "src": "Bloomberg.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"MLQ.ai"
+],
 "desc": "",
 "id": "9013b45b396a",
 "score": null,
