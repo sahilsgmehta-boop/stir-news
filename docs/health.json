@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T11:52:00Z",
+ "built": "2026-12-08T12:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,8 +17,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 2,
-   "added": 0,
+   "kept": 3,
+   "added": 1,
    "error": "",
    "near_misses": []
   },
@@ -54,22 +54,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 7,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Raising Interest Rates Demonstrates The Fed\u2019s Ignorance Of Inflation",
-    "U.S. Treasury Yields Little Changed as Market Ponders Fed\u2019s Rate Path Beyond Expected Hike",
-    "What to Expect from the Fed\u2019s Last Meeting of 2026",
-    "Inflation Expectations Defy Fed\u2019s Concerns",
-    "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
-    "Treasury yields little changed ahead of Fed\u2019s December meeting",
-    "Inflation Expectations Defy Fed\u2019s Concerns",
-    "Trump pressures his hand-picked Fed chair to lower interest rates",
-    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
-    "The Fed's looming interest rate increase is the easy part. What comes next will be harder"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -87,8 +75,8 @@
     "Trump Says the Housing Market Is \u2018Dead\u2019 Because of the Fed as He Calls for Rate Cuts",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
-    "\u2018The AI bubble topped\u2019: A Toronto trader warns the Fed could be hiking rates right into a recession",
     "As Fed Kicks Off Meeting Today, Trump Demands 'Giant' Rate Cut, But Most Expect Rate Increase and Ongoing High Mortgage Rates",
+    "\u2018The AI bubble topped\u2019: A Toronto trader warns the Fed could be hiking rates right into a recession",
     "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
     "Trump lashes out at Federal Reserve over interest rate hike expected this week"
    ]
@@ -98,7 +86,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 89,
+   "fetched": 88,
    "kept": 18,
    "added": 0,
    "error": "",
@@ -120,21 +108,10 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
-   "kept": 20,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-    "ECB likely to need a rate hike at upcoming meeting, says Moulin",
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-    "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
-    "ECB to intervene in French bond market only in case of panic: Lane",
-    "ECB Says It Will Act on French Bonds Only in Panic",
-    "ECB Likely to Raise Rates Again This Month"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
@@ -151,8 +128,8 @@
     "Right time to examine Bank of England\u2019s remit",
     "Inflation expectations rise again, piling pressure on the Bank of England",
     "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
-    "Will the Bank of England raise interest rates before Christmas?",
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
+    "Will the Bank of England raise interest rates before Christmas?",
     "Bank of England targets faster mortgage settlements",
     "FCA and Bank of England launch joint tokenisation roadmap",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
@@ -170,14 +147,14 @@
    "near_misses": [
     "Bank of Canada rate decision December 9: what time is it, and will rates go up?",
     "Bank of Canada likely to push interest rates to 2.75% Wednesday as inflation fears loom",
-    "All signs point to Bank of Canada raising interest rates this week",
     "Opinion: A more hawkish Bank of Canada for a more fragile world",
+    "All signs point to Bank of Canada raising interest rates this week",
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
     "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
     "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent",
-    "Bank of Canada looks set for second consecutive rate hike",
-    "Bank of Canada seems set to hike interest rates Wednesday, economists say"
+    "Bank of Canada seems set to hike interest rates Wednesday, economists say",
+    "Bank of Canada looks set for second consecutive rate hike"
    ]
   },
   {
