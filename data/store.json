@@ -43,6 +43,27 @@
 "drop": "not a remark"
 },
 {
+"t": "2026-12-08T10:37:53Z",
+"bank": "Fed",
+"speaker": "Warsh",
+"hl": "Fed Chair Kevin Warsh wants to reconsider five-...",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc1FGM2lRSGoyeS1YUVFSRjhQdmROWml0XzMyQzRYQkVQYmQwMG42VXAyWXFMb0ZnR2JIdHlGbkpGNWtiWmN1TUxyZzNIWVVBbTAycmtBQThTYnNvX1gxMEN3aEV1SEdoZ0VBeHkzaFdlc0xKa2NzYk5RQzJzV3Z3RE1IVVhMbHIxQ3RsMQ?oc=5",
+"src": "Pluang",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "3b7650e7d819",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-08T10:00:01Z",
 "bank": "Fed",
 "speaker": "Warsh",
@@ -52,7 +73,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"CNBC"
+"CNBC",
+"Forex Factory"
 ],
 "desc": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
 "id": "566ab3009ff6",
@@ -143,7 +165,8 @@
 "tier": "comment",
 "tone": "hawk",
 "also": [
-"MLQ.ai"
+"MLQ.ai",
+"Yahoo Finance"
 ],
 "desc": "",
 "id": "9013b45b396a",

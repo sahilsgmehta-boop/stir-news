@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T12:22:00Z",
+ "built": "2026-12-08T12:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,8 +56,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 8,
-   "added": 0,
+   "kept": 10,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
@@ -68,8 +68,8 @@
     "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
     "Inflation Expectations Defy Fed\u2019s Concerns",
     "Treasury yields little changed ahead of Fed\u2019s December meeting",
-    "Trump pressures his hand-picked Fed chair to lower interest rates",
-    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes"
+    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
+    "The Fed's looming interest rate increase is the easy part. What comes next will be harder"
    ]
   },
   {
@@ -99,18 +99,30 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 89,
+   "kept": 19,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB's next boss de Cos backs 'measured' tightening",
+    "Christine Lagarde is right not to stand to be French president",
+    "Will the ECB Raise Interest Rates Again in 2027?",
+    "ECB\u2019s next president pressed on climate action",
+    "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
+    "ECB President nominee De Cos: Must monitor inflation situation very closely",
+    "De Cos Backed by European Lawmakers to Become ECB President",
+    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
+    "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics",
+    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
-   "kept": 20,
+   "fetched": 40,
+   "kept": 21,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -140,8 +152,8 @@
     "Right time to examine Bank of England\u2019s remit",
     "Inflation expectations rise again, piling pressure on the Bank of England",
     "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
-    "Will the Bank of England raise interest rates before Christmas?",
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
+    "Will the Bank of England raise interest rates before Christmas?",
     "Bank of England targets faster mortgage settlements",
     "FCA and Bank of England launch joint tokenisation roadmap",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
