@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T10:52:00Z",
+ "built": "2026-12-08T11:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,10 +54,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 95,
+   "kept": 6,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Treasury yields little changed ahead of Fed\u2019s December meeting",
+    "Inflation Expectations Defy Fed\u2019s Concerns",
+    "What to Expect from the Fed\u2019s Last Meeting of 2026",
+    "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
+    "U.S. Treasury Yields Little Changed as Market Ponders Fed\u2019s Rate Path Beyond Expected Hike",
+    "Trump pressures his hand-picked Fed chair to lower interest rates",
+    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
+    "Fed's December Rate Hike Is Priced In. Projections for 2027 Are the Real Test",
+    "Gold and silver ease ahead of the Fed's final meeting of the year",
+    "Fed\u2019s Try to Sell Spine Surgeon\u2019s $7+ Million Home"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -65,7 +77,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 59,
    "added": 15,
    "error": "",
    "near_misses": [
@@ -74,11 +86,11 @@
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump Says the Housing Market Is \u2018Dead\u2019 Because of the Fed as He Calls for Rate Cuts",
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
+    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "\u2018The AI bubble topped\u2019: A Toronto trader warns the Fed could be hiking rates right into a recession",
-    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
-    "Trump lashes out at Federal Reserve over interest rate hike expected this week",
-    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound"
+    "As Fed Kicks Off Meeting Today, Trump Demands 'Giant' Rate Cut, But Most Expect Rate Increase and Ongoing High Mortgage Rates",
+    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike"
    ]
   },
   {
@@ -86,8 +98,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 85,
-   "kept": 17,
+   "fetched": 86,
+   "kept": 16,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -108,8 +120,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
-   "kept": 19,
+   "fetched": 39,
+   "kept": 20,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -120,6 +132,7 @@
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB to intervene in French bond market only in case of panic: Lane",
+    "ECB Says It Will Act on French Bonds Only in Panic",
     "ECB Likely to Raise Rates Again This Month"
    ]
   },
@@ -134,8 +147,8 @@
    "error": "",
    "near_misses": [
     "UBS sees Bank of England raising rates in December as market pressure builds",
-    "Right time to examine Bank of England\u2019s remit",
     "Bailey urges City firms to turn tokenisation trials into markets",
+    "Right time to examine Bank of England\u2019s remit",
     "Inflation expectations rise again, piling pressure on the Bank of England",
     "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
     "Will the Bank of England raise interest rates before Christmas?",
@@ -150,7 +163,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -172,10 +185,13 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 2,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "US Dollar strengthens against Swiss Franc as Fed-SNB policy decisions approach"
+   ]
   },
   {
    "id": "ft_cb",
@@ -325,7 +341,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
