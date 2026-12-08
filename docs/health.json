@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T07:07:01Z",
+ "built": "2026-12-08T07:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,7 +54,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 84,
+   "fetched": 83,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -77,8 +77,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
-   "added": 15,
+   "kept": 59,
+   "added": 14,
    "error": "",
    "near_misses": [
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -98,21 +98,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 77,
-   "kept": 15,
+   "fetched": 80,
+   "kept": 14,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB's next boss de Cos backs 'measured' tightening",
-    "ECB\u2019s next president pressed on climate action",
     "De Cos Backed by European Lawmakers to Become ECB President",
+    "ECB\u2019s next president pressed on climate action",
     "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
     "ECB President nominee De Cos: Must monitor inflation situation very closely",
-    "ECB\u2019s next chief economist calls for \"worry-free inflation\"",
     "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs",
     "ECB Leadership Change Puts Europe\u2019s Monetary Independence to the Test",
-    "Next ECB chief backs joint debt for EU projects, tells debt-laden member states to fix their own finances",
-    "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics"
+    "ECB\u2019s next chief economist calls for \"worry-free inflation\"",
+    "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics",
+    "Next ECB chief backs joint debt for EU projects, tells debt-laden member states to fix their own finances"
    ]
   },
   {
@@ -128,8 +128,8 @@
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB hike probably necessary in December with inflation at 3.7%, says Moulin",
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
     "ECB likely to need a rate hike at upcoming meeting, says Moulin",
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB Likely to Raise Rates Again This Month"
@@ -140,7 +140,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -153,8 +153,8 @@
     "Will the Bank of England raise interest rates before Christmas?",
     "Bank of England targets faster mortgage settlements",
     "BoE Governor Unveils Tokenisation Roadmap: UK Targets Digitally Native Government Bonds by 2027",
-    "Markets price a December BoE hike, economists don't: can Bailey settle it?",
-    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
+    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "Markets price a December BoE hike, economists don't: can Bailey settle it?"
    ]
   },
   {
@@ -162,7 +162,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 30,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -338,7 +338,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
