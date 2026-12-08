@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T09:07:01Z",
+ "built": "2026-12-08T09:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -18,7 +18,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 2,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": []
   },
@@ -54,7 +54,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 88,
+   "fetched": 84,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -77,19 +77,19 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 59,
-   "added": 16,
+   "kept": 60,
+   "added": 15,
    "error": "",
    "near_misses": [
-    "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump Says the Housing Market Is \u2018Dead\u2019 Because of the Fed as He Calls for Rate Cuts",
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "\u2018The AI bubble topped\u2019: A Toronto trader warns the Fed could be hiking rates right into a recession",
-    "Trump lashes out at Federal Reserve over interest rate hike expected this week",
+    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound",
     "Trump slams Fed for housing slump as rate hike looms"
    ]
   },
@@ -98,21 +98,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 84,
-   "kept": 18,
+   "fetched": 80,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB's next boss de Cos backs 'measured' tightening",
-    "ECB\u2019s next president pressed on climate action",
     "Will the ECB Raise Interest Rates Again in 2027?",
+    "ECB\u2019s next president pressed on climate action",
     "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
     "ECB President nominee De Cos: Must monitor inflation situation very closely",
     "ECB\u2019s next chief economist calls for \"worry-free inflation\"",
     "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs",
     "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics",
     "De Cos Backed by European Lawmakers to Become ECB President",
-    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde"
+    "ECB Leadership Change Puts Europe\u2019s Monetary Independence to the Test"
    ]
   },
   {
@@ -120,17 +120,27 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 34,
+   "kept": 18,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+    "ECB hike probably necessary in December with inflation at 3.7%, says Moulin",
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
+    "ECB likely to need a rate hike at upcoming meeting, says Moulin",
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+    "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
+    "ECB Likely to Raise Rates Again This Month"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -143,8 +153,8 @@
     "Will the Bank of England raise interest rates before Christmas?",
     "Bank of England targets faster mortgage settlements",
     "Markets price a December BoE hike, economists don't: can Bailey settle it?",
-    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "BoE Governor Unveils Tokenisation Roadmap: UK Targets Digitally Native Government Bonds by 2027"
+    "BoE Governor Unveils Tokenisation Roadmap: UK Targets Digitally Native Government Bonds by 2027",
+    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
    ]
   },
   {
@@ -152,14 +162,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of Canada rate decision December 9: what time is it, and will rates go up?",
-    "Opinion: A more hawkish Bank of Canada for a more fragile world",
     "All signs point to Bank of Canada raising interest rates this week",
+    "Opinion: A more hawkish Bank of Canada for a more fragile world",
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
     "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
@@ -328,7 +338,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
