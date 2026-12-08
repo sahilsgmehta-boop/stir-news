@@ -19,7 +19,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-08T10:00:01Z",
@@ -42,7 +42,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-08T09:50:02Z",
@@ -65,7 +65,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-08T08:10:51Z",
@@ -86,7 +86,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-08T07:55:43Z",
@@ -96,15 +96,15 @@
 "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0FybktsYllzdFgydzhXMG1nZjl5dUZHUEd4QUZydGVXY0dGOW5TMVpNc3VZTDlaNkZzdjhXUUJJc3pjcFFMTWhZLUJZNHNOQ0tJeGljdDhSZ1lzNFI2RmMwbGtnUDk5RXIxZGtMMnBfZzV6dzJuVjlvaU1HLUJRU1RHYnY2b1dIdjZ1YS1rYktsY1daeGZZZC1rNnU1cEI0MHN1RmZ0QWpnUQ?oc=5",
 "src": "Reuters",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
 "Euronext Markets: Real-time Stock Market Data | live",
 "Devdiscourse"
 ],
 "desc": "",
 "id": "8018a065815f",
-"score": null,
-"read": "",
+"score": 1,
+"read": "Only a panic would trigger French bond support; fiscal, not rate-path, message.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -120,14 +120,14 @@
 "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeFZkYjBIdlBYNV9qc21tcUpxdXFuZnA5SWRJU01MVHNfd2FYc1h2OWhhTVdUR08tTW9JTXZuX2hsRFNsVnBhTkRUVlR1MjhYY21nc2xoMjJoZWw4eGp1c29KSHdHZ2t0TV9MejNJNW9ZNjRoQlJRekNHU3V4di1XdGUyMlhlNUtVOF9kcmUwQlU3UTlmVUFqakZxN3NNeTNrMzNNdXBSbFFwMWxIV3B1UzR3?oc=5",
 "src": "Bloomberg.com",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "MLQ.ai"
 ],
 "desc": "",
 "id": "9013b45b396a",
-"score": null,
-"read": "",
+"score": 3,
+"read": "Calls a December hike proportionate, endorsing priced tightening without urging more.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -143,12 +143,12 @@
 "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1d2X0ZzN1k4ZGxwNFBkeWRSSEtFaEczMHhOcl9PdUgxS1lhQWV0aFk0SUxWdUVrb3pMNnpaTWk1VlRqSW1uRnJVaDJ4Zk1oRjNycXpZM2lYb3VtNEV4SXlmc3RiaHl2QVpuVXNwajdVc1NpM1Q5QW5iWkFKSUd3OG5HR1V3WTZfTGlXRFBjRnhLQ0czbXc?oc=5",
 "src": "Breakingthenews.net",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "80c30c2e55ae",
-"score": null,
-"read": "",
+"score": 3,
+"read": "Repeats the ECB may hike again in December; confirms the signalled move.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -164,14 +164,14 @@
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNkVOZVFBaUk0QU9YRkZhUk5sWmdsb0VpeDJ3QjVtTEd1NzUwdFJfYTczajNQNW1vOWxlR292Qkw3MEF5Z1g2eWFoQjVEdmZ2QTc3U1A2NEFMM28tVm42TGR4bGI4a2RXWDZzcUJGZTU3Nlp2eFpvanExcnVhYkRrNWFmZUdHdHRRLW1rRnN6X2h6YUEwOFVrYVBaMUlSN0hmUXJHSGdB?oc=5",
 "src": "FXStreet",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
 "www.tmgm.com"
 ],
 "desc": "",
 "id": "1eaa6d779c6a",
-"score": null,
-"read": "",
+"score": -1,
+"read": "Growth to continue at a moderate pace; descriptive, no rate signal.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -187,17 +187,23 @@
 "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeWJFMTRQcUNFZXFNUVZNQlEtdXFHYU1pNjk0WFp4VWRvTVlnYUdkOGU3aDNUTF9IQnpxWklKYkxfODI2U3pUTmRQVndVMEdaTTRXUmhXdnZ1TEE1ZVpQNlZRVTZzZnM0TG5XM0pVNzR5dDhLY1J0eGdMSkwzSE54TW03VWNsOTNDdG5NbEtkVVloeWx6dEZfTW9MN3NSTFBwdnJyZVl3dnVuNjJ2RUt1TA?oc=5",
 "src": "Bloomberg.com",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "cdc8c07c0b02",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 1,
+"read": "Rules out debt cancellation and monetary financing for France; no new rate signal in this headline.",
+"sum": "Lane, in Le Monde, called a December quarter-point hike a proportionate response and said the ECB would only backstop France in a disorderly, unwarranted market panic.",
+"pts": [
+"Described a 25bp hike in December, to 2.75% on the deposit rate, as a measured response after the June and September hikes.",
+"Gave no guidance on moves beyond December.",
+"Warned higher energy costs could spread into food, goods and services prices; inflation eased to 3.7% in November.",
+"ECB would intervene in French bonds only in a disorderly and unwarranted panic; Paris must fix its budget credibility itself.",
+"Rejected Mélenchon's call for the ECB to cancel debt as a disaster that would undermine the 2% target."
+],
+"rr": "Reaffirms the December hike already signalled on Dec 2 and largely priced; 'proportionate' language and no comment on further moves add little to pricing for February and beyond. No support for a French spread backstop short of panic. Only news paraphrases were available.",
+"ev": "Interview, Le Monde",
+"basis": "reports",
 "drop": ""
 },
 {

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T11:37:01Z",
+ "built": "2026-12-08T11:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,21 +54,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 98,
+   "fetched": 100,
    "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
     "Raising Interest Rates Demonstrates The Fed\u2019s Ignorance Of Inflation",
     "U.S. Treasury Yields Little Changed as Market Ponders Fed\u2019s Rate Path Beyond Expected Hike",
-    "Inflation Expectations Defy Fed\u2019s Concerns",
     "What to Expect from the Fed\u2019s Last Meeting of 2026",
+    "Inflation Expectations Defy Fed\u2019s Concerns",
     "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
     "Treasury yields little changed ahead of Fed\u2019s December meeting",
+    "Inflation Expectations Defy Fed\u2019s Concerns",
     "Trump pressures his hand-picked Fed chair to lower interest rates",
-    "Fed's December Rate Hike Is Priced In. Projections for 2027 Are the Real Test",
-    "Gold and silver ease ahead of the Fed's final meeting of the year",
-    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes"
+    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
+    "The Fed's looming interest rate increase is the easy part. What comes next will be harder"
    ]
   },
   {
@@ -81,16 +81,16 @@
    "added": 15,
    "error": "",
    "near_misses": [
-    "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump Says the Housing Market Is \u2018Dead\u2019 Because of the Fed as He Calls for Rate Cuts",
-    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
-    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "\u2018The AI bubble topped\u2019: A Toronto trader warns the Fed could be hiking rates right into a recession",
     "As Fed Kicks Off Meeting Today, Trump Demands 'Giant' Rate Cut, But Most Expect Rate Increase and Ongoing High Mortgage Rates",
-    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike"
+    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
+    "Trump lashes out at Federal Reserve over interest rate hike expected this week"
    ]
   },
   {
@@ -98,10 +98,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 89,
+   "kept": 18,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB's next boss de Cos backs 'measured' tightening",
+    "Will the ECB Raise Interest Rates Again in 2027?",
+    "ECB\u2019s next president pressed on climate action",
+    "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
+    "ECB President nominee De Cos: Must monitor inflation situation very closely",
+    "De Cos Backed by European Lawmakers to Become ECB President",
+    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
+    "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics",
+    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs",
+    "ECB Leadership Change Puts Europe\u2019s Monetary Independence to the Test"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -129,7 +141,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
+   "fetched": 42,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -151,10 +163,22 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 35,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of Canada rate decision December 9: what time is it, and will rates go up?",
+    "Bank of Canada likely to push interest rates to 2.75% Wednesday as inflation fears loom",
+    "All signs point to Bank of Canada raising interest rates this week",
+    "Opinion: A more hawkish Bank of Canada for a more fragile world",
+    "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
+    "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
+    "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
+    "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent",
+    "Bank of Canada looks set for second consecutive rate hike",
+    "Bank of Canada seems set to hike interest rates Wednesday, economists say"
+   ]
   },
   {
    "id": "gn_snb",
@@ -317,7 +341,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
