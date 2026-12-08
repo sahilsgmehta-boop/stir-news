@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T13:07:00Z",
+ "built": "2026-12-08T13:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -18,7 +18,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 3,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": []
   },
@@ -56,19 +56,19 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 10,
+   "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
     "Inflation Expectations Defy Fed\u2019s Concerns",
-    "U.S. Treasury Yields Little Changed as Market Ponders Fed\u2019s Rate Path Beyond Expected Hike",
     "Raising Interest Rates Demonstrates The Fed\u2019s Ignorance Of Inflation",
     "What to Expect from the Fed\u2019s Last Meeting of 2026",
     "Inflation Expectations Defy Fed\u2019s Concerns",
     "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
     "Treasury yields little changed ahead of Fed\u2019s December meeting",
     "Gold rebound at risk as the Fed's 2027 outlook takes center stage",
+    "Trump pressures his hand-picked Fed chair to lower interest rates",
     "The Fed's looming interest rate increase is the easy part. What comes next will be harder"
    ]
   },
@@ -87,11 +87,11 @@
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
     "Trump Says the Housing Market Is \u2018Dead\u2019 Because of the Fed as He Calls for Rate Cuts",
+    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "As Fed Kicks Off Meeting Today, Trump Demands 'Giant' Rate Cut, But Most Expect Rate Increase and Ongoing High Mortgage Rates",
-    "\u2018The AI bubble topped\u2019: A Toronto trader warns the Fed could be hiking rates right into a recession",
-    "Trump lashes out at Federal Reserve over interest rate hike expected this week"
+    "\u2018The AI bubble topped\u2019: A Toronto trader warns the Fed could be hiking rates right into a recession"
    ]
   },
   {
@@ -164,11 +164,12 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 38,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
     "Bank of Canada rate decision December 9: what time is it, and will rates go up?",
     "Bank of Canada likely to push interest rates to 2.75% Wednesday as inflation fears loom",
     "All signs point to Bank of Canada raising interest rates this week",
@@ -177,8 +178,7 @@
     "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
     "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
     "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent",
-    "Bank of Canada looks set for second consecutive rate hike",
-    "Bank of Canada seems set to hike interest rates Wednesday, economists say"
+    "Bank of Canada looks set for second consecutive rate hike"
    ]
   },
   {
