@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T13:22:01Z",
+ "built": "2026-12-08T13:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 9,
+   "kept": 8,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -68,8 +68,8 @@
     "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
     "Treasury yields little changed ahead of Fed\u2019s December meeting",
     "Gold rebound at risk as the Fed's 2027 outlook takes center stage",
-    "Trump pressures his hand-picked Fed chair to lower interest rates",
-    "The Fed's looming interest rate increase is the easy part. What comes next will be harder"
+    "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+    "Trump pressures his hand-picked Fed chair to lower interest rates"
    ]
   },
   {
@@ -82,12 +82,12 @@
    "added": 15,
    "error": "",
    "near_misses": [
-    "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
-    "Trump Says the Housing Market Is \u2018Dead\u2019 Because of the Fed as He Calls for Rate Cuts",
     "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+    "Trump Says the Housing Market Is \u2018Dead\u2019 Because of the Fed as He Calls for Rate Cuts",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "As Fed Kicks Off Meeting Today, Trump Demands 'Giant' Rate Cut, But Most Expect Rate Increase and Ongoing High Mortgage Rates",
@@ -142,7 +142,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -152,8 +152,8 @@
     "Bailey urges City firms to turn tokenisation trials into markets",
     "Inflation expectations rise again, piling pressure on the Bank of England",
     "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
-    "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "Will the Bank of England raise interest rates before Christmas?",
+    "Markets price a December BoE hike, economists don't: can Bailey settle it?",
     "Bank of England targets faster mortgage settlements",
     "FCA and Bank of England launch joint tokenisation roadmap",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
@@ -343,7 +343,7 @@
    "ok": true,
    "fetched": 50,
    "kept": 18,
-   "added": 0,
+   "added": 1,
    "error": ""
   }
  ]
