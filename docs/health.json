@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T10:43:23Z",
+ "built": "2026-12-08T10:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,22 +54,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 93,
-   "kept": 7,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Treasury yields little changed ahead of Fed\u2019s December meeting",
-    "What to Expect from the Fed\u2019s Last Meeting of 2026",
-    "U.S. Treasury Yields Little Changed as Market Ponders Fed\u2019s Rate Path Beyond Expected Hike",
-    "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
-    "Trump pressures his hand-picked Fed chair to lower interest rates",
-    "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
-    "Fed's December Rate Hike Is Priced In. Projections for 2027 Are the Real Test",
-    "Gold and silver ease ahead of the Fed's final meeting of the year",
-    "Fed\u2019s Try to Sell Spine Surgeon\u2019s $7+ Million Home",
-    "Fed interest rate hike anticipated with inflation remaining stubbornly persistent"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -86,11 +74,11 @@
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump Says the Housing Market Is \u2018Dead\u2019 Because of the Fed as He Calls for Rate Cuts",
     "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
-    "Trump Said Fed Chairman Called Him to Laud Strong Economy",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "\u2018The AI bubble topped\u2019: A Toronto trader warns the Fed could be hiking rates right into a recession",
-    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound",
-    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike"
+    "Trump demands \u2018giant\u2019 Fed rate cut, days before an expected hike",
+    "Trump lashes out at Federal Reserve over interest rate hike expected this week",
+    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound"
    ]
   },
   {
@@ -98,8 +86,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 81,
-   "kept": 16,
+   "fetched": 85,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -109,9 +97,9 @@
     "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
     "ECB President nominee De Cos: Must monitor inflation situation very closely",
     "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics",
-    "ECB\u2019s next chief economist calls for \"worry-free inflation\"",
     "De Cos Backed by European Lawmakers to Become ECB President",
     "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
+    "ECB\u2019s next chief economist calls for \"worry-free inflation\"",
     "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs"
    ]
   },
@@ -120,8 +108,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
-   "kept": 18,
+   "fetched": 36,
+   "kept": 19,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -131,6 +119,7 @@
     "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
+    "ECB to intervene in French bond market only in case of panic: Lane",
     "ECB Likely to Raise Rates Again This Month"
    ]
   },
@@ -161,7 +150,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 33,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -174,8 +163,8 @@
     "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
     "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
     "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent",
-    "Bank of Canada seems set to hike interest rates Wednesday, economists say",
-    "Bank of Canada looks set for second consecutive rate hike"
+    "Bank of Canada looks set for second consecutive rate hike",
+    "Bank of Canada seems set to hike interest rates Wednesday, economists say"
    ]
   },
   {
@@ -183,11 +172,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 2,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": []
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
@@ -337,7 +325,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
