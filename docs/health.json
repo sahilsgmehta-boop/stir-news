@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T03:07:01Z",
+ "built": "2026-12-08T03:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,7 +54,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 81,
+   "fetched": 80,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -77,20 +77,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 59,
-   "added": 14,
+   "kept": 58,
+   "added": 13,
    "error": "",
    "near_misses": [
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "Trump Says Housing Market Is \u2018Dead\u2019 as He Calls for Fed Interest Rate Cuts",
+    "Trump insists Americans face no inflation and that the Fed killed the housing market\u2014calling for a \u2018giant\u2019 cut when Wall Street expects Warsh to hike",
     "\u2018The AI bubble topped\u2019: A Toronto trader warns the Fed could be hiking rates right into a recession",
     "Kevin Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void",
     "Trump slams Fed for housing slump as rate hike looms",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Trump lashes out at Federal Reserve over interest rate hike expected this week",
-    "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace"
+    "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+    "Morgan Stanley\u2019s Wilson Sees Fed Adding Fuel to Stocks Rebound"
    ]
   },
   {
@@ -98,14 +98,14 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 78,
-   "kept": 14,
+   "fetched": 77,
+   "kept": 15,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB's next boss de Cos backs 'measured' tightening",
-    "De Cos Backed by European Lawmakers to Become ECB President",
     "ECB\u2019s next president pressed on climate action",
+    "De Cos Backed by European Lawmakers to Become ECB President",
     "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
     "ECB President nominee De Cos: Must monitor inflation situation very closely",
     "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs",
@@ -140,17 +140,29 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 34,
+   "kept": 2,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "UBS sees Bank of England raising rates in December as market pressure builds",
+    "Right time to examine Bank of England\u2019s remit",
+    "Inflation expectations rise again, piling pressure on the Bank of England",
+    "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
+    "FCA and Bank of England launch joint tokenisation roadmap",
+    "Will the Bank of England raise interest rates before Christmas?",
+    "BoE Governor Unveils Tokenisation Roadmap: UK Targets Digitally Native Government Bonds by 2027",
+    "FCA and Bank of England unveil tokenisation roadmap",
+    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "Markets price a December BoE hike, economists don't: can Bailey settle it?"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 34,
    "kept": 0,
    "added": 0,
    "error": "",
