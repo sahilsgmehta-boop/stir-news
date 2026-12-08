@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T11:22:00Z",
+ "built": "2026-12-08T11:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -54,16 +54,16 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 97,
+   "fetched": 98,
    "kept": 7,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Raising Interest Rates Demonstrates The Fed\u2019s Ignorance Of Inflation",
+    "U.S. Treasury Yields Little Changed as Market Ponders Fed\u2019s Rate Path Beyond Expected Hike",
     "Inflation Expectations Defy Fed\u2019s Concerns",
     "What to Expect from the Fed\u2019s Last Meeting of 2026",
     "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
-    "U.S. Treasury Yields Little Changed as Market Ponders Fed\u2019s Rate Path Beyond Expected Hike",
     "Treasury yields little changed ahead of Fed\u2019s December meeting",
     "Trump pressures his hand-picked Fed chair to lower interest rates",
     "Fed's December Rate Hike Is Priced In. Projections for 2027 Are the Real Test",
@@ -98,22 +98,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 88,
-   "kept": 17,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "ECB's next boss de Cos backs 'measured' tightening",
-    "Will the ECB Raise Interest Rates Again in 2027?",
-    "ECB\u2019s next president pressed on climate action",
-    "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
-    "ECB President nominee De Cos: Must monitor inflation situation very closely",
-    "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics",
-    "De Cos Backed by European Lawmakers to Become ECB President",
-    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
-    "ECB\u2019s next chief economist calls for \"worry-free inflation\"",
-    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -125,13 +113,13 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "ECB to intervene in French bond market only in case of panic: Lane",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
     "ECB likely to need a rate hike at upcoming meeting, says Moulin",
+    "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
     "ECB will likely need to hike rates at upcoming meeting, says Moulin",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
+    "ECB to intervene in French bond market only in case of panic: Lane",
     "ECB Says It Will Act on French Bonds Only in Panic",
     "ECB Likely to Raise Rates Again This Month"
    ]
@@ -141,7 +129,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 41,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -163,22 +151,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada rate decision December 9: what time is it, and will rates go up?",
-    "Bank of Canada likely to push interest rates to 2.75% Wednesday as inflation fears loom",
-    "All signs point to Bank of Canada raising interest rates this week",
-    "Opinion: A more hawkish Bank of Canada for a more fragile world",
-    "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
-    "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
-    "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week",
-    "Markets Raise Bank of Canada Rate Hike Expectations to 86 Percent",
-    "Bank of Canada looks set for second consecutive rate hike",
-    "Bank of Canada seems set to hike interest rates Wednesday, economists say"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
@@ -189,7 +165,9 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "US Dollar strengthens against Swiss Franc as Fed-SNB policy decisions approach"
+   ]
   },
   {
    "id": "ft_cb",
@@ -339,7 +317,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
