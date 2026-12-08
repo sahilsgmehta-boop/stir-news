@@ -13649,6 +13649,40 @@
    "basis": "reports",
    "at": "2026-12-07T20:48:00Z",
    "by": "claude"
+  },
+  "21674bdf8c59": {
+   "drop": "recap",
+   "why": "Lone tovima item linking to Lagarde's Oct 1 La Croix interview; no Dec 7 remarks found",
+   "at": "2026-12-08T07:05:00Z",
+   "by": "claude"
+  },
+  "7af5599f12ac": {
+   "drop": "not a remark",
+   "why": "Succession story: Lagarde picked to head the WEF",
+   "at": "2026-12-08T07:05:00Z",
+   "by": "claude"
+  },
+  "b6e0318712c5": {
+   "drop": "not a remark",
+   "why": "BofA analyst view on Fed hikes and the dollar, not a policymaker",
+   "at": "2026-12-08T07:05:00Z",
+   "by": "claude"
+  },
+  "28b54cd84929": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Rules out a no-strings TPI backstop for France; no new signal on the rate path.",
+   "sum": "Lane says ECB intervention to support French bonds would not be justified unless France has a sound budget plan.",
+   "pts": [
+    "Any ECB bond intervention for France depends on France presenting a sound budgetary plan.",
+    "Signals the TPI is no unconditional backstop for French spreads.",
+    "No new comment on the December rate decision reported in the headline."
+   ],
+   "rr": "Little direct effect on ECB rate pricing; his Dec 2 call for a December hike stands. Conditional backstop may keep OAT-Bund spreads under pressure. Only news paraphrases were available.",
+   "ev": "Interview, Le Monde",
+   "basis": "reports",
+   "at": "2026-12-08T07:05:00Z",
+   "by": "claude"
   }
  }
 }
