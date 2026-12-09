@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T19:22:00Z",
+ "built": "2026-12-09T19:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -38,7 +38,7 @@
    "ok": true,
    "fetched": 30,
    "kept": 1,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
@@ -77,12 +77,12 @@
     "The Fed\u2019s Consumer Protection Division Needs Oversight",
     "Return of the 'black box'? Fed's next dot plot could be its last",
     "Why AI May Be the Fed's Big Economic Blind Spot",
-    "The Fed just hiked interest rates. Here\u2019s how much that will add to your credit card bill",
     "What to Expect from the Fed\u2019s Decision on Interest Rates Today",
     "These inflation numbers will be key to the Fed\u2019s interest-rate hikes in 2027. Here\u2019s what to know.",
     "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
-    "What Fed\u2019s Looming Rate Hike Means for US Property Market",
-    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight"
+    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
+    "The Fed just hiked interest rates. Here\u2019s how much that will add to your credit card bill",
+    "What Fed\u2019s Looming Rate Hike Means for US Property Market"
    ]
   },
   {
@@ -92,18 +92,18 @@
    "ok": true,
    "fetched": 100,
    "kept": 63,
-   "added": 16,
+   "added": 15,
    "error": "",
    "near_misses": [
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "\u2018Very Unfair!\u2019: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
     "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
     "Fed poised to unveil rate hike, updated policymakers' projections",
     "Word of the year: Fed edition",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Trump says he received phone call from Warsh ahead of Fed meeting",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
     "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorro",
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Wall Street sees the Fed walking a tightrope on rates after hikes"
    ]
   },
@@ -113,8 +113,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 87,
-   "kept": 34,
-   "added": 0,
+   "kept": 36,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Climate policy role of governments, not central banks, says next ECB chief",
@@ -152,21 +152,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 2,
+   "fetched": 43,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Will the Bank of England Keep Raising Interest Rates Next Year?",
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
     "Bank of England will stop raising rates after December: UBS",
-    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "Bailey urges City firms to turn tokenisation trials into markets",
-    "Bank of England targets faster mortgage settlements",
-    "FCA and Bank of England launch joint tokenisation roadmap",
     "Sterling eyes fourth straight day of gains ahead of Fed rate call",
     "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
-    "ClearToken secures first Bank of England CCP authorisation in 12 years"
+    "ClearToken secures first Bank of England CCP authorisation in 12 years",
+    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "Bailey urges City firms to turn tokenisation trials into markets",
+    "FCA and Bank of England launch joint tokenisation roadmap",
+    "British Pound weakens below 1.3000, Fed rate decision looms"
    ]
   },
   {
@@ -196,7 +196,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 4,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -355,7 +355,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
