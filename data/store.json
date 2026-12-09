@@ -79,7 +79,8 @@
 "Global Banking & Finance Review",
 "Euronext Markets: Real-time Stock Market Data | live",
 "CNA",
-"UA.NEWS"
+"UA.NEWS",
+"CNBC TV18"
 ],
 "desc": "",
 "id": "ef0c2fbda562",
@@ -167,7 +168,9 @@
 "src": "24/7 Wall St.",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Yahoo Finance"
+],
 "desc": "",
 "id": "0f992ec887e5",
 "score": null,
