@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T19:42:48Z",
+ "built": "2026-12-09T19:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -70,19 +70,19 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 12,
-   "added": 0,
+   "kept": 13,
+   "added": 3,
    "error": "",
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+    "The Fed\u2019s Consumer Protection Division Needs Oversight",
     "Return of the 'black box'? Fed's next dot plot could be its last",
     "Why AI May Be the Fed's Big Economic Blind Spot",
     "What to Expect from the Fed\u2019s Decision on Interest Rates Today",
     "These inflation numbers will be key to the Fed\u2019s interest-rate hikes in 2027. Here\u2019s what to know.",
     "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
-    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
     "Watch Fed\u2019s Inflation Expectation \u2018Pretty Nasty': JPMorgan\u2019s Michele",
-    "What Fed\u2019s Looming Rate Hike Means for US Property Market",
+    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
     "The Fed just hiked interest rates. Here\u2019s how much that will add to your credit card bill"
    ]
   },
@@ -92,20 +92,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
+   "kept": 60,
    "added": 15,
    "error": "",
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "\u2018Very Unfair!\u2019: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
     "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
+    "Fed raises rates, sees more to come in '27",
     "Fed raises rates despite Trump call to cut, sees multiple hikes in '27",
     "Fed poised to unveil rate hike, updated policymakers' projections",
     "Word of the year: Fed edition",
-    "The Fed moved from holds to hikes in 2026 under Kevin Warsh",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
-    "Wall Street sees the Fed walking a tightrope on rates after hikes"
+    "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut",
+    "Kevin Warsh's Fed Just Raised Rates After a Month of Job Losses, Only the Third Time Since 1982. Here's What History Says Comes Next for a 66-Year-Old's $500,00",
+    "Trump says he received phone call from Warsh ahead of Fed meeting"
    ]
   },
   {
@@ -113,8 +113,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 86,
-   "kept": 36,
+   "fetched": 85,
+   "kept": 35,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -125,9 +125,9 @@
     "Bundesbank's Nagel sees euro area inflation peaking in early 2027, WiWo reports",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
-    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs",
     "Lagarde asks for \u201ccrypto agility\u201d in the face of the new risks of AI and the digital euro",
-    "European Parliament backs Hern\u00e1ndez de Cos as next ECB president"
+    "European Parliament backs Hern\u00e1ndez de Cos as next ECB president",
+    "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics"
    ]
   },
   {
@@ -153,22 +153,10 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Will the Bank of England Keep Raising Interest Rates Next Year?",
-    "Bank of England predicted to follow Federal Reserve with interest rate hike",
-    "Bank of England will stop raising rates after December: UBS",
-    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
-    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
-    "ClearToken secures first Bank of England CCP authorisation in 12 years",
-    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "Bailey urges City firms to turn tokenisation trials into markets",
-    "FCA and Bank of England launch joint tokenisation roadmap",
-    "British Pound weakens below 1.3000, Fed rate decision looms"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
@@ -184,12 +172,12 @@
     "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
     "Bank of Canada Hikes to 2.75%, Says It\u2019s Positioned to Handle Risks Ahead",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
+    "Opinion: The Bank of Canada should be in no rush to raise rates again",
     "Bank of Canada's Governor Says There Are Reasons To Be \"Optimistic\" on A Trade Deal With The US",
     "Bank of Canada hikes rates, says it is well placed to manage risks",
-    "Bank of Canada raises key interest rate to 2.75%, offers few hints of path ahead",
+    "Pause predicted as Bank of Canada sets \u2018higher bar\u2019 for further rate hikes",
     "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
-    "Stocks Rise in Toronto After Bank of Canada\u2019s \u2018Dovish Hike\u2019",
-    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks"
+    "Stocks Rise in Toronto After Bank of Canada\u2019s \u2018Dovish Hike\u2019"
    ]
   },
   {
@@ -284,11 +272,11 @@
    "id": "boe",
    "name": "Bank of England news",
    "kind": "official",
-   "ok": true,
-   "fetched": 50,
-   "kept": 13,
-   "added": 7,
-   "error": ""
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "feed returned no items"
   },
   {
    "id": "ecb_blog",
@@ -304,11 +292,11 @@
    "id": "boe_sp",
    "name": "Bank of England speeches",
    "kind": "official",
-   "ok": true,
-   "fetched": 50,
-   "kept": 36,
-   "added": 28,
-   "error": ""
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "feed returned no items"
   },
   {
    "id": "boc",
@@ -356,7 +344,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
