@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T07:37:01Z",
+ "built": "2026-12-09T07:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -64,12 +64,12 @@
    "near_misses": [
     "Trump aide emailed Fed\u2019s board urging lower rates",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
-    "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
     "Gold edges down as traders brace for Fed's final rate decision of the year",
+    "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
     "Word of the year: Fed edition",
     "Gold and Inflation Put the Fed's Interest Rate Dot Plot in Focus",
-    "\u2018Take your 5%\u2019: Why the market may keep moving into bonds through the Fed's next rate hike",
     "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
+    "\u2018Take your 5%\u2019: Why the market may keep moving into bonds through the Fed's next rate hike",
     "Jim Cramer Warns the Fed's Expected Rate Hike Won't Fix US Inflation",
     "Can Gold sustain its rebound as markets brace for the Fed's 2027 outlook?"
    ]
@@ -79,10 +79,22 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 55,
+   "added": 15,
+   "error": "",
+   "near_misses": [
+    "Word of the year: Fed edition",
+    "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
+    "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorro",
+    "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
+    "Federal Reserve likely to raise rates to keep up inflation fight",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+    "Trump says Fed chief Kevin Warsh called to praise U.S. economy"
+   ]
   },
   {
    "id": "gn_ecb",
@@ -90,15 +102,15 @@
    "kind": "news",
    "ok": true,
    "fetched": 83,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB's next boss de Cos backs 'measured' tightening",
-    "ECB\u2019s next president pressed on climate action",
     "De Cos Backed by European Lawmakers to Become ECB President",
-    "Christine Lagarde is right not to stand to be French president",
+    "ECB\u2019s next president pressed on climate action",
     "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
+    "Christine Lagarde is right not to stand to be French president",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
     "ECB President nominee De Cos: Must monitor inflation situation very closely",
@@ -111,14 +123,13 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 29,
    "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB to intervene in French bond market only in case of panic: Lane",
     "European Central Bank would help France only in market panic, chief economist says",
-    "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB Says It Will Act on French Bonds Only in Panic"
    ]
@@ -128,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 43,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -139,10 +150,10 @@
     "Bank of England will stop raising rates after December: UBS",
     "Right time to examine Bank of England\u2019s remit",
     "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
-    "FCA and Bank of England launch joint tokenisation roadmap",
+    "Bailey urges City firms to turn tokenisation trials into markets",
     "Inflation expectations rise again, piling pressure on the Bank of England",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "Bailey urges City firms to turn tokenisation trials into markets"
+    "FCA and Bank of England launch joint tokenisation roadmap"
    ]
   },
   {
