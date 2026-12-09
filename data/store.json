@@ -1,6 +1,48 @@
 {
 "items": [
 {
+"t": "2026-12-09T10:07:19Z",
+"bank": "Fed",
+"speaker": "Warsh",
+"hl": "LIVE: Fed Chair Kevin Warsh speaks after interest rate decision meeting",
+"url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSE1qWXlmYkV0YUJNalhPM3E5cjBKT25FVDVKeVk4Z29ROWNYM2RkMFhQM04zd2JWaUEyUnRtY3ZJTWgycEVBVWNEWVpfWGdQVDRZaEd1aE9yMzN2SnlnMmpGaEJTMm0zY0NPWGxuVVN6ZE5aN0FGbjJMTVd1OFRQejF0SmVQMS14YjhuTXJtakRZQ3pOR1FBZlRHNE15UGNPbWpWamE2RFNpN0tSS3M5LWF6SGNYYXhta2l1aXhCbENZb3pCZ1ZPdEcyeER0aDU1VXBFRjlneEY2TDVsZThzQmxxSmJoOVVQTXJsVVFfV2VGRXpVYnVfd3Y1SWh2MGw4TGl5bmgteE8?oc=5",
+"src": "Shoreline Media Group",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "2fbda49675d8",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-09T10:05:00Z",
+"bank": "ECB",
+"speaker": "Lagarde",
+"hl": "Lagarde: ECB well positioned to respond",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN3cwSTRFNHoyaTJSeENwQ21nMElURzB4dzlmYzR5bEsxRDBpQ2d3dXhRaFFNeDk5anhCYTRacUd0V1NDWkU1SDMxdllvYVVVQkIxdnU5YXItbjktSDQ1S25MYUpNcXVFbUs3VG5ZQjZfc21MZnRScEE2ekc0UFF5ODJaOFk2bFp3QXhNWQ?oc=5",
+"src": "Breakingthenews.net",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "4c43f0999c73",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-09T09:52:06Z",
 "bank": "ECB",
 "speaker": "Vujcic",
@@ -34,7 +76,8 @@
 "Reuters",
 "Global Banking & Finance Review",
 "Euronext Markets: Real-time Stock Market Data | live",
-"CNA"
+"CNA",
+"UA.NEWS"
 ],
 "desc": "",
 "id": "ef0c2fbda562",
@@ -56,7 +99,9 @@
 "src": "Bloomberg.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Yahoo! Finance Canada"
+],
 "desc": "",
 "id": "ad67aa4b10d0",
 "score": null,
