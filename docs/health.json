@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T18:07:01Z",
+ "built": "2026-12-09T18:22:02Z",
  "sources": [
   {
    "id": "il_cb",
@@ -69,7 +69,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -80,9 +80,9 @@
     "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
     "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
     "What Fed\u2019s Looming Rate Hike Means for US Property Market",
-    "These inflation numbers will be key to the Fed\u2019s interest-rate hikes in 2027. Here\u2019s what to know.",
     "Homebuyer applications slip as brokers await the Fed's verdict",
-    "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier."
+    "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier.",
+    "These inflation numbers will be key to the Fed\u2019s interest-rate hikes in 2027. Here\u2019s what to know."
    ]
   },
   {
@@ -112,11 +112,12 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 89,
+   "fetched": 93,
    "kept": 35,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Climate policy role of governments, not central banks, says next ECB chief",
     "Christine Lagarde is right not to stand to be French president",
     "ECB's next boss de Cos backs 'measured' tightening",
     "De Cos Backed by European Lawmakers to Become ECB President",
@@ -125,8 +126,7 @@
     "Bundesbank's Nagel sees euro area inflation peaking in early 2027, WiWo reports",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "ECB President nominee De Cos: Must monitor inflation situation very closely",
-    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
-    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs"
+    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus"
    ]
   },
   {
@@ -134,31 +134,39 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 31,
+   "kept": 18,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
+    "European Central Bank would help France only in market panic, chief economist says",
+    "ECB to intervene in French bond market only in case of panic: Lane",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
+    "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
+    "ECB Says It Will Act on French Bonds Only in Panic"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
-   "kept": 1,
-   "added": 0,
+   "fetched": 44,
+   "kept": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Will the Bank of England Keep Raising Interest Rates Next Year?",
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
     "Bank of England will stop raising rates after December: UBS",
-    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
-    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
-    "ClearToken secures first Bank of England CCP authorisation in 12 years",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
     "Bailey urges City firms to turn tokenisation trials into markets",
+    "Bank of England targets faster mortgage settlements",
     "FCA and Bank of England launch joint tokenisation roadmap",
-    "British Pound weakens below 1.3000, Fed rate decision looms"
+    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
+    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
+    "ClearToken secures first Bank of England CCP authorisation in 12 years"
    ]
   },
   {
@@ -166,7 +174,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 90,
+   "fetched": 94,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -347,7 +355,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
