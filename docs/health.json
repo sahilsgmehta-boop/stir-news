@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T17:52:00Z",
+ "built": "2026-12-09T18:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -75,8 +75,8 @@
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Return of the 'black box'? Fed's next dot plot could be its last",
-    "What to Expect from the Fed\u2019s Decision on Interest Rates Today",
     "Why AI May Be the Fed's Big Economic Blind Spot",
+    "What to Expect from the Fed\u2019s Decision on Interest Rates Today",
     "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
     "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
     "What Fed\u2019s Looming Rate Hike Means for US Property Market",
@@ -112,7 +112,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 90,
+   "fetched": 89,
    "kept": 35,
    "added": 0,
    "error": "",
@@ -134,25 +134,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
-   "kept": 18,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
-    "European Central Bank would help France only in market panic, chief economist says",
-    "ECB to intervene in French bond market only in case of panic: Lane",
-    "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
-    "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
-    "ECB Says It Will Act on French Bonds Only in Panic"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 42,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -174,12 +166,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 83,
+   "fetched": 90,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of Canada hikes rates, says it is well placed to manage risks",
+    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "Stocks Rise in Toronto After Bank of Canada\u2019s \u2018Dovish Hike\u2019",
     "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks",
     "Bank of Canada's Governor Says There Are Reasons To Be \"Optimistic\" on A Trade Deal With The US",
@@ -187,8 +180,7 @@
     "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
     "Bank of Canada raises key rate to 2.75%; higher prices predicted",
     "Bank of Canada Hikes to 2.75%, Says It\u2019s Positioned to Handle Risks Ahead",
-    "Bank of Canada Governor Sees December CPI \"A Little\" Lower Than November; CPI for November Out Next Monday",
-    "Bank of Canada governor to speak after key rate announcement"
+    "Bank of Canada Governor Sees December CPI \"A Little\" Lower Than November; CPI for November Out Next Monday"
    ]
   },
   {
@@ -196,10 +188,16 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Swiss National Bank Is Set to End 2026 on More Hawkish Footing",
+    "US Dollar strengthens against Swiss Franc as Fed-SNB policy decisions approach",
+    "SNB Group opens dedicated SME center in Riyadh",
+    "Swiss Franc weakens against US Dollar ahead of Fed-SNB policy decisions"
+   ]
   },
   {
    "id": "ft_cb",
