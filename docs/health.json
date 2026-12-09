@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T04:07:00Z",
+ "built": "2026-12-09T04:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 4,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -50,9 +50,7 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": [
-    "Investors are anxious ahead of the Federal Reserve\u2019s interest-rate decision. These charts show why."
-   ]
+   "near_misses": []
   },
   {
    "id": "gn_fed",
@@ -70,10 +68,10 @@
     "Word of the year: Fed edition",
     "Gold and Inflation Put the Fed's Interest Rate Dot Plot in Focus",
     "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
+    "Can Gold sustain its rebound as markets brace for the Fed's 2027 outlook?",
+    "Fed\u2019s Final Rate Decision Of 2026: 25 Bps Rate Hike \u2018Almost Certain\u2019, Say Retail Traders In A Poll",
     "Gold edges down as traders brace for Fed's final rate decision of the year",
-    "Inflation Expectations Defy Fed's Concerns - RIA",
-    "FSU finance expert available for interviews on The Fed\u2019s 2027 economic outlook",
-    "Treasury yields edge higher ahead of Fed\u2019s December meeting"
+    "Inflation Expectations Defy Fed's Concerns - RIA"
    ]
   },
   {
@@ -88,9 +86,9 @@
    "near_misses": [
     "Word of the year: Fed edition",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
+    "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorro",
-    "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Federal Reserve likely to raise rates to keep up inflation fight",
     "The Federal Reserve is poised to hike interest rates for the second time this year",
@@ -103,7 +101,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 85,
+   "fetched": 81,
    "kept": 16,
    "added": 0,
    "error": "",
@@ -116,8 +114,8 @@
     "De Cos Backed by European Lawmakers to Become ECB President",
     "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
     "ECB President nominee De Cos: Must monitor inflation situation very closely",
-    "65 experts call on ECB\u2019s de Cos to advance with a reign of cleaner monetary policy",
-    "Christine Lagarde Named New World Economic Forum Chief"
+    "Christine Lagarde Named New World Economic Forum Chief",
+    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs"
    ]
   },
   {
@@ -162,7 +160,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -176,7 +174,7 @@
     "Bank of Canada expected to announce new interest rate hike",
     "Macquarie Bank Expects Bank of Canada to Hike Rates on Wednesday, Three More Times in 2027",
     "Bank of Canada rate decision December 9: what time is it, and will rates go up?",
-    "Bank of Canada likely to push interest rates higher Wednesday to keep inflation within target range"
+    "Bank of Canada to hike again despite muted inflation"
    ]
   },
   {
@@ -342,7 +340,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
