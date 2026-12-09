@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T07:52:01Z",
+ "built": "2026-12-09T08:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -20,7 +20,9 @@
    "kept": 2,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "FOMC preview: Is the bar set too high for the dollar?"
+   ]
   },
   {
    "id": "cnbc",
@@ -64,12 +66,12 @@
    "near_misses": [
     "Trump aide emailed Fed\u2019s board urging lower rates",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
-    "Gold edges down as traders brace for Fed's final rate decision of the year",
     "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
+    "Gold edges down as traders brace for Fed's final rate decision of the year",
     "Word of the year: Fed edition",
     "Gold and Inflation Put the Fed's Interest Rate Dot Plot in Focus",
-    "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
     "\u2018Take your 5%\u2019: Why the market may keep moving into bonds through the Fed's next rate hike",
+    "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
     "Jim Cramer Warns the Fed's Expected Rate Hike Won't Fix US Inflation",
     "Can Gold sustain its rebound as markets brace for the Fed's 2027 outlook?"
    ]
@@ -80,8 +82,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 55,
-   "added": 15,
+   "kept": 54,
+   "added": 14,
    "error": "",
    "near_misses": [
     "Word of the year: Fed edition",
@@ -101,8 +103,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 83,
-   "kept": 16,
+   "fetched": 85,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -114,8 +116,8 @@
     "Will the ECB Raise Interest Rates Again in 2027?",
     "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
     "ECB President nominee De Cos: Must monitor inflation situation very closely",
-    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs",
-    "Next ECB chief backs joint debt for EU projects, tells debt-laden member states to fix their own finances"
+    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
+    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs"
    ]
   },
   {
@@ -123,13 +125,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 30,
    "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB to intervene in French bond market only in case of panic: Lane",
     "European Central Bank would help France only in market panic, chief economist says",
+    "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB Says It Will Act on French Bonds Only in Panic"
    ]
@@ -139,7 +142,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 42,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -161,15 +164,15 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 45,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
     "Bank of Canada interest rate announcement",
-    "Bank of Canada has \u2018bad and worse\u2019 options on interest rates, experts say",
     "The Bank of Canada \u2013 emboldened with its new economic model \u2013 is about to make another bad policy mistake",
+    "Bank of Canada has \u2018bad and worse\u2019 options on interest rates, experts say",
     "All signs point to Bank of Canada raising interest rates this week",
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "Macquarie Bank Expects Bank of Canada to Hike Rates on Wednesday, Three More Times in 2027",
@@ -341,7 +344,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
