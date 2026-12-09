@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T20:07:00Z",
+ "built": "2026-12-09T20:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 15,
-   "added": 3,
+   "added": 0,
    "error": ""
   },
   {
@@ -68,20 +68,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 14,
+   "kept": 13,
    "added": 2,
    "error": "",
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+    "The Fed\u2019s Consumer Protection Division Needs Oversight",
     "Return of the 'black box'? Fed's next dot plot could be its last",
     "Why AI May Be the Fed's Big Economic Blind Spot",
-    "Federal Reserve raises rates again, with another hike expected in January",
     "What to Expect from the Fed\u2019s Decision on Interest Rates Today",
-    "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments",
-    "Watch Fed\u2019s Inflation Expectation \u2018Pretty Nasty': JPMorgan\u2019s Michele",
-    "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
+    "Federal Reserve raises rates again, with another hike expected in January",
+    "What the Fed\u2019s New Dot Plot Looks Like After Its December Meeting",
     "The Fed just hiked interest rates. Here\u2019s how much that will add to your credit card bill",
-    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight"
+    "These inflation numbers will be key to the Fed\u2019s interest-rate hikes in 2027. Here\u2019s what to know.",
+    "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments"
    ]
   },
   {
@@ -90,18 +90,18 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
-   "added": 12,
+   "kept": 54,
+   "added": 10,
    "error": "",
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "\u2018Very Unfair!\u2019: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
+    "Fed raises rates by quarter percentage point, sees multiple hikes next year",
     "Warsh Says He Did Not Receive Emails From White House",
     "Fed raises rates, sees more to come in '27",
-    "Fed poised to unveil rate hike, updated policymakers' projections",
-    "Fed raises rates despite Trump call to cut, sees multiple hikes in '27",
+    "Kevin Warsh's Fed Just Raised Rates After a Month of Job Losses, Only the Third Time Since 1982. Here's What History Says Comes Next for a 66-Year-Old's $500,00",
     "Federal Reserve ignores Trump's demands, raises interest rate and signals more hikes",
-    "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
+    "Fed raises rates despite Trump call to cut, sees multiple hikes in '27",
     "Fed Hikes Rates Again and Signals More Increases Are Likely",
     "Trump says he received phone call from Warsh ahead of Fed meeting"
    ]
@@ -140,9 +140,9 @@
    "near_misses": [
     "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
     "ECB to intervene in French bond market only in case of panic: Lane",
-    "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "European Central Bank would help France only in market panic, chief economist says",
     "ECB policymakers warn of inflation spike if Iran war lasts",
+    "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB Says It Will Act on French Bonds Only in Panic"
    ]
   },
@@ -152,7 +152,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 42,
-   "kept": 1,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -164,8 +164,8 @@
     "ClearToken secures first Bank of England CCP authorisation in 12 years",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
     "Bailey urges City firms to turn tokenisation trials into markets",
-    "FCA and Bank of England launch joint tokenisation roadmap",
-    "British Pound weakens below 1.3000, Fed rate decision looms"
+    "British Pound weakens below 1.3000, Fed rate decision looms",
+    "Bank of England Convenes Systemic Resilience Council With 20 Major Firms on AI and Post-Quantum Cyber Risks"
    ]
   },
   {
@@ -184,9 +184,9 @@
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "Opinion: The Bank of Canada should be in no rush to raise rates again",
     "Bank of Canada's Governor Says There Are Reasons To Be \"Optimistic\" on A Trade Deal With The US",
-    "Bank of Canada hikes rates, says it is well placed to manage risks",
-    "Pause predicted as Bank of Canada sets \u2018higher bar\u2019 for further rate hikes",
     "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
+    "Pause predicted as Bank of Canada sets \u2018higher bar\u2019 for further rate hikes",
+    "Bank of Canada hikes rates, says it is well placed to manage risks",
     "Stocks Climb in Toronto After \u2018Dovish Hike\u2019 From Bank of Canada"
    ]
   },
@@ -354,7 +354,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
