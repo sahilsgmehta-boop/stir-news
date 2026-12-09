@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T15:37:00Z",
+ "built": "2026-12-09T15:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -70,19 +70,19 @@
    "ok": true,
    "fetched": 100,
    "kept": 11,
-   "added": 0,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Return of the 'black box'? Fed's next dot plot could be its last",
+    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
+    "What to Expect from the Fed\u2019s Decision on Interest Rates Today",
     "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier.",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
-    "What to Expect from the Fed\u2019s Decision on Interest Rates Today",
+    "Return of the 'black box'? Fed's next dot plot could be its last",
     "Trump steps up pressure for rate cut in email to Fed officials",
     "Homebuyer applications slip as brokers await the Fed's verdict",
-    "What Fed\u2019s Looming Rate Hike Means for US Property Market",
-    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
-    "Return of the 'black box'? Fed's next dot plot could be its last"
+    "What Fed\u2019s Looming Rate Hike Means for US Property Market"
    ]
   },
   {
@@ -91,7 +91,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 59,
    "added": 14,
    "error": "",
    "near_misses": [
@@ -104,7 +104,7 @@
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
-    "Federal Reserve likely to raise rates to keep up inflation fight"
+    "Trump says he received phone call from Warsh ahead of Fed meeting"
    ]
   },
   {
@@ -112,10 +112,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 92,
+   "kept": 32,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Christine Lagarde is right not to stand to be French president",
+    "ECB's next boss de Cos backs 'measured' tightening",
+    "De Cos Backed by European Lawmakers to Become ECB President",
+    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
+    "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
+    "Bundesbank's Nagel sees euro area inflation peaking in early 2027, WiWo reports",
+    "Will the ECB Raise Interest Rates Again in 2027?",
+    "ECB President nominee De Cos: Must monitor inflation situation very closely",
+    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
+    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -140,7 +152,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 42,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -162,20 +174,38 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 53,
+   "kept": 2,
+   "added": 1,
+   "error": "",
+   "near_misses": [
+    "Bank of Canada hikes rates, says it is well placed to manage risks",
+    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks",
+    "Bank of Canada raises key interest rate to 2.75%, offers few hints of path ahead",
+    "Bank of Canada's Policy Decision Press Conference With Governor Macklem, Senior Deputy Governor Carolyn Rogers Starts",
+    "Bank of Canada raises interest rate to 2.75%",
+    "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
+    "Bank of Canada Raises Interest Rate to 2.75 Per cent",
+    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
+    "Bank of Canada widely expected to lift rates to 2.75%",
+    "Stocks Climb in Toronto After \u2018Dovish Hike\u2019 From Bank of Canada"
+   ]
   },
   {
    "id": "gn_snb",
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Swiss National Bank Is Set to End 2026 on More Hawkish Footing",
+    "US Dollar strengthens against Swiss Franc as Fed-SNB policy decisions approach",
+    "SNB Group opens dedicated SME center in Riyadh",
+    "Swiss Franc weakens against US Dollar ahead of Fed-SNB policy decisions"
+   ]
   },
   {
    "id": "ft_cb",
