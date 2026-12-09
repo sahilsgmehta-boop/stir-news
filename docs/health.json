@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T18:52:01Z",
+ "built": "2026-12-09T19:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,8 +7,8 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 9,
-   "added": 0,
+   "kept": 12,
+   "added": 3,
    "error": ""
   },
   {
@@ -17,18 +17,18 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 7,
+   "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Federal Reserve rate decision: A 25 basis point rate hike, as expected",
     "The full statement from the December 2026 Bank of Canada rate decision",
     "Bank of Canada hike rates by 25 basis points, as expected",
     "Bank of Canada preview: A hike is priced in. Can USDCAD break out of the red box?",
     "Morning Kickstart \u2014 Fed and Bank of Canada set to hike as markets look to 2027",
     "investingLive European session wrap: Dollar holds steady, tech jitters linger as Fed looms",
     "Gold futures have recovered ahead of the Fed. Should prop traders be buying?",
-    "Dollar holds steady ahead of the Fed but USD/JPY keeps pushing its luck",
-    "Ethereum rejects a key resistance as further recovery hinges on the Fed. What to watch?"
+    "Dollar holds steady ahead of the Fed but USD/JPY keeps pushing its luck"
    ]
   },
   {
@@ -102,9 +102,9 @@
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Wall Street sees the Fed walking a tightrope on rates after hikes"
+    "Wall Street sees the Fed walking a tightrope on rates after hikes",
+    "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorro"
    ]
   },
   {
@@ -112,7 +112,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 86,
+   "fetched": 85,
    "kept": 33,
    "added": 0,
    "error": "",
@@ -134,17 +134,25 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 31,
+   "kept": 18,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
+    "ECB to intervene in French bond market only in case of panic: Lane",
+    "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
+    "European Central Bank would help France only in market panic, chief economist says",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
+    "ECB Says It Will Act on French Bonds Only in Panic"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -166,20 +174,20 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
+   "fetched": 99,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of Canada hikes rates, says it is well placed to manage risks",
+    "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "Stocks Rise in Toronto After Bank of Canada\u2019s \u2018Dovish Hike\u2019",
-    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks",
     "Bank of Canada's Governor Says There Are Reasons To Be \"Optimistic\" on A Trade Deal With The US",
     "Bank of Canada hikes rates, says it is well placed to manage risks",
     "Bank of Canada raises key interest rate to 2.75%, offers few hints of path ahead",
     "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
-    "Bank of Canada raises key rate to 2.75%; higher prices predicted",
+    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks",
     "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
    ]
   },
@@ -347,7 +355,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
