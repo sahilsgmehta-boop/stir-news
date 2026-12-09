@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T08:52:00Z",
+ "built": "2026-12-09T09:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -68,10 +68,10 @@
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
     "Gold edges down as traders brace for Fed's final rate decision of the year",
     "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
     "Word of the year: Fed edition",
     "Gold and Inflation Put the Fed's Interest Rate Dot Plot in Focus",
     "Jim Cramer Warns the Fed's Expected Rate Hike Won't Fix US Inflation",
-    "\u2018Take your 5%\u2019: Why the market may keep moving into bonds through the Fed's next rate hike",
     "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
     "Can Gold sustain its rebound as markets brace for the Fed's 2027 outlook?"
    ]
@@ -82,7 +82,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 53,
+   "kept": 54,
    "added": 14,
    "error": "",
    "near_misses": [
@@ -93,9 +93,9 @@
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorro",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "The Federal Reserve is poised to hike interest rates for the second time this year",
     "Federal Reserve likely to raise rates to keep up inflation fight",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
-    "Trump says Fed chief Kevin Warsh called to praise U.S. economy"
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
    ]
   },
   {
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 81,
+   "fetched": 84,
    "kept": 17,
    "added": 0,
    "error": "",
@@ -142,17 +142,29 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 40,
+   "kept": 2,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Will the Bank of England Keep Raising Interest Rates Next Year?",
+    "Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
+    "UBS sees Bank of England raising rates in December as market pressure builds",
+    "Bank of England will stop raising rates after December: UBS",
+    "Right time to examine Bank of England\u2019s remit",
+    "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
+    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "FCA and Bank of England launch joint tokenisation roadmap",
+    "Inflation expectations rise again, piling pressure on the Bank of England",
+    "Bailey urges City firms to turn tokenisation trials into markets"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 45,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -161,12 +173,12 @@
     "Bank of Canada interest rate announcement",
     "The Bank of Canada \u2013 emboldened with its new economic model \u2013 is about to make another bad policy mistake",
     "Bank of Canada has \u2018bad and worse\u2019 options on interest rates, experts say",
-    "All signs point to Bank of Canada raising interest rates this week",
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "Macquarie Bank Expects Bank of Canada to Hike Rates on Wednesday, Three More Times in 2027",
     "Bank of Canada expected to announce new interest rate hike",
     "Bank of Canada rate decision December 9: what time is it, and will rates go up?",
-    "Bank of Canada likely to push interest rates higher Wednesday to keep inflation within target range"
+    "Bank of Canada likely to push interest rates higher Wednesday to keep inflation within target range",
+    "Bank of Canada Rate Decision: Why Economists Expect a Hike to 2.75% This Week"
    ]
   },
   {
@@ -332,7 +344,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
