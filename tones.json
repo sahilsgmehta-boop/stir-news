@@ -13879,6 +13879,103 @@
    "why": "FOMC pricing preview",
    "at": "2026-12-09T06:48:18Z",
    "by": "claude"
+  },
+  "99460105a892": {
+   "drop": "not a remark",
+   "why": "FOMC preview ahead of the Dec 9 decision",
+   "at": "2026-12-09T11:58:00Z",
+   "by": "claude"
+  },
+  "0f992ec887e5": {
+   "drop": "not a remark",
+   "why": "Trump criticism of the Fed and decision preview, not Warsh's words",
+   "at": "2026-12-09T11:58:00Z",
+   "by": "claude"
+  },
+  "6a8189769841": {
+   "drop": "not a remark",
+   "why": "Gold market wrap ahead of FOMC",
+   "at": "2026-12-09T11:58:00Z",
+   "by": "claude"
+  },
+  "2fbda49675d8": {
+   "drop": "not a remark",
+   "why": "Livestream listing posted before the Dec 9 press conference",
+   "at": "2026-12-09T11:58:00Z",
+   "by": "claude"
+  },
+  "8709f64f7676": {
+   "drop": "recap",
+   "why": "Lone JournalArta item restating Vujcic's Dec 8 Euronews remarks",
+   "at": "2026-12-09T11:58:00Z",
+   "by": "claude"
+  },
+  "05b7347da911": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Says measured approach has ECB well placed and markets understand it; no push beyond priced hike.",
+   "sum": "Lagarde says the ECB's measured response to the prolonged energy shock leaves it well placed, and markets understand how it proceeds ahead of next week's meeting.",
+   "pts": [
+    "The ECB is well positioned after a measured response to an energy crisis that has lasted longer than expected.",
+    "Markets understand how the ECB proceeds; framework guidance has replaced explicit forward guidance.",
+    "December decision will draw on new staff projections reflecting the energy situation.",
+    "Says she has never had a call from a European leader on policy; fiscal dominance must not be an option.",
+    "Digital euro holdings will be capped at about EUR 3,000 per person to protect bank deposits.",
+    "Confirms she leaves the ECB in February 2027."
+   ],
+   "rr": "Endorses current pricing without adding urgency: consistent with the 25bp December hike priced, but offers nothing to extend hike bets into 2027. Only news paraphrases were available.",
+   "ev": "Interview, Financial Times",
+   "basis": "reports",
+   "at": "2026-12-09T11:58:00Z",
+   "by": "claude"
+  },
+  "ad67aa4b10d0": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Measured rate response leaves ECB well placed; no extra hawkish push.",
+   "lead": "05b7347da911",
+   "at": "2026-12-09T11:58:00Z",
+   "by": "claude"
+  },
+  "ef0c2fbda562": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Digital euro holding cap; no rate signal.",
+   "lead": "05b7347da911",
+   "at": "2026-12-09T11:58:00Z",
+   "by": "claude"
+  },
+  "4c43f0999c73": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "ECB well positioned to respond; reinforces measured, priced path.",
+   "lead": "05b7347da911",
+   "at": "2026-12-09T11:58:00Z",
+   "by": "claude"
+  },
+  "5d4997ec6870": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Cautious, well-calibrated energy-shock response; no push beyond priced hike.",
+   "lead": "05b7347da911",
+   "at": "2026-12-09T11:58:00Z",
+   "by": "claude"
+  },
+  "7cd1590ffe45": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Bundesbank chief again says another hike may be needed, backing December and keeping more open.",
+   "sum": "Nagel tells Wirtschaftswoche the ECB may need to raise rates again, reinforcing his case for a December hike with inflation still too high.",
+   "pts": [
+    "Says the ECB may need another interest rate hike.",
+    "Repeats his line that inflation remains too high.",
+    "Follows Dec 7 remarks that a hike next week should surprise no one."
+   ],
+   "rr": "Reinforces the 25bp December hike already priced and keeps some 2027 tightening in play; mild hawkish nudge for the front end. Only news paraphrases were available.",
+   "ev": "Interview, Wirtschaftswoche",
+   "basis": "reports",
+   "at": "2026-12-09T11:58:00Z",
+   "by": "claude"
   }
  }
 }
