@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T12:22:00Z",
+ "built": "2026-12-09T12:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -18,7 +18,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 6,
-   "added": 2,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Gold futures have recovered ahead of the Fed. Should prop traders be buying?",
@@ -53,8 +53,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 10,
-   "kept": 0,
-   "added": 0,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Trump reportedly emailed Fed board members \u2014 but there\u2019s still one line he hasn\u2019t crossed"
@@ -131,18 +131,26 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 31,
+   "kept": 18,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB to intervene in French bond market only in case of panic: Lane",
+    "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
+    "ECB\u2019s next president pressed on climate action",
+    "European Central Bank would help France only in market panic, chief economist says",
+    "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
+    "ECB Says It Will Act on French Bonds Only in Panic"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
-   "kept": 1,
+   "fetched": 42,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -152,10 +160,10 @@
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
     "Right time to examine Bank of England\u2019s remit",
     "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
-    "Bailey urges City firms to turn tokenisation trials into markets",
+    "ClearToken secures first Bank of England CCP authorisation in 12 years",
     "UBS Expects Bank of England Rate Hike in December Amid Market Pressure",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "Will the Bank of England raise interest rates before Christmas?"
+    "Bailey urges City firms to turn tokenisation trials into markets"
    ]
   },
   {
@@ -171,7 +179,7 @@
     "Bank of Canada widely expected to lift rates to 2.75%",
     "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
     "Bank of Canada interest rate announcement",
-    "Bank of Canada widely expected to lift rates to 2.75%",
+    "Bank of Canada Expected to Raise Policy Rate to 2.75%, Adopt More Hawkish Tone, SocGen Says",
     "Bank of Canada has \u2018bad and worse\u2019 options on interest rates, experts say",
     "Bank of Canada expected to announce new interest rate hike",
     "Bank of Canada rate decision December 9: what time is it, and will rates go up?",
@@ -344,7 +352,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
