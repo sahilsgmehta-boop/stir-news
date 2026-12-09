@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T17:22:01Z",
+ "built": "2026-12-09T17:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,8 +56,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 10,
-   "kept": 0,
-   "added": 0,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": [
     "These inflation numbers will be key to the Fed\u2019s interest-rate hikes in 2027. Here\u2019s what to know."
@@ -70,19 +70,19 @@
    "ok": true,
    "fetched": 100,
    "kept": 11,
-   "added": 0,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Return of the 'black box'? Fed's next dot plot could be its last",
     "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
     "What to Expect from the Fed\u2019s Decision on Interest Rates Today",
+    "Why AI May Be the Fed's Big Economic Blind Spot",
     "What Fed\u2019s Looming Rate Hike Means for US Property Market",
-    "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier.",
     "These inflation numbers will be key to the Fed\u2019s interest-rate hikes in 2027. Here\u2019s what to know.",
     "Homebuyer applications slip as brokers await the Fed's verdict",
-    "Trump steps up pressure for rate cut in email to Fed officials",
-    "US stocks drift as the countdown ticks toward the Federal Reserve\u2019s announcement on interest rates"
+    "PODCAST: The Fed's Next Move",
+    "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier."
    ]
   },
   {
@@ -91,8 +91,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 59,
-   "added": 14,
+   "kept": 61,
+   "added": 15,
    "error": "",
    "near_misses": [
     "\u2018Very Unfair!\u2019: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
@@ -100,10 +100,10 @@
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
     "Wall Street sees the Fed walking a tightrope on rates after hikes",
     "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
+    "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump says Fed chief Kevin Warsh called to praise U.S. economy",
-    "Federal Reserve likely to raise rates to keep up inflation fight",
     "Trump says he received phone call from Warsh ahead of Fed meeting"
    ]
   },
@@ -112,7 +112,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 91,
+   "fetched": 90,
    "kept": 35,
    "added": 0,
    "error": "",
@@ -152,7 +152,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -174,12 +174,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 76,
+   "fetched": 87,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Stocks Climb in Toronto After \u2018Dovish Hike\u2019 From Bank of Canada",
+    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
+    "Stocks Rise in Toronto After Bank of Canada\u2019s \u2018Dovish Hike\u2019",
     "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks",
     "Bank of Canada's Governor Says There Are Reasons To Be \"Optimistic\" on A Trade Deal With The US",
     "Bank of Canada raises key interest rate to 2.75%, offers few hints of path ahead",
@@ -187,8 +188,7 @@
     "Bank of Canada Hikes to 2.75%, Says It\u2019s Positioned to Handle Risks Ahead",
     "Bank of Canada Governor Sees December CPI \"A Little\" Lower Than November; CPI for November Out Next Monday",
     "Bank of Canada's Policy Decision Press Conference With Governor Macklem, Senior Deputy Governor Carolyn Rogers Starts",
-    "Bank of Canada interest rate announcement",
-    "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide"
+    "Bank of Canada interest rate announcement"
    ]
   },
   {
