@@ -1,17 +1,17 @@
 {
 "items": [
 {
-"t": "2026-12-09T11:21:04Z",
+"t": "2026-12-09T11:31:00Z",
 "bank": "ECB",
 "speaker": "Nagel",
-"hl": "Bundesbank president Nagel says the ECB may need another rate hike, according to Wirtschaftswoche",
-"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRkpDT2pEN1dJOGk4eEhGRzFHVXpVTE5SZEtXREU1TmIwV3pYMzFyTXo3LTZEQkFkZHNLS2lsWWRzMU0zcllMckFHZDU2X3dIT2pZeXQ2T3VNMkFDQU5JVG1zVVpuQ0p4dFU1LUhsQVF4Q3kwVGg1aTNNVTZMWWZpZ2tVNFM2OUxGVl9iNjVVY2hLcUhHbXU5cnh4S2VaV3AwZHN5ZzYzajJ1RmUxM2QxWE10d2RJZmV4OVNvdklkazRMYmdMQUw5bjdUNkk4LWdBc29Xd0NlOVVSejJtcUk1RU9nQQ?oc=5",
-"src": "marketscreener.com",
+"hl": "ECB's Joachim Nagel signals another interest rate hike as inflation risks remain elevated",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXRvSVQ3OFd6VkxYaUV3TU9RendKYlRVbFhCcTFpandaOEZuYmFKWVdRNjdra1V3cUxhQ01KNmh4YlFoampMcHJFdFJuSjBWOWdhZ3NXMkRaM0tKU3hWY2ZVQzBCWnlkcW56blB5cG03QWVBblgxRDZyRlVvc0RMSkNaM2NkcGNNcGpyY2VQLWtkVlVZQjkzbGg0UTJiWk5tQnR0RHdwUXFDTmNSTDRNWm1fNnl5UWlHTHR2eExnbDB2cnh2OG9hZ293?oc=5",
+"src": "Business Upturn",
 "tier": "comment",
 "tone": "",
 "also": [],
 "desc": "",
-"id": "7cd1590ffe45",
+"id": "197e8bcfcfc8",
 "score": null,
 "read": "",
 "sum": "",
@@ -22,6 +22,55 @@
 "drop": ""
 },
 {
+"t": "2026-12-09T11:30:00Z",
+"bank": "ECB",
+"speaker": "Nagel",
+"hl": "ECB's Nagel: Further rate hikes may be needed",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNG4yeVh0eDBuVi04VDJONmVYQXd5OUpxMmZueFBsVzh1UEFhX2JqVmt4V3VkV0p2eXdDbjBsbFpLSGY2Y1FUMGtsa05Tc2s3Y2oxcXRYUHNWS2xvTUNrVmRLV2ROSm9GNDRyVzdoYTlUenA0MzRUbHBaUnk1c3ZxU29jZnA2VkpwT0Nrbmc4Z3NDYkpX?oc=5",
+"src": "Breakingthenews.net",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "601b5faabe24",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-09T11:21:04Z",
+"bank": "ECB",
+"speaker": "Nagel",
+"hl": "Bundesbank president Nagel says the ECB may need another rate hike, according to Wirtschaftswoche",
+"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRkpDT2pEN1dJOGk4eEhGRzFHVXpVTE5SZEtXREU1TmIwV3pYMzFyTXo3LTZEQkFkZHNLS2lsWWRzMU0zcllMckFHZDU2X3dIT2pZeXQ2T3VNMkFDQU5JVG1zVVpuQ0p4dFU1LUhsQVF4Q3kwVGg1aTNNVTZMWWZpZ2tVNFM2OUxGVl9iNjVVY2hLcUhHbXU5cnh4S2VaV3AwZHN5ZzYzajJ1RmUxM2QxWE10d2RJZmV4OVNvdklkazRMYmdMQUw5bjdUNkk4LWdBc29Xd0NlOVVSejJtcUk1RU9nQQ?oc=5",
+"src": "marketscreener.com",
+"tier": "comment",
+"tone": "hawk",
+"also": [
+"FXStreet",
+"www.tmgm.com"
+],
+"desc": "",
+"id": "7cd1590ffe45",
+"score": 4,
+"read": "Bundesbank chief again says another hike may be needed, backing December and keeping more open.",
+"sum": "Nagel tells Wirtschaftswoche the ECB may need to raise rates again, reinforcing his case for a December hike with inflation still too high.",
+"pts": [
+"Says the ECB may need another interest rate hike.",
+"Repeats his line that inflation remains too high.",
+"Follows Dec 7 remarks that a hike next week should surprise no one."
+],
+"rr": "Reinforces the 25bp December hike already priced and keeps some 2027 tightening in play; mild hawkish nudge for the front end. Only news paraphrases were available.",
+"ev": "Interview, Wirtschaftswoche",
+"basis": "reports",
+"drop": ""
+},
+{
 "t": "2026-12-09T10:38:28Z",
 "bank": "ECB",
 "speaker": "Lagarde",
@@ -29,12 +78,12 @@
 "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYUNHZG9yLXc2QXp2YzVWWlBzN2RJUmhyMGpNNWpETU1rdUF3MXBaSC1fMk1abmE3X0ZocTRPdGlZTVoteVNqYXIzTElCbFctQjMyU25zSjlNS3FDcERDTkI4OXRHYTl0UmhDR0NqRUlGV3lNOGxHMTV5ZWxqdmFRVG5xdWVTR0R2LV9ZbndpMkpQMW9yMjBnaEJ3MFVQLW9RX1pDd2hjSEpuNFhpdlA3bzdSb1dQX2RTUTdfNVRGS3dEM1R3VGt3QnV30gHPAUFVX3lxTE1pUVVGeEdhUGUxU1FDS29wQmN1UHBxS2VSR2pVZkRmandXcjVTdVpEWEY4OGl1Y1kzQjB5QVVFMTdLU2ZvZVNpUHBLaGZaZWdGaFBadlMwNDdLZDA1Z19BWUZCX3JDblowV2JPaTRFQlJWZ1JBTnU4ODB5eFVBS3NHN1N2OVE2dVBqT0hhM2h3cVUtbkp1T0Jxa01PYzVqQkxua3kzU3NZUVNtV19QamVPR2hnclVrQ1kxbDAwMU1TeTVaa29xYVdWaG1yVE9NMA?oc=5",
 "src": "Demócrata",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "5d4997ec6870",
-"score": null,
-"read": "",
+"score": -1,
+"read": "Cautious, well-calibrated energy-shock response; no push beyond priced hike.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -63,7 +112,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-09T10:05:00Z",
@@ -73,12 +122,12 @@
 "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN3cwSTRFNHoyaTJSeENwQ21nMElURzB4dzlmYzR5bEsxRDBpQ2d3dXhRaFFNeDk5anhCYTRacUd0V1NDWkU1SDMxdllvYVVVQkIxdnU5YXItbjktSDQ1S25MYUpNcXVFbUs3VG5ZQjZfc21MZnRScEE2ekc0UFF5ODJaOFk2bFp3QXhNWQ?oc=5",
 "src": "Breakingthenews.net",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "4c43f0999c73",
-"score": null,
-"read": "",
+"score": -1,
+"read": "ECB well positioned to respond; reinforces measured, priced path.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -105,7 +154,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-09T09:36:51Z",
@@ -115,7 +164,7 @@
 "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLUwxblRrVXlJcWt5ZUhoRTdOTzR1SG9RZ05OWnRJT2ZqV1psaTl3QnNXQk9iWFlHeDVOUHhoY2NxNXE3RUZ1dldidW54QWtOR0JyOW83Z3AtYkRtaFZJakNtTkpNbVNmNkJtZC1aUmEyV1hUejlPVUs2QUg2WXhUUGd6T1E1NktpUHFZUWlWZndDZ0JqWTc2enNVYUFLbG1DdXFFNEpaRndvWGstNWtES2RKR0pvbEF2bEl4OUN6d3cwV0h5?oc=5",
 "src": "StreetInsider",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
 "Reuters",
 "Global Banking & Finance Review",
@@ -126,8 +175,8 @@
 ],
 "desc": "",
 "id": "ef0c2fbda562",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Digital euro holding cap; no rate signal.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -143,15 +192,15 @@
 "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXB2TmctYUVoelhwMzVsTk5kNm8xb3k1QjBKTExuRU1kTkc3UWI1d1l3Uy1ZZ3JmYlMtaHdOcU9HUUJjYXBSZVd4eWE0TFlIcHBwek5PUFl4SVpwZGo4Y0JnOTNnMXN1c1VwNlhON1d4STR4RXlNcTBmejNqQ2tCNkxHYkRpRWdMQmJkeGpOWF9tUTdwVE5RQWlUOW9JS0ZRSlBfM3MycTdOa2JaSklleG5OLUJrdw?oc=5",
 "src": "Bloomberg.com",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
 "Yahoo! Finance Canada",
 "Yahoo Finance"
 ],
 "desc": "",
 "id": "ad67aa4b10d0",
-"score": null,
-"read": "",
+"score": -1,
+"read": "Measured rate response leaves ECB well placed; no extra hawkish push.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -178,7 +227,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-09T09:18:20Z",
@@ -188,17 +237,24 @@
 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV3JDdnItWmNZS2VXRHBTSXZ3T2d2TDFTODNaNWJHODBrVWJPRnM1amV0ejJNYUxlSHV2Mlc1bVVMemNwNWhraGF1dG1pems1TXc5NU5fODVSbW1RZXFVSkttb09aWFpqNDA2OUM0d29odXg2STFpNVRQbHgtbnRMV2NiWFNfM2Rxekk2dW11UHI3d9IBlwFBVV95cUxOOFlTX0Q1aFpLSXpiV2pycnJpQUxyUGZqVTdmVWNxc0VPVmZNQjQ0a0JnbGNUSU1FQlFTSmptYlVqNlV6bE1jcmlfaDVtSld4amFYamF0MjZEeDRtTi0tM0lsTUdNclUzaWNlUmtvTmNnVm5HSG5uaG1oZHVsRlAtS0hNSmxWXzh1Q3EwcWx2YWoxUy1rYm5F?oc=5",
 "src": "Forex Factory",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "05b7347da911",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": -1,
+"read": "Says measured approach has ECB well placed and markets understand it; no push beyond priced hike.",
+"sum": "Lagarde says the ECB's measured response to the prolonged energy shock leaves it well placed, and markets understand how it proceeds ahead of next week's meeting.",
+"pts": [
+"The ECB is well positioned after a measured response to an energy crisis that has lasted longer than expected.",
+"Markets understand how the ECB proceeds; framework guidance has replaced explicit forward guidance.",
+"December decision will draw on new staff projections reflecting the energy situation.",
+"Says she has never had a call from a European leader on policy; fiscal dominance must not be an option.",
+"Digital euro holdings will be capped at about EUR 3,000 per person to protect bank deposits.",
+"Confirms she leaves the ECB in February 2027."
+],
+"rr": "Endorses current pricing without adding urgency: consistent with the 25bp December hike priced, but offers nothing to extend hike bets into 2027. Only news paraphrases were available.",
+"ev": "Interview, Financial Times",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -222,7 +278,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-09T08:56:03Z",
@@ -243,7 +299,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-09T05:40:43Z",
