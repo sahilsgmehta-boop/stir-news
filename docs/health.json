@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T12:07:00Z",
+ "built": "2026-12-09T12:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,10 +17,12 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 4,
-   "added": 0,
+   "kept": 6,
+   "added": 2,
    "error": "",
    "near_misses": [
+    "Gold futures have recovered ahead of the Fed. Should prop traders be buying?",
+    "Dollar holds steady ahead of the Fed but USD/JPY keeps pushing its luck",
     "Ethereum rejects a key resistance as further recovery hinges on the Fed. What to watch?",
     "Gold chart of the day: Can the Fed unlock a run towards $4,000?",
     "FOMC preview: Is the bar set too high for the dollar?"
@@ -64,7 +66,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 9,
+   "kept": 8,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -74,8 +76,8 @@
     "Return of the 'black box'? Fed's next dot plot could be its last",
     "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier.",
     "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
+    "What Fed\u2019s Looming Rate Hike Means for US Property Market",
     "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
-    "What Fed\u2019s looming rate hike means for your mortgage",
     "Word of the year: Fed edition",
     "Gold and Inflation Put the Fed's Interest Rate Dot Plot in Focus"
    ]
@@ -86,7 +88,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 55,
+   "kept": 56,
    "added": 14,
    "error": "",
    "near_misses": [
@@ -107,9 +109,9 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 31,
-   "added": 1,
+   "fetched": 99,
+   "kept": 33,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Christine Lagarde is right not to stand to be French president",
@@ -129,25 +131,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
-   "kept": 18,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "ECB\u2019s next president pressed on climate action",
-    "ECB to intervene in French bond market only in case of panic: Lane",
-    "European Central Bank would help France only in market panic, chief economist says",
-    "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
-    "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
-    "ECB Says It Will Act on French Bonds Only in Panic"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 40,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -158,10 +152,10 @@
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
     "Right time to examine Bank of England\u2019s remit",
     "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
+    "Bailey urges City firms to turn tokenisation trials into markets",
     "UBS Expects Bank of England Rate Hike in December Amid Market Pressure",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "FCA and Bank of England launch joint tokenisation roadmap",
-    "Inflation expectations rise again, piling pressure on the Bank of England"
+    "Will the Bank of England raise interest rates before Christmas?"
    ]
   },
   {
@@ -169,7 +163,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 40,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -350,7 +344,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
