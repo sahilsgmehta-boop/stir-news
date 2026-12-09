@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T03:52:00Z",
+ "built": "2026-12-09T04:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,8 +7,8 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 3,
-   "added": 0,
+   "kept": 4,
+   "added": 1,
    "error": ""
   },
   {
@@ -17,7 +17,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 1,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": []
@@ -82,16 +82,16 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 54,
-   "added": 14,
+   "kept": 55,
+   "added": 15,
    "error": "",
    "near_misses": [
     "Word of the year: Fed edition",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorro",
     "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
-    "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorro",
     "Federal Reserve likely to raise rates to keep up inflation fight",
     "The Federal Reserve is poised to hike interest rates for the second time this year",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
@@ -113,10 +113,10 @@
     "Christine Lagarde is right not to stand to be French president",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
-    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
     "De Cos Backed by European Lawmakers to Become ECB President",
+    "The owl has landed: Europe\u2019s new bank chief is no Draghi or Lagarde",
     "ECB President nominee De Cos: Must monitor inflation situation very closely",
-    "De Cos Says He\u2019s Ready to Act Decisively on Inflation at ECB",
+    "65 experts call on ECB\u2019s de Cos to advance with a reign of cleaner monetary policy",
     "Christine Lagarde Named New World Economic Forum Chief"
    ]
   },
@@ -162,7 +162,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 43,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -171,12 +171,12 @@
     "Bank of Canada interest rate announcement",
     "The Bank of Canada \u2013 emboldened with its new economic model \u2013 is about to make another bad policy mistake",
     "Bank of Canada has \u2018bad and worse\u2019 options on interest rates, experts say",
-    "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "All signs point to Bank of Canada raising interest rates this week",
+    "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
     "Bank of Canada expected to announce new interest rate hike",
     "Macquarie Bank Expects Bank of Canada to Hike Rates on Wednesday, Three More Times in 2027",
     "Bank of Canada rate decision December 9: what time is it, and will rates go up?",
-    "Bank of Canada to hike again despite muted inflation"
+    "Bank of Canada likely to push interest rates higher Wednesday to keep inflation within target range"
    ]
   },
   {
@@ -342,7 +342,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 18,
    "added": 0,
    "error": ""
   }
