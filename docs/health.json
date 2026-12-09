@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T15:07:01Z",
+ "built": "2026-12-09T15:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 7,
-   "added": 2,
+   "added": 0,
    "error": ""
   },
   {
@@ -68,10 +68,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 10,
+   "added": 1,
+   "error": "",
+   "near_misses": [
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+    "Return of the 'black box'? Fed's next dot plot could be its last",
+    "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier.",
+    "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
+    "What to Expect from the Fed\u2019s Decision on Interest Rates Today",
+    "Trump steps up pressure for rate cut in email to Fed officials",
+    "US stocks drift as the countdown ticks toward the Federal Reserve\u2019s announcement on interest rates",
+    "What Fed\u2019s Looming Rate Hike Means for US Property Market",
+    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
+    "Return of the 'black box'? Fed's next dot plot could be its last"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -101,7 +113,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 96,
-   "kept": 31,
+   "kept": 32,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -112,9 +124,9 @@
     "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
     "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
     "Bundesbank's Nagel sees euro area inflation peaking in early 2027, WiWo reports",
+    "Bundesbank president Nagel says euro area inflation could peak in the first quarter of 2027, according to Wirtschaftswoche",
     "Will the ECB Raise Interest Rates Again in 2027?",
-    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
-    "ECB President nominee De Cos: Must monitor inflation situation very closely"
+    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus"
    ]
   },
   {
@@ -140,7 +152,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 43,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -162,21 +174,21 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 42,
    "kept": 1,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
+    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks",
     "Bank of Canada Hikes to 2.75%, Sees Neutral Stance Appropriate",
-    "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
+    "Bank of Canada hikes rates, says it is well placed to manage risks",
     "Bank of Canada raises interest rate to 2.75%",
-    "Bank of Canada Governor's Opening Statement Says Inflation \"Is Too High\"",
-    "Bank of Canada governor to speak after key rate announcement",
+    "Bank of Canada's Governor Says Still Sees Economic Growth Picking Up in 2027",
     "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
     "Bank of Canada raises key interest rate to 2.75%, offers few hints of path ahead",
     "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
-    "Bank of Canada widely expected to lift rates to 2.75%",
-    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices"
+    "Bank of Canada raises key interest rate for second time in a row",
+    "Bank of Canada widely expected to lift rates to 2.75%"
    ]
   },
   {
@@ -184,7 +196,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 6,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
    "error": "",
