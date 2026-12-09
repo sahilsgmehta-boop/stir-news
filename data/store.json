@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-09T19:17:00Z",
+"bank": "Fed",
+"speaker": "",
+"hl": "Here is what changed in the new Fed statement",
+"url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+"src": "CNBC Economy",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
+"id": "afbd815b8d68",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-09T19:00:15Z",
 "bank": "Fed",
 "speaker": "",
@@ -633,7 +654,9 @@
 "src": "JournalArta",
 "tier": "comment",
 "tone": "neutral",
-"also": [],
+"also": [
+"PrimeXBT"
+],
 "desc": "",
 "id": "285f88c8c4e5",
 "score": 0,
