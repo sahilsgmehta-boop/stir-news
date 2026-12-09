@@ -49,7 +49,7 @@
    "note": "All nine MPC members vote at every meeting. Nov 5: hiked to 4.00% by 8-1, Mann voting for 50bp. Views below lean on each member's own explanation in the November minutes plus later remarks."
   },
   "BoC": {
-   "rate": "2.50%",
+   "rate": "2.75%",
    "meetings": [
     "2026-12-09",
     "2027-01-27",
@@ -61,7 +61,7 @@
     "2027-10-27",
     "2027-12-08"
    ],
-   "note": "The Governing Council decides by consensus and publishes no individual votes, so everyone counts as deciding. Hiked to 2.50% on Oct 28; the summary of deliberations said further hikes may be needed. Macklem will not seek a second term (ends June 2027)."
+   "note": "The Governing Council decides by consensus and publishes no individual votes, so everyone counts as deciding. Hiked 25bp to 2.75% on Dec 9 (second straight hike) and dropped October's line that further hikes could be needed; Macklem says the rate is mid-way in the neutral zone. Macklem will not seek a second term (ends June 2027)."
   },
   "SNB": {
    "rate": "0.00%",
@@ -1597,13 +1597,13 @@
     "2026": true,
     "2027": true
    },
-   "stance": "lean hawk",
+   "stance": "centre",
    "next": {
-    "call": "hold or +25",
+    "call": "hold",
     "how": "implied",
-    "note": "Nov 24: oil costs will reach consumers and keep inflation persistent into 2027; a hike stays on the table, but a temporary shock can be looked through.",
-    "quote": "signals rate hike risk as Oil shock fuels inflation",
-    "qsrc": "headline (FXStreet), Nov 24"
+    "note": "Dec 9: after hiking to 2.75%, said a rate in the middle of the neutral zone positions policy well to manage risks; the statement dropped the further-hikes line.",
+    "quote": "positions monetary policy well to manage the risks ahead",
+    "qsrc": "press conference (Reuters), Dec 9"
    },
    "following": {
     "call": "",
@@ -1612,15 +1612,15 @@
    "path": {
     "total": "",
     "by": "",
-    "note": "No predetermined path; the policy rate is still low enough not to restrain growth."
+    "note": "Dec 9: rate now mid-way in the neutral zone; no further path given, pass-through of producer and import prices is the risk."
    },
-   "view": "Inflation set to stay persistent as oil costs pass through, with spillover into 2027; the renewed framework allows a sooner, more forceful response to large persistent shocks.",
-   "shift": "",
-   "last": "2026-11-24",
-   "ev": "Speech and press conference on the renewed policy framework",
+   "view": "Says 2.75% sits in the middle of the neutral zone and leaves policy well placed; inflation is too high but energy has eased and pass-through timing is uncertain.",
+   "shift": "Less hawkish: from a hike on the table (Nov 24) to no tightening bias after the Dec 9 hike.",
+   "last": "2026-12-09",
+   "ev": "Rate decision press conference",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-11-25"
+   "asof": "2026-12-09"
   },
   "BoC|Rogers": {
    "votes": {

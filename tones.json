@@ -13976,6 +13976,152 @@
    "basis": "reports",
    "at": "2026-12-09T11:58:00Z",
    "by": "claude"
+  },
+  "e912f4ed6d4a": {
+   "drop": "not a remark",
+   "why": "Oil market wrap mentioning the FOMC",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "4b67572017ed": {
+   "drop": "not a remark",
+   "why": "Crypto market commentary",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "2c5922a8b134": {
+   "drop": "not a remark",
+   "why": "Stock market column on Fed decision day",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "ac231f940613": {
+   "drop": "not a remark",
+   "why": "Explainer on the dot plot",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "85e9120f5861": {
+   "drop": "not a remark",
+   "why": "BoC decision preview",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "cc9e63466ad0": {
+   "drop": "not a remark",
+   "why": "CNBC Fed Survey commentary on Warsh",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "12a5ad8ff9da": {
+   "drop": "not a remark",
+   "why": "Fed decision preview",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "86da5bbc2374": {
+   "drop": "not a remark",
+   "why": "Market preview citing Trump pressure on Warsh",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "df198770609e": {
+   "drop": "not a remark",
+   "why": "Preview on possible dissents; Warsh in blackout",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "601b5faabe24": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Nagel says further ECB hikes may be needed, backing a December move.",
+   "lead": "7cd1590ffe45",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "197e8bcfcfc8": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Nagel signals another hike as inflation risks stay elevated.",
+   "lead": "7cd1590ffe45",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "f1f9fa487639": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Daily wrap relays Nagel saying the ECB may need another hike.",
+   "lead": "7cd1590ffe45",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "285f88c8c4e5": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Digital euro design versus stablecoins; nothing on the rate path.",
+   "lead": "05b7347da911",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "43b3ed9952b3": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Delivered the expected 25bp hike but dropped the line that more hikes could be needed.",
+   "sum": "The Bank of Canada hiked 25bp to 2.75%, as expected, and dropped its October guidance that further increases could be needed.",
+   "pts": [
+    "Overnight rate raised 25bp to 2.75%, the second straight hike; Bank Rate 3%, deposit rate 2.70%.",
+    "Lower energy prices have improved the near-term inflation outlook.",
+    "Elevated producer and import price inflation is expected to push consumer prices up in coming months.",
+    "Q3 growth of 2.2% was in line with projections; global growth described as resilient.",
+    "The removal of stimulus is framed as limiting the risk that energy costs spread to broader prices."
+   ],
+   "rr": "The hike was fully priced; dropping the tightening bias raises the bar for January and supports a pause. Weighs on the April 2027 hike priced in the curve. Only news paraphrases were available.",
+   "ev": "Rate decision statement",
+   "basis": "reports",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "f3d416637143": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Expected hike, but the statement no longer says further increases may be needed.",
+   "lead": "43b3ed9952b3",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "e2de8630f045": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Statement text: 25bp hike to 2.75% with the tightening bias removed.",
+   "lead": "43b3ed9952b3",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "904d50b89fef": {
+   "tone": "neutral",
+   "score": -2,
+   "read": "Macklem says a rate mid-way in the neutral zone leaves policy well placed.",
+   "sum": "Macklem says the policy rate now sits in the middle of the neutral zone, positioning policy well to manage risks, though inflation remains too high.",
+   "pts": [
+    "Rate at 2.75% is in the middle of the Bank's estimated neutral range.",
+    "Inflation, 3.1% in October, is too high, driven mainly by energy; core measures are near 2%.",
+    "Pass-through of higher producer and import prices to consumers is coming, but its timing and extent are uncertain.",
+    "Growth of 2.4% over the first three quarters was well above earlier estimates, leaving less spare capacity.",
+    "No signal of a further hike; removing stimulus reduces the risk energy costs broaden."
+   ],
+   "rr": "Reads as a pause signal for January 27 while keeping the door open if pass-through broadens; leans against the 2027 hikes priced. Only news paraphrases were available.",
+   "ev": "Press conference, rate decision (Ottawa)",
+   "basis": "reports",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
+  },
+  "b424df66dbb3": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Hike to 2.75% delivered; Macklem stresses inflation is still too high.",
+   "lead": "904d50b89fef",
+   "at": "2026-12-09T15:59:24Z",
+   "by": "claude"
   }
  }
 }
