@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T19:52:00Z",
+ "built": "2026-12-09T20:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,8 +7,8 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 12,
-   "added": 0,
+   "kept": 15,
+   "added": 3,
    "error": ""
   },
   {
@@ -17,18 +17,16 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 9,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Federal Reserve rate decision: A 25 basis point rate hike, as expected",
+    "Federal Reserve rate decision: A 25 basis point rate hike and hawkish forecasts",
     "The full statement from the December 2026 Bank of Canada rate decision",
     "Bank of Canada hike rates by 25 basis points, as expected",
     "Bank of Canada preview: A hike is priced in. Can USDCAD break out of the red box?",
     "Morning Kickstart \u2014 Fed and Bank of Canada set to hike as markets look to 2027",
-    "investingLive European session wrap: Dollar holds steady, tech jitters linger as Fed looms",
-    "Gold futures have recovered ahead of the Fed. Should prop traders be buying?",
-    "Dollar holds steady ahead of the Fed but USD/JPY keeps pushing its luck"
+    "investingLive European session wrap: Dollar holds steady, tech jitters linger as Fed looms"
    ]
   },
   {
@@ -70,20 +68,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 13,
-   "added": 3,
+   "kept": 14,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "The Fed\u2019s Consumer Protection Division Needs Oversight",
     "Return of the 'black box'? Fed's next dot plot could be its last",
     "Why AI May Be the Fed's Big Economic Blind Spot",
+    "Federal Reserve raises rates again, with another hike expected in January",
     "What to Expect from the Fed\u2019s Decision on Interest Rates Today",
-    "These inflation numbers will be key to the Fed\u2019s interest-rate hikes in 2027. Here\u2019s what to know.",
-    "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
+    "What the Fed's interest rate hike means for your bank accounts, loans, credit cards, and investments",
     "Watch Fed\u2019s Inflation Expectation \u2018Pretty Nasty': JPMorgan\u2019s Michele",
-    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
-    "The Fed just hiked interest rates. Here\u2019s how much that will add to your credit card bill"
+    "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
+    "The Fed just hiked interest rates. Here\u2019s how much that will add to your credit card bill",
+    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight"
    ]
   },
   {
@@ -92,19 +90,19 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
-   "added": 15,
+   "kept": 57,
+   "added": 12,
    "error": "",
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "\u2018Very Unfair!\u2019: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
-    "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
+    "Warsh Says He Did Not Receive Emails From White House",
     "Fed raises rates, sees more to come in '27",
-    "Fed raises rates despite Trump call to cut, sees multiple hikes in '27",
     "Fed poised to unveil rate hike, updated policymakers' projections",
-    "Word of the year: Fed edition",
-    "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut",
-    "Kevin Warsh's Fed Just Raised Rates After a Month of Job Losses, Only the Third Time Since 1982. Here's What History Says Comes Next for a 66-Year-Old's $500,00",
+    "Fed raises rates despite Trump call to cut, sees multiple hikes in '27",
+    "Federal Reserve ignores Trump's demands, raises interest rate and signals more hikes",
+    "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
+    "Fed Hikes Rates Again and Signals More Increases Are Likely",
     "Trump says he received phone call from Warsh ahead of Fed meeting"
    ]
   },
@@ -153,10 +151,22 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 42,
+   "kept": 1,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Will the Bank of England Keep Raising Interest Rates Next Year?",
+    "Bank of England predicted to follow Federal Reserve with interest rate hike",
+    "Bank of England will stop raising rates after December: UBS",
+    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
+    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
+    "ClearToken secures first Bank of England CCP authorisation in 12 years",
+    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "Bailey urges City firms to turn tokenisation trials into markets",
+    "FCA and Bank of England launch joint tokenisation roadmap",
+    "British Pound weakens below 1.3000, Fed rate decision looms"
+   ]
   },
   {
    "id": "gn_boc",
@@ -177,7 +187,7 @@
     "Bank of Canada hikes rates, says it is well placed to manage risks",
     "Pause predicted as Bank of Canada sets \u2018higher bar\u2019 for further rate hikes",
     "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
-    "Stocks Rise in Toronto After Bank of Canada\u2019s \u2018Dovish Hike\u2019"
+    "Stocks Climb in Toronto After \u2018Dovish Hike\u2019 From Bank of Canada"
    ]
   },
   {
@@ -344,7 +354,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
