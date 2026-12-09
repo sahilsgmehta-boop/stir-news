@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T14:52:01Z",
+ "built": "2026-12-09T15:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,8 +7,8 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 6,
-   "added": 0,
+   "kept": 7,
+   "added": 2,
    "error": ""
   },
   {
@@ -17,10 +17,13 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 7,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
+    "The full statement from the December 2026 Bank of Canada rate decision",
+    "Bank of Canada hike rates by 25 basis points, as expected",
+    "Bank of Canada preview: A hike is priced in. Can USDCAD break out of the red box?",
     "Morning Kickstart \u2014 Fed and Bank of Canada set to hike as markets look to 2027",
     "investingLive European session wrap: Dollar holds steady, tech jitters linger as Fed looms",
     "Gold futures have recovered ahead of the Fed. Should prop traders be buying?",
@@ -55,7 +58,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 10,
-   "kept": 1,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": []
@@ -65,22 +68,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 9,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Return of the 'black box'? Fed's next dot plot could be its last",
-    "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier.",
-    "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
-    "What to Expect from the Fed\u2019s Decision on Interest Rates Today",
-    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
-    "Trump steps up pressure for rate cut in emails to Fed officials",
-    "Return of the 'black box'? Fed's next dot plot could be its last",
-    "What Fed\u2019s Looming Rate Hike Means for US Property Market",
-    "Homebuyer applications slip as brokers await the Fed's verdict",
-    "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -88,8 +79,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
-   "added": 15,
+   "kept": 58,
+   "added": 14,
    "error": "",
    "near_misses": [
     "\u2018Very Unfair!\u2019: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
@@ -109,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 95,
+   "fetched": 96,
    "kept": 31,
    "added": 0,
    "error": "",
@@ -120,10 +111,10 @@
     "De Cos Backed by European Lawmakers to Become ECB President",
     "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
     "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
-    "Bundesbank president Nagel says euro area inflation could peak in the first quarter of 2027, according to Wirtschaftswoche",
     "Bundesbank's Nagel sees euro area inflation peaking in early 2027, WiWo reports",
     "Will the ECB Raise Interest Rates Again in 2027?",
-    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus"
+    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
+    "ECB President nominee De Cos: Must monitor inflation situation very closely"
    ]
   },
   {
@@ -137,8 +128,8 @@
    "error": "",
    "near_misses": [
     "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
-    "ECB to intervene in French bond market only in case of panic: Lane",
     "European Central Bank would help France only in market panic, chief economist says",
+    "ECB to intervene in French bond market only in case of panic: Lane",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB Says It Will Act on French Bonds Only in Panic"
@@ -171,21 +162,21 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 35,
    "kept": 1,
-   "added": 0,
+   "added": 1,
    "error": "",
    "near_misses": [
-    "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
+    "Bank of Canada Hikes to 2.75%, Sees Neutral Stance Appropriate",
+    "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
+    "Bank of Canada raises interest rate to 2.75%",
+    "Bank of Canada Governor's Opening Statement Says Inflation \"Is Too High\"",
     "Bank of Canada governor to speak after key rate announcement",
-    "Bank of Canada interest rate announcement",
+    "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
+    "Bank of Canada raises key interest rate to 2.75%, offers few hints of path ahead",
     "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
-    "Morning Kickstart \u2014 Fed and Bank of Canada set to hike as markets look to 2027",
-    "FULL TEXT-Bank of Canada head says monetary policy is well-positioned to manage risks",
-    "Bank of Canada expected to raise interest rates today",
-    "Bank of Canada hikes rates, says it is well placed to manage risks",
-    "Bank of Canada set for final interest rate decision of the year",
-    "Bank of Canada has \u2018bad and worse\u2019 options on interest rates, experts say"
+    "Bank of Canada widely expected to lift rates to 2.75%",
+    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices"
    ]
   },
   {
@@ -282,8 +273,8 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 14,
-   "added": 8,
+   "kept": 13,
+   "added": 7,
    "error": ""
   },
   {
@@ -352,7 +343,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
