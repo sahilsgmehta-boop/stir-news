@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T15:52:01Z",
+ "built": "2026-12-09T16:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,8 +7,8 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 7,
-   "added": 0,
+   "kept": 8,
+   "added": 1,
    "error": ""
   },
   {
@@ -17,8 +17,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 6,
-   "added": 0,
+   "kept": 7,
+   "added": 1,
    "error": "",
    "near_misses": [
     "The full statement from the December 2026 Bank of Canada rate decision",
@@ -29,8 +29,7 @@
     "Gold futures have recovered ahead of the Fed. Should prop traders be buying?",
     "Dollar holds steady ahead of the Fed but USD/JPY keeps pushing its luck",
     "Ethereum rejects a key resistance as further recovery hinges on the Fed. What to watch?",
-    "Gold chart of the day: Can the Fed unlock a run towards $4,000?",
-    "FOMC preview: Is the bar set too high for the dollar?"
+    "Gold chart of the day: Can the Fed unlock a run towards $4,000?"
    ]
   },
   {
@@ -69,20 +68,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 11,
-   "added": 1,
+   "kept": 13,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Return of the 'black box'? Fed's next dot plot could be its last",
-    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
     "What to Expect from the Fed\u2019s Decision on Interest Rates Today",
     "The Fed's rate hike is the easy part. Inflation and jobs are making its next move much trickier.",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
-    "Return of the 'black box'? Fed's next dot plot could be its last",
+    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
     "Trump steps up pressure for rate cut in email to Fed officials",
     "Homebuyer applications slip as brokers await the Fed's verdict",
-    "What Fed\u2019s Looming Rate Hike Means for US Property Market"
+    "Return of the 'black box'? Fed's next dot plot could be its last",
+    "PODCAST: The Fed's Next Move"
    ]
   },
   {
@@ -112,22 +111,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 92,
-   "kept": 32,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Christine Lagarde is right not to stand to be French president",
-    "ECB's next boss de Cos backs 'measured' tightening",
-    "De Cos Backed by European Lawmakers to Become ECB President",
-    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
-    "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
-    "Bundesbank's Nagel sees euro area inflation peaking in early 2027, WiWo reports",
-    "Will the ECB Raise Interest Rates Again in 2027?",
-    "ECB President nominee De Cos: Must monitor inflation situation very closely",
-    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
-    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -158,15 +145,15 @@
    "error": "",
    "near_misses": [
     "Will the Bank of England Keep Raising Interest Rates Next Year?",
-    "Bank of England will stop raising rates after December: UBS",
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
-    "Right time to examine Bank of England\u2019s remit",
+    "Bank of England will stop raising rates after December: UBS",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
     "Bailey urges City firms to turn tokenisation trials into markets",
     "Will the Bank of England raise interest rates before Christmas?",
     "Bank of England targets faster mortgage settlements",
     "BoE Governor Unveils Tokenisation Roadmap: UK Targets Digitally Native Government Bonds by 2027",
-    "FCA and Bank of England launch joint tokenisation roadmap"
+    "FCA and Bank of England launch joint tokenisation roadmap",
+    "Sterling eyes fourth straight day of gains ahead of Fed rate call"
    ]
   },
   {
@@ -174,9 +161,9 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
+   "fetched": 62,
    "kept": 2,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Bank of Canada hikes rates, says it is well placed to manage risks",
@@ -184,11 +171,11 @@
     "Bank of Canada raises key interest rate to 2.75%, offers few hints of path ahead",
     "Bank of Canada's Policy Decision Press Conference With Governor Macklem, Senior Deputy Governor Carolyn Rogers Starts",
     "Bank of Canada raises interest rate to 2.75%",
+    "Bank of Canada governor to speak after key rate announcement",
     "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
     "Bank of Canada Raises Interest Rate to 2.75 Per cent",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
-    "Bank of Canada widely expected to lift rates to 2.75%",
-    "Stocks Climb in Toronto After \u2018Dovish Hike\u2019 From Bank of Canada"
+    "Bank of Canada preview: A hike is priced in. Can USDCAD break out of the red box?"
    ]
   },
   {
@@ -355,7 +342,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": ""
   }

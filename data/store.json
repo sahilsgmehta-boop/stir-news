@@ -1,6 +1,48 @@
 {
 "items": [
 {
+"t": "2026-12-09T15:50:11Z",
+"bank": "BoC",
+"speaker": "Macklem",
+"hl": "BOC's Macklem: We are in neutral and neutral is a good place to be",
+"url": "https://investinglive.com/central-banks/boc-s-macklem-we-are-in-neutral-and-neutral-is-a-good-place-to-be/",
+"src": "investingLive central banks",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "The outlook has improved with oil prices lower and the economy doing better There are still a lot of risks Between now and our next meeting, we're going to get a lot more information Cites Iran war, trade negotiations, two CPI releases It sounds like he still wants to keep a rate hike on the table for January. This article was written by Adam Button at investinglive.com.",
+"id": "8b5b932d71a9",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-09T15:17:17Z",
+"bank": "Fed",
+"speaker": "",
+"hl": "EUR/USD rallies ahead of the Fed decision. Is it too late for prop traders to buy?",
+"url": "https://investinglive.com/forex/eur-usd-rallies-ahead-of-the-fed-decision-is-it-too-late-for-prop-traders-to-buy-0/",
+"src": "investingLive",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "EUR/USD was trading at 1.08771 at 10:03 EST on Wednesday, having pulled back approximately 13 pips from its session high. The intraday structure remains moderately bullish, but buying after a strong rally presents a different risk proposition, particularly for forex prop traders ahead of today's Federal Reserve decision. EUR/USD buyers have been in control, but momentum is weakening There is some convincing evidence of intraday strength: Approximately 69% of today's completed five-minute candles closed above their respective session VWAP levels. EUR/USD recorded 42 consecutive five-minute clos",
+"id": "142772729ef1",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-09T15:16:47Z",
 "bank": "BoC",
 "speaker": "Macklem",
@@ -40,7 +82,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-09T14:58:00Z",
@@ -50,12 +92,12 @@
 "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaUJMc2JoS21zektHXzB0OHI3andfcElwTks4b3hyT25sdUFKbXpBbFFRWnpZY1AtbGpYS0FvWHRiXzdlVXl0VTZSTVZSb2VQUjRVOUE0dl9TM3BPNkRmY2lUOEtNWHhuV3NCMDRSRlJ1UjYzZzR3czdDMXBmYzRUMklzUV9GSTJpeDlFMlh0Y2R0dlViSUx0NGV5RVpvLW9DOEttalpfNnZuQmNsQUNKa0FSM1oxaHdtSWE1YU9naXZ4YjZtRWxXcVdwdU9fRWwwWmxYZ3pWalJIQjVh?oc=5",
 "src": "Business Upturn",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "b424df66dbb3",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Hike to 2.75% delivered; Macklem stresses inflation is still too high.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -71,12 +113,12 @@
 "url": "https://investinglive.com/central-banks/the-full-statement-from-the-december-2026-bank-of-canada-rate-decision/",
 "src": "investingLive central banks",
 "tier": "comment",
-"tone": "",
+"tone": "dove",
 "also": [],
 "desc": "The Bank of Canada today increased its target for the overnight rate by 25 basis points to 2.75%, with the Bank Rate at 3% and the deposit rate at 2.70%. Global economic growth remains resilient. Since the time of the Bank’s October Monetary Policy Report (MPR), US economic activity has been stronger than expected, supported by robust consumer spending and AI investment. Inflation in the United States remains elevated. In the euro area, domestic demand has held up while lower energy prices have taken some pressure off inflation. While economic growth in China has picked up in recent months, do",
 "id": "e2de8630f045",
-"score": null,
-"read": "",
+"score": -3,
+"read": "Statement text: 25bp hike to 2.75% with the tightening bias removed.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -92,12 +134,12 @@
 "url": "https://investinglive.com/central-banks/bank-of-canada-hike-rates-by-25-basis-points-as-expected/",
 "src": "investingLive central banks",
 "tier": "comment",
-"tone": "",
+"tone": "dove",
 "also": [],
 "desc": "Prior was 2.50% Lower energy prices have improved the near-term outlook for inflation Elevated producer and import price inflation are expected to put upward pressure on consumer prices in the months ahead There are no fresh forecasts with this decision Canada’s economy grew by 2.2% in the third quarter, in line with the Bank’s projection Global economic growth remains resilient The big headline from the statement is that the prior statement said \"there could be a need to increase the policy rate further\" and that's not in the latest statement. Instead, it says \"this removes the monetary polic",
 "id": "f3d416637143",
-"score": null,
-"read": "",
+"score": -3,
+"read": "Expected hike, but the statement no longer says further increases may be needed.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -113,15 +155,15 @@
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xeExSVG8wSHZtRU9aS2ZRdnFRWFM2VlJGbnlMNU81WjF0Ny1TTkNhMkxUZEJLOHRxRjlaNl9LNXJ2ZXVDa3Z4TGlfS3duTzB5Sy0tMUdkN0xkQnVEa1VKZFF6ZU5zVzQ4czlCTVFYX3pmeVdYODQ1UlRMdnA?oc=5",
 "src": "www.tmgm.com",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "FXStreet",
 "Mitrade"
 ],
 "desc": "",
 "id": "f1f9fa487639",
-"score": null,
-"read": "",
+"score": 4,
+"read": "Daily wrap relays Nagel saying the ECB may need another hike.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -148,7 +190,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-09T13:12:37Z",
@@ -171,7 +213,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-09T13:05:01Z",
@@ -195,7 +237,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-09T12:56:14Z",
@@ -218,7 +260,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-09T12:33:27Z",
@@ -239,7 +281,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-09T12:27:00Z",
@@ -260,7 +302,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-09T12:25:00Z",
@@ -291,12 +333,12 @@
 "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeG92YzhkM0YwUkNxdENwX2hJOTRiY0Z0RGpHbTU5TWthT2FDc2dKakxsMy05N2RhanhlM0poMUlLUUYwZEFNSU5KSzY3VC11YmppeVpzRlZKVTVuaFFvS2Ytd3lRYWk2YVgtNUhMWGZKQXRETkFzenRSMGhySGwwWlJKbVpDeUN3MWdYVTdVMzEybnFlbkx3M0NRNmR1bHlOUG93?oc=5",
 "src": "JournalArta",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "285f88c8c4e5",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Digital euro design versus stablecoins; nothing on the rate path.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -323,7 +365,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-09T11:31:00Z",
@@ -333,15 +375,15 @@
 "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXRvSVQ3OFd6VkxYaUV3TU9RendKYlRVbFhCcTFpandaOEZuYmFKWVdRNjdra1V3cUxhQ01KNmh4YlFoampMcHJFdFJuSjBWOWdhZ3NXMkRaM0tKU3hWY2ZVQzBCWnlkcW56blB5cG03QWVBblgxRDZyRlVvc0RMSkNaM2NkcGNNcGpyY2VQLWtkVlVZQjkzbGg0UTJiWk5tQnR0RHdwUXFDTmNSTDRNWm1fNnl5UWlHTHR2eExnbDB2cnh2OG9hZ293?oc=5",
 "src": "Business Upturn",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "FXStreet",
 "www.tmgm.com"
 ],
 "desc": "",
 "id": "197e8bcfcfc8",
-"score": null,
-"read": "",
+"score": 5,
+"read": "Nagel signals another hike as inflation risks stay elevated.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -357,12 +399,12 @@
 "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNG4yeVh0eDBuVi04VDJONmVYQXd5OUpxMmZueFBsVzh1UEFhX2JqVmt4V3VkV0p2eXdDbjBsbFpLSGY2Y1FUMGtsa05Tc2s3Y2oxcXRYUHNWS2xvTUNrVmRLV2ROSm9GNDRyVzdoYTlUenA0MzRUbHBaUnk1c3ZxU29jZnA2VkpwT0Nrbmc4Z3NDYkpX?oc=5",
 "src": "Breakingthenews.net",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "601b5faabe24",
-"score": null,
-"read": "",
+"score": 5,
+"read": "Nagel says further ECB hikes may be needed, backing a December move.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -418,7 +460,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-09T10:38:28Z",
@@ -514,17 +556,23 @@
 "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
 "src": "Bank of Canada press releases",
 "tier": "official",
-"tone": "",
+"tone": "dove",
 "also": [],
 "desc": "Automatically view the rate announcement the moment it is published.",
 "id": "43b3ed9952b3",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": -3,
+"read": "Delivered the expected 25bp hike but dropped the line that more hikes could be needed.",
+"sum": "The Bank of Canada hiked 25bp to 2.75%, as expected, and dropped its October guidance that further increases could be needed.",
+"pts": [
+"Overnight rate raised 25bp to 2.75%, the second straight hike; Bank Rate 3%, deposit rate 2.70%.",
+"Lower energy prices have improved the near-term inflation outlook.",
+"Elevated producer and import price inflation is expected to push consumer prices up in coming months.",
+"Q3 growth of 2.2% was in line with projections; global growth described as resilient.",
+"The removal of stimulus is framed as limiting the risk that energy costs spread to broader prices."
+],
+"rr": "The hike was fully priced; dropping the tightening bias raises the bar for January and supports a pause. Weighs on the April 2027 hike priced in the curve. Only news paraphrases were available.",
+"ev": "Rate decision statement",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -535,17 +583,23 @@
 "url": "https://www.bankofcanada.ca/2026/12/opening-statement-2026-12-09/",
 "src": "Bank of Canada speeches",
 "tier": "official",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "Automatically view the opening statement the moment it is published.",
 "id": "904d50b89fef",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": -2,
+"read": "Macklem says a rate mid-way in the neutral zone leaves policy well placed.",
+"sum": "Macklem says the policy rate now sits in the middle of the neutral zone, positioning policy well to manage risks, though inflation remains too high.",
+"pts": [
+"Rate at 2.75% is in the middle of the Bank's estimated neutral range.",
+"Inflation, 3.1% in October, is too high, driven mainly by energy; core measures are near 2%.",
+"Pass-through of higher producer and import prices to consumers is coming, but its timing and extent are uncertain.",
+"Growth of 2.4% over the first three quarters was well above earlier estimates, leaving less spare capacity.",
+"No signal of a further hike; removing stimulus reduces the risk energy costs broaden."
+],
+"rr": "Reads as a pause signal for January 27 while keeping the door open if pass-through broadens; leans against the 2027 hikes priced. Only news paraphrases were available.",
+"ev": "Press conference, rate decision (Ottawa)",
+"basis": "reports",
 "drop": ""
 },
 {
