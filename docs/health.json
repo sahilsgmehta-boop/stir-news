@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T09:07:01Z",
+ "built": "2026-12-09T09:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,8 +7,8 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 4,
-   "added": 0,
+   "kept": 5,
+   "added": 1,
    "error": ""
   },
   {
@@ -17,7 +17,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 2,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -52,7 +52,9 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "Trump reportedly emailed Fed board members \u2014 but there\u2019s still one line he hasn\u2019t crossed"
+   ]
   },
   {
    "id": "gn_fed",
@@ -60,8 +62,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 7,
-   "added": 0,
+   "kept": 8,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Trump aide emailed Fed\u2019s board urging lower rates",
@@ -82,20 +84,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 54,
+   "kept": 52,
    "added": 14,
    "error": "",
    "near_misses": [
     "Word of the year: Fed edition",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
-    "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Wall Street sees the Fed walking a tightrope on rates after hikes",
     "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorro",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "The Federal Reserve is poised to hike interest rates for the second time this year",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Federal Reserve likely to raise rates to keep up inflation fight",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
+    "The Federal Reserve is poised to hike interest rates for the second time this year"
    ]
   },
   {
@@ -103,21 +105,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 84,
+   "fetched": 83,
    "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB's next boss de Cos backs 'measured' tightening",
-    "European shares tread water ahead of Fed dot-plot and ECB\u2019s comments",
-    "De Cos Backed by European Lawmakers to Become ECB President",
     "ECB\u2019s next president pressed on climate action",
+    "De Cos Backed by European Lawmakers to Become ECB President",
     "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
     "Christine Lagarde is right not to stand to be French president",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "ECB President nominee De Cos: Must monitor inflation situation very closely",
+    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs",
     "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
-    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs"
+    "Next ECB chief backs joint debt for EU projects, tells debt-laden member states to fix their own finances"
    ]
   },
   {
@@ -125,13 +127,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 31,
    "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB to intervene in French bond market only in case of panic: Lane",
     "European Central Bank would help France only in market panic, chief economist says",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
     "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB Says It Will Act on French Bonds Only in Panic"
@@ -164,7 +167,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 44,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -344,7 +347,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
