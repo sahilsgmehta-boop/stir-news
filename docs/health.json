@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T10:07:01Z",
+ "built": "2026-12-09T10:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -18,7 +18,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 4,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Gold chart of the day: Can the Fed unlock a run towards $4,000?",
@@ -71,11 +71,11 @@
     "Trump aide emailed Fed\u2019s board urging lower rates",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
     "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
-    "Gold and Inflation Put the Fed's Interest Rate Dot Plot in Focus",
+    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
     "Word of the year: Fed edition",
+    "Gold and Inflation Put the Fed's Interest Rate Dot Plot in Focus",
     "Jim Cramer Warns the Fed's Expected Rate Hike Won't Fix US Inflation",
     "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
-    "Can Gold sustain its rebound as markets brace for the Fed's 2027 outlook?",
     "Gold edges down as traders brace for Fed's final rate decision of the year"
    ]
   },
@@ -92,8 +92,8 @@
     "Word of the year: Fed edition",
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
     "Wall Street sees the Fed walking a tightrope on rates after hikes",
-    "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
     "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorro",
@@ -106,22 +106,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 86,
-   "kept": 22,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "European shares tread water ahead of Fed dot-plot and ECB\u2019s comments",
-    "ECB\u2019s next president pressed on climate action",
-    "MEPs back Pablo Hern\u00e1ndez de Cos for ECB president",
-    "Christine Lagarde is right not to stand to be French president",
-    "ECB's next boss de Cos backs 'measured' tightening",
-    "De Cos Backed by European Lawmakers to Become ECB President",
-    "Will the ECB Raise Interest Rates Again in 2027?",
-    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
-    "ECB President nominee De Cos: Must monitor inflation situation very closely",
-    "Hern\u00e1ndez de Cos, Boone and Brunnermeier clear key hurdle in race for ECB\u2019s top jobs"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -130,14 +118,14 @@
    "ok": true,
    "fetched": 30,
    "kept": 17,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
+    "ECB to intervene in French bond market only in case of panic: Lane",
+    "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB\u2019s next president pressed on climate action",
     "European Central Bank would help France only in market panic, chief economist says",
-    "ECB to intervene in French bond market only in case of panic: Lane",
     "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
-    "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB Says It Will Act on French Bonds Only in Panic"
    ]
   },
@@ -146,21 +134,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 34,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Will the Bank of England Keep Raising Interest Rates Next Year?",
-    "Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
     "UBS sees Bank of England raising rates in December as market pressure builds",
+    "Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests",
     "Bank of England will stop raising rates after December: UBS",
     "Right time to examine Bank of England\u2019s remit",
     "INSTITUTIONAL | Bank of England Governor Says Tokenisation Roadmap is a Milestone, Not the End Goal",
-    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
     "FCA and Bank of England launch joint tokenisation roadmap",
+    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
     "Will the Bank of England raise interest rates before Christmas?",
-    "Inflation expectations rise again, piling pressure on the Bank of England"
+    "Bank of England targets faster mortgage settlements"
    ]
   },
   {
@@ -168,7 +156,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 42,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -190,10 +178,15 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 4,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "SNB Group opens dedicated SME center in Riyadh",
+    "US Dollar strengthens against Swiss Franc as Fed-SNB policy decisions approach",
+    "Swiss Franc weakens against US Dollar ahead of Fed-SNB policy decisions"
+   ]
   },
   {
    "id": "ft_cb",
