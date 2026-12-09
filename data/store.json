@@ -54,7 +54,9 @@
 "src": "AOL.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Yahoo Finance"
+],
 "desc": "",
 "id": "12a5ad8ff9da",
 "score": null,
@@ -76,7 +78,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"CNBC"
+"CNBC",
+"PrimeXBT"
 ],
 "desc": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
 "id": "cc9e63466ad0",
