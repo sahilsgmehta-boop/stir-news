@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T05:52:00Z",
+ "built": "2026-12-09T06:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 4,
-   "added": 0,
+   "added": 1,
    "error": ""
   },
   {
@@ -17,7 +17,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 1,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": []
@@ -65,12 +65,12 @@
     "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
     "Trump aide emailed Fed\u2019s board urging lower rates",
     "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
+    "Gold edges down as traders brace for Fed's final rate decision of the year",
     "Word of the year: Fed edition",
     "Gold and Inflation Put the Fed's Interest Rate Dot Plot in Focus",
     "\u2018Take your 5%\u2019: Why the market may keep moving into bonds through the Fed's next rate hike",
     "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
     "Can Gold sustain its rebound as markets brace for the Fed's 2027 outlook?",
-    "Gold edges down as traders brace for Fed's final rate decision of the year",
     "Fed\u2019s Final Rate Decision Of 2026: 25 Bps Rate Hike \u2018Almost Certain\u2019, Say Retail Traders In A Poll"
    ]
   },
@@ -80,8 +80,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 54,
-   "added": 14,
+   "kept": 55,
+   "added": 15,
    "error": "",
    "near_misses": [
     "Word of the year: Fed edition",
@@ -91,9 +91,9 @@
     "Kevin Warsh's Longtime Partner Stanley Druckenmiller Said Paul Volcker's Rate Hikes Gave America '20 Years of Prosperity.' The Fed Is Set to Raise Rates Tomorro",
     "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
     "Federal Reserve likely to raise rates to keep up inflation fight",
+    "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
     "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Trump says Federal Reserve chair Warsh reached out to praise economic growth"
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent"
    ]
   },
   {
@@ -101,7 +101,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 84,
+   "fetched": 85,
    "kept": 16,
    "added": 0,
    "error": "",
@@ -123,12 +123,13 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
-   "kept": 17,
+   "fetched": 30,
+   "kept": 18,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB to intervene in French bond market only in case of panic: Lane",
+    "European Central Bank would help France only in market panic, chief economist says",
     "ECB Policymaker Signals Another December Rate Hike as Eurozone Inflation Remains at 3.7%",
     "ECB Says It Will Act on French Bonds Only in Panic"
    ]
@@ -160,7 +161,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -169,12 +170,12 @@
     "Bank of Canada interest rate announcement",
     "The Bank of Canada \u2013 emboldened with its new economic model \u2013 is about to make another bad policy mistake",
     "Bank of Canada has \u2018bad and worse\u2019 options on interest rates, experts say",
-    "All signs point to Bank of Canada raising interest rates this week",
     "Odds of a Bank of Canada rate hike are rising, despite mixed economic data",
+    "All signs point to Bank of Canada raising interest rates this week",
     "Macquarie Bank Expects Bank of Canada to Hike Rates on Wednesday, Three More Times in 2027",
     "Bank of Canada expected to announce new interest rate hike",
-    "Bank of Canada rate decision December 9: what time is it, and will rates go up?",
-    "Bank of Canada likely to push interest rates higher Wednesday to keep inflation within target range"
+    "Bank of Canada to hike again despite muted inflation",
+    "Bank of Canada rate decision December 9: what time is it, and will rates go up?"
    ]
   },
   {
@@ -202,6 +203,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
     "Economists expect back-to-back rate rises from Fed, FT poll shows",
     "Will the Fed drop any hints about the path of interest rates in 2027?",
     "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
@@ -210,8 +212,7 @@
     "The Fed should kill calendar-based forecasting, not forward guidance",
     "Nearly half of BoE policymakers to leave within a week next year",
     "The new ECB team could quickly be tested",
-    "Bank of England to defy market pricing and stick with gradual tightening",
-    "Pablo Hern\u00e1ndez de Cos wins race for ECB presidency"
+    "Bank of England to defy market pricing and stick with gradual tightening"
    ]
   },
   {
