@@ -14122,6 +14122,288 @@
    "lead": "904d50b89fef",
    "at": "2026-12-09T15:59:24Z",
    "by": "claude"
+  },
+  "d97eb1c3d279": {
+   "drop": "recap",
+   "why": "Greene's Oct 13 remarks (Nov hike pricing cited), reported Dec 9 in BoE pre-meeting period",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "f93d8a04e222": {
+   "drop": "not a remark",
+   "why": "Kalkine market commentary on Waller; Fed in blackout",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "142772729ef1": {
+   "drop": "not a remark",
+   "why": "EUR/USD trading note ahead of the FOMC",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "1f40f4bf1778": {
+   "drop": "not a remark",
+   "why": "24/7 Wall St. column on Goldman view and Warsh",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "158d021f554e": {
+   "drop": "not a remark",
+   "why": "Atlanta Fed GDPNow model estimate, not a policymaker remark",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "30e8c9f617c2": {
+   "drop": "not a remark",
+   "why": "Profile of Warsh before the decision",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "e65ff62049df": {
+   "drop": "not a remark",
+   "why": "MarketWatch personal-finance preview of the Fed decision",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "5a956555e266": {
+   "drop": "not a remark",
+   "why": "FXStreet preview of the Warsh press conference",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "56504a0c26d5": {
+   "drop": "not a remark",
+   "why": "Reprint of the Oct 28 FOMC statement for reference",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "77d115dada6a": {
+   "drop": "not a remark",
+   "why": "investingLive pre-FOMC commentary",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "7d236629684d": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "25bp hike to 4.00-4.25% as fully priced, 12-0; upbeat growth language, no guidance.",
+   "sum": "FOMC hiked 25bp to 4.00-4.25% by a unanimous 12-0 vote, as fully priced, describing activity as expanding at a strong pace.",
+   "pts": [
+    "Target range raised 1/4 point to 4.00-4.25%, the second hike of 2026.",
+    "Vote 12-0: Cook and Hammack, who dissented for a hike in October, joined the majority; no dissent for 50bp.",
+    "Economic activity described as expanding at a strong pace, with resilient domestic spending.",
+    "Uncertainty remains elevated, partly due to geopolitical developments.",
+    "Ample-reserves regime unchanged."
+   ],
+   "rr": "Delivers the fully priced December hike and ends the small 50bp tail. No guidance on January, so pricing of about two further hikes through 2027 rests on the dots and data. Only news paraphrases were available.",
+   "ev": "FOMC statement, Dec 8-9 meeting",
+   "basis": "reports",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "f39599d0f7c6": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Expected 25bp hike, unanimous vote; no forward guidance in the statement.",
+   "lead": "7d236629684d",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "4b658e7255e7": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Expected 25bp hike, unanimous vote; no forward guidance in the statement.",
+   "lead": "7d236629684d",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "afbd815b8d68": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Expected 25bp hike, unanimous vote; no forward guidance in the statement.",
+   "lead": "7d236629684d",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "df5e436ca74d": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Median 2027 dot up 50bp to 4.6%, two more hikes; eight officials see three.",
+   "sum": "New projections add two more 25bp hikes in 2027, with the median 2027 dot rising to 4.6% from 4.1% and eight officials seeing three.",
+   "pts": [
+    "Median end-2027 fed funds rate 4.6%, up from 4.1% in September (previously a flat 2027 path).",
+    "17 of 18 officials see rates ending 2027 above the new 4.125% midpoint.",
+    "Nine see two more hikes (4.625%), eight see three (4.875%).",
+    "The hawkish shift is in the dots, not the December move itself."
+   ],
+   "rr": "Validates market pricing of about two more hikes by end-2027 and adds an upside tail with eight officials at three. Supports pricing a 2027 hike in H1; leaves little room for a 2027 cut. Only news paraphrases were available.",
+   "ev": "Summary of Economic Projections, December FOMC",
+   "basis": "reports",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "5a9cb70e98e1": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Dots shift up: two more 2027 hikes at the median, eight officials at three.",
+   "lead": "df5e436ca74d",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "b5978844eab4": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Upbeat on Q4 and investment, calls policy not tight, but no steer on further hikes.",
+   "sum": "Warsh defended the 25bp hike as removing accommodation, called inflation too high and policy not tight, but rejected claims the Fed is behind the curve.",
+   "pts": [
+    "Inflation is too high; 52% of PCE components are rising above 3%.",
+    "Q4 looks strong and business fixed investment is expanding at a remarkable pace.",
+    "Would be hard-pressed to call monetary policy tight; the hike removed a second dose of accommodation.",
+    "Critics who say the Fed is late or behind the curve are wrong.",
+    "Dollar strength since the September hike and better market-based inflation expectations are helping.",
+    "Payroll gains are consistent with modest labour force growth; watching the bond market."
+   ],
+   "rr": "No push-back on the roughly two hikes priced for 2027, and \"not tight\" keeps a January or March move live. Rejecting the behind-the-curve view and crediting the dollar argue against faster or bigger hikes. Only news paraphrases were available.",
+   "ev": "FOMC press conference (Washington)",
+   "basis": "reports",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "8bcf48e9f92a": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Notes broad price pressure: 52% of PCE components above 3%.",
+   "lead": "b5978844eab4",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "4c00e9c3efcc": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Credits the dollar rally with easing inflation, less need for further tightening.",
+   "lead": "b5978844eab4",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "5c6d13f0d49a": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Says the hike helps reach the inflation goal; no new signal on the path.",
+   "lead": "b5978844eab4",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "fb53b9c0ae6f": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Report of the priced 25bp hike announcement.",
+   "lead": "b5978844eab4",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "f3144ad6dd69": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Inflation too high keeps more hikes in play, but no timing given.",
+   "lead": "b5978844eab4",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "b191b431c91e": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Rejects behind-the-curve criticism, arguing against a faster hiking pace.",
+   "lead": "b5978844eab4",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "cdf0bc7c0c18": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Frames the hike as removing accommodation; policy not yet tight.",
+   "lead": "b5978844eab4",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "80ce2597115d": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Defends the hike; stocks fell, no new steer on the path.",
+   "lead": "b5978844eab4",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "a94740c9b3e1": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "About Trump emails, not about rates.",
+   "lead": "b5978844eab4",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "2b6f5a59f7a3": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Rejects behind-the-curve claims, leaning against faster hikes.",
+   "lead": "b5978844eab4",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "d4c726f5ccf3": {
+   "tone": "neutral",
+   "score": -2,
+   "read": "Opening remarks: rate mid-way in neutral zone, no tightening bias after the hike.",
+   "lead": "904d50b89fef",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "ed1f89c15ae4": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Trade-deal optimism, no direct rate signal.",
+   "lead": "904d50b89fef",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "8b5b932d71a9": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Neutral is a good place to be; no rush to hike again in January.",
+   "lead": "904d50b89fef",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "8f4d6d090528": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Sees little chance of a lower neutral rate, mildly supportive of current level.",
+   "lead": "904d50b89fef",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "c6730b41de07": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Foot off the gas: signals a pause after back-to-back hikes.",
+   "lead": "904d50b89fef",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "b099f08d2510": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "About protecting the central bank from encryption threats, not rates.",
+   "lead": "05b7347da911",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
+  },
+  "ccda7e8b8112": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Operational framework: reserve requirements to be revisited in spring, no rate signal.",
+   "lead": "7cd1590ffe45",
+   "at": "2026-12-09T20:55:02Z",
+   "by": "claude"
   }
  }
 }

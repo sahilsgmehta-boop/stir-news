@@ -2,7 +2,7 @@
  "_about": "Cheat sheet of each policymaker's stated rate views, for the Summary on the dashboard's CB commentary page. Written by the scheduled labelling task (and by hand); keyed 'Bank|Name' as in speakers.json. Only what the person has actually said, paraphrased; leave a field empty rather than guess. Fields: votes {year: true/false} for yearly rotations (Fed), or {\"YYYY-MM-DD\": true/false} per meeting where the vote rotates meeting by meeting (ECB governors) - a meeting date wins over a year; stance hawk|lean hawk|centre|lean dove|dove (their own rate view, not market impact); next / following {call, note} for the next two rate-setting meetings - call is one of '+50', '+25 or +50', '+25', 'hike' (wants a hike, size not said), 'hold or +25', 'hold', '-25', 'open', '' (no view given); how = 'said' (they named this meeting or the move), 'implied' (follows from what they said, e.g. 'more hikes soon' or 'at least two more', without naming the meeting), or 'vote' (from their latest vote or minutes explanation); path {total, by, note} = the total move they want from here and by when, if they said; view = 1-2 sentences on their view of rates now; shift = how their view has changed recently; last = date of their last remark on rates (YYYY-MM-DD), ev = where; basis verbatim|reports; conf high|medium|low = how clearly they have said it; asof = when this entry was last reviewed. quote / qsrc (on next and following): their own words that support the call, at most 12 words copied exactly from the remark or from a headline reporting it, with where and when (e.g. 'headline (Bloomberg), Nov 10'); required when how is 'said', welcome for 'implied' and 'vote'.",
  "banks": {
   "Fed": {
-   "rate": "3.75-4.00%",
+   "rate": "4.00-4.25%",
    "meetings": [
     "2026-12-09",
     "2027-01-27",
@@ -13,7 +13,7 @@
     "2027-09-15",
     "2027-11-17"
    ],
-   "note": "Votes: 2026 = governors, Williams, Hammack, Logan, Kashkari, Paulson. From January 2027 the rotating seats pass to Goolsbee (Chicago), Barkin (Richmond), Daly (San Francisco) and the Atlanta Fed president (interim: Cheryl Venable). Oct 28 hold was 10-2, Cook and Hammack dissenting for a 25bp hike. Warsh gives no forward guidance."
+   "note": "Votes: 2026 = governors, Williams, Hammack, Logan, Kashkari, Paulson. From January 2027 the rotating seats pass to Goolsbee (Chicago), Barkin (Richmond), Daly (San Francisco) and the Atlanta Fed president (interim: Cheryl Venable). Dec 9: hiked 25bp to 4.00-4.25% by 12-0 (no dissents); median 2027 dot 4.6% (two more hikes), eight officials at three. Oct 28 hold was 10-2, Cook and Hammack dissenting for a hike. Warsh gives no forward guidance."
   },
   "ECB": {
    "rate": "deposit rate 2.50%",
@@ -84,30 +84,27 @@
    "stance": "centre",
    "next": {
     "call": "open",
-    "note": "Gives no forward guidance; did not push back on December hike pricing at the Oct 28 press conference.",
     "how": "said",
+    "note": "No steer on January at the Dec 9 press conference; Oct 28 said he will not pre-judge meetings.",
     "quote": "not going to pre-judge meetings",
     "qsrc": "press conference, as reported by Newsquawk, Oct 28"
    },
    "following": {
-    "call": "open",
-    "note": "",
-    "how": "said",
-    "quote": "not going to pre-judge meetings",
-    "qsrc": "press conference, as reported by Newsquawk, Oct 28"
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "",
     "by": "",
-    "note": "Won't pre-judge meetings; calls the 2% goal a hard target."
+    "note": "No total given. Dec 9: policy is hard to call tight; the hike removed a second dose of accommodation."
    },
-   "view": "Inflation elevated and broadening, growth strong; framed the October hold as a pause to gather information, not a pivot.",
-   "shift": "Nov 16 speech on AI said nothing on rates.",
-   "last": "2026-10-28",
+   "view": "Inflation too high and broad-based, growth strong; says policy is not tight but the Fed is not behind the curve, and the stronger dollar is helping.",
+   "shift": "Delivered and defended the Dec 9 hike; rejects behind-the-curve criticism (Dec 9) after the October pause.",
+   "last": "2026-12-09",
    "ev": "FOMC press conference",
-   "basis": "verbatim",
+   "basis": "reports",
    "conf": "medium",
-   "asof": "2026-11-18"
+   "asof": "2026-12-09"
   },
   "Fed|Jefferson": {
    "votes": {
@@ -116,11 +113,8 @@
    },
    "stance": "centre",
    "next": {
-    "call": "open",
-    "note": "Inflation will set his next move; adjustments decided by careful reading of the data. No size or timing given.",
-    "how": "said",
-    "quote": "further policy adjustments should be determined by carefully examining trends in the data",
-    "qsrc": "speech, Nov 14, as reported"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -131,13 +125,13 @@
     "by": "",
     "note": ""
    },
-   "view": "Inflation, not jobs, is the main signal for policy; says the AI buildout is adding to inflation now, with productivity gains only later.",
+   "view": "Inflation, not jobs, is the main signal for policy; says the AI buildout is adding to inflation now, with productivity gains only later. Voted for the Dec 9 25bp hike (12-0).",
    "shift": "",
    "last": "2026-11-19",
    "ev": "Speech, IMF/Central Bank of Brazil conference (Brasília)",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-11-19"
+   "asof": "2026-12-09"
   },
   "Fed|Bowman": {
    "votes": {
@@ -146,11 +140,8 @@
    },
    "stance": "lean dove",
    "next": {
-    "call": "open",
-    "note": "Not committed: will look at October PCE and November payrolls first; wants more information on the effect of the September hike.",
-    "how": "said",
-    "quote": "needs more confidence on inflation given AI, energy risks",
-    "qsrc": "headline (Reuters), Nov 10"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -161,13 +152,13 @@
     "by": "",
     "note": "Expects core PCE (about 3.3%) to move closer to 2% next year; financial conditions have tightened, so the costs of further tightening must be weighed."
    },
-   "view": "Still work to do on inflation, but leans toward patience; will look through temporary energy effects.",
+   "view": "Still work to do on inflation, but leans toward patience; will look through temporary energy effects. Voted for the Dec 9 25bp hike (12-0).",
    "shift": "Oct 14: no urgency, time to wait and see. Unchanged in substance.",
    "last": "2026-11-10",
    "ev": "Speech, Council on Foreign Relations",
    "basis": "verbatim",
    "conf": "medium",
-   "asof": "2026-11-18"
+   "asof": "2026-12-09"
   },
   "Fed|Waller": {
    "votes": {
@@ -176,31 +167,28 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "+50",
-    "note": "Nov 18: the Fed should hike 50bp in December, or else hike 25bp and signal faster increases; says a 'shock' may be needed. (Nov 10: 25bp base case, 50bp if October core CPI ran hot - it did.) Concedes the 50bp call looks like a minority view.",
-    "how": "said",
-    "quote": "Fed should hike 50 bps now or signal faster rate increases",
-    "qsrc": "headline (FXStreet), Nov 18"
-   },
-   "following": {
     "call": "+25",
     "note": "Not named. Implied by wanting faster hikes, 75-100bp or more in total, and seeing at least two more hikes (Nov 18).",
     "how": "implied",
     "quote": "sees at least two more hikes",
     "qsrc": "headline (Yahoo Finance), Nov 18"
    },
+   "following": {
+    "call": "",
+    "note": ""
+   },
    "path": {
     "total": "+75 to +100bp or more",
     "by": "",
     "note": "Take back the three 2025 'insurance' cuts (75bp), maybe more; rates may need to rise 100bp or more."
    },
-   "view": "Inflation is broadening and risks settling near 3%; the Fed needs to get more aggressive, and hiking only 25bp risks its credibility.",
-   "shift": "More hawkish: from '25bp, 50 if CPI hot' (Nov 10) to pushing for 50bp (Nov 18).",
+   "view": "Inflation is broadening and risks settling near 3%; the Fed needs to get more aggressive, and hiking only 25bp risks its credibility. Voted for the Dec 9 25bp hike (12-0).",
+   "shift": "Voted with the 12-0 majority for 25bp on Dec 9 rather than dissenting for the 50bp he urged on Nov 18.",
    "last": "2026-11-18",
    "ev": "Interview, CNBC",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-11-22"
+   "asof": "2026-12-09"
   },
   "Fed|Cook": {
    "votes": {
@@ -209,11 +197,8 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "hike",
-    "how": "implied",
-    "note": "Nov 20: policy not restrictive enough and the Fed cannot afford to wait; size not named (dissented for 25bp Oct 28).",
-    "quote": "Does Not Have Luxury to Wait for Further Rate Increases",
-    "qsrc": "headline (marketscreener), Nov 20"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -224,13 +209,13 @@
     "by": "",
     "note": "September hike likely insufficient; data since then point to tighter policy (Nov 20)."
    },
-   "view": "Policy is not yet restrictive enough; high inflation leaves no room for patience and waiting risks embedding it.",
+   "view": "Policy is not yet restrictive enough; high inflation leaves no room for patience and waiting risks embedding it. Voted for the Dec 9 25bp hike (12-0).",
    "shift": "More hawkish: from an October dissent for 25bp (Oct 28) to saying the Fed cannot wait and policy is not restrictive (Nov 20).",
    "last": "2026-11-20",
    "ev": "Speech, Central Bank of Chile conference",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-11-21"
+   "asof": "2026-12-09"
   },
   "Fed|Barr": {
    "votes": {
@@ -239,11 +224,8 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "hold or +25",
-    "note": "Nov 18: supports raising rates further if the economy performs as expected; will watch data for the next move, no meeting named.",
-    "how": "implied",
-    "quote": "Barr backs further rate hikes if economy stays on track",
-    "qsrc": "headline (Investing.com), Nov 18"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -254,13 +236,13 @@
     "by": "",
     "note": "Further increases likely appropriate if the outlook holds (Nov 18; also Sep 29)."
    },
-   "view": "Inflation is too high and must return to 2% in a timely way; economy strong with low unemployment, so further hikes likely appropriate.",
+   "view": "Inflation is too high and must return to 2% in a timely way; economy strong with low unemployment, so further hikes likely appropriate. Voted for the Dec 9 25bp hike (12-0).",
    "shift": "Back on rates after AI/financial-stability speeches: reaffirms further hikes (Nov 18), as on Sep 29.",
    "last": "2026-11-18",
    "ev": "Remarks around speech, New York Fed conference",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-11-18"
+   "asof": "2026-12-09"
   },
   "Fed|Powell": {
    "votes": {
@@ -270,7 +252,7 @@
    "stance": "",
    "next": {
     "call": "",
-    "note": "No public remarks on policy in the feed since stepping down as Chair; still a governor and a voter."
+    "note": ""
    },
    "following": {
     "call": "",
@@ -281,13 +263,13 @@
     "by": "",
     "note": ""
    },
-   "view": "",
+   "view": "Voted for the Dec 9 25bp hike (12-0).",
    "shift": "",
    "last": "",
    "ev": "",
    "basis": "",
    "conf": "low",
-   "asof": "2026-11-18"
+   "asof": "2026-12-09"
   },
   "Fed|Williams": {
    "votes": {
@@ -296,31 +278,28 @@
    },
    "stance": "centre",
    "next": {
-    "call": "+25",
-    "note": "Nov 23: inflation too high, rates likely need to rise over time; kept a December hike in play (Nov 17 ruled out 50bp).",
-    "how": "implied",
-    "quote": "rules out jumbo rate hike for December",
-    "qsrc": "headline, Nov 17"
-   },
-   "following": {
     "call": "open",
     "note": "Nov 23: would not rule out back-to-back hikes; pace depends on the data.",
     "how": "said",
     "quote": "won't rule out back-to-back rate hikes",
     "qsrc": "headline (investingLive), Nov 23"
    },
+   "following": {
+    "call": "",
+    "note": ""
+   },
    "path": {
     "total": "more hikes, over time",
     "by": "",
     "note": "Sees inflation ending 2026 near 3.5% and above 2% until 2028; said the AI boom could mean more hikes in 2027 (Nov 17)."
    },
-   "view": "Inflation too high and the Fed has more work to do; higher rates likely needed over time, with the pace set by data.",
+   "view": "Inflation too high and the Fed has more work to do; higher rates likely needed over time, with the pace set by data. Voted for the Dec 9 25bp hike (12-0).",
    "shift": "Slightly more hawkish on pace: Nov 17 stressed gradual steps; Nov 23 would not rule out back-to-back hikes.",
    "last": "2026-11-23",
    "ev": "Speech and Q&A, New York",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-11-24"
+   "asof": "2026-12-09"
   },
   "Fed|Hammack": {
    "votes": {
@@ -330,28 +309,25 @@
    "stance": "hawk",
    "next": {
     "call": "+25",
-    "note": "Says more hikes are needed in small, steady 25bp steps and dissented for a hike in October; has not named December.",
-    "how": "implied",
-    "quote": "prefers smaller, steadier, tightening",
-    "qsrc": "headline (Reuters), Nov 12"
-   },
-   "following": {
-    "call": "+25",
     "note": "'Gradual' read (by investingLive) as a hike every meeting; she flags bigger moves could become necessary.",
     "how": "implied"
+   },
+   "following": {
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "open",
     "by": "",
     "note": "Policy must move to restrictive; unclear how far the Fed has to go; the economy can handle more restriction."
    },
-   "view": "The Fed has missed on inflation for years and inflation is heading the wrong way; wants steady hikes into restrictive territory.",
+   "view": "The Fed has missed on inflation for years and inflation is heading the wrong way; wants steady hikes into restrictive territory. Voted for the Dec 9 25bp hike (12-0).",
    "shift": "Steady view since October.",
    "last": "2026-11-16",
    "ev": "Interview, Bloomberg TV",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-11-18"
+   "asof": "2026-12-09"
   },
   "Fed|Logan": {
    "votes": {
@@ -361,30 +337,27 @@
    "stance": "hawk",
    "next": {
     "call": "+25",
-    "note": "At least two more 25bp hikes needed, possibly faster this winter (Nov 10); December not named.",
-    "how": "implied",
-    "quote": "needs at least two more quarter-point rate hikes",
-    "qsrc": "headline, Nov 10"
-   },
-   "following": {
-    "call": "+25",
     "note": "The second of the 'at least two' hikes, if they come back to back; not named.",
     "how": "implied",
     "quote": "possible to hike rates 'more rapidly this winter'",
     "qsrc": "headline (investingLive), Nov 10"
+   },
+   "following": {
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "+50bp at least",
     "by": "this winter, possibly faster",
     "note": "Aim is a modestly restrictive stance; worried October PCE shows the same pickup as CPI."
    },
-   "view": "Excess inflation is unacceptable; policy needs to get to modestly restrictive, more quickly if the data stay hot.",
+   "view": "Excess inflation is unacceptable; policy needs to get to modestly restrictive, more quickly if the data stay hot. Voted for the Dec 9 25bp hike (12-0).",
    "shift": "More hawkish on pace: Oct 30 preferred a gradual pace; Nov 10 said hikes could come faster this winter.",
    "last": "2026-11-10",
    "ev": "Speech, Houston energy conference",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-11-18"
+   "asof": "2026-12-09"
   },
   "Fed|Kashkari": {
    "votes": {
@@ -393,11 +366,8 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "+25",
-    "note": "Pencilled in one more hike in 2026 (late September); December is the only meeting left. Nov 18 remarks on anchoring expectations fit that, without naming December.",
-    "how": "implied",
-    "quote": "pencils in one more hike this year",
-    "qsrc": "headline (investingLive), late September"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -408,13 +378,13 @@
     "by": "end-2027",
     "note": "One more hike in 2026 and another in 2027; neutral rate may be higher than thought."
    },
-   "view": "Inflation too high; Nov 18 said the Fed must keep inflation expectations anchored and noted markets expect more hikes than officials do. No size or meeting named.",
+   "view": "Inflation too high; Nov 18 said the Fed must keep inflation expectations anchored and noted markets expect more hikes than officials do. No size or meeting named. Voted for the Dec 9 25bp hike (12-0).",
    "shift": "",
    "last": "2026-11-18",
    "ev": "Remarks",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-11-19"
+   "asof": "2026-12-09"
   },
   "Fed|Paulson": {
    "votes": {
@@ -423,31 +393,28 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "+25",
-    "note": "Nov 19 Q&A: more tightening to do, moving deliberately; gave no December steer in the speech. Implies a 25bp step, not 50bp.",
-    "how": "implied",
-    "quote": "Think we have more tightening to do",
-    "qsrc": "headline (Forex Factory), Nov 19"
-   },
-   "following": {
     "call": "hold or +25",
     "how": "implied",
     "note": "Nov 20: open to considering consecutive hikes, so a January follow-up is possible; not a 2027 voter.",
     "quote": "Open to considering consecutive rate hikes",
     "qsrc": "headline (Forex Factory), Nov 20"
    },
+   "following": {
+    "call": "",
+    "note": ""
+   },
    "path": {
     "total": "more tightening",
     "by": "",
     "note": "More tightening to do at a deliberate pace (Nov 19); policy needs to be somewhat restrictive."
    },
-   "view": "Higher rates are needed to bring inflation down; prefers deliberate hikes to jumbo moves, and the October pause was not the end.",
+   "view": "Higher rates are needed to bring inflation down; prefers deliberate hikes to jumbo moves, and the October pause was not the end. Voted for the Dec 9 25bp hike (12-0).",
    "shift": "Firmer: from 'gradual tightening' (Nov 10) to 'more tightening to do' (Nov 19) and open to consecutive hikes (Nov 20).",
    "last": "2026-11-20",
    "ev": "Remarks",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-11-21"
+   "asof": "2026-12-09"
   },
   "Fed|Goolsbee": {
    "votes": {
@@ -456,18 +423,15 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "hike",
-    "note": "Wants more tightening; Nov 19 said all options are on the table and would not rule out larger increases. No size named.",
-    "how": "implied",
-    "quote": "Goolsbee Won't Rule Out Larger Rate Increases",
-    "qsrc": "headline (Barron's), Nov 19"
-   },
-   "following": {
     "call": "open",
     "note": "Not prejudging; stubborn inflation could force more aggressive hikes.",
     "how": "said",
     "quote": "does not want to prejudge what happens with monetary policy",
     "qsrc": "headline (investingLive), Nov 12"
+   },
+   "following": {
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "open",
@@ -480,7 +444,7 @@
    "ev": "Remarks, Chicago Fed",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-11-20"
+   "asof": "2026-12-09"
   },
   "Fed|Barkin": {
    "votes": {
@@ -489,11 +453,8 @@
    },
    "stance": "centre",
    "next": {
-    "call": "open",
-    "note": "No base case for December.",
-    "how": "said",
-    "quote": "there is no base case for December meeting",
-    "qsrc": "headline (investingLive), Nov 9"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -510,7 +471,7 @@
    "ev": "Remarks",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-11-18"
+   "asof": "2026-12-09"
   },
   "Fed|Daly": {
    "votes": {
@@ -519,16 +480,12 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "hike",
-    "note": "Nov 18: urges further rate hikes at a thoughtful, measured pace; no meeting or size named. Not a 2026 voter.",
-    "how": "implied",
-    "quote": "Daly urges rate hikes with a thoughtful, measured approach",
-    "qsrc": "headline (Bloomberg), Nov 18"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
-    "note": "",
-    "how": ""
+    "note": ""
    },
    "path": {
     "total": "",
@@ -541,7 +498,7 @@
    "ev": "Remarks",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-11-18"
+   "asof": "2026-12-09"
   },
   "Fed|Musalem": {
    "votes": {
@@ -551,17 +508,14 @@
    "stance": "hawk",
    "next": {
     "call": "+25",
-    "note": "Hike needed 'soon' (Oct 30) and several before spring 2027; no size named for December.",
-    "how": "implied",
-    "quote": "additional firming of monetary policy will be necessary, and soon",
-    "qsrc": "headline, Oct 30"
-   },
-   "following": {
-    "call": "+25",
     "note": "Several hikes needed before spring 2027 implies January or March too; not named.",
     "how": "implied",
     "quote": "100-150 bps of rate increases before spring 2027",
     "qsrc": "headline, Nov 17"
+   },
+   "following": {
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "+100bp, up to +150bp",
@@ -574,7 +528,7 @@
    "ev": "Remarks",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-11-18"
+   "asof": "2026-12-09"
   },
   "Fed|Schmid": {
    "votes": {
@@ -583,16 +537,13 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "hike",
-    "note": "Calls for tighter policy and sees policy as accommodative; no meeting or size named.",
-    "how": "implied",
-    "quote": "calls for tighter policy to control inflation",
-    "qsrc": "headline, Nov 10"
-   },
-   "following": {
     "call": "",
     "note": "Leans against an early-2027 pause; no meeting named.",
     "how": ""
+   },
+   "following": {
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "more than one hike",
@@ -605,7 +556,7 @@
    "ev": "Speech",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-12-02"
+   "asof": "2026-12-09"
   },
   "Fed|Collins": {
    "votes": {
@@ -614,16 +565,13 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "+25",
-    "note": "Additional tightening warranted 'soon'; asked about 50bp she stressed careful adjustment, implying 25bp.",
-    "how": "implied",
-    "quote": "some additional policy tightening is warranted soon",
-    "qsrc": "headline (investingLive), Nov 13"
-   },
-   "following": {
     "call": "",
     "note": "Steady, gradual hikes; no meeting named.",
     "how": ""
+   },
+   "following": {
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "",
@@ -636,7 +584,7 @@
    "ev": "Remarks",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-12-02"
+   "asof": "2026-12-09"
   },
   "Fed|Venable": {
    "votes": {
@@ -646,7 +594,7 @@
    "stance": "",
    "next": {
     "call": "",
-    "note": "Interim Atlanta Fed president; the Atlanta seat votes in 2027 (a permanent president is still being chosen)."
+    "note": ""
    },
    "following": {
     "call": "",
@@ -663,7 +611,7 @@
    "ev": "",
    "basis": "",
    "conf": "low",
-   "asof": "2026-11-18"
+   "asof": "2026-12-09"
   },
   "ECB|Lagarde": {
    "votes": {
@@ -1601,7 +1549,7 @@
    "next": {
     "call": "hold",
     "how": "implied",
-    "note": "Dec 9: after hiking to 2.75%, said a rate in the middle of the neutral zone positions policy well to manage risks; the statement dropped the further-hikes line.",
+    "note": "Dec 9: after hiking to 2.75%, said a rate in the middle of the neutral zone positions policy well to manage risks; the statement dropped the further-hikes line. Also said neutral is a good place to be and a lot more data (two CPIs, trade talks, Iran) arrive before January.",
     "quote": "positions monetary policy well to manage the risks ahead",
     "qsrc": "press conference (Reuters), Dec 9"
    },
