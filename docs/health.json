@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T03:52:01Z",
+ "built": "2026-12-10T04:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,10 +17,11 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 3,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Two more, then done: UOB lifts its Fed call to hikes in January and March 2027",
     "South Korea readies its stock market backstop as the Kospi's post-Fed rally fades",
     "Apollo's Slok: the Fed is fighting the wrong battle, with 6 signs AI capex is cooling",
     "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
@@ -68,12 +69,12 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 24,
+   "kept": 22,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Fed\u2019s Hawkish Message Sends Stocks on Roller-Coaster Ride",
     "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+    "Fed\u2019s Hawkish Message Sends Stocks on Roller-Coaster Ride",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "How the Fed\u2019s interest rate hike affects you",
     "The Fed\u2019s Consumer Protection Division Needs Oversight",
@@ -90,20 +91,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 32,
+   "kept": 35,
    "added": 0,
    "error": "",
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Fed raises rates, sees more to come in '27",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
-    "Warsh Says He Did Not Receive Emails From White House",
     "\u2018Very Unfair!\u2019: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
+    "Warsh Says He Did Not Receive Emails From White House",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
     "Lower inflation key to helping struggling housing market, Fed says",
+    "Fed raises interest rates despite White House pressure",
     "Fed Raises Rates Again and Plans for More",
-    "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-    "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates"
+    "Federal Reserve hikes US interest rate and signals further rises likely in 2027"
    ]
   },
   {
@@ -123,8 +124,8 @@
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
     "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics",
-    "Lagarde asks for \u201ccrypto agility\u201d in the face of the new risks of AI and the digital euro",
     "ECB Leadership Change Puts Europe\u2019s Monetary Independence to the Test",
+    "Lagarde asks for \u201ccrypto agility\u201d in the face of the new risks of AI and the digital euro",
     "ECB policymakers warn of inflation spike if Iran war lasts"
    ]
   },
@@ -173,23 +174,34 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 5,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of Canada hikes rates, says it is well placed to manage risks",
+    "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
+    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
+    "(Update) Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
+    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
+    "Opinion: The Bank of Canada should be in no rush to raise rates again",
+    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
+    "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
+    "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
+    "Bank of Canada's Press Conference With Governor Macklem Ends"
+   ]
   },
   {
    "id": "gn_snb",
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 4,
+   "fetched": 3,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Swiss National Bank Is Set to End 2026 on More Hawkish Footing",
-    "Swiss Franc weakens against US Dollar ahead of Fed-SNB policy decisions",
     "What to watch Thursday, Dec. 10: US CPI, Huang's hearing, SNB, Ciena",
     "SNB Group opens dedicated SME center in Riyadh"
    ]
@@ -342,7 +354,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
