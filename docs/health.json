@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T06:07:00Z",
+ "built": "2026-12-10T06:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -70,7 +70,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 22,
-   "added": 0,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
@@ -91,20 +91,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 35,
+   "kept": 37,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Fed raises rates, sees more to come in '27",
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
+    "Fed raises rates, sees more to come in '27",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "Warsh Says He Did Not Receive Emails From White House",
     "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
+    "The Fed Bets It Can Slow the Boom Without Breaking It",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
     "Lower inflation key to helping struggling housing market, Fed says",
-    "The Fed Bets It Can Slow the Boom Without Breaking It",
-    "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates"
+    "Fed raises interest rates a quarter of a percentage point",
+    "Federal Reserve hikes US interest rate and signals further rises likely in 2027"
    ]
   },
   {
@@ -112,8 +112,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 89,
-   "kept": 44,
+   "fetched": 87,
+   "kept": 41,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -165,8 +165,8 @@
     "Bailey urges City firms to turn tokenisation trials into markets",
     "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
     "ClearToken secures first Bank of England CCP authorisation in 12 years",
-    "GBP/USD Price Forecast \u2014 GBP/USD (1.2986) 1.3100 Upside Target on Fed and BoE Twin Hikes",
-    "Bank of England convenes 20 firms on AI and post-quantum cyber risks"
+    "Bank of England convenes 20 firms on AI and post-quantum cyber risks",
+    "Bank of England to Decide on Bank Rate on 17 December 2026 as Markets Price Another Rise"
    ]
   },
   {
@@ -196,10 +196,18 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 6,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "SNB rate decision today at 9:30 a.m. CET: Is Switzerland's zero-rate era ending? \u2013 What investors in the franc, the SMI and UBS need to know",
+    "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
+    "Swiss National Bank Is Set to End 2026 on More Hawkish Footing",
+    "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
+    "What to watch Thursday, Dec. 10: US CPI, Huang's hearing, SNB, Ciena",
+    "SNB Group opens dedicated SME center in Riyadh"
+   ]
   },
   {
    "id": "ft_cb",
@@ -349,7 +357,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
