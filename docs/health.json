@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T11:37:00Z",
+ "built": "2026-12-10T11:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -67,7 +67,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 21,
+   "kept": 19,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -88,33 +88,22 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 33,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "AI-powered cyber attacks threaten the financial system, Fed chief says",
-    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
-    "Fed raises rates, sees more to come in '27",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
-    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
-    "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump",
-    "Warsh Says He Did Not Receive Emails From White House",
-    "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    "Fed lifts key interest rate despite Trump\u2019s pressure"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 74,
+   "fetched": 75,
    "kept": 38,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash",
     "Climate policy role of governments, not central banks, says next ECB chief",
     "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
     "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
@@ -123,8 +112,7 @@
     "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
     "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
     "ECB policymakers warn of inflation spike if Iran war lasts",
-    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
-    "Lagarde asks for \u201ccrypto agility\u201d in the face of the new risks of AI and the digital euro"
+    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus"
    ]
   },
   {
@@ -152,21 +140,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
-   "kept": 1,
+   "fetched": 37,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
     "Will the Bank of England Keep Raising Interest Rates Next Year?",
-    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
     "Bank of England will stop raising rates after December: UBS",
+    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
     "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
     "ClearToken secures first Bank of England CCP authorisation in 12 years",
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
     "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms",
     "FCA and Bank of England set 18-step roadmap for UK tokenized securities",
-    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure"
+    "Bank of England convenes 20 firms on AI and post-quantum cyber risks"
    ]
   },
   {
@@ -196,7 +184,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 14,
    "kept": 5,
    "added": 0,
    "error": "",
