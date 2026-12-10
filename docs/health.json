@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T15:37:01Z",
+ "built": "2026-12-10T15:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -69,10 +69,10 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Fed Raises Rates Again and Plans for More",
     "How the Fed's interest rate hike could affect consumer prices",
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust | The 10-Point for Dec. 10",
     "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
-    "Fed Raises Rates Again and Plans for More",
     "COMMENTARY: Fed's hawkish surprise isn't hawkish enough",
     "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
     "How the Fed\u2019s interest rate hike could affect consumer prices",
@@ -87,19 +87,19 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 34,
+   "kept": 36,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Trump Says Warsh \u2018Doesn\u2019t Want to Take On\u2019 Fed Board Over Rates",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
+    "Trump Says Warsh \u2018Doesn\u2019t Want to Take On\u2019 Fed Board Over Rates",
     "Fed Raises Rates Again and Plans for More",
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed raises rates, sees more to come in '27",
     "Why is the US Fed raising interest rates and will it curb inflation?",
-    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Trump says he's disappointed in Fed rate hike, Warsh \"doesn't want to take on the board\"",
+    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
     "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test"
    ]
   },
@@ -108,8 +108,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 79,
-   "kept": 37,
+   "fetched": 80,
+   "kept": 38,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -174,30 +174,42 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 5,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of Canada hikes rates, says it is well placed to manage risks",
+    "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
+    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
+    "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
+    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
+    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
+    "Opinion: The Bank of Canada should be in no rush to raise rates again",
+    "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
+    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
+   ]
   },
   {
    "id": "gn_snb",
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 21,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "SNB Steps Up Inflation Vigilance But Keeps Rate at Zero Again",
     "SNB chair Schlegel doesn't seem to be in a hurry to move away from zero interest rates",
+    "SNB chair rules out pre-emptive rate hikes to create room to cut",
     "SNB: chairman says monetary conditions have hardly changed since the last meeting",
     "SNB sees early signs of second-round effects on inflation",
-    "SNB chair rules out pre-emptive rate hikes to create room to cut",
     "Introductory remarks by the SNB Governing Board",
     "SNB holds rates at 0 percent: Switzerland takes zero rates into 2027 \u2013 What the decision means for the franc, the SMI, UBS and mortgages",
     "Inflation likely to remain elevated, SNB vice chairman says",
-    "SNB chair rules out pre-emptive rate hikes to create room to cut",
+    "SNB chair rules out pre-emptive rate hikes to create room to cut By Investing.com",
     "Swiss Franc dives below 0.8570 as the SNB leaves rates on hold at 0%"
    ]
   },
