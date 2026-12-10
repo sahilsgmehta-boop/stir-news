@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T04:22:00Z",
+ "built": "2026-12-10T04:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 20,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -69,20 +69,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 24,
+   "kept": 21,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
     "Fed\u2019s Hawkish Message Sends Stocks on Roller-Coaster Ride",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "How the Fed\u2019s interest rate hike affects you",
     "The Fed\u2019s Consumer Protection Division Needs Oversight",
     "Here's how the Federal Reserve's latest rate hike could affect you",
-    "Fed Raises Rates Again and Plans for More",
+    "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump",
     "Trump-Installed Fed Chair Defies the President After Desperate Demand to Lower Rates",
     "The Fed\u2019s rate hike will hit those with credit card debt the hardest",
-    "Why AI May Be the Fed's Big Economic Blind Spot"
+    "Why AI May Be the Fed's Big Economic Blind Spot",
+    "Fed\u2019s Interest Rate Decision: December 9, 2026"
    ]
   },
   {
@@ -91,8 +91,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 32,
-   "added": 0,
+   "kept": 35,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
@@ -100,10 +100,10 @@
     "Fed raises rates, sees more to come in '27",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "Warsh Says He Did Not Receive Emails From White House",
-    "Lower inflation key to helping struggling housing market, Fed says",
+    "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    "Fed Raises Rates Again and Plans for More",
-    "Fed raises interest rates despite White House pressure",
+    "Lower inflation key to helping struggling housing market, Fed says",
+    "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
     "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates"
    ]
   },
@@ -184,8 +184,8 @@
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "(Update) Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
-    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
     "Opinion: The Bank of Canada should be in no rush to raise rates again",
+    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
     "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
     "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
     "Bank of Canada's Press Conference With Governor Macklem Ends"
@@ -196,11 +196,12 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 4,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
     "Swiss National Bank Is Set to End 2026 on More Hawkish Footing",
     "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
     "What to watch Thursday, Dec. 10: US CPI, Huang's hearing, SNB, Ciena",
@@ -355,7 +356,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
