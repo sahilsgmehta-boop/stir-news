@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T15:52:01Z",
+ "built": "2026-12-10T16:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -27,8 +27,7 @@
     "SNB chair Schlegel doesn't seem to be in a hurry to move away from zero interest rates",
     "Bitcoin comes under renewed pressure as the macro backdrop remains negative following the FOMC",
     "European stock market open: Tech jitters keep investors on edge after the Fed",
-    "SNB to round off the central bank bonanza as markets struggle to find their footing",
-    "Two more, then done: UOB lifts its Fed call to hikes in January and March 2027"
+    "SNB to round off the central bank bonanza as markets struggle to find their footing"
    ]
   },
   {
@@ -65,20 +64,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 16,
-   "added": 0,
+   "kept": 17,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Fed Raises Rates Again and Plans for More",
     "How the Fed's interest rate hike could affect consumer prices",
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust | The 10-Point for Dec. 10",
     "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
-    "COMMENTARY: Fed's hawkish surprise isn't hawkish enough",
-    "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
+    "US inflation inches down but remains above Fed\u2019s 2% target",
     "How the Fed\u2019s interest rate hike could affect consumer prices",
-    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+    "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
     "Stock Futures Tumbled Wednesday Night After the Fed\u2019s Rate Hike",
-    "US inflation inches down but remains above Fed\u2019s 2% target"
+    "Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed\u2019s Hawkish Shift, CPI Data",
+    "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test"
    ]
   },
   {
@@ -92,15 +91,15 @@
    "error": "",
    "near_misses": [
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
-    "Trump Says Warsh \u2018Doesn\u2019t Want to Take On\u2019 Fed Board Over Rates",
-    "Fed Raises Rates Again and Plans for More",
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
+    "Fed Raises Rates Again and Plans for More",
     "Fed raises rates, sees more to come in '27",
     "Why is the US Fed raising interest rates and will it curb inflation?",
+    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Trump says he's disappointed in Fed rate hike, Warsh \"doesn't want to take on the board\"",
-    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
-    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test"
+    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
+    "US stocks end near flat after rollercoaster sparked by latest Fed rate hike"
    ]
   },
   {
@@ -108,9 +107,9 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 80,
-   "kept": 38,
-   "added": 0,
+   "fetched": 81,
+   "kept": 39,
+   "added": 1,
    "error": "",
    "near_misses": [
     "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
@@ -152,7 +151,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -162,11 +161,11 @@
     "FILE PHOTO: Bank of England Governor Andrew Bailey",
     "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
     "Bank of England Poised To Hike In December, But Cuts Still Likely In 2027",
+    "Poll: BoE rates hold at 4% favored by economists \u2013 Reuters",
     "Will the Bank of England Keep Raising Interest Rates Next Year?",
     "Sterling eyes fourth straight day of gains ahead of Fed rate call",
     "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
-    "Bank of England will stop raising rates after December: UBS",
-    "ClearToken secures first Bank of England CCP authorisation in 12 years"
+    "Bank of England will stop raising rates after December: UBS"
    ]
   },
   {
@@ -174,29 +173,17 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 5,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada hikes rates, says it is well placed to manage risks",
-    "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
-    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
-    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
-    "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
-    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
-    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
-    "Opinion: The Bank of Canada should be in no rush to raise rates again",
-    "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
-    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
+   "fetched": 20,
    "kept": 5,
    "added": 0,
    "error": "",
