@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T01:07:01Z",
+ "built": "2026-12-10T01:12:26Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 17,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -67,7 +67,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 26,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Fed\u2019s Hawkish Message Sends Stocks on Roller-Coaster Ride",
@@ -88,8 +88,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 38,
-   "added": 1,
+   "kept": 37,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Fed raises rates, sees more to come in '27",
@@ -109,21 +109,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 82,
-   "kept": 35,
+   "fetched": 85,
+   "kept": 36,
    "added": 0,
    "error": "",
    "near_misses": [
     "Climate policy role of governments, not central banks, says next ECB chief",
     "Christine Lagarde is right not to stand to be French president",
     "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
+    "Bundesbank's Nagel sees euro area inflation peaking in early 2027, WiWo reports",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
     "Lagarde asks for \u201ccrypto agility\u201d in the face of the new risks of AI and the digital euro",
     "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics",
     "ECB Leadership Change Puts Europe\u2019s Monetary Independence to the Test",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
-    "ECB's next boss de Cos backs 'measured' tightening"
+    "ECB policymakers warn of inflation spike if Iran war lasts"
    ]
   },
   {
@@ -131,8 +131,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
-   "kept": 18,
+   "fetched": 29,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -149,7 +149,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 43,
-   "kept": 2,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -158,11 +158,11 @@
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
     "Bailey urges City firms to turn tokenisation trials into markets",
+    "BOE, U.K. Watchdog Set out Plans for Regulating Blockchain-Based Assets",
     "Sterling eyes fourth straight day of gains ahead of Fed rate call",
     "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
     "ClearToken secures first Bank of England CCP authorisation in 12 years",
-    "British Pound weakens below 1.3000, Fed rate decision looms",
-    "Bank of England convenes 20 firms on AI and post-quantum cyber risks"
+    "British Pound weakens below 1.3000, Fed rate decision looms"
    ]
   },
   {
@@ -172,7 +172,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 6,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Bank of Canada hikes rates, says it is well placed to manage risks",
@@ -197,10 +197,10 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "SNB Group opens dedicated SME center in Riyadh",
     "Swiss National Bank Is Set to End 2026 on More Hawkish Footing",
     "US Dollar strengthens against Swiss Franc as Fed-SNB policy decisions approach",
     "What to watch Thursday, Dec. 10: US CPI, Huang's hearing, SNB, Ciena",
-    "SNB Group opens dedicated SME center in Riyadh",
     "Swiss Franc weakens against US Dollar ahead of Fed-SNB policy decisions"
    ]
   },
@@ -352,7 +352,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
