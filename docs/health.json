@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T06:37:01Z",
+ "built": "2026-12-10T06:41:41Z",
  "sources": [
   {
    "id": "il_cb",
@@ -69,7 +69,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 24,
+   "kept": 22,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -79,10 +79,10 @@
     "How the Fed\u2019s interest rate hike affects you",
     "The Fed\u2019s Consumer Protection Division Needs Oversight",
     "Here's how the Federal Reserve's latest rate hike could affect you",
+    "What Smart People Are Saying After the Fed's Rate Hike",
     "Trump-Installed Fed Chair Defies the President After Desperate Demand to Lower Rates",
     "The Fed\u2019s rate hike will hit those with credit card debt the hardest",
-    "What Smart People Are Saying After the Fed's Rate Hike",
-    "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution"
+    "Why AI May Be the Fed's Big Economic Blind Spot"
    ]
   },
   {
@@ -95,16 +95,16 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Fed raises rates, sees more to come in '27",
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
+    "Fed raises rates, sees more to come in '27",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
     "Warsh Says He Did Not Receive Emails From White House",
-    "The Fed Bets It Can Slow the Boom Without Breaking It",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "The Fed Bets It Can Slow the Boom Without Breaking It",
     "Lower inflation key to helping struggling housing market, Fed says",
     "Fed raises interest rates a quarter of a percentage point",
-    "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates"
+    "Federal Reserve hikes US interest rate and signals further rises likely in 2027"
    ]
   },
   {
@@ -112,8 +112,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 89,
-   "kept": 43,
+   "fetched": 87,
+   "kept": 41,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -135,7 +135,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 29,
-   "kept": 16,
+   "kept": 15,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -152,7 +152,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 45,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -174,10 +174,22 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 5,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of Canada hikes rates, says it is well placed to manage risks",
+    "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
+    "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
+    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
+    "Opinion: The Bank of Canada should be in no rush to raise rates again",
+    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
+    "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
+    "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
+    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
+    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks"
+   ]
   },
   {
    "id": "gn_snb",
