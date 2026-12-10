@@ -51,7 +51,15 @@
 "src": "www.tokenpost.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Reuters",
+"The Japan Times",
+"Red Lake Nation News",
+"Sacramento Bee",
+"Investing.com",
+"The Lufkin Daily News",
+"VOV World"
+],
 "desc": "",
 "id": "d66a252d6b2a",
 "score": null,
@@ -114,7 +122,9 @@
 "src": "USA Today",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"The Detroit News"
+],
 "desc": "",
 "id": "d6617bef5898",
 "score": null,
