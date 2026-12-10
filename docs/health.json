@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T13:52:00Z",
+ "built": "2026-12-10T14:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -21,15 +21,14 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Morning Kickstart: Fed signals two more hikes as AI funding strains hit futures ahead of CPI",
+    "investingLive European session wrap: Post-Fed relief fades as markets brace for US inflation test",
     "Connecting the dots: Why the bond market isn't buying what the Fed is selling",
     "SNB chair Schlegel doesn't seem to be in a hurry to move away from zero interest rates",
     "Bitcoin comes under renewed pressure as the macro backdrop remains negative following the FOMC",
     "European stock market open: Tech jitters keep investors on edge after the Fed",
     "SNB to round off the central bank bonanza as markets struggle to find their footing",
-    "Two more, then done: UOB lifts its Fed call to hikes in January and March 2027",
-    "South Korea readies its stock market backstop as the Kospi's post-Fed rally fades",
-    "Apollo's Slok: the Fed is fighting the wrong battle, with 6 signs AI capex is cooling",
-    "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one"
+    "Two more, then done: UOB lifts its Fed call to hikes in January and March 2027"
    ]
   },
   {
@@ -68,18 +67,18 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust | The 10-Point for Dec. 10",
     "How the Fed's interest rate hike could affect consumer prices",
-    "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test",
     "Fed Raises Rates Again and Plans for More",
+    "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test",
     "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
     "Trading unsteady after Fed\u2019s main interest rate rises",
     "How the Fed\u2019s interest rate hike affects you",
-    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
     "Trump and Fed chair split on interest rates as shutdown deadline approaches",
     "Fed chair talks inflation, Trump and \u2018strained\u2019 housing market at post-decision presser"
    ]
@@ -90,8 +89,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 36,
-   "added": 1,
+   "kept": 35,
+   "added": 0,
    "error": "",
    "near_misses": [
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
@@ -122,10 +121,10 @@
     "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
     "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "ECB staff challenge Lagarde over Davos job and memoir plugs",
+    "Christine Lagarde Offered World Economic Forum Chairmanship Despite Guilty Finding In \u20ac400 Million Negligence Case",
     "Christine Lagarde is right not to stand to be French president",
     "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
-    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
-    "ECB policymakers warn of inflation spike if Iran war lasts"
+    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027"
    ]
   },
   {
@@ -138,7 +137,6 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Dollar Firms Before Wednesday\u2019s Fed Decision",
     "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "US Market Open: NQ lags into NVIDIA's 10-Q deadline; DXY flat ahead of FOMC, NZD leads post-RBNZ hike",
@@ -155,32 +153,32 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 37,
+   "kept": 1,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
+    "Bank of England Poised To Hike In December, But Cuts Still Likely In 2027",
+    "Will the Bank of England Keep Raising Interest Rates Next Year?",
+    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
+    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
+    "ClearToken secures first Bank of England CCP authorisation in 12 years",
+    "Bank of England predicted to follow Federal Reserve with interest rate hike",
+    "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms",
+    "Bank of England will stop raising rates after December: UBS",
+    "FCA and Bank of England set 18-step roadmap for UK tokenized securities"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 4,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada hikes rates, says it is well placed to manage risks",
-    "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
-    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
-    "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
-    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
-    "Opinion: The Bank of Canada should be in no rush to raise rates again",
-    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
-    "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
-    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
-    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
