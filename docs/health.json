@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T10:52:00Z",
+ "built": "2026-12-10T11:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -29,8 +29,7 @@
     "Two more, then done: UOB lifts its Fed call to hikes in January and March 2027",
     "South Korea readies its stock market backstop as the Kospi's post-Fed rally fades",
     "Apollo's Slok: the Fed is fighting the wrong battle, with 6 signs AI capex is cooling",
-    "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
-    "China's CICC says the Fed may be at 'peak hawkishness': 3 reasons it sees relief in 2027"
+    "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one"
    ]
   },
   {
@@ -67,22 +66,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 21,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "How the Fed's interest rate hike could affect consumer prices",
-    "Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed\u2019s Hawkish Shift",
-    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
-    "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test",
-    "Trading unsteady after Fed\u2019s main interest rate rises",
-    "How the Fed\u2019s interest rate hike affects you",
-    "The Fed\u2019s Consumer Protection Division Needs Oversight",
-    "AI-powered cyber attacks threaten the financial system, Fed chief says",
-    "Here's how the Federal Reserve's latest rate hike could affect you",
-    "Warren Buffett said rate forecasters 'look very foolish very fast.' The Fed's forecasts were right twice in 11 tries, and it just penciled in 2 more hikes"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -90,7 +77,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 34,
+   "kept": 35,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -98,8 +85,8 @@
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed raises rates, sees more to come in '27",
     "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
-    "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump",
     "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
+    "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Warsh Says He Did Not Receive Emails From White House",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
@@ -111,40 +98,29 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 73,
-   "kept": 38,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Climate policy role of governments, not central banks, says next ECB chief",
-    "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
-    "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
-    "Christine Lagarde Offered World Economic Forum Chairmanship Despite Guilty Finding In \u20ac400 Million Negligence Case",
-    "Christine Lagarde is right not to stand to be French president",
-    "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
-    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
-    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
-    "Lagarde asks for \u201ccrypto agility\u201d in the face of the new risks of AI and the digital euro"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
-   "kept": 12,
+   "fetched": 43,
+   "kept": 13,
    "added": 0,
    "error": "",
    "near_misses": [
+    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
     "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
     "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
-    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "Euro flatlines above 1.0850 as traders await Fed rate decision",
+    "Euro holds steady above 1.0850 ahead of Fed rate decision",
     "ECB Plans EUR 3,000 Cap on Digital Euro Holdings"
    ]
   },
@@ -153,22 +129,10 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
-   "kept": 2,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
-    "Will the Bank of England Keep Raising Interest Rates Next Year?",
-    "Bank of England will stop raising rates after December: UBS",
-    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
-    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
-    "Bank of England predicted to follow Federal Reserve with interest rate hike",
-    "ClearToken secures first Bank of England CCP authorisation in 12 years",
-    "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms",
-    "Bank of England convenes 20 firms on AI and post-quantum cyber risks",
-    "GBP/USD Price Forecast \u2014 GBP/USD (1.2986) 1.3100 Upside Target on Fed and BoE Twin Hikes"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
@@ -185,10 +149,10 @@
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
     "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
-    "Opinion: The Bank of Canada should be in no rush to raise rates again",
     "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
+    "Opinion: The Bank of Canada should be in no rush to raise rates again",
     "Bank of Canada's Press Conference With Governor Macklem Ends",
-    "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
+    "Bank of Canada raises policy rate to 2.75% and drops October's line on further hikes",
     "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
    ]
   },
@@ -197,7 +161,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 13,
+   "fetched": 14,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -206,6 +170,7 @@
     "SNB: chairman says monetary conditions have hardly changed since the last meeting",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
+    "SNB rate decision today at 9:30 a.m. CET: Is Switzerland's zero-rate era ending? \u2013 What investors in the franc, the SMI and UBS need to know",
     "Swiss Franc dives below 0.8570 as the SNB leaves rates on hold at 0%",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
     "SNB chair rules out pre-emptive rate hikes to create room to cut"
@@ -359,7 +324,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
