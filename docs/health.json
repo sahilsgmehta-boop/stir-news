@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T07:37:01Z",
+ "built": "2026-12-10T07:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -69,7 +69,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 23,
+   "kept": 22,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -79,9 +79,9 @@
     "The Fed\u2019s Consumer Protection Division Needs Oversight",
     "How the Fed\u2019s interest rate hike affects you",
     "Here's how the Federal Reserve's latest rate hike could affect you",
+    "Fed Meeting Live Updates: Officials Raise Interest Rates",
     "What Smart People Are Saying After the Fed's Rate Hike",
     "Trump-Installed Fed Chair Defies the President After Desperate Demand to Lower Rates",
-    "Fed Rate Hike Deepens Commercial Real Estate Challenges",
     "U.S. Treasury Yields Turn Higher as Investors Absorb Fed\u2019s Hawkish Shift"
    ]
   },
@@ -90,29 +90,41 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 36,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
+    "Fed raises rates, sees more to come in '27",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+    "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
+    "Warsh Says He Did Not Receive Emails From White House",
+    "Fed Meeting Live Updates: Officials Raise Interest Rates",
+    "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "Fed raises interest rates a quarter of a percentage point",
+    "Lower inflation key to helping struggling housing market, Fed says",
+    "Federal Reserve hikes US interest rate and signals further rises likely in 2027"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 82,
-   "kept": 40,
+   "fetched": 83,
+   "kept": 39,
    "added": 0,
    "error": "",
    "near_misses": [
     "Climate policy role of governments, not central banks, says next ECB chief",
     "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
+    "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "Christine Lagarde is right not to stand to be French president",
     "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
     "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "Lagarde asks for \u201ccrypto agility\u201d in the face of the new risks of AI and the digital euro",
-    "ECB to intervene in French bond market only in case of panic: Lane",
     "Next ECB president vows to \u2018act decisively\u2019 in event of bond market turmoil",
     "ECB president candidate Pablo Hern\u00e1ndez de Cos ..."
    ]
@@ -122,16 +134,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
-   "kept": 15,
+   "fetched": 32,
+   "kept": 14,
    "added": 0,
    "error": "",
    "near_misses": [
+    "European Central Bank would help France only in market panic, chief economist says",
     "ECB to intervene in French bond market only in case of panic: Lane",
     "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
-    "European Central Bank would help France only in market panic, chief economist says",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
+    "ECB Plans EUR 3,000 Cap on Digital Euro Holdings",
     "ECB Says It Will Act on French Bonds Only in Panic"
    ]
   },
@@ -175,8 +188,8 @@
     "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
     "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
     "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
-    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
-    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks"
+    "Bank of Canada's Press Conference With Governor Macklem Ends",
+    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
    ]
   },
   {
@@ -184,12 +197,13 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 6,
+   "fetched": 7,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "SNB rate decision today at 9:30 a.m. CET: Is Switzerland's zero-rate era ending? \u2013 What investors in the franc, the SMI and UBS need to know",
+    "EU Market Open: Europe set for modestly weaker open amid stateside weakness post-FOMC and NVDA 10-Q",
     "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
     "Swiss National Bank Is Set to End 2026 on More Hawkish Footing",
     "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
