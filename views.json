@@ -72,7 +72,7 @@
     "2027-09-23",
     "2027-12-16"
    ],
-   "note": "The three-member Governing Board decides by consensus at quarterly assessments. Policy rate 0%; the SNB says it would intervene in FX or even return to negative rates if needed, though the bar is higher."
+   "note": "The three-member Governing Board decides by consensus at quarterly assessments. Dec 10: held at 0% for a sixth straight meeting; conditional inflation forecast 0.7% (2026), 0.9% (2027), 0.9% (2028). Sees initial signs of broader inflation dynamics; will adjust policy if necessary and stays willing to act in FX markets."
   }
  },
  "speakers": {
@@ -1713,10 +1713,10 @@
    "stance": "centre",
    "next": {
     "call": "open",
-    "note": "Won't say what the SNB will do in December; would not hesitate to adjust policy if price stability were at risk.",
-    "how": "said",
-    "quote": "will not hesitate to modify policy if price stability is endangered",
-    "qsrc": "headline, Nov 5"
+    "how": "implied",
+    "note": "Dec 10: sees initial signs of broader inflation and will act if needed, but no hurry; rejects a pre-emptive hike.",
+    "quote": "will not hesitate to adjust our monetary policy if necessary",
+    "qsrc": "news conference, as reported by Bloomberg/swissinfo, Dec 10"
    },
    "following": {
     "call": "",
@@ -1725,15 +1725,15 @@
    "path": {
     "total": "",
     "by": "",
-    "note": "Negative rates possible if needed, but the bar is higher (Nov 6)."
+    "note": "No total given. Negative rates possible if needed, but the bar is higher (Nov 6)."
    },
-   "view": "Inflation pressure slightly higher than in June, but the rise is mostly energy with no significant second-round effects so far.",
-   "shift": "",
-   "last": "2026-11-06",
-   "ev": "Interview, Handelszeitung",
-   "basis": "verbatim",
-   "conf": "high",
-   "asof": "2026-11-18"
+   "view": "Held at 0% on Dec 10; inflation has risen with initial signs of broader dynamics, but the economy is not overheating and hiking pre-emptively to make room for later cuts would be pointless.",
+   "shift": "Slightly more vigilant: from mostly-energy, no second-round effects (Nov 6) to initial signs of broader inflation dynamics (Dec 10).",
+   "last": "2026-12-10",
+   "ev": "SNB news conference",
+   "basis": "reports",
+   "conf": "medium",
+   "asof": "2026-12-10"
   },
   "SNB|Martin": {
    "votes": {
@@ -1743,7 +1743,7 @@
    "stance": "",
    "next": {
     "call": "",
-    "note": "No new signal on rates (general speech Nov 10)."
+    "note": "Voted (by consensus) to hold at 0% on Dec 10; no individual steer on March."
    },
    "following": {
     "call": "",
@@ -1760,7 +1760,7 @@
    "ev": "Speech",
    "basis": "reports",
    "conf": "low",
-   "asof": "2026-11-18"
+   "asof": "2026-12-10"
   },
   "SNB|Tschudin": {
    "votes": {
@@ -1770,7 +1770,7 @@
    "stance": "",
    "next": {
     "call": "",
-    "note": "No recent remarks on rates."
+    "note": "Voted (by consensus) to hold at 0% on Dec 10; no individual steer on March."
    },
    "following": {
     "call": "",
@@ -1781,13 +1781,13 @@
     "by": "",
     "note": ""
    },
-   "view": "",
+   "view": "Dec 10: Swiss growth momentum solid; global economy the main risk, exchange rates another uncertainty. No view on rates.",
    "shift": "",
    "last": "",
    "ev": "",
    "basis": "",
    "conf": "low",
-   "asof": "2026-11-18"
+   "asof": "2026-12-10"
   }
  }
 }

@@ -14698,6 +14698,125 @@
    "why": "UOB forecast change",
    "at": "2026-12-10T06:50:01Z",
    "by": "claude"
+  },
+  "3338a66be748": {
+   "drop": "not a remark",
+   "why": "Economists' reaction to Warsh's Dec 9 press conference, not his own words",
+   "at": "2026-12-10T11:55:22Z",
+   "by": "claude"
+  },
+  "7c38e99e5de3": {
+   "drop": "not a remark",
+   "why": "Gold market wrap on the Dec 9 FOMC decision",
+   "at": "2026-12-10T11:55:22Z",
+   "by": "claude"
+  },
+  "b9261f21a5aa": {
+   "drop": "recap",
+   "why": "Lone Tech Times item, no wire or official item; reports earlier Warsh cyber comments/letter, not a Dec 10 remark",
+   "at": "2026-12-10T11:55:22Z",
+   "by": "claude"
+  },
+  "827e24ecf13d": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Held at 0% as expected; flags first signs of broader inflation but no tightening signal.",
+   "sum": "The SNB held its policy rate at 0% for a sixth straight meeting, noting initial signs of broader inflation dynamics but only a slight rise in medium-term pressure.",
+   "pts": [
+    "Policy rate left at 0%, as widely expected.",
+    "Inflation has risen further on energy prices, with initial signs of broader inflation dynamics.",
+    "Medium-term inflation pressure has increased only slightly so far.",
+    "Conditional inflation forecast 0.7% for 2026, raised 0.1pt to 0.9% for 2027 and 2028.",
+    "Will not hesitate to adjust policy if necessary; remains willing to be active in FX markets."
+   ],
+   "rr": "Neutral-to-slightly hawkish hold: the vigilance wording keeps a 2027 hike on the table, but forecasts inside the 0-2% range give no case for March. Supports a first hike priced around mid-2027 at the earliest. Only news paraphrases were available.",
+   "ev": "Monetary policy assessment, quarterly decision",
+   "basis": "reports",
+   "at": "2026-12-10T11:55:22Z",
+   "by": "claude"
+  },
+  "77bd04ac4d2d": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Expected hold at 0%; vigilance wording but no move signalled.",
+   "lead": "827e24ecf13d",
+   "at": "2026-12-10T11:55:22Z",
+   "by": "claude"
+  },
+  "3dfbef4584d0": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Board sees broader inflation signs but no overheating and no need to hike pre-emptively.",
+   "sum": "At the news conference Schlegel said the SNB sees initial signs of broader inflation dynamics and will act if needed, but rejected hiking now to make room for later cuts.",
+   "pts": [
+    "Inflation has risen further; initial signs of broader inflation dynamics, second-round effects being watched.",
+    "Inflation outlook hardly changed since September; forecast stays inside the 0-2% target range.",
+    "Schlegel said the Swiss economy is not overheating.",
+    "Hiking now just to create room to cut later would be pointless, he said.",
+    "Will not hesitate to adjust policy if necessary; the FX intervention wording is unchanged."
+   ],
+   "rr": "Pushes back on an early hike: no hurry and no pre-emptive move, so March 2027 looks unlikely unless second-round effects build. Keeps a 2027 hike possible; a mid-2027 first hike remains the reasonable read. Only news paraphrases were available.",
+   "ev": "SNB news conference, Zurich",
+   "basis": "reports",
+   "at": "2026-12-10T11:55:22Z",
+   "by": "claude"
+  },
+  "0f1fc600a168": {
+   "tone": "neutral",
+   "score": -2,
+   "read": "No hurry to leave zero; outlook hardly changed, forecast within target.",
+   "lead": "3dfbef4584d0",
+   "at": "2026-12-10T11:55:22Z",
+   "by": "claude"
+  },
+  "401668ab39cf": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Ready to act on price stability, keeping hike risk alive without timing.",
+   "lead": "3dfbef4584d0",
+   "at": "2026-12-10T11:55:22Z",
+   "by": "claude"
+  },
+  "8c76260c0586": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Growth solid, exchange rate a risk; no rates signal.",
+   "sum": "Tschudin said Swiss growth momentum is solid, with the global economy the main risk and exchange rates another source of uncertainty.",
+   "pts": [
+    "Swiss growth momentum is currently solid.",
+    "Growth forecast about 1.7% for 2026 and 1.5% for 2027, unchanged.",
+    "Global economy is the main risk; exchange rates add uncertainty."
+   ],
+   "rr": "Descriptive growth remarks with no steer on rates; neither adds to nor removes hike pricing for 2027. Only news paraphrases were available.",
+   "ev": "SNB news conference, Zurich",
+   "basis": "reports",
+   "at": "2026-12-10T11:55:22Z",
+   "by": "claude"
+  },
+  "bbe63947569a": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Solid growth description; no rates signal.",
+   "lead": "8c76260c0586",
+   "at": "2026-12-10T11:55:22Z",
+   "by": "claude"
+  },
+  "2985d3a1b581": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Supervision interview on bank risks and cyber; no monetary policy content.",
+   "sum": "Elderson's Milano Finanza interview (conducted Dec 2) covered bank supervision, cyber and AI risk and simplification, with nothing on rates or the December meeting.",
+   "pts": [
+    "Euro area banks are well capitalised, liquid and profitable but not immune to risk.",
+    "Operational and ICT risk is now the second most significant supervisory category; nearly half of banks lag on DORA.",
+    "AI is making cyberattacks faster; recovery after an attack matters as much as prevention.",
+    "ECB proposes raising the simplified-regime threshold from €5bn to €10bn."
+   ],
+   "rr": "No implications for the December 17 ECB decision or the curve; nothing on rates.",
+   "ev": "Interview, Milano Finanza",
+   "basis": "verbatim",
+   "at": "2026-12-10T11:55:22Z",
+   "by": "claude"
   }
  }
 }
