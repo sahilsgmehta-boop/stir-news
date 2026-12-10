@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T14:22:01Z",
+ "built": "2026-12-10T14:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -65,7 +65,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 17,
+   "kept": 18,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -73,12 +73,12 @@
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust | The 10-Point for Dec. 10",
     "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test",
     "Fed Raises Rates Again and Plans for More",
-    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
+    "COMMENTARY: Fed's hawkish surprise isn't hawkish enough",
+    "How the Fed\u2019s interest rate hike could affect consumer prices",
     "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
     "Trading unsteady after Fed\u2019s main interest rate rises",
-    "How the Fed\u2019s interest rate hike affects you",
-    "Trump and Fed chair split on interest rates as shutdown deadline approaches",
-    "Inflation Holds Firm at 3.7% in November, Vindicating Fed's Rate Hike"
+    "How the Fed\u2019s interest rate hike affects you"
    ]
   },
   {
@@ -87,20 +87,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 36,
-   "added": 0,
+   "kept": 33,
+   "added": 1,
    "error": "",
    "near_misses": [
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "Fed Raises Rates Again and Plans for More",
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed raises rates, sees more to come in '27",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
     "Why is the US Fed raising interest rates and will it curb inflation?",
+    "Trump Says Warsh \u2018Doesn\u2019t Want to Take On\u2019 Fed Board Over Rates",
+    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
-    "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test"
+    "Here are the five key takeaways from the Fed rate decision and Warsh's press conference"
    ]
   },
   {
@@ -108,8 +108,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 76,
-   "kept": 36,
+   "fetched": 79,
+   "kept": 38,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -119,10 +119,10 @@
     "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
     "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "ECB staff challenge Lagarde over Davos job and memoir plugs",
+    "Christine Lagarde Offered World Economic Forum Chairmanship Despite Guilty Finding In \u20ac400 Million Negligence Case",
     "Christine Lagarde is right not to stand to be French president",
     "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
-    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
-    "ECB policymakers warn of inflation spike if Iran war lasts"
+    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027"
    ]
   },
   {
@@ -135,16 +135,16 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
-    "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
-    "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
     "Dollar Firms Before Wednesday\u2019s Fed Decision",
     "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
+    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "US Market Open: NQ lags into NVIDIA's 10-Q deadline; DXY flat ahead of FOMC, NZD leads post-RBNZ hike",
+    "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
     "EU Market Open: Europe set for flat open into FOMC and potential NVIDIA 10-Q filing",
     "Euro flatlines above 1.0850 as traders await Fed rate decision",
-    "Euro holds steady above 1.0850 ahead of Fed rate decision"
+    "Euro holds steady above 1.0850 ahead of Fed rate decision",
+    "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls."
    ]
   },
   {
@@ -152,11 +152,12 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 39,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
+    "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
     "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
     "Bank of England Poised To Hike In December, But Cuts Still Likely In 2027",
     "Will the Bank of England Keep Raising Interest Rates Next Year?",
@@ -165,8 +166,7 @@
     "ClearToken secures first Bank of England CCP authorisation in 12 years",
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
     "Bank of England will stop raising rates after December: UBS",
-    "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms",
-    "GBP/USD Price Forecast \u2014 GBP/USD (1.2986) 1.3100 Upside Target on Fed and BoE Twin Hikes"
+    "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms"
    ]
   },
   {
@@ -182,13 +182,13 @@
     "Bank of Canada hikes rates, says it is well placed to manage risks",
     "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
-    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
     "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
     "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
     "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
     "Opinion: The Bank of Canada should be in no rush to raise rates again",
     "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
-    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
+    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
+    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks"
    ]
   },
   {
@@ -206,8 +206,8 @@
     "SNB: chairman says monetary conditions have hardly changed since the last meeting",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
     "Introductory remarks by the SNB Governing Board",
-    "SNB rate decision today at 9:30 a.m. CET: Is Switzerland's zero-rate era ending? \u2013 What investors in the franc, the SMI and UBS need to know",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
+    "SNB rate decision today at 9:30 a.m. CET: Is Switzerland's zero-rate era ending? \u2013 What investors in the franc, the SMI and UBS need to know",
     "Swiss Franc dives below 0.8570 as the SNB leaves rates on hold at 0%",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
     "SNB chair rules out pre-emptive rate hikes to create room to cut"
@@ -361,8 +361,8 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
-   "added": 1,
+   "kept": 17,
+   "added": 0,
    "error": ""
   }
  ]
