@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T15:07:00Z",
+ "built": "2026-12-10T15:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -65,20 +65,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 17,
+   "kept": 15,
    "added": 0,
    "error": "",
    "near_misses": [
     "How the Fed's interest rate hike could affect consumer prices",
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust | The 10-Point for Dec. 10",
-    "How the Fed\u2019s interest rate hike could affect consumer prices",
+    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
     "Fed Raises Rates Again and Plans for More",
     "COMMENTARY: Fed's hawkish surprise isn't hawkish enough",
     "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
-    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
-    "Trading unsteady after Fed\u2019s main interest rate rises",
+    "How the Fed\u2019s interest rate hike could affect consumer prices",
     "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
-    "US inflation inches down but remains above Fed\u2019s 2% target"
+    "US inflation inches down but remains above Fed\u2019s 2% target",
+    "How the Fed\u2019s interest rate hike affects you"
    ]
   },
   {
@@ -100,7 +100,7 @@
     "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Trump says he's disappointed in Fed rate hike, Warsh \"doesn't want to take on the board\"",
-    "US stocks end near flat after rollercoaster sparked by latest Fed rate hike"
+    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test"
    ]
   },
   {
@@ -108,7 +108,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 80,
+   "fetched": 78,
    "kept": 37,
    "added": 0,
    "error": "",
@@ -130,22 +130,10 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
-   "kept": 11,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Dollar Firms Before Wednesday\u2019s Fed Decision",
-    "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
-    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
-    "US Market Open: NQ lags into NVIDIA's 10-Q deadline; DXY flat ahead of FOMC, NZD leads post-RBNZ hike",
-    "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
-    "EU Market Open: Europe set for flat open into FOMC and potential NVIDIA 10-Q filing",
-    "Euro flatlines above 1.0850 as traders await Fed rate decision",
-    "Euro holds steady above 1.0850 ahead of Fed rate decision",
-    "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls."
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
@@ -158,8 +146,8 @@
    "error": "",
    "near_misses": [
     "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
-    "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
     "FILE PHOTO: Bank of England Governor Andrew Bailey",
+    "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
     "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
     "Bank of England Poised To Hike In December, But Cuts Still Likely In 2027",
     "Will the Bank of England Keep Raising Interest Rates Next Year?",
@@ -196,7 +184,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 20,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -204,13 +192,13 @@
     "SNB Steps Up Inflation Vigilance But Keeps Rate at Zero Again",
     "SNB chair Schlegel doesn't seem to be in a hurry to move away from zero interest rates",
     "SNB: chairman says monetary conditions have hardly changed since the last meeting",
+    "SNB sees early signs of second-round effects on inflation",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
     "Introductory remarks by the SNB Governing Board",
     "SNB holds rates at 0 percent: Switzerland takes zero rates into 2027 \u2013 What the decision means for the franc, the SMI, UBS and mortgages",
+    "Inflation likely to remain elevated, SNB vice chairman says",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
-    "Swiss Franc dives below 0.8570 as the SNB leaves rates on hold at 0%",
-    "SNB rate decision today at 9:30 a.m. CET: Is Switzerland's zero-rate era ending? \u2013 What investors in the franc, the SMI and UBS need to know",
-    "SNB chair rules out pre-emptive rate hikes to create room to cut"
+    "Swiss Franc dives below 0.8570 as the SNB leaves rates on hold at 0%"
    ]
   },
   {
