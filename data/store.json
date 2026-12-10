@@ -9,7 +9,10 @@
 "src": "www.tmgm.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"FXStreet",
+"Mitrade"
+],
 "desc": "",
 "id": "dc9b7aff0d53",
 "score": null,
@@ -33,6 +36,27 @@
 "also": [],
 "desc": "",
 "id": "839089c43a93",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-10T02:05:12Z",
+"bank": "Fed",
+"speaker": "",
+"hl": "Apollo's Slok: the Fed is fighting the wrong battle, with 6 signs AI capex is cooling",
+"url": "https://investinglive.com/central-banks/apollo-s-slok-the-fed-is-fighting-the-wrong-battle-with-6-signs-ai-capex-is-cooling/",
+"src": "investingLive central banks",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "Slok's view supports the case that the Fed's projected 2027 hikes may not all be delivered. That favours short-dated Treasuries if AI investment visibly slows. For equities, his six warning signs are a checklist of risks for data centre builders, chip suppliers and the power and grid names that have ridden the AI capex boom. Widening hyperscaler credit spreads are the most measurable early signal. The argument also sharpens the split between rate-sensitive sectors, which have already absorbed higher rates, and AI-linked names, which may face their own correction for reasons unrelated to moneta",
+"id": "1d1a3b82ce57",
 "score": null,
 "read": "",
 "sum": "",
@@ -905,7 +929,8 @@
 "tone": "neutral",
 "also": [
 "Reuters",
-"Wisevoter"
+"Wisevoter",
+"AOL.com"
 ],
 "desc": "",
 "id": "ccda7e8b8112",
