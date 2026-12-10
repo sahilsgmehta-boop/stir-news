@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T02:07:00Z",
+ "built": "2026-12-10T02:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,8 +7,8 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 17,
-   "added": 0,
+   "kept": 19,
+   "added": 2,
    "error": ""
   },
   {
@@ -17,10 +17,11 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 7,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
+    "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
     "China's CICC says the Fed may be at 'peak hawkishness': 3 reasons it sees relief in 2027",
     "US CPI preview: the 3 numbers that could decide a January Fed hike after Wednesday's move",
     "Is Wall Street doing the Fed's job for it? Four views on tighter financial conditions",
@@ -66,20 +67,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 24,
-   "added": 1,
+   "kept": 25,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Fed\u2019s Hawkish Message Sends Stocks on Roller-Coaster Ride",
     "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+    "How the Fed\u2019s interest rate hike affects you",
     "The Fed\u2019s Consumer Protection Division Needs Oversight",
     "Here's how the Federal Reserve's latest rate hike could affect you",
-    "How the Fed\u2019s interest rate hike affects you",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
-    "Fed Raises Rates Again and Plans for More",
-    "What Smart People Are Saying After the Fed's Rate Hike",
     "Trump-Installed Fed Chair Defies the President After Desperate Demand to Lower Rates",
-    "The Fed\u2019s rate hike will hit those with credit card debt the hardest"
+    "The Fed\u2019s rate hike will hit those with credit card debt the hardest",
+    "Fed Raises Rates Again and Plans for More",
+    "What Smart People Are Saying After the Fed's Rate Hike"
    ]
   },
   {
@@ -88,18 +89,18 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 37,
-   "added": 0,
+   "kept": 36,
+   "added": 1,
    "error": "",
    "near_misses": [
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Fed raises rates, sees more to come in '27",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "Warsh Says He Did Not Receive Emails From White House",
     "\u2018Very Unfair!\u2019: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
     "Lower inflation key to helping struggling housing market, Fed says",
-    "Fed Raises Rates Again and Plans for More",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "Fed Raises Rates Again and Plans for More",
     "Fed raises interest rates despite White House pressure",
     "Fed raises rates despite Trump call to cut, sees multiple hikes in '27"
    ]
@@ -109,9 +110,9 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 87,
-   "kept": 40,
-   "added": 0,
+   "fetched": 89,
+   "kept": 42,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Climate policy role of governments, not central banks, says next ECB chief",
@@ -131,15 +132,16 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 30,
    "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
+    "European Central Bank would help France only in market panic, chief economist says",
     "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
     "ECB to intervene in French bond market only in case of panic: Lane",
-    "European Central Bank would help France only in market panic, chief economist says",
     "ECB policymakers warn of inflation spike if Iran war lasts",
+    "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
     "ECB Says It Will Act on French Bonds Only in Panic"
    ]
   },
@@ -179,12 +181,12 @@
     "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
-    "Opinion: The Bank of Canada should be in no rush to raise rates again",
-    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
     "Bank of Canada's Governor Says There Are Reasons To Be \"Optimistic\" on A Trade Deal With The US",
-    "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
-    "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
-    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
+    "Opinion: The Bank of Canada should be in no rush to raise rates again",
+    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
+    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
+    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks",
+    "Bank of Canada's Press Conference With Governor Macklem Ends"
    ]
   },
   {
@@ -197,10 +199,10 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "SNB Group opens dedicated SME center in Riyadh",
     "Swiss National Bank Is Set to End 2026 on More Hawkish Footing",
     "US Dollar strengthens against Swiss Franc as Fed-SNB policy decisions approach",
     "What to watch Thursday, Dec. 10: US CPI, Huang's hearing, SNB, Ciena",
+    "SNB Group opens dedicated SME center in Riyadh",
     "Swiss Franc weakens against US Dollar ahead of Fed-SNB policy decisions"
    ]
   },
@@ -352,7 +354,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
