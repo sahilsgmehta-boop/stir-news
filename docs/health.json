@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T16:37:00Z",
+ "built": "2026-12-10T16:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -73,13 +73,13 @@
     "How the Fed's interest rate hike could affect consumer prices",
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust | The 10-Point for Dec. 10",
     "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
+    "Fed Raises Rates Again and Plans for More",
     "US inflation inches down but remains above Fed\u2019s 2% target",
     "How the Fed\u2019s interest rate hike could affect consumer prices",
-    "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
     "Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed\u2019s Hawkish Shift, CPI Data",
     "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test",
-    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
-    "Stock futures slide as traders assess Fed\u2019s hawkish rate outlook"
+    "Stock futures slide as traders assess Fed\u2019s hawkish rate outlook",
+    "Sticky core inflation reading for November keeps Fed's focus on further rate hikes"
    ]
   },
   {
@@ -87,22 +87,10 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 35,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "AI-powered cyber attacks threaten the financial system, Fed chief says",
-    "Fed Raises Rates Again and Plans for More",
-    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
-    "Fed raises rates, sees more to come in '27",
-    "Why is the US Fed raising interest rates and will it curb inflation?",
-    "Trump says he's disappointed in Fed rate hike, Warsh \"doesn't want to take on the board\"",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
-    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
-    "Here are the five key takeaways from the Fed rate decision and Warsh's press conference"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
@@ -118,12 +106,12 @@
     "Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash",
     "Climate policy role of governments, not central banks, says next ECB chief",
     "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
-    "ECB staff challenge Lagarde over Davos job and memoir plugs",
     "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
+    "ECB staff challenge Lagarde over Davos job and memoir plugs",
     "Christine Lagarde is right not to run for president of France",
-    "Christine Lagarde Offered World Economic Forum Chairmanship Despite Guilty Finding In \u20ac400 Million Negligence Case",
     "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
-    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027"
+    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
+    "ECB policymakers warn of inflation spike if Iran war lasts"
    ]
   },
   {
@@ -131,7 +119,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
+   "fetched": 40,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -153,7 +141,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 36,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -166,8 +154,8 @@
     "Poll: BoE rates hold at 4% favored by economists \u2013 Reuters",
     "Sterling eyes fourth straight day of gains ahead of Fed rate call",
     "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
-    "Bank of England will stop raising rates after December: UBS",
-    "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms"
+    "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms",
+    "Bank of England will stop raising rates after December: UBS"
    ]
   },
   {
@@ -176,7 +164,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 5,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
