@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T09:07:00Z",
+ "built": "2026-12-10T09:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 20,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 3,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "European stock market open: Tech jitters keep investors on edge after the Fed",
@@ -68,20 +68,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 21,
+   "kept": 23,
    "added": 0,
    "error": "",
    "near_misses": [
     "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+    "Trading unsteady after Fed\u2019s main interest rate rises",
     "Fed\u2019s Hawkish Message Sends Stocks on Roller-Coaster Ride",
     "How the Fed\u2019s interest rate hike affects you",
     "The Fed\u2019s Consumer Protection Division Needs Oversight",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "Here's how the Federal Reserve's latest rate hike could affect you",
-    "Fed\u2019s Interest Rate Decision: December 9, 2026",
-    "Fed Meeting Live Updates: Officials Raise Interest Rates",
     "Fed's signals of more rate hikes spark growth concerns among investors | Daily Sabah",
-    "U.S. Treasury Yields Turn Higher as Investors Absorb Fed\u2019s Hawkish Shift"
+    "Fed Meeting Live Updates: Officials Raise Interest Rates",
+    "Fed\u2019s Interest Rate Decision: December 9, 2026"
    ]
   },
   {
@@ -90,7 +90,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 35,
+   "kept": 36,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -111,22 +111,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 77,
-   "kept": 37,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Climate policy role of governments, not central banks, says next ECB chief",
-    "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
-    "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
-    "Christine Lagarde is right not to stand to be French president",
-    "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
-    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
-    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
-    "Lagarde asks for \u201ccrypto agility\u201d in the face of the new risks of AI and the digital euro",
-    "Next ECB president vows to \u2018act decisively\u2019 in event of bond market turmoil"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -154,7 +142,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -163,12 +151,12 @@
     "Will the Bank of England Keep Raising Interest Rates Next Year?",
     "Sterling eyes fourth straight day of gains ahead of Fed rate call",
     "Bank of England will stop raising rates after December: UBS",
-    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
+    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
     "ClearToken secures first Bank of England CCP authorisation in 12 years",
     "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "Bailey urges City firms to turn tokenisation trials into markets"
+    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure"
    ]
   },
   {
@@ -183,14 +171,14 @@
    "near_misses": [
     "Bank of Canada hikes rates, says it is well placed to manage risks",
     "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
-    "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
+    "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
+    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
     "Opinion: The Bank of Canada should be in no rush to raise rates again",
     "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
     "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
     "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
-    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
-    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks"
+    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
    ]
   },
   {
@@ -198,15 +186,13 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 6,
-   "kept": 1,
+   "fetched": 7,
+   "kept": 4,
    "added": 1,
    "error": "",
    "near_misses": [
     "SNB Keeps Rate at Zero While Stepping Up Inflation Vigilance",
-    "EU Market Open: Europe set for modestly weaker open amid stateside weakness post-FOMC and NVDA 10-Q",
     "SNB rate decision today at 9:30 a.m. CET: Is Switzerland's zero-rate era ending? \u2013 What investors in the franc, the SMI and UBS need to know",
-    "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
     "SNB Group opens dedicated SME center in Riyadh"
    ]
   },
@@ -339,7 +325,7 @@
    "ok": true,
    "fetched": 10,
    "kept": 7,
-   "added": 5,
+   "added": 4,
    "error": ""
   },
   {
@@ -358,7 +344,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 19,
    "added": 0,
    "error": ""
   }
