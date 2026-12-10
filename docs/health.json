@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T16:07:00Z",
+ "built": "2026-12-10T16:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,9 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions."
+   ]
   },
   {
    "id": "gn_fed",
@@ -64,20 +66,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 17,
-   "added": 1,
+   "kept": 16,
+   "added": 0,
    "error": "",
    "near_misses": [
-    "Fed Raises Rates Again and Plans for More",
     "How the Fed's interest rate hike could affect consumer prices",
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust | The 10-Point for Dec. 10",
     "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
     "US inflation inches down but remains above Fed\u2019s 2% target",
     "How the Fed\u2019s interest rate hike could affect consumer prices",
     "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
-    "Stock Futures Tumbled Wednesday Night After the Fed\u2019s Rate Hike",
+    "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy.",
     "Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed\u2019s Hawkish Shift, CPI Data",
-    "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test"
+    "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test",
+    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why"
    ]
   },
   {
@@ -86,20 +88,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 36,
+   "kept": 35,
    "added": 0,
    "error": "",
    "near_misses": [
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
-    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed Raises Rates Again and Plans for More",
+    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed raises rates, sees more to come in '27",
     "Why is the US Fed raising interest rates and will it curb inflation?",
     "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Trump says he's disappointed in Fed rate hike, Warsh \"doesn't want to take on the board\"",
     "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
-    "US stocks end near flat after rollercoaster sparked by latest Fed rate hike"
+    "Here are the five key takeaways from the Fed rate decision and Warsh's press conference"
    ]
   },
   {
@@ -109,7 +111,7 @@
    "ok": true,
    "fetched": 81,
    "kept": 39,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
@@ -118,7 +120,7 @@
     "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
     "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "ECB staff challenge Lagarde over Davos job and memoir plugs",
-    "Christine Lagarde is right not to stand to be French president",
+    "Christine Lagarde is right not to run for president of France",
     "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
     "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
     "ECB policymakers warn of inflation spike if Iran war lasts"
@@ -151,54 +153,42 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
-   "kept": 1,
-   "added": 0,
-   "error": "",
-   "near_misses": [
-    "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
-    "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
-    "FILE PHOTO: Bank of England Governor Andrew Bailey",
-    "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
-    "Bank of England Poised To Hike In December, But Cuts Still Likely In 2027",
-    "Poll: BoE rates hold at 4% favored by economists \u2013 Reuters",
-    "Will the Bank of England Keep Raising Interest Rates Next Year?",
-    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
-    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
-    "Bank of England will stop raising rates after December: UBS"
-   ]
-  },
-  {
-   "id": "gn_boc",
-   "name": "Google News: BoC",
-   "kind": "news",
-   "ok": true,
    "fetched": 0,
    "kept": 0,
    "added": 0,
    "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
-   "id": "gn_snb",
-   "name": "Google News: SNB",
+   "id": "gn_boc",
+   "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 100,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
-    "SNB Steps Up Inflation Vigilance But Keeps Rate at Zero Again",
-    "SNB chair Schlegel doesn't seem to be in a hurry to move away from zero interest rates",
-    "SNB chair rules out pre-emptive rate hikes to create room to cut",
-    "SNB: chairman says monetary conditions have hardly changed since the last meeting",
-    "SNB sees early signs of second-round effects on inflation",
-    "Introductory remarks by the SNB Governing Board",
-    "SNB holds rates at 0 percent: Switzerland takes zero rates into 2027 \u2013 What the decision means for the franc, the SMI, UBS and mortgages",
-    "Inflation likely to remain elevated, SNB vice chairman says",
-    "SNB chair rules out pre-emptive rate hikes to create room to cut By Investing.com",
-    "Swiss Franc dives below 0.8570 as the SNB leaves rates on hold at 0%"
+    "Bank of Canada hikes rates, says it is well placed to manage risks",
+    "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
+    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
+    "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
+    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
+    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
+    "Opinion: The Bank of Canada should be in no rush to raise rates again",
+    "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
+    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
    ]
+  },
+  {
+   "id": "gn_snb",
+   "name": "Google News: SNB",
+   "kind": "news",
+   "ok": true,
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
