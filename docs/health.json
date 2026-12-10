@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T03:37:00Z",
+ "built": "2026-12-10T03:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -68,12 +68,12 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 25,
+   "kept": 24,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
     "Fed\u2019s Hawkish Message Sends Stocks on Roller-Coaster Ride",
+    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "How the Fed\u2019s interest rate hike affects you",
     "The Fed\u2019s Consumer Protection Division Needs Oversight",
@@ -90,8 +90,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 34,
-   "added": 1,
+   "kept": 32,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
@@ -102,8 +102,8 @@
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
     "Lower inflation key to helping struggling housing market, Fed says",
     "Fed Raises Rates Again and Plans for More",
-    "Fed raises interest rates despite White House pressure",
-    "The Fed Bets It Can Slow the Boom Without Breaking It"
+    "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates"
    ]
   },
   {
@@ -112,7 +112,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 94,
-   "kept": 45,
+   "kept": 46,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -138,9 +138,9 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "European Central Bank would help France only in market panic, chief economist says",
-    "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
     "ECB to intervene in French bond market only in case of panic: Lane",
+    "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
+    "European Central Bank would help France only in market panic, chief economist says",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
     "ECB Says It Will Act on French Bonds Only in Panic"
@@ -173,22 +173,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 5,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada hikes rates, says it is well placed to manage risks",
-    "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
-    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
-    "(Update) Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
-    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
-    "Opinion: The Bank of Canada should be in no rush to raise rates again",
-    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
-    "Bank of Canada's Governor Says There Are Reasons To Be \"Optimistic\" on A Trade Deal With The US",
-    "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
-    "Bank of Canada hikes key interest rate again as it moves to rein in inflation"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
@@ -354,7 +342,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
