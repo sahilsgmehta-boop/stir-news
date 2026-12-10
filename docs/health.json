@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T05:52:00Z",
+ "built": "2026-12-10T06:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -69,10 +69,11 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 21,
+   "kept": 22,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
     "Fed\u2019s Hawkish Message Sends Stocks on Roller-Coaster Ride",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "How the Fed\u2019s interest rate hike affects you",
@@ -81,8 +82,7 @@
     "What Smart People Are Saying After the Fed's Rate Hike",
     "Trump-Installed Fed Chair Defies the President After Desperate Demand to Lower Rates",
     "The Fed\u2019s rate hike will hit those with credit card debt the hardest",
-    "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
-    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why"
+    "Why AI May Be the Fed's Big Economic Blind Spot"
    ]
   },
   {
@@ -91,20 +91,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 34,
+   "kept": 35,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed raises rates, sees more to come in '27",
+    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "Warsh Says He Did Not Receive Emails From White House",
     "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump",
     "Lower inflation key to helping struggling housing market, Fed says",
-    "The Fed Bets It Can Slow the Boom Without Breaking It"
+    "The Fed Bets It Can Slow the Boom Without Breaking It",
+    "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates"
    ]
   },
   {
@@ -112,8 +112,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 92,
-   "kept": 45,
+   "fetched": 89,
+   "kept": 44,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -123,10 +123,10 @@
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
     "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
-    "Christine Lagarde\u2019s new WEF job puts paid to rumours about a return to French politics",
     "ECB Leadership Change Puts Europe\u2019s Monetary Independence to the Test",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
     "Lagarde asks for \u201ccrypto agility\u201d in the face of the new risks of AI and the digital euro",
-    "ECB policymakers warn of inflation spike if Iran war lasts"
+    "ECB president nominee Hern\u00e1ndez de Cos backs \u2018measured\u2019 approach to rate rises"
    ]
   },
   {
@@ -152,7 +152,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -165,8 +165,8 @@
     "Bailey urges City firms to turn tokenisation trials into markets",
     "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
     "ClearToken secures first Bank of England CCP authorisation in 12 years",
-    "Bank of England convenes 20 firms on AI and post-quantum cyber risks",
-    "Bank of England to Decide on Bank Rate on 17 December 2026 as Markets Price Another Rise"
+    "GBP/USD Price Forecast \u2014 GBP/USD (1.2986) 1.3100 Upside Target on Fed and BoE Twin Hikes",
+    "Bank of England convenes 20 firms on AI and post-quantum cyber risks"
    ]
   },
   {
@@ -182,13 +182,13 @@
     "Bank of Canada hikes rates, says it is well placed to manage risks",
     "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
-    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
     "(Update) Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
-    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
+    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
     "Opinion: The Bank of Canada should be in no rush to raise rates again",
+    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
     "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
-    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
-    "Bank of Canada's Governor Says There Are Reasons To Be \"Optimistic\" on A Trade Deal With The US"
+    "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
+    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
    ]
   },
   {
@@ -196,18 +196,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 6,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "SNB rate decision today at 9:30 a.m. CET: Is Switzerland's zero-rate era ending? \u2013 What investors in the franc, the SMI and UBS need to know",
-    "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
-    "Swiss National Bank Is Set to End 2026 on More Hawkish Footing",
-    "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
-    "What to watch Thursday, Dec. 10: US CPI, Huang's hearing, SNB, Ciena",
-    "SNB Group opens dedicated SME center in Riyadh"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
