@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T08:07:00Z",
+ "built": "2026-12-10T08:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -75,14 +75,14 @@
    "near_misses": [
     "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
     "Fed\u2019s Hawkish Message Sends Stocks on Roller-Coaster Ride",
-    "How the Fed\u2019s interest rate hike affects you",
     "The Fed\u2019s Consumer Protection Division Needs Oversight",
+    "How the Fed\u2019s interest rate hike affects you",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "Here's how the Federal Reserve's latest rate hike could affect you",
     "Fed Meeting Live Updates: Officials Raise Interest Rates",
     "What Smart People Are Saying After the Fed's Rate Hike",
     "Trump-Installed Fed Chair Defies the President After Desperate Demand to Lower Rates",
-    "Fed Rate Hike Deepens Commercial Real Estate Challenges"
+    "Fed's signals of more rate hikes spark growth concerns among investors | Daily Sabah"
    ]
   },
   {
@@ -91,7 +91,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 35,
+   "kept": 36,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -103,8 +103,8 @@
     "Warsh Says He Did Not Receive Emails From White House",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
     "Fed Meeting Live Updates: Officials Raise Interest Rates",
-    "Fed raises interest rates a quarter of a percentage point",
-    "Lower inflation key to helping struggling housing market, Fed says"
+    "Lower inflation key to helping struggling housing market, Fed says",
+    "Fed raises interest rates a quarter of a percentage point"
    ]
   },
   {
@@ -112,7 +112,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 78,
+   "fetched": 77,
    "kept": 37,
    "added": 0,
    "error": "",
@@ -134,8 +134,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
-   "kept": 11,
+   "fetched": 37,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -155,10 +155,22 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 44,
+   "kept": 2,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
+    "Will the Bank of England Keep Raising Interest Rates Next Year?",
+    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
+    "Bank of England will stop raising rates after December: UBS",
+    "Bank of England predicted to follow Federal Reserve with interest rate hike",
+    "ClearToken secures first Bank of England CCP authorisation in 12 years",
+    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "Bailey urges City firms to turn tokenisation trials into markets",
+    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
+    "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms"
+   ]
   },
   {
    "id": "gn_boc",
