@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T11:22:00Z",
+ "built": "2026-12-10T11:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -66,10 +66,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 21,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "How the Fed's interest rate hike could affect consumer prices",
+    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
+    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+    "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test",
+    "Trading unsteady after Fed\u2019s main interest rate rises",
+    "How the Fed\u2019s interest rate hike affects you",
+    "Fed chair talks inflation, Trump and \u2018strained\u2019 housing market at post-decision presser",
+    "The Fed\u2019s Consumer Protection Division Needs Oversight",
+    "AI-powered cyber attacks threaten the financial system, Fed chief says",
+    "Here's how the Federal Reserve's latest rate hike could affect you"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -77,7 +89,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 35,
+   "kept": 33,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -85,12 +97,12 @@
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed raises rates, sees more to come in '27",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
     "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
+    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
     "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump",
     "Warsh Says He Did Not Receive Emails From White House",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    "Lower inflation key to helping struggling housing market, Fed says"
+    "Fed lifts key interest rate despite Trump\u2019s pressure"
    ]
   },
   {
@@ -120,7 +132,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 42,
    "kept": 13,
    "added": 0,
    "error": "",
@@ -132,7 +144,6 @@
     "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
     "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "Euro flatlines above 1.0850 as traders await Fed rate decision",
-    "Euro holds steady above 1.0850 ahead of Fed rate decision",
     "ECB Plans EUR 3,000 Cap on Digital Euro Holdings"
    ]
   },
@@ -141,8 +152,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
-   "kept": 2,
+   "fetched": 38,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -154,8 +165,8 @@
     "ClearToken secures first Bank of England CCP authorisation in 12 years",
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
     "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms",
-    "GBP/USD Price Forecast \u2014 GBP/USD (1.2986) 1.3100 Upside Target on Fed and BoE Twin Hikes",
-    "Bank of England Decision 17 December 2026 Preview: Hike or Hold at 4%?"
+    "FCA and Bank of England set 18-step roadmap for UK tokenized securities",
+    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure"
    ]
   },
   {
@@ -185,7 +196,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 15,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -349,7 +360,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
