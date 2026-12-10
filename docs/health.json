@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T17:22:00Z",
+ "built": "2026-12-10T17:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -66,16 +66,16 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 16,
+   "kept": 18,
    "added": 0,
    "error": "",
    "near_misses": [
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust | The 10-Point for Dec. 10",
     "How the Fed's interest rate hike could affect consumer prices",
     "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
-    "Fed Raises Rates Again and Plans for More",
     "US inflation inches down but remains above Fed\u2019s 2% target",
     "How the Fed\u2019s interest rate hike could affect consumer prices",
+    "COMMENTARY: Fed's hawkish surprise isn't hawkish enough",
     "Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed\u2019s Hawkish Shift, CPI Data",
     "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test",
     "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
@@ -96,12 +96,12 @@
     "How Fed chairman Warsh is viewing financial risk",
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Trump says the Fed is hurting the US economy after it raises rates and signals more hikes",
-    "Why is the US Fed raising interest rates and will it curb inflation?",
+    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Trump says he's disappointed in Fed rate hike, Warsh \"doesn't want to take on the board\"",
     "Fed raises rates, sees more to come in '27",
     "Fed rate hike exposes Trump's dimming influence over US central bank",
-    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference."
+    "Why is the US Fed raising interest rates and will it curb inflation?"
    ]
   },
   {
@@ -121,9 +121,9 @@
     "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
     "Christine Lagarde is right not to run for president of France",
-    "Christine Lagarde Offered World Economic Forum Chairmanship Despite Guilty Finding In \u20ac400 Million Negligence Case",
     "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
-    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027"
+    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
+    "ECB policymakers warn of inflation spike if Iran war lasts"
    ]
   },
   {
@@ -131,18 +131,18 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 41,
    "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
     "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
-    "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
     "ECB policymakers warn of inflation spike if Iran war lasts",
+    "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
     "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
     "Dollar Firms Before Wednesday\u2019s Fed Decision",
-    "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "US Market Open: NQ lags into NVIDIA's 10-Q deadline; DXY flat ahead of FOMC, NZD leads post-RBNZ hike",
+    "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "EU Market Open: Europe set for flat open into FOMC and potential NVIDIA 10-Q filing",
     "Euro flatlines above 1.0850 as traders await Fed rate decision",
     "Euro holds steady above 1.0850 ahead of Fed rate decision"
@@ -153,7 +153,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 37,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -181,11 +181,11 @@
    "error": "",
    "near_misses": [
     "Bank of Canada's new forecasting model contributes to more aggressive rate hikes",
-    "Bank of Canada hikes rates, says it is well placed to manage risks",
     "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
     "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
     "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
+    "Bank of Canada hikes rates, says it is well placed to manage risks",
     "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
     "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
     "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
@@ -224,6 +224,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "November inflation data underpins Fed\u2019s hawkish shift",
     "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
     "Does the Federal Reserve need a bigger balance sheet?",
     "Economists expect back-to-back rate rises from Fed, FT poll shows",
@@ -232,8 +233,7 @@
     "BoE needs a broader range of experience on rate-setting panel, say economists",
     "The real challenge for Hern\u00e1ndez de Cos at ECB",
     "The Fed should kill calendar-based forecasting, not forward guidance",
-    "Nearly half of BoE policymakers to leave within a week next year",
-    "The new ECB team could quickly be tested"
+    "Nearly half of BoE policymakers to leave within a week next year"
    ]
   },
   {
@@ -323,7 +323,7 @@
    "ok": true,
    "fetched": 10,
    "kept": 10,
-   "added": 0,
+   "added": 1,
    "error": ""
   },
   {
