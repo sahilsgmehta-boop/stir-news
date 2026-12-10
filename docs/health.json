@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T08:52:00Z",
+ "built": "2026-12-10T09:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 20,
-   "added": 0,
+   "added": 1,
    "error": ""
   },
   {
@@ -17,19 +17,18 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 1,
-   "added": 0,
+   "kept": 3,
+   "added": 1,
    "error": "",
    "near_misses": [
+    "European stock market open: Tech jitters keep investors on edge after the Fed",
     "SNB to round off the central bank bonanza as markets struggle to find their footing",
     "Two more, then done: UOB lifts its Fed call to hikes in January and March 2027",
     "South Korea readies its stock market backstop as the Kospi's post-Fed rally fades",
     "Apollo's Slok: the Fed is fighting the wrong battle, with 6 signs AI capex is cooling",
     "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
     "China's CICC says the Fed may be at 'peak hawkishness': 3 reasons it sees relief in 2027",
-    "US CPI preview: the 3 numbers that could decide a January Fed hike after Wednesday's move",
-    "Is Wall Street doing the Fed's job for it? Four views on tighter financial conditions",
-    "Goldman Sachs sees a shallow Fed hiking cycle and 10-year Treasuries easing to 4.6% by end-2027"
+    "US CPI preview: the 3 numbers that could decide a January Fed hike after Wednesday's move"
    ]
   },
   {
@@ -69,7 +68,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 23,
+   "kept": 21,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -79,10 +78,10 @@
     "The Fed\u2019s Consumer Protection Division Needs Oversight",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "Here's how the Federal Reserve's latest rate hike could affect you",
-    "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
+    "Fed\u2019s Interest Rate Decision: December 9, 2026",
     "Fed Meeting Live Updates: Officials Raise Interest Rates",
     "Fed's signals of more rate hikes spark growth concerns among investors | Daily Sabah",
-    "What Smart People Are Saying After the Fed's Rate Hike"
+    "U.S. Treasury Yields Turn Higher as Investors Absorb Fed\u2019s Hawkish Shift"
    ]
   },
   {
@@ -91,7 +90,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 36,
+   "kept": 35,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -100,9 +99,9 @@
     "Fed raises rates, sees more to come in '27",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
+    "Fed Meeting Live Updates: Officials Raise Interest Rates",
     "Warsh Says He Did Not Receive Emails From White House",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    "Fed Meeting Live Updates: Officials Raise Interest Rates",
     "Lower inflation key to helping struggling housing market, Fed says",
     "Fed raises interest rates a quarter of a percentage point"
    ]
@@ -112,8 +111,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 76,
-   "kept": 36,
+   "fetched": 77,
+   "kept": 37,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -123,8 +122,8 @@
     "Christine Lagarde is right not to stand to be French president",
     "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
     "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
     "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
     "Lagarde asks for \u201ccrypto agility\u201d in the face of the new risks of AI and the digital euro",
     "Next ECB president vows to \u2018act decisively\u2019 in event of bond market turmoil"
    ]
@@ -134,20 +133,20 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
-    "ECB to intervene in French bond market only in case of panic: Lane",
     "European Central Bank would help France only in market panic, chief economist says",
+    "ECB to intervene in French bond market only in case of panic: Lane",
     "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
-    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
-    "ECB Plans EUR 3,000 Cap on Digital Euro Holdings",
-    "ECB Says It Will Act on French Bonds Only in Panic"
+    "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
+    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
+    "ECB Says It Will Act on French Bonds Only in Panic",
+    "ECB Plans EUR 3,000 Cap on Digital Euro Holdings"
    ]
   },
   {
@@ -155,7 +154,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 42,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -166,10 +165,10 @@
     "Bank of England will stop raising rates after December: UBS",
     "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
-    "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms",
     "ClearToken secures first Bank of England CCP authorisation in 12 years",
-    "Bailey urges City firms to turn tokenisation trials into markets",
-    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation"
+    "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms",
+    "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "Bailey urges City firms to turn tokenisation trials into markets"
    ]
   },
   {
@@ -187,9 +186,9 @@
     "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "Opinion: The Bank of Canada should be in no rush to raise rates again",
-    "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
     "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
     "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
+    "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
     "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
     "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks"
    ]
@@ -200,14 +199,13 @@
    "kind": "news",
    "ok": true,
    "fetched": 6,
-   "kept": 0,
-   "added": 0,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": [
-    "SNB Keeps Rate at Zero While Stepping Up Vigilance on Inflation",
-    "SNB rate decision today at 9:30 a.m. CET: Is Switzerland's zero-rate era ending? \u2013 What investors in the franc, the SMI and UBS need to know",
+    "SNB Keeps Rate at Zero While Stepping Up Inflation Vigilance",
     "EU Market Open: Europe set for modestly weaker open amid stateside weakness post-FOMC and NVDA 10-Q",
-    "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
+    "SNB rate decision today at 9:30 a.m. CET: Is Switzerland's zero-rate era ending? \u2013 What investors in the franc, the SMI and UBS need to know",
     "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
     "SNB Group opens dedicated SME center in Riyadh"
    ]
@@ -360,7 +358,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 18,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
