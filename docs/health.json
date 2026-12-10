@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T16:22:01Z",
+ "built": "2026-12-10T16:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -66,7 +66,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -76,10 +76,10 @@
     "US inflation inches down but remains above Fed\u2019s 2% target",
     "How the Fed\u2019s interest rate hike could affect consumer prices",
     "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
-    "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy.",
     "Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed\u2019s Hawkish Shift, CPI Data",
     "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test",
-    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why"
+    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+    "Stock futures slide as traders assess Fed\u2019s hawkish rate outlook"
    ]
   },
   {
@@ -97,9 +97,9 @@
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed raises rates, sees more to come in '27",
     "Why is the US Fed raising interest rates and will it curb inflation?",
-    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Trump says he's disappointed in Fed rate hike, Warsh \"doesn't want to take on the board\"",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
     "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference"
    ]
@@ -118,12 +118,12 @@
     "Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash",
     "Climate policy role of governments, not central banks, says next ECB chief",
     "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
-    "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "ECB staff challenge Lagarde over Davos job and memoir plugs",
+    "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "Christine Lagarde is right not to run for president of France",
+    "Christine Lagarde Offered World Economic Forum Chairmanship Despite Guilty Finding In \u20ac400 Million Negligence Case",
     "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
-    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
-    "ECB policymakers warn of inflation spike if Iran war lasts"
+    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027"
    ]
   },
   {
@@ -131,7 +131,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 41,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -153,10 +153,22 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 37,
+   "kept": 1,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
+    "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
+    "FILE PHOTO: Bank of England Governor Andrew Bailey",
+    "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
+    "Bank of England Poised To Hike In December, But Cuts Still Likely In 2027",
+    "Poll: BoE rates hold at 4% favored by economists \u2013 Reuters",
+    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
+    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
+    "Bank of England will stop raising rates after December: UBS",
+    "British Pound softens below 1.3050 as Fed raises rates, US CPI inflation data looms"
+   ]
   },
   {
    "id": "gn_boc",
@@ -175,9 +187,9 @@
     "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
     "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
     "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
-    "Opinion: The Bank of Canada should be in no rush to raise rates again",
     "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
-    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
+    "Opinion: The Bank of Canada should be in no rush to raise rates again",
+    "Bank of Canada hikes key interest rate again as it moves to rein in inflation"
    ]
   },
   {
@@ -185,10 +197,22 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 20,
+   "kept": 5,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "SNB Steps Up Inflation Vigilance But Keeps Rate at Zero Again",
+    "SNB chair Schlegel doesn't seem to be in a hurry to move away from zero interest rates",
+    "SNB chair rules out pre-emptive rate hikes to create room to cut",
+    "SNB: chairman says monetary conditions have hardly changed since the last meeting",
+    "SNB sees early signs of second-round effects on inflation",
+    "Introductory remarks by the SNB Governing Board",
+    "SNB holds rates at 0 percent: Switzerland takes zero rates into 2027 \u2013 What the decision means for the franc, the SMI, UBS and mortgages",
+    "Inflation likely to remain elevated, SNB vice chairman says",
+    "SNB chair rules out pre-emptive rate hikes to create room to cut By Investing.com",
+    "Swiss Franc dives below 0.8570 as the SNB leaves rates on hold at 0%"
+   ]
   },
   {
    "id": "ft_cb",
