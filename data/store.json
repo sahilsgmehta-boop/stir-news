@@ -137,7 +137,9 @@
 "src": "Investing.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Reuters"
+],
 "desc": "",
 "id": "5dc7c0476333",
 "score": null,
@@ -520,7 +522,8 @@
 "WJLA",
 "KEYE",
 "WSBT",
-"WSMH"
+"WSMH",
+"WCYB"
 ],
 "desc": "",
 "id": "03ee5fdc365e",
@@ -611,7 +614,8 @@
 "SRN News",
 "Reuters",
 "The Straits Times",
-"The Japan Times"
+"The Japan Times",
+"Red Lake Nation News"
 ],
 "desc": "",
 "id": "f3144ad6dd69",
@@ -659,6 +663,27 @@
 "also": [],
 "desc": "",
 "id": "bbd9b08564b7",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-09T19:57:53Z",
+"bank": "Fed",
+"speaker": "Warsh",
+"hl": "Photo: Fed Chair Kevin Warsh Holds Press Conference in Washington DC - WAP20261209306",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWmZOdEFMc0RoZkhZV3UxOU9lV1QtcC0zZGFuUXhKN2NnQ0Q5QUpNdTJZRzFPUlhyTE5GWFhtcEhBZE9wYVl1M0JBcTlQMTZFM1BPdkpWWHljcUVoLTR5dm9URUlJeWtDTFNIWU5CSUg5a0JWQ3pBRU9RRHA3bzRiT2VDcGU1V0N6R21CbFRvUmp0YXRXQkJFWHc0b3hyXzNEZ2pWR3l1NEdhc0kyVzBJUFFzek5zbkVCMVFUMXNvMjBEVUMxaHZlVW1XcFdnSDMwOVE?oc=5",
+"src": "UPI.com",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "40bcb9a32e2f",
 "score": null,
 "read": "",
 "sum": "",
