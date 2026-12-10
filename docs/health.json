@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T10:07:00Z",
+ "built": "2026-12-10T10:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 20,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -57,8 +57,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 10,
-   "kept": 0,
-   "added": 0,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": []
   },
@@ -68,20 +68,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 22,
+   "kept": 21,
    "added": 0,
    "error": "",
    "near_misses": [
     "How the Fed's interest rate hike could affect consumer prices",
-    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
-    "U.S. Treasury Yields Turn Higher as Investors Absorb Fed\u2019s Hawkish Shift",
-    "Trading unsteady after Fed\u2019s main interest rate rises",
+    "Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed\u2019s Hawkish Shift",
     "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test",
+    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+    "Trading unsteady after Fed\u2019s main interest rate rises",
     "How the Fed\u2019s interest rate hike affects you",
-    "The Fed\u2019s Consumer Protection Division Needs Oversight",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
+    "The Fed\u2019s Consumer Protection Division Needs Oversight",
     "Here's how the Federal Reserve's latest rate hike could affect you",
-    "Fed Meeting Live Updates: Officials Raise Interest Rates"
+    "Fed\u2019s Interest Rate Decision: December 9, 2026"
    ]
   },
   {
@@ -102,8 +102,8 @@
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Warsh Says He Did Not Receive Emails From White House",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    "Lower inflation key to helping struggling housing market, Fed says",
-    "Fed raises interest rates a quarter of a percentage point"
+    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
+    "Lower inflation key to helping struggling housing market, Fed says"
    ]
   },
   {
@@ -111,8 +111,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 76,
-   "kept": 38,
+   "fetched": 74,
+   "kept": 36,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -125,7 +125,7 @@
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
     "Lagarde asks for \u201ccrypto agility\u201d in the face of the new risks of AI and the digital euro",
-    "Next ECB president vows to \u2018act decisively\u2019 in event of bond market turmoil"
+    "ECB to intervene in French bond market only in case of panic: Lane"
    ]
   },
   {
@@ -155,7 +155,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -189,8 +189,8 @@
     "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
     "Opinion: The Bank of Canada should be in no rush to raise rates again",
     "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
-    "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
     "Bank of Canada's Press Conference With Governor Macklem Ends",
+    "Bank of Canada Governor Tiff Macklem Discusses Latest Interest Rate Decision",
     "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
    ]
   },
@@ -205,9 +205,9 @@
    "error": "",
    "near_misses": [
     "SNB Keeps Rate at Zero While Stepping Up Inflation Vigilance",
+    "SNB chair rules out pre-emptive rate hikes to create room to cut",
     "Swiss Franc dives below 0.8570 as the SNB leaves rates on hold at 0%",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
-    "SNB chair rules out pre-emptive rate hikes to create room to cut By Investing.com",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
     "SNB chair rules out pre-emptive rate hikes to create room to cut"
    ]
@@ -360,7 +360,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 19,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
