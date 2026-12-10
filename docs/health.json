@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T03:22:00Z",
+ "built": "2026-12-10T03:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 20,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -68,16 +68,16 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 26,
+   "kept": 25,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Fed\u2019s Hawkish Message Sends Stocks on Roller-Coaster Ride",
     "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+    "Fed\u2019s Hawkish Message Sends Stocks on Roller-Coaster Ride",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "How the Fed\u2019s interest rate hike affects you",
-    "Here's how the Federal Reserve's latest rate hike could affect you",
     "The Fed\u2019s Consumer Protection Division Needs Oversight",
+    "Here's how the Federal Reserve's latest rate hike could affect you",
     "Fed Raises Rates Again and Plans for More",
     "Trump-Installed Fed Chair Defies the President After Desperate Demand to Lower Rates",
     "The Fed\u2019s rate hike will hit those with credit card debt the hardest",
@@ -91,19 +91,19 @@
    "ok": true,
    "fetched": 100,
    "kept": 34,
-   "added": 0,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Fed raises rates, sees more to come in '27",
+    "AI-powered cyber attacks threaten the financial system, Fed chief says",
     "Warsh Says He Did Not Receive Emails From White House",
     "\u2018Very Unfair!\u2019: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
-    "Lower inflation key to helping struggling housing market, Fed says",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "Lower inflation key to helping struggling housing market, Fed says",
     "Fed Raises Rates Again and Plans for More",
-    "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-    "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates",
-    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why"
+    "Fed raises interest rates despite White House pressure",
+    "The Fed Bets It Can Slow the Boom Without Breaking It"
    ]
   },
   {
@@ -111,7 +111,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 93,
+   "fetched": 94,
    "kept": 45,
    "added": 0,
    "error": "",
@@ -157,11 +157,11 @@
    "error": "",
    "near_misses": [
     "Will the Bank of England Keep Raising Interest Rates Next Year?",
-    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
     "Bank of England will stop raising rates after December: UBS",
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
     "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
     "Bailey urges City firms to turn tokenisation trials into markets",
+    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
     "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
     "ClearToken secures first Bank of England CCP authorisation in 12 years",
     "Bank of England convenes 20 firms on AI and post-quantum cyber risks",
@@ -195,16 +195,15 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 5,
+   "fetched": 4,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Swiss National Bank Is Set to End 2026 on More Hawkish Footing",
-    "US Dollar strengthens against Swiss Franc as Fed-SNB policy decisions approach",
+    "Swiss Franc weakens against US Dollar ahead of Fed-SNB policy decisions",
     "What to watch Thursday, Dec. 10: US CPI, Huang's hearing, SNB, Ciena",
-    "SNB Group opens dedicated SME center in Riyadh",
-    "Swiss Franc weakens against US Dollar ahead of Fed-SNB policy decisions"
+    "SNB Group opens dedicated SME center in Riyadh"
    ]
   },
   {
@@ -355,7 +354,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }

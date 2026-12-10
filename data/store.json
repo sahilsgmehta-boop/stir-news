@@ -632,7 +632,8 @@
 "WSBT",
 "WSMH",
 "WCYB",
-"KTXS"
+"KTXS",
+"WEAR-TV"
 ],
 "desc": "",
 "id": "03ee5fdc365e",
@@ -680,6 +681,27 @@
 "id": "b191b431c91e",
 "score": -3,
 "read": "Rejects behind-the-curve criticism, arguing against a faster hiking pace.",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-09T20:15:26Z",
+"bank": "Fed",
+"speaker": "Warsh",
+"hl": "Fed Chairman Kevin Warsh said he didn’t receive the email President Donald Trump sent to other Fed governors over the weekend. Warsh said the governors told him it echoed what the president has said publicly, and that none “took it as that consequential o",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaVFsYkh5SjMxSlBHNTViYXd5dHNDMS1fRVdydVZuTl9PYkNFWFN3M29EV1Z1VnZ1S0dJdHJGNmpxYUV3U1pPWElaRVplWVhncC1TZU9NT3FSWWdzZ2czYmtFV2FqeHdUc2ZzZXJPcjRQbmhjcndCc2x4U25LNEQ0UXFn?oc=5",
+"src": "Yahoo! Finance Canada",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "493593fda4ee",
+"score": null,
+"read": "",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -834,7 +856,9 @@
 "src": "Bloomberg",
 "tier": "comment",
 "tone": "neutral",
-"also": [],
+"also": [
+"Moomoo"
+],
 "desc": "",
 "id": "5c6d13f0d49a",
 "score": 0,
