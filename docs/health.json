@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T16:52:01Z",
+ "built": "2026-12-10T17:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -66,20 +66,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": "",
    "near_misses": [
-    "How the Fed's interest rate hike could affect consumer prices",
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust | The 10-Point for Dec. 10",
+    "How the Fed's interest rate hike could affect consumer prices",
     "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
-    "Fed Raises Rates Again and Plans for More",
     "US inflation inches down but remains above Fed\u2019s 2% target",
     "How the Fed\u2019s interest rate hike could affect consumer prices",
     "Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed\u2019s Hawkish Shift, CPI Data",
     "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test",
-    "Stock futures slide as traders assess Fed\u2019s hawkish rate outlook",
-    "Sticky core inflation reading for November keeps Fed's focus on further rate hikes"
+    "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+    "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
+    "Stock futures slide as traders assess Fed\u2019s hawkish rate outlook"
    ]
   },
   {
@@ -87,27 +87,39 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 33,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "AI-powered cyber attacks threaten the financial system, Fed chief says",
+    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
+    "Fed raises rates, sees more to come in '27",
+    "Trump says the Fed is hurting the US economy after it raises rates and signals more hikes",
+    "Why is the US Fed raising interest rates and will it curb inflation?",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+    "Trump says he's disappointed in Fed rate hike, Warsh \"doesn't want to take on the board\"",
+    "How Fed chairman Warsh is viewing financial risk",
+    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
+    "Fed rate hike exposes Trump's dimming influence over US central bank"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 81,
-   "kept": 39,
+   "fetched": 84,
+   "kept": 40,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
     "Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash",
     "Climate policy role of governments, not central banks, says next ECB chief",
-    "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
-    "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "ECB staff challenge Lagarde over Davos job and memoir plugs",
+    "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
+    "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
     "Christine Lagarde is right not to run for president of France",
     "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
     "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
@@ -120,7 +132,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 40,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -141,7 +153,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 34,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -164,20 +176,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 4,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of Canada hikes rates, says it is well placed to manage risks",
     "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
-    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
-    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
     "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
     "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
+    "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
     "Opinion: The Bank of Canada should be in no rush to raise rates again",
-    "Bank of Canada hikes key interest rate again as it moves to rein in inflation"
+    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?"
    ]
   },
   {
@@ -212,6 +224,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "November inflation data underpins Fed\u2019s hawkish shift",
     "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
     "Does the Federal Reserve need a bigger balance sheet?",
     "Economists expect back-to-back rate rises from Fed, FT poll shows",
@@ -220,8 +233,7 @@
     "BoE needs a broader range of experience on rate-setting panel, say economists",
     "The real challenge for Hern\u00e1ndez de Cos at ECB",
     "The Fed should kill calendar-based forecasting, not forward guidance",
-    "Nearly half of BoE policymakers to leave within a week next year",
-    "The new ECB team could quickly be tested"
+    "Nearly half of BoE policymakers to leave within a week next year"
    ]
   },
   {
