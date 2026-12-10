@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T15:22:00Z",
+ "built": "2026-12-10T15:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -65,7 +65,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 15,
+   "kept": 16,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -77,8 +77,8 @@
     "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
     "How the Fed\u2019s interest rate hike could affect consumer prices",
     "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
-    "US inflation inches down but remains above Fed\u2019s 2% target",
-    "How the Fed\u2019s interest rate hike affects you"
+    "Stock Futures Tumbled Wednesday Night After the Fed\u2019s Rate Hike",
+    "US inflation inches down but remains above Fed\u2019s 2% target"
    ]
   },
   {
@@ -108,7 +108,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 78,
+   "fetched": 79,
    "kept": 37,
    "added": 0,
    "error": "",
@@ -130,10 +130,22 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 40,
+   "kept": 11,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
+    "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
+    "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
+    "Dollar Firms Before Wednesday\u2019s Fed Decision",
+    "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
+    "US Market Open: NQ lags into NVIDIA's 10-Q deadline; DXY flat ahead of FOMC, NZD leads post-RBNZ hike",
+    "EU Market Open: Europe set for flat open into FOMC and potential NVIDIA 10-Q filing",
+    "Euro flatlines above 1.0850 as traders await Fed rate decision",
+    "Euro holds steady above 1.0850 ahead of Fed rate decision"
+   ]
   },
   {
    "id": "gn_boe",
@@ -146,15 +158,15 @@
    "error": "",
    "near_misses": [
     "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
-    "FILE PHOTO: Bank of England Governor Andrew Bailey",
     "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
+    "FILE PHOTO: Bank of England Governor Andrew Bailey",
     "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
     "Bank of England Poised To Hike In December, But Cuts Still Likely In 2027",
     "Will the Bank of England Keep Raising Interest Rates Next Year?",
     "Sterling eyes fourth straight day of gains ahead of Fed rate call",
     "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
-    "ClearToken secures first Bank of England CCP authorisation in 12 years",
-    "Bank of England will stop raising rates after December: UBS"
+    "Bank of England will stop raising rates after December: UBS",
+    "ClearToken secures first Bank of England CCP authorisation in 12 years"
    ]
   },
   {
@@ -162,22 +174,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 4,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada hikes rates, says it is well placed to manage risks",
-    "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
-    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
-    "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
-    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
-    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
-    "Opinion: The Bank of Canada should be in no rush to raise rates again",
-    "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
-    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
-    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
