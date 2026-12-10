@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T12:22:01Z",
+ "built": "2026-12-10T12:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,9 @@
    "kept": 1,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "One more Fed rate hike or three? Today\u2019s inflation report could be the first test."
+   ]
   },
   {
    "id": "gn_fed",
@@ -67,20 +69,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 20,
+   "kept": 19,
    "added": 0,
    "error": "",
    "near_misses": [
-    "How the Fed's interest rate hike could affect consumer prices",
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust | The 10-Point for Dec. 10",
+    "How the Fed's interest rate hike could affect consumer prices",
     "Treasury Rally Fizzles as Fed\u2019s Inflation Fight Faces CPI Test",
     "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
     "Trading unsteady after Fed\u2019s main interest rate rises",
     "How the Fed\u2019s interest rate hike affects you",
-    "Fed chair talks inflation, Trump and \u2018strained\u2019 housing market at post-decision presser",
-    "The Fed\u2019s Consumer Protection Division Needs Oversight",
+    "Trump and Fed chair split on interest rates as shutdown deadline approaches",
     "AI-powered cyber attacks threaten the financial system, Fed chief says",
-    "Here's how the Federal Reserve's latest rate hike could affect you"
+    "Fed chair talks inflation, Trump and \u2018strained\u2019 housing market at post-decision presser",
+    "The Fed\u2019s Consumer Protection Division Needs Oversight"
    ]
   },
   {
@@ -97,11 +99,11 @@
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed raises rates, sees more to come in '27",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
+    "Why is the US Fed raising interest rates and will it curb inflation?",
     "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
     "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump",
-    "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
     "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    "Fed lifts key interest rate despite Trump\u2019s pressure",
     "Lower inflation key to helping struggling housing market, Fed says"
    ]
   },
@@ -110,7 +112,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 76,
+   "fetched": 78,
    "kept": 38,
    "added": 0,
    "error": "",
@@ -120,10 +122,10 @@
     "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
     "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "ECB staff challenge Lagarde over Davos job and memoir plugs",
-    "Christine Lagarde Offered World Economic Forum Chairmanship Despite Guilty Finding In \u20ac400 Million Negligence Case",
     "Christine Lagarde is right not to stand to be French president",
     "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
     "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
+    "Pound-to-Euro Forecast: Lagarde Speech, German Trade Figures in Focus",
     "ECB policymakers warn of inflation spike if Iran war lasts"
    ]
   },
@@ -132,12 +134,11 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 43,
    "kept": 14,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Fed chair risks Trump\u2019s wrath ahead of expected rate rise",
     "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
     "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "US Market Open: NQ lags into NVIDIA's 10-Q deadline; DXY flat ahead of FOMC, NZD leads post-RBNZ hike",
@@ -154,7 +155,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 36,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -183,14 +184,14 @@
    "near_misses": [
     "Bank of Canada hikes rates, says it is well placed to manage risks",
     "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
+    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
     "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
-    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
     "Opinion: The Bank of Canada should be in no rush to raise rates again",
-    "Bank of Canada's Press Conference With Governor Macklem Ends",
-    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
-    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks"
+    "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
+    "Bank of Canada raises policy rate to 2.75% and drops October's line on further hikes",
+    "Bank of Canada hikes key interest rate again as it moves to rein in inflation"
    ]
   },
   {
@@ -198,7 +199,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 16,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -207,9 +208,10 @@
     "SNB chair Schlegel doesn't seem to be in a hurry to move away from zero interest rates",
     "SNB: chairman says monetary conditions have hardly changed since the last meeting",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
+    "Introductory remarks by the SNB Governing Board",
+    "Swiss Franc dives below 0.8570 as the SNB leaves rates on hold at 0%",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
     "SNB rate decision today at 9:30 a.m. CET: Is Switzerland's zero-rate era ending? \u2013 What investors in the franc, the SMI and UBS need to know",
-    "Swiss Franc dives below 0.8570 as the SNB leaves rates on hold at 0%",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
     "SNB chair rules out pre-emptive rate hikes to create room to cut"
    ]
