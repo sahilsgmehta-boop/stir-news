@@ -15008,7 +15008,8 @@
     "Called the recent uptick in services inflation borderline disturbing.",
     "Said inflation is the problem and supports raising rates.",
     "Said it is definitely possible the Fed was late in hiking.",
-    "A steeper hike path may be needed if price pressures persist, set by incoming price data."
+    "A steeper hike path may be needed if price pressures persist, set by incoming price data.",
+    "Said AI chip spillover is adding more to core inflation than the peak oil shock did."
    ],
    "rr": "Hawkish for a 2027 voter: supports pricing of further hikes after Dec 9 and leans against any pause in January; adds upside risk to the two-hike 2027 median. Only news paraphrases were available.",
    "ev": "Interview with Kai Ryssdal (Marketplace), Chicago Fed event",
@@ -15060,10 +15061,12 @@
    "tone": "neutral",
    "score": 1,
    "read": "Upbeat on consumers and jobs; no rate signal, mildly supportive of hike pricing.",
-   "sum": "Barkin says consumer spending remains vibrant, with people employed and wages flat to rising.",
+   "sum": "Barkin says consumer spending is vibrant and the job market strong, while businesses are determined to pass on broad-based price pressures.",
    "pts": [
     "Consumer spending has remained vibrant.",
-    "People have jobs and wages are flat to up."
+    "People have jobs and wages are flat to up.",
+    "Said the job market is still strong.",
+    "Said businesses are determined to pass on broad-based price pressures."
    ],
    "rr": "No direct rate guidance; a resilient consumer backs the case for the further hikes priced for 2027 without adding urgency. Only news paraphrases were available.",
    "ev": "",
@@ -15084,6 +15087,194 @@
    "ev": "Interview, Die Volkswirtschaft",
    "basis": "reports",
    "at": "2026-12-11T16:00:00Z",
+   "by": "claude"
+  },
+  "2a74f43b3023": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Goolsbee singles out inflation as the problem area, backing further tightening.",
+   "lead": "8b7342d3ee66",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "24a4b99d7a35": {
+   "tone": "hawk",
+   "score": 7,
+   "read": "Goolsbee says more aggressive hikes may be warranted, a steeper path than priced.",
+   "lead": "8b7342d3ee66",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "76bc821c59bd": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Goolsbee worries inflation is getting worse, supporting further hikes.",
+   "lead": "8b7342d3ee66",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "fb514745f52d": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Goolsbee says AI chip spillover is lifting core inflation more than the oil shock did.",
+   "lead": "8b7342d3ee66",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "d04e69041638": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Goolsbee links the AI buildout to worsening inflation, a case for more hikes.",
+   "lead": "8b7342d3ee66",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "0917791212aa": {
+   "tone": "hawk",
+   "score": 7,
+   "read": "Goolsbee warns the Fed may need to hike more aggressively if inflation worsens.",
+   "lead": "8b7342d3ee66",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "6089bdb3e88f": {
+   "tone": "hawk",
+   "score": 7,
+   "read": "Goolsbee warns more aggressive rate hikes may be needed.",
+   "lead": "8b7342d3ee66",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "2fe272995a51": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Barkin says the job market is still strong; no rate guidance.",
+   "lead": "3393f7c98f0d",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "cbbaf9a67cf8": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Barkin sees firms determined to pass on broad-based price pressures, an upside inflation risk.",
+   "lead": "3393f7c98f0d",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "6256d5536e71": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Cook's NYABE appearance: financial system resilient, but tightening so far is not enough.",
+   "sum": "Cook says the financial system is resilient amid volatility, with AI a top stability risk, and that the tightening so far is not enough, so more hikes are in order.",
+   "pts": [
+    "Speech focused on improving financial stability analysis.",
+    "Said the financial system is resilient amid recent volatility.",
+    "Cited AI as a top risk to financial stability.",
+    "Said policy tightening so far is not enough and more hikes are in order."
+   ],
+   "rr": "Supports pricing of a follow-up hike in January and more in 2027; reinforces the hawkish governor bloc after the Dec 9 hike. Only news paraphrases were available.",
+   "ev": "Speech, New York Association for Business Economics",
+   "basis": "reports",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "957adfedd5a6": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Speech title on financial stability analysis; no rate signal.",
+   "lead": "6256d5536e71",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "27a70441cbc6": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Financial-stability assessment; says system resilient, no rate signal.",
+   "lead": "6256d5536e71",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "dcab320f5057": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Names AI as top financial stability risk; no rate signal.",
+   "lead": "6256d5536e71",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "eeee2db34c44": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Cook says tightening so far is not enough and more hikes are in order.",
+   "lead": "6256d5536e71",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "9d565509d3c8": {
+   "drop": "not a remark",
+   "why": "Story about Trump's effort to remove Cook and her lawyers' response",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "1b048ef73773": {
+   "drop": "not a remark",
+   "why": "Her lawyer's comments on the White House hearing, not Cook's own remarks",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "57567a93898e": {
+   "drop": "not a remark",
+   "why": "Story on Cook's legal team and the White House hearing",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "ffd76e1885da": {
+   "drop": "not a remark",
+   "why": "Feature on internal Fed dispute, not Warsh's remarks that day",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "d87eb11dfcc4": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Waller frames Dec plus January quarter-point hikes as his preferred path; no cuts until inflation falls.",
+   "sum": "Waller says he backed the 25bp December hike because the dot plot sent a hawkish enough signal, seeing a quarter-point in December and another in January as equivalent to a bigger move.",
+   "pts": [
+    "Supported the 25bp hike because the projections sent an appropriately hawkish signal.",
+    "A quarter-point in December and another in January is equivalent to a larger December hike.",
+    "Would not say whether he sees two or three hikes in 2027.",
+    "Inflation must come down and stay down before any cuts.",
+    "Said he read and deleted an email from Trump.",
+    "Separately said DeFi cannot escape the need for trust."
+   ],
+   "rr": "Endorses the January hike that markets price; explains rather than repeats his earlier 50bp push, so little upside to pricing beyond January. Pushes back on any 2027 cut talk. Only news paraphrases were available.",
+   "ev": "Remarks and Q&A (DeFi/crypto event)",
+   "basis": "reports",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "fef810050c10": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Waller backs the quarter-point hike as a hawkish signal, with January seen as the follow-up.",
+   "lead": "d87eb11dfcc4",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "81b71155c714": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Waller on a Trump email he read and deleted; no rate signal.",
+   "lead": "d87eb11dfcc4",
+   "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "cc482b9ae8f8": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Waller on DeFi and trust; no rate signal.",
+   "lead": "d87eb11dfcc4",
+   "at": "2026-12-12T02:35:00Z",
    "by": "claude"
   }
  }

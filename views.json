@@ -168,27 +168,27 @@
    "stance": "hawk",
    "next": {
     "call": "+25",
-    "note": "Not named. Implied by wanting faster hikes, 75-100bp or more in total, and seeing at least two more hikes (Nov 18).",
-    "how": "implied",
-    "quote": "sees at least two more hikes",
-    "qsrc": "headline (Yahoo Finance), Nov 18"
+    "how": "said",
+    "note": "Dec 11: a quarter-point in December plus another in January equals a bigger December move.",
+    "quote": "a quater-point in December and another in January",
+    "qsrc": "investingLive/Forex Factory report, Dec 11"
    },
    "following": {
     "call": "",
-    "note": ""
+    "note": "Would not say whether he sees two or three hikes in 2027."
    },
    "path": {
     "total": "+75 to +100bp or more",
     "by": "",
-    "note": "Take back the three 2025 'insurance' cuts (75bp), maybe more; rates may need to rise 100bp or more."
+    "note": "Nov 18: take back the three 2025 cuts (75bp), maybe 100bp or more. Dec 11: no cuts until inflation is down and stays down."
    },
-   "view": "Inflation is broadening and risks settling near 3%; the Fed needs to get more aggressive, and hiking only 25bp risks its credibility. Voted for the Dec 9 25bp hike (12-0).",
-   "shift": "Voted with the 12-0 majority for 25bp on Dec 9 rather than dissenting for the 50bp he urged on Nov 18.",
-   "last": "2026-11-18",
-   "ev": "Interview, CNBC",
+   "view": "Backed the Dec 9 25bp hike because the dots sent a hawkish enough signal; sees a January follow-up and no cuts until inflation is clearly down.",
+   "shift": "Less urgent on size: from urging 50bp (Nov 18) to 25bp in December plus 25bp in January (Dec 11).",
+   "last": "2026-12-11",
+   "ev": "Remarks and Q&A (DeFi/crypto event)",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-12-09"
+   "asof": "2026-12-12"
   },
   "Fed|Cook": {
    "votes": {
@@ -197,8 +197,11 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "",
-    "note": ""
+    "call": "hike",
+    "how": "implied",
+    "note": "Dec 11: tightening so far is not enough and more hikes are in order; no meeting or size named.",
+    "quote": "more hikes 'in order'",
+    "qsrc": "headline (Forex Factory), Dec 11"
    },
    "following": {
     "call": "",
@@ -207,15 +210,15 @@
    "path": {
     "total": "more tightening",
     "by": "",
-    "note": "September hike likely insufficient; data since then point to tighter policy (Nov 20)."
+    "note": "Dec 11: tightening so far, including the Dec 9 hike, is not enough (also Nov 20)."
    },
-   "view": "Policy is not yet restrictive enough; high inflation leaves no room for patience and waiting risks embedding it. Voted for the Dec 9 25bp hike (12-0).",
-   "shift": "More hawkish: from an October dissent for 25bp (Oct 28) to saying the Fed cannot wait and policy is not restrictive (Nov 20).",
-   "last": "2026-11-20",
-   "ev": "Speech, Central Bank of Chile conference",
+   "view": "Policy is still not restrictive enough after the Dec 9 hike; more hikes are in order to bring high inflation down. Voted for the Dec 9 25bp hike (12-0).",
+   "shift": "Unchanged: reaffirms after the Dec 9 hike (Dec 11) that more tightening is needed, as on Nov 20.",
+   "last": "2026-12-11",
+   "ev": "Speech and Q&A, New York Association for Business Economics",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-12-09"
+   "asof": "2026-12-12"
   },
   "Fed|Barr": {
    "votes": {
