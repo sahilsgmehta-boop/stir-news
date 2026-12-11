@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T10:07:01Z",
+ "built": "2026-12-11T10:12:11Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,10 +58,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 22,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Trump blames Fed\u2019s \u2018INSANE\u2019 rates policy for stock market slide",
+    "Fed Raises Rates Again and Plans for More",
+    "What is in the Fed's new bank capital rules?",
+    "How the Fed's interest rate hike could affect consumer prices",
+    "Demand Solution to a Supply Problem: Why the Fed\u2019s Rate Hike Won\u2019t Lower Prices",
+    "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
+    "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge",
+    "Trump criticizes Fed's interest rate policy, blames it for stock market decline",
+    "Is the Fed\u2019s Fight Against Inflation Hurting American Workers?",
+    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -74,15 +86,15 @@
    "error": "",
    "near_misses": [
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
     "How Fed chairman Warsh is viewing financial risk",
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
     "Fed rate hike puts Trump's patience with Warsh to the test",
-    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
-    "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid",
+    "'Not easy for Kevin': Trump takes shots at Federal Reserve, Chair Warsh for raising interest rates",
     "Fed raises rates, sees more to come in '27",
     "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
-    "Fed Raises Rates Again and Plans for More"
+    "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid"
    ]
   },
   {
@@ -90,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 80,
+   "fetched": 79,
    "kept": 29,
    "added": 0,
    "error": "",
@@ -112,18 +124,18 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 27,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Only one more to go? Five questions for the ECB",
     "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
-    "ECB Vice-Chair Warns Banks: AI and Quantum Threats Demand Urgent 'Triple Challenge' Response",
+    "Only one more to go? Five questions for the ECB",
     "ECB policymakers warn of inflation spike if Iran war lasts",
-    "ECB Warns of AI-Driven Cyber Risks and Third-Party Reliance in European Banking",
-    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
+    "ECB Vice-Chair Warns Banks: AI and Quantum Threats Demand Urgent 'Triple Challenge' Response",
+    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
+    "ECB Warns of AI-Driven Cyber Risks and Third-Party Reliance in European Banking",
     "ECB Vice-President Urges Authorities to Build Releasable Capital Buffers",
     "ECB Expected to Raise Rates to 2.75% at Dec. 17 Meeting",
     "ECB Plans EUR 3,000 Cap on Digital Euro Holdings"
@@ -134,21 +146,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
     "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
+    "Bank of England poised to hike in December, but cuts still likely in 2027",
     "FILE PHOTO: Bank of England Governor Andrew Bailey",
     "Standard Chartered says Bank of England to raise interest rates next week",
-    "Bank of England poised to hike in December, but cuts still likely in 2027",
+    "UK public inflation expectations rise, BoE/Savanta survey shows",
     "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
     "Game, set and flats? Bank of England sells up beside Wimbledon qualifying",
     "Poll: BoE rates hold at 4% favored by economists \u2013 Reuters",
-    "Reuters poll: Economists favour BoE keeping rates unchanged at 4%",
-    "What the Bank of England asked lenders about frontier AI"
+    "Reuters poll: Economists favour BoE keeping rates unchanged at 4%"
    ]
   },
   {
