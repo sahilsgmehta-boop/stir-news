@@ -1,6 +1,48 @@
 {
 "items": [
 {
+"t": "2026-12-11T20:46:13Z",
+"bank": "Fed",
+"speaker": "Cook",
+"hl": "Fed's Cook says central bank has more rate hikes ahead of it",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNEwzdGFERVJGVC1GcGdSdUhjN2Q4dUYyWGxBUEhkQk13MWVCWjlLWTg5Z0RRVWF0MlJmOWM0VnhCWWFRZ2xVeEJNcFUwWHdac2x4WGNBR1VNRUZleW1Fd2dOYWFKbk1qaDgyN094aWxRX1dtSGpuT3J5a2NZTWxuQUdfdFdzbHg2UC1XSTdHM1NwbmJKQmhsWXktdHdqeEVaSE5kT0FGLXBrSHp1NHNoVlNmYw?oc=5",
+"src": "marketscreener.com",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "4c74906d50ed",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-11T20:41:00Z",
+"bank": "Fed",
+"speaker": "Cook",
+"hl": "Fed's Cook: We have not tightened enough",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd0xYWGtob0xsV1RxXzBRMFBqN3drQ1M2OWxoZzRjQ1FDYS1pMWVPeXhibncxNzhLMUdSVW1BVkRnTUE1WktqZC0tal9hRHdxLXFrNHdiSURzNDBEZ2JDSzBNV1BxMExXeVhxdVR0dXlBY1IwRG5mbTRsT0lDbFh3T202aFFmaVdRLUhSWllR?oc=5",
+"src": "Breakingthenews.net",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "b5a75c65bb60",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-11T20:28:50Z",
 "bank": "Fed",
 "speaker": "Waller",
@@ -9,7 +51,11 @@
 "src": "StreetInsider",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"The Lufkin Daily News",
+"Devdiscourse",
+"Yahoo Finance"
+],
 "desc": "",
 "id": "fef810050c10",
 "score": null,
@@ -99,7 +145,9 @@
 "The Lufkin Daily News",
 "The Straits Times",
 "Breakingthenews.net",
-"Yahoo Finance"
+"Yahoo Finance",
+"qz.com",
+"SRN News"
 ],
 "desc": "",
 "id": "81b71155c714",
@@ -262,7 +310,10 @@
 "France 24",
 "Hindustan Times",
 "Breakingthenews.net",
-"Reuters"
+"Reuters",
+"Bellingham Herald",
+"PrimeXBT",
+"Investing.com"
 ],
 "desc": "",
 "id": "1b048ef73773",
