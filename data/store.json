@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-11T17:16:00Z",
+"bank": "Fed",
+"speaker": "Warsh",
+"hl": "Fed Chair Kevin Warsh's 'family fight' at the Fed included a ‘massive revolt’ from his colleagues over a sacred cow: lunch",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3B1ZmE2Zmt1UnJvQkxwX1l1Y0NFQmJzWFpka2UxZ3ZHRWkxQlg4dl9FRDRTTEt0RExtb2xENnlhaTRadlpxOFV3b1ZBV2V3UXN0Ml9XM1FuNmJiOG81eVFJaWR3TVpHZVFPcUpjdHlwMTBIcjdhVjVseTh3eFN4QjhvWktvNlRLVjNkdG5Md0kzMHNPbGNrbG9VajVnRW1WOHNYa2J4RndqeTlhWWYyaTNaYnpYUQ?oc=5",
+"src": "Fortune",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "ffd76e1885da",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-11T17:04:24Z",
 "bank": "Fed",
 "speaker": "Barkin",
@@ -9,7 +30,9 @@
 "src": "www.tmgm.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"FXStreet"
+],
 "desc": "",
 "id": "cbbaf9a67cf8",
 "score": null,
@@ -93,7 +116,9 @@
 "src": "CNBC",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Forex Factory"
+],
 "desc": "",
 "id": "76bc821c59bd",
 "score": null,
@@ -372,7 +397,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"www.tokenpost.com"
+"www.tokenpost.com",
+"TOKENPOST"
 ],
 "desc": "",
 "id": "d17c80c9be27",
