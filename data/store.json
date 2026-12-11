@@ -9,7 +9,9 @@
 "src": "Yahoo Finance UK",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"France 24"
+],
 "desc": "",
 "id": "1b048ef73773",
 "score": null,
@@ -1561,7 +1563,8 @@
 "tier": "comment",
 "tone": "neutral",
 "also": [
-"www.thenationalnews.com"
+"www.thenationalnews.com",
+"Yahoo Finance"
 ],
 "desc": "",
 "id": "cd01351be993",
