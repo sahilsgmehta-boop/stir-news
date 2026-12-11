@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T02:52:00Z",
+ "built": "2026-12-11T03:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -65,16 +65,16 @@
    "added": 1,
    "error": "",
    "near_misses": [
-    "Fed Raises Rates Again and Plans for More",
     "Trump blames Fed\u2019s \u2018INSANE\u2019 rates policy for stock market slide",
+    "Fed Raises Rates Again and Plans for More",
     "How the Fed's interest rate hike could affect consumer prices",
-    "COMMENTARY: Fed's hawkish surprise isn't hawkish enough",
     "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
-    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
-    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
     "Trump criticizes Fed's interest rate policy, blames it for stock market decline",
+    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
-    "The Fed\u2019s Getting More Hawkish, But They\u2019re Not Hawkish Enough"
+    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+    "Investors Worried the Fed\u2019s Inflation Fight May Spoil Wall Street\u2019s Party",
+    "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse."
    ]
   },
   {
@@ -82,20 +82,44 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 41,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
+    "Fed Raises Rates Again and Plans for More",
+    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
+    "How Fed chairman Warsh is viewing financial risk",
+    "Fed rate hike puts Trump's patience with Warsh to the test",
+    "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid",
+    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
+    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
+    "Fed rate hike exposes Trump's dimming influence over US central bank"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 88,
+   "kept": 38,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Can Christine Lagarde Recommit The World Economic Forum To Its Mission? \u2013 OpEd",
+    "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
+    "Climate policy role of governments, not central banks, says next ECB chief",
+    "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
+    "Christine Lagarde is right not to run for president of France",
+    "ECB staff challenge Lagarde over Davos job and memoir plugs",
+    "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
+    "Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash",
+    "ECB set to hike rates (one more time)",
+    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -107,7 +131,6 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "ECB policymakers warn of inflation spike if Iran war lasts",
     "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
     "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
@@ -129,8 +152,8 @@
    "error": "",
    "near_misses": [
     "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
-    "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
     "FILE PHOTO: Bank of England Governor Andrew Bailey",
+    "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
     "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
     "Bank of England Poised To Hike In December, But Cuts Still Likely In 2027",
     "What the Bank of England asked lenders about frontier AI",
@@ -150,15 +173,15 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Bank of Canada hikes rates, says it is well placed to manage risks",
     "Bank of Canada's new forecasting model contributes to more aggressive rate hikes",
     "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
     "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+    "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
     "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
+    "Bank of Canada hikes rates, says it is well placed to manage risks",
     "On Hold For 2027? Interest Rate Outlook After BoC Hike",
-    "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
     "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks"
    ]
   },
