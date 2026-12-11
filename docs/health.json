@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T17:37:01Z",
+ "built": "2026-12-11T17:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -66,8 +66,8 @@
     "Fed Raises Rates Again and Plans for More",
     "Better Markets Amends Lawsuit Now That Fed\u2019s Capital Rules Cover-up Is Complete",
     "Trump wanted a disruptor at the Fed \u2014 instead, he got Jay Powell 2.0.",
-    "What is in the Fed's new bank capital rules?",
     "The Fed\u2019s Final Basel Rule: Why Listening to Small Business Matters",
+    "What is in the Fed's new bank capital rules?",
     "How the Fed's interest rate hike could affect consumer prices",
     "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
     "Trump shows first signs of buyer\u2019s remorse on his Fed chair pick",
@@ -81,8 +81,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 46,
-   "added": 0,
+   "kept": 47,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Fed Raises Rates Again and Plans for More",
@@ -93,8 +93,8 @@
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
     "Jim Cramer Says a Line Outside Gucci Explains Why the Fed Is Raising Rates",
-    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
-    "AI-powered cyberattacks threaten the financial system, Fed chief says"
+    "AI-powered cyberattacks threaten the financial system, Fed chief says",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts"
    ]
   },
   {
@@ -109,14 +109,14 @@
    "near_misses": [
     "Can Christine Lagarde Recommit The World Economic Forum To Its Mission? \u2013 OpEd",
     "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
+    "Only one more to go? Five questions for the ECB",
     "Climate policy role of governments, not central banks, says next ECB chief",
     "ECB set to hike rates (one more time)",
     "ECB staff challenge Lagarde over Davos job and memoir plugs",
     "Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
-    "ECB Decision 17 December 2026 Preview: An Expected Hike to 2.75% at One of Lagarde's Last Meetings",
-    "Christine Lagarde Offered World Economic Forum Chairmanship Despite Guilty Finding In \u20ac400 Million Negligence Case"
+    "ECB Decision 17 December 2026 Preview: An Expected Hike to 2.75% at One of Lagarde's Last Meetings"
    ]
   },
   {
@@ -146,18 +146,30 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 35,
+   "kept": 1,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Standard Chartered says Bank of England to raise interest rates next week",
+    "Bank of England Aims to Accept Digital Gilt as Collateral",
+    "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
+    "Bank of England poised to hike in December, but cuts still likely in 2027",
+    "BOE Surveys Show Wages, Inflation Expectations Are Under Control",
+    "Bank of England: December hike likely to be the last - TD Securities",
+    "UK public inflation expectations rise, BoE/Savanta survey shows",
+    "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
+    "FILE PHOTO: Bank of England Governor Andrew Bailey",
+    "Standard Chartered expects Bank of England to raise rates next week"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 60,
-   "kept": 2,
+   "fetched": 55,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -167,10 +179,10 @@
     "Interest rates are the Bank of Canada\u2019s one tool to manage inflation",
     "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
     "On Hold For 2027? Interest Rate Outlook After BoC Hike",
-    "Bank of Canada hikes rates, says it is well placed to manage risks",
     "Bank of Canada expected to pause in 2027 after back-to-back rate hikes",
     "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
-    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?"
+    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+    "Opinion: The Bank of Canada should be in no rush to raise rates again"
    ]
   },
   {
@@ -343,7 +355,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
