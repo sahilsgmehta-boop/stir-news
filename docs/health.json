@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T10:22:01Z",
+ "built": "2026-12-11T10:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,14 +60,14 @@
    "ok": true,
    "fetched": 100,
    "kept": 23,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Trump blames Fed\u2019s \u2018INSANE\u2019 rates policy for stock market slide",
     "Fed Raises Rates Again and Plans for More",
     "What is in the Fed's new bank capital rules?",
-    "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
     "How the Fed's interest rate hike could affect consumer prices",
+    "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
     "Demand Solution to a Supply Problem: Why the Fed\u2019s Rate Hike Won\u2019t Lower Prices",
     "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge",
     "Trump criticizes Fed's interest rate policy, blames it for stock market decline",
@@ -124,17 +124,29 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 27,
+   "kept": 4,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
+    "Only one more to go? Five questions for the ECB",
+    "ECB Vice-Chair Warns Banks: AI and Quantum Threats Demand Urgent 'Triple Challenge' Response",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
+    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
+    "ECB Warns of AI-Driven Cyber Risks and Third-Party Reliance in European Banking",
+    "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
+    "ECB Vice-President Urges Authorities to Build Releasable Capital Buffers",
+    "ECB Expected to Raise Rates to 2.75% at Dec. 17 Meeting",
+    "ECB Plans EUR 3,000 Cap on Digital Euro Holdings"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 32,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -146,9 +158,9 @@
     "Standard Chartered says Bank of England to raise interest rates next week",
     "UK public inflation expectations rise, BoE/Savanta survey shows",
     "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
+    "Sterling\u2019s flat October GDP print is 'unlikely to alter' the BoE\u2019s assessment",
     "Game, set and flats? Bank of England sells up beside Wimbledon qualifying",
-    "Reuters poll: Economists favour BoE keeping rates unchanged at 4%",
-    "What the Bank of England asked lenders about frontier AI"
+    "Reuters poll: Economists favour BoE keeping rates unchanged at 4%"
    ]
   },
   {
