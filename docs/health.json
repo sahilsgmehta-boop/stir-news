@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T09:52:00Z",
+ "built": "2026-12-11T10:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -21,6 +21,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Ethereum caught between hawkish Fed and hopes of Middle East de-escalation. What's next?",
     "Explainer: how Japan could use a Fed facility to fund its next yen intervention"
    ]
   },
@@ -57,22 +58,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 22,
-   "added": 1,
-   "error": "",
-   "near_misses": [
-    "Trump blames Fed\u2019s \u2018INSANE\u2019 rates policy for stock market slide",
-    "What is in the Fed's new bank capital rules?",
-    "Fed Raises Rates Again and Plans for More",
-    "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
-    "How the Fed's interest rate hike could affect consumer prices",
-    "Demand Solution to a Supply Problem: Why the Fed\u2019s Rate Hike Won\u2019t Lower Prices",
-    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
-    "Is the Fed\u2019s Fight Against Inflation Hurting American Workers?",
-    "Trump criticizes Fed's interest rate policy, blames it for stock market decline",
-    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -80,20 +69,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 38,
+   "kept": 37,
    "added": 0,
    "error": "",
    "near_misses": [
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
-    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
-    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "How Fed chairman Warsh is viewing financial risk",
+    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
+    "Fed rate hike puts Trump's patience with Warsh to the test",
+    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
     "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid",
-    "'Not easy for Kevin': Trump takes shots at Federal Reserve, Chair Warsh for raising interest rates",
-    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
     "Fed raises rates, sees more to come in '27",
-    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)"
+    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+    "Fed Raises Rates Again and Plans for More"
    ]
   },
   {
@@ -101,21 +90,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 82,
-   "kept": 32,
+   "fetched": 80,
+   "kept": 29,
    "added": 0,
    "error": "",
    "near_misses": [
     "Can Christine Lagarde Recommit The World Economic Forum To Its Mission? \u2013 OpEd",
     "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
     "Climate policy role of governments, not central banks, says next ECB chief",
-    "Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash",
     "ECB set to hike rates (one more time)",
+    "Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash",
     "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
     "Christine Lagarde is right not to run for president of France",
     "ECB staff challenge Lagarde over Davos job and memoir plugs",
     "Digital Euro: Lagarde Deems It Far Superior to Stablecoins",
-    "ECB policymakers warn of inflation spike if Iran war lasts"
+    "Christine Lagarde Offered World Economic Forum Chairmanship Despite Guilty Finding In \u20ac400 Million Negligence Case"
    ]
   },
   {
@@ -132,8 +121,8 @@
     "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
     "ECB Vice-Chair Warns Banks: AI and Quantum Threats Demand Urgent 'Triple Challenge' Response",
     "ECB policymakers warn of inflation spike if Iran war lasts",
-    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "ECB Warns of AI-Driven Cyber Risks and Third-Party Reliance in European Banking",
+    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
     "ECB Vice-President Urges Authorities to Build Releasable Capital Buffers",
     "ECB Expected to Raise Rates to 2.75% at Dec. 17 Meeting",
@@ -145,7 +134,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 33,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -153,13 +142,13 @@
     "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
     "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
     "FILE PHOTO: Bank of England Governor Andrew Bailey",
-    "Bank of England poised to hike in December, but cuts still likely in 2027",
     "Standard Chartered says Bank of England to raise interest rates next week",
+    "Bank of England poised to hike in December, but cuts still likely in 2027",
     "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
+    "Game, set and flats? Bank of England sells up beside Wimbledon qualifying",
     "Poll: BoE rates hold at 4% favored by economists \u2013 Reuters",
-    "What the Bank of England asked lenders about frontier AI",
-    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
-    "Reuters poll: Economists favour BoE keeping rates unchanged at 4%"
+    "Reuters poll: Economists favour BoE keeping rates unchanged at 4%",
+    "What the Bank of England asked lenders about frontier AI"
    ]
   },
   {
@@ -168,7 +157,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 6,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -304,8 +293,8 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 36,
-   "added": 28,
+   "kept": 35,
+   "added": 27,
    "error": ""
   },
   {
@@ -354,7 +343,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
