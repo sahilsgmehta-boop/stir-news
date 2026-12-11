@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-11T15:27:13Z",
+"bank": "Fed",
+"speaker": "Goolsbee",
+"hl": "Fed may need to get more aggressive if inflation worsens, Goolsbee says",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNkIwUzBvRkVMUmVnOGRMVmxWZ0dhNzczOWVHV2NiaE9tUzdBaF9qNV9FUGN3MThsUExKMEZTLVlJYXUtZmJHM1R3SE9ITHRXOTJocm5pandSVjJUTm00VWNaWHZpN0wzbFp3V0dXRGUydWRncUFBc0FEU0JWOTZ3TDBVbjdJVDZGaUN4REU4Uk5VWFZnNmZUN0Z2SzlzeGdiM0ZYckRLVl9fQklIU3lSWlpac1pzV3N2cEdMQVNuNzY?oc=5",
+"src": "marketscreener.com",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "2ec498a74aad",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-11T15:13:00Z",
 "bank": "Fed",
 "speaker": "Goolsbee",
@@ -9,9 +30,32 @@
 "src": "Breakingthenews.net",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"www.tmgm.com"
+],
 "desc": "",
 "id": "1cb6baf35bd8",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-11T15:11:35Z",
+"bank": "Fed",
+"speaker": "Barkin",
+"hl": "Fed's Barkin: Consumer spending has remained vibrant, people have jobs and wages are flat to up",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa3cxcUt0TnZacGVkZDc0OUwyYjd3dFNiTnZESUVYN1JlRVdLY2doTEJTcE0zYmtzUjFSS0JsYXpHSUw3RnViT1E3cFBiWHZ2bVh6ZDZIcFZSbUhDWXVVMWs3WEt6aUNFU0diUWxDUmdocGJVOVUtRkRwczl4c2I2YzQyRjJMVHF4cFhtWWxvQTR2OW92LXJ4c0E1U0NXVEdr0gGmAUFVX3lxTE4zSWtmUE9XT3kycTJwUXJCWFNYYVN1V1NCUk9NYmszcFVraE1icWN2SHBRQUZLZ0d3RFdZYU03YlpsdDdlaFItTUpCZDhiZDNKc3V0UGpPZFJwb21YWkV1SzE4ai0zQWVmQmpRcU5XdHBfLTNQQmNmSFdzNHlTdUVTaWo0cVBLSGlWV1NhTk9zRHBNRERIWlJSR1g4blp1cGF1SUJQd0E?oc=5",
+"src": "Forex Factory",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "3393f7c98f0d",
 "score": null,
 "read": "",
 "sum": "",
@@ -52,7 +96,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"www.tmgm.com"
+"www.tmgm.com",
+"Bloomberg.com"
 ],
 "desc": "",
 "id": "200a3911e503",
