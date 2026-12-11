@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T13:37:00Z",
+ "built": "2026-12-11T13:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,8 +60,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 23,
-   "added": 0,
+   "kept": 24,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Fed Raises Rates Again and Plans for More",
@@ -82,8 +82,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 36,
-   "added": 0,
+   "kept": 38,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Fed Raises Rates Again and Plans for More",
@@ -103,8 +103,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 65,
-   "kept": 19,
+   "fetched": 64,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -114,10 +114,10 @@
     "ECB set to hike rates (one more time)",
     "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
     "ECB staff challenge Lagarde over Davos job and memoir plugs",
+    "Digital Euro: Lagarde Deems It Far Superior to Stablecoins",
     "Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash",
     "ECB policymakers warn of inflation spike if Iran war lasts",
-    "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
-    "Christine Lagarde Offered World Economic Forum Chairmanship Despite Guilty Finding In \u20ac400 Million Negligence Case"
+    "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments"
    ]
   },
   {
@@ -126,7 +126,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 27,
-   "kept": 3,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -147,7 +147,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 32,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -170,7 +170,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 4,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -183,7 +183,7 @@
     "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
     "Bank of Canada hikes key interest rate again as it moves to rein in inflation",
     "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks",
-    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
+    "Bank of Canada expected to pause in 2027 after back-to-back rate hikes"
    ]
   },
   {
