@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T06:07:01Z",
+ "built": "2026-12-11T06:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,20 +61,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 23,
+   "kept": 22,
    "added": 1,
    "error": "",
    "near_misses": [
     "Trump blames Fed\u2019s \u2018INSANE\u2019 rates policy for stock market slide",
-    "Fed Raises Rates Again and Plans for More",
     "What is in the Fed's new bank capital rules?",
+    "Fed Raises Rates Again and Plans for More",
     "How the Fed's interest rate hike could affect consumer prices",
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
-    "Is the Fed\u2019s Fight Against Inflation Hurting American Workers?",
-    "Trump criticizes Fed's interest rate policy, blames it for stock market decline",
-    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
     "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
-    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test"
+    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
+    "Is the Fed\u2019s Fight Against Inflation Hurting American Workers?",
+    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+    "Trump criticizes Fed's interest rate policy, blames it for stock market decline"
    ]
   },
   {
@@ -87,16 +87,16 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
+    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "Fed Raises Rates Again and Plans for More",
     "How Fed chairman Warsh is viewing financial risk",
-    "Fed rate hike puts Trump's patience with Warsh to the test",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
+    "Fed rate hike puts Trump's patience with Warsh to the test",
+    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
+    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
     "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
-    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
-    "Fed raises rates, sees more to come in '27",
-    "Fed raises main rate by quarter point, seeking to curb rising inflation"
+    "Fed raises rates, sees more to come in '27"
    ]
   },
   {
@@ -104,21 +104,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 86,
+   "fetched": 88,
    "kept": 37,
    "added": 0,
    "error": "",
    "near_misses": [
     "Can Christine Lagarde Recommit The World Economic Forum To Its Mission? \u2013 OpEd",
     "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
-    "Climate policy role of governments, not central banks, says next ECB chief",
     "Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash",
+    "Climate policy role of governments, not central banks, says next ECB chief",
     "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
     "Christine Lagarde is right not to run for president of France",
     "ECB staff challenge Lagarde over Davos job and memoir plugs",
     "ECB set to hike rates (one more time)",
-    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027",
-    "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments"
+    "Christine Lagarde Offered World Economic Forum Chairmanship Despite Guilty Finding In \u20ac400 Million Negligence Case",
+    "Bundesbank President Nagel Sees Eurozone Inflation Peaking in Q1 2027"
    ]
   },
   {
@@ -126,31 +126,41 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 35,
+   "kept": 8,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Only one more to go? Five questions for the ECB",
+    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
+    "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
+    "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
+    "US Market Open: NQ lags into NVIDIA's 10-Q deadline; DXY flat ahead of FOMC, NZD leads post-RBNZ hike",
+    "ECB Vice-President Urges Authorities to Build Releasable Capital Buffers",
+    "ECB Expected to Raise Rates to 2.75% at Dec. 17 Meeting",
+    "ECB Plans EUR 3,000 Cap on Digital Euro Holdings"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
+    "Standard Chartered says Bank of England to raise interest rates next week",
     "FILE PHOTO: Bank of England Governor Andrew Bailey",
     "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
     "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
-    "Standard Chartered says Bank of England to raise interest rates next week",
     "Bank of England poised to hike in December, but cuts still likely in 2027",
-    "What the Bank of England asked lenders about frontier AI",
-    "Reuters poll: Economists favour BoE keeping rates unchanged at 4%",
+    "Bank of England Deputy Governor Says No Rush for Digital Pound",
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
-    "Bank of England Deputy Governor Says No Rush for Digital Pound"
+    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
+    "Bank of England Weekly Report 9 December 2026"
    ]
   },
   {
@@ -193,7 +203,7 @@
     "Swiss National Bank's Schlegel stands ready to take policy action to safeguard price stability.",
     "SNB will continue to monitor for wider spread of inflation, says Schlegel",
     "Introductory remarks by the SNB Governing Board",
-    "SNB holds rates at zero and raises 2027\u201328 inflation forecasts to 0.9%",
+    "SNB holds rates at 0 percent: Switzerland takes zero rates into 2027 \u2013 What the decision means for the franc, the SMI, UBS and mortgages",
     "SNB chair rules out pre-emptive rate hikes to create room to cut"
    ]
   },
@@ -207,6 +217,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Ending the Fed in favour of AI is a bad idea",
     "November inflation data underpins Fed\u2019s hawkish shift",
     "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
     "Does the Federal Reserve need a bigger balance sheet?",
@@ -215,8 +226,7 @@
     "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
     "BoE needs a broader range of experience on rate-setting panel, say economists",
     "The real challenge for Hern\u00e1ndez de Cos at ECB",
-    "The Fed should kill calendar-based forecasting, not forward guidance",
-    "Nearly half of BoE policymakers to leave within a week next year"
+    "The Fed should kill calendar-based forecasting, not forward guidance"
    ]
   },
   {
