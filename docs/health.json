@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T20:07:01Z",
+ "built": "2026-12-11T20:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,8 +61,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 43,
-   "added": 3,
+   "kept": 45,
+   "added": 4,
    "error": "",
    "near_misses": [
     "Fed\u2019s interest-rate hike makes S.F. housing harder to build, developers say",
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 45,
+   "kept": 47,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -104,10 +104,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 48,
+   "kept": 9,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
+    "Can Christine Lagarde Recommit The World Economic Forum To Its Mission? \u2013 OpEd",
+    "Only one more to go? Five questions for the ECB",
+    "ECB set to hike rates (one more time)",
+    "ECB staff challenge Lagarde over Davos job and memoir plugs",
+    "Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
+    "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments",
+    "ECB Decision 17 December 2026 Preview: An Expected Hike to 2.75% at One of Lagarde's Last Meetings",
+    "Christine Lagarde Offered World Economic Forum Chairmanship Despite Guilty Finding In \u20ac400 Million Negligence Case"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -136,15 +148,15 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 31,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Standard Chartered says Bank of England to raise interest rates next week",
+    "Bank of England Aims to Accept Digital Gilt as Collateral",
     "Bank of England poised to hike in December, but cuts still likely in 2027",
     "BOE Surveys Show Wages, Inflation Expectations Are Under Control",
-    "Bank of England Aims to Accept Digital Gilt as Collateral",
     "Bank of England: December hike likely to be the last - TD Securities",
     "UK public inflation expectations rise, BoE/Savanta survey shows",
     "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
@@ -166,8 +178,8 @@
     "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
     "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank",
     "Bank of Canada's new forecasting model contributes to more aggressive rate hikes",
-    "Interest rates are the Bank of Canada\u2019s one tool to manage inflation",
     "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+    "Interest rates are the Bank of Canada\u2019s one tool to manage inflation",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
     "Bank of Canada raises key interest to 2.75% to tame oil-driven inflation",
