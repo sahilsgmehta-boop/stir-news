@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T01:37:01Z",
+ "built": "2026-12-11T01:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,10 +59,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 20,
+   "added": 1,
+   "error": "",
+   "near_misses": [
+    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
+    "Trump blames Fed\u2019s \u2018INSANE\u2019 rates policy for stock market slide",
+    "How the Fed's interest rate hike could affect consumer prices",
+    "What is in the Fed's new bank capital rules?",
+    "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
+    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
+    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+    "Trump criticizes Fed's interest rate policy, blames it for stock market decline",
+    "Factbox-What is in the Fed's new bank capital rules?",
+    "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -71,19 +83,19 @@
    "ok": true,
    "fetched": 100,
    "kept": 41,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
-    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
     "How Fed chairman Warsh is viewing financial risk",
-    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
     "Fed rate hike puts Trump's patience with Warsh to the test",
+    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
     "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid",
-    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
     "Fed rate hike exposes Trump's dimming influence over US central bank",
-    "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump"
+    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
+    "Fed raises rates, sees more to come in '27"
    ]
   },
   {
@@ -101,11 +113,12 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 47,
    "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
+    "ECB policymakers warn of inflation spike if Iran war lasts",
     "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
     "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
@@ -121,7 +134,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -153,9 +166,9 @@
     "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
     "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
-    "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
-    "On Hold For 2027? Interest Rate Outlook After BoC Hike",
     "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
+    "On Hold For 2027? Interest Rate Outlook After BoC Hike",
+    "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
     "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
     "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks"
    ]
