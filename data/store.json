@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-11T15:43:00Z",
+"bank": "Fed",
+"speaker": "Barkin",
+"hl": "Fed's Barkin: Job market still strong",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVVJRbmtaMmxuaHhOVm9rVlZLNXliQ1dRbTNHYkMxVzRLWkZaQzlEWDJ2cE1PcGk4MXRfWmk5anQ3X0tLVXZfVjd6ZHctNm9YbHo1VmJmZkQtWEt4dVVNcEtTTmVlUUxGdTVpYlljV3hLek4tNG9SeWNNLXVPMlhFa19BTE1ES0FnUmc?oc=5",
+"src": "Breakingthenews.net",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "2fe272995a51",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-11T15:42:53Z",
 "bank": "Fed",
 "speaker": "Goolsbee",
@@ -9,7 +30,9 @@
 "src": "Investing.com Australia",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Investing.com Canada"
+],
 "desc": "",
 "id": "201837518c9b",
 "score": null,
