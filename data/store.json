@@ -1,6 +1,48 @@
 {
 "items": [
 {
+"t": "2026-12-11T17:04:24Z",
+"bank": "Fed",
+"speaker": "Barkin",
+"hl": "Businesses are determined to pass on broad-based price pressures, says Fed’s Barkin",
+"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdzVjVVM4bnNnRVNVTHNhUjdPZ3J1LUlDWmI0TWhFbW4wU0tpN3k0S2Z2WlB4b0NQdFlJRC1aSW52aDFUcHc1Zl9iYUZTbFJPRG9mTTgwOXJvS2Z4RGFWRkxSSzhfcUlxOEttMVNGQmFTYS1ZdU1nbWhLOGpDd0V2UlRIUHNhUnMwYkowWDhGZjNpTkc3Vk5LNW4tYlVWaU5XaFJBaWc1VDl6T1RLM2MtQjhodzJCT3BMRmlVSUQwQjJBTnlGcXlWZjlaZUFGeW9pTVQ1aXExNmpqM1l1alFUVw?oc=5",
+"src": "www.tmgm.com",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "cbbaf9a67cf8",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-11T16:52:04Z",
+"bank": "Fed",
+"speaker": "Goolsbee",
+"hl": "Chicago Fed's Goolsbee warns central bank may need to hike more aggressively if inflation worsens",
+"url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbEVzbC13cTJVUDlNcXFndWFQZm1qVGVnY1dwQmF1dzRJb2FiQUlQYnN5QVpNR21pN1ZTUUt4UE9Pem5LYWFEMmtuWWpuNzVhdG9Kaks2WTh1UTQydnZKMTRkM2lIbzdSZ21VdXFVWkg2YnNQMk50U0FtVWNEalJES18zRXFmbGxvQ0w1YVJGWDBhS2xkQXFsbzVuenMzNTR4LXY3N3B4NGVIMEU5M0RjZ251UXB3QW5JT1g1TVE3UGpEYnpLNXNwQ1VJdTRqRGZCZkxhd0JSRFdIR01tbmJhVHV1Y0poMzRSVHF2aURCckV3QQ?oc=5",
+"src": "Yahoo Finance",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "0917791212aa",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-11T16:50:35Z",
 "bank": "Fed",
 "speaker": "Goolsbee",
@@ -96,7 +138,8 @@
 "also": [
 "Investing.com Canada",
 "Investing.com India",
-"Investing.com"
+"Investing.com",
+"PrimeXBT"
 ],
 "desc": "",
 "id": "201837518c9b",
@@ -118,7 +161,10 @@
 "src": "marketscreener.com",
 "tier": "comment",
 "tone": "hawk",
-"also": [],
+"also": [
+"Reuters",
+"StreetInsider"
+],
 "desc": "",
 "id": "2ec498a74aad",
 "score": 7,
