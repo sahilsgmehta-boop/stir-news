@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T01:52:00Z",
+ "built": "2026-12-11T02:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,7 +7,7 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 19,
+   "kept": 17,
    "added": 0,
    "error": ""
   },
@@ -21,6 +21,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Explainer: how Japan could use a Fed facility to fund its next yen intervention",
     "ICYMI: HSBC drops its no-hike Fed call, now sees a 25bp rise in March 2027"
    ]
   },
@@ -60,20 +61,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 20,
+   "kept": 21,
    "added": 1,
    "error": "",
    "near_misses": [
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "Trump blames Fed\u2019s \u2018INSANE\u2019 rates policy for stock market slide",
     "How the Fed's interest rate hike could affect consumer prices",
-    "What is in the Fed's new bank capital rules?",
     "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
-    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
     "Trump criticizes Fed's interest rate policy, blames it for stock market decline",
-    "Factbox-What is in the Fed's new bank capital rules?",
-    "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump"
+    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+    "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump",
+    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
+    "Factbox-What is in the Fed's new bank capital rules?"
    ]
   },
   {
@@ -82,19 +83,19 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 41,
+   "kept": 42,
    "added": 0,
    "error": "",
    "near_misses": [
     "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
-    "How Fed chairman Warsh is viewing financial risk",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
+    "How Fed chairman Warsh is viewing financial risk",
     "Fed rate hike puts Trump's patience with Warsh to the test",
-    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
     "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
-    "Fed rate hike exposes Trump's dimming influence over US central bank",
+    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
+    "Fed rate hike exposes Trump's dimming influence over US central bank",
     "Fed raises rates, sees more to come in '27"
    ]
   },
@@ -103,22 +104,33 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 88,
+   "kept": 38,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Can Christine Lagarde Recommit The World Economic Forum To Its Mission? \u2013 OpEd",
+    "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
+    "Climate policy role of governments, not central banks, says next ECB chief",
+    "Lagarde\u2019s Davos job and book face ECB staff scrutiny",
+    "Christine Lagarde is right not to run for president of France",
+    "ECB staff challenge Lagarde over Davos job and memoir plugs",
+    "Further ECB Hike May Be Needed, Says Nagel | 9 Dec 2026",
+    "Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash",
+    "ECB set to hike rates (one more time)",
+    "Lagarde Endorses Digital Euro While EU Bodies Still Dispute Holding Caps And Offline Payments"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
-   "kept": 9,
+   "fetched": 48,
+   "kept": 8,
    "added": 0,
    "error": "",
    "near_misses": [
-    "ECB policymakers warn of inflation spike if Iran war lasts",
     "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
     "The ECB warns France: no intervention without a deficit plan. Meanwhile, Lisnard is rising in the polls.",
@@ -168,9 +180,9 @@
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
     "On Hold For 2027? Interest Rate Outlook After BoC Hike",
-    "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
     "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
-    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks"
+    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks",
+    "Bank of Canada Hikes to 2.75%, Says It\u2019s Positioned to Handle Risks Ahead"
    ]
   },
   {
