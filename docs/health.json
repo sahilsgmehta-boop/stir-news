@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T07:52:00Z",
+ "built": "2026-12-11T08:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -65,8 +65,8 @@
    "error": "",
    "near_misses": [
     "Trump blames Fed\u2019s \u2018INSANE\u2019 rates policy for stock market slide",
-    "Fed Raises Rates Again and Plans for More",
     "What is in the Fed's new bank capital rules?",
+    "Fed Raises Rates Again and Plans for More",
     "Demand Solution to a Supply Problem: Why the Fed\u2019s Rate Hike Won\u2019t Lower Prices",
     "How the Fed's interest rate hike could affect consumer prices",
     "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
@@ -82,20 +82,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 38,
+   "kept": 39,
    "added": 0,
    "error": "",
    "near_misses": [
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
-    "Fed Raises Rates Again and Plans for More",
     "How Fed chairman Warsh is viewing financial risk",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed rate hike puts Trump's patience with Warsh to the test",
     "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
-    "Fed raises rates, sees more to come in '27"
+    "Fed raises rates, sees more to come in '27",
+    "'Not easy for Kevin': Trump takes shots at Federal Reserve, Chair Warsh for raising interest rates"
    ]
   },
   {
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 87,
+   "fetched": 85,
    "kept": 37,
    "added": 0,
    "error": "",
@@ -125,8 +125,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
-   "kept": 5,
+   "fetched": 29,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 36,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -155,12 +155,12 @@
     "FILE PHOTO: Bank of England Governor Andrew Bailey",
     "Bank of England poised to hike in December, but cuts still likely in 2027",
     "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
-    "Standard Chartered says Bank of England to raise interest rates next week",
     "Poll: BoE rates hold at 4% favored by economists \u2013 Reuters",
-    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
     "What the Bank of England asked lenders about frontier AI",
+    "Sterling eyes fourth straight day of gains ahead of Fed rate call",
     "Reuters poll: Economists favour BoE keeping rates unchanged at 4%",
-    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision"
+    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision",
+    "Bank of England predicted to follow Federal Reserve with interest rate hike"
    ]
   },
   {
@@ -168,22 +168,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 6,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada hikes rates, says it is well placed to manage risks",
-    "Bank of Canada's new forecasting model contributes to more aggressive rate hikes",
-    "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
-    "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
-    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
-    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
-    "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
-    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks",
-    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
-    "Bank of Canada Hikes to 2.75%, Says It\u2019s Positioned to Handle Risks Ahead"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
@@ -197,13 +185,13 @@
    "near_misses": [
     "SNB chair Schlegel doesn't seem to be in a hurry to move away from zero interest rates",
     "SNB Steps Up Inflation Vigilance But Keeps Rate at Zero Again",
-    "SNB: chairman says monetary conditions have hardly changed since the last meeting",
     "SNB chair rules out pre-emptive rate hikes to create room to cut",
+    "SNB: chairman says monetary conditions have hardly changed since the last meeting",
     "SNB sees early signs of second-round effects on inflation",
-    "Swiss National Bank's Schlegel stands ready to take policy action to safeguard price stability.",
     "SNB will continue to monitor for wider spread of inflation, says Schlegel",
     "Introductory remarks by the SNB Governing Board",
     "SNB holds rates at zero and raises 2027\u201328 inflation forecasts to 0.9%",
+    "Swiss National Bank's Schlegel stands ready to take policy action to safeguard price stability.",
     "SNB chair rules out pre-emptive rate hikes to create room to cut"
    ]
   },
@@ -345,7 +333,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 20,
-   "kept": 4,
+   "kept": 3,
    "added": 0,
    "error": ""
   },
