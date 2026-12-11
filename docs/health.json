@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T06:37:01Z",
+ "built": "2026-12-11T06:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,7 +61,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 21,
+   "kept": 23,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -69,12 +69,12 @@
     "What is in the Fed's new bank capital rules?",
     "Fed Raises Rates Again and Plans for More",
     "How the Fed's interest rate hike could affect consumer prices",
-    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
+    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
     "Is the Fed\u2019s Fight Against Inflation Hurting American Workers?",
-    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
-    "Trump criticizes Fed's interest rate policy, blames it for stock market decline"
+    "Trump criticizes Fed's interest rate policy, blames it for stock market decline",
+    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'"
    ]
   },
   {
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 40,
+   "kept": 39,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -92,10 +92,10 @@
     "How Fed chairman Warsh is viewing financial risk",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
     "Fed rate hike puts Trump's patience with Warsh to the test",
-    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
     "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
+    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed raises rates, sees more to come in '27"
    ]
   },
@@ -126,18 +126,16 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 33,
    "kept": 8,
    "added": 0,
    "error": "",
    "near_misses": [
     "Only one more to go? Five questions for the ECB",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
-    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "What Would a Move to 2.75% at the ECB Mean for SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ) After Philip Lane's Remarks?",
     "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
     "US Market Open: NQ lags into NVIDIA's 10-Q deadline; DXY flat ahead of FOMC, NZD leads post-RBNZ hike",
-    "EU Market Open: Europe set for flat open into FOMC and potential NVIDIA 10-Q filing",
+    "EUR/CHF forecast: SNB-ECB divergence tilts the odds towards the euro | Technical Tuesday",
     "ECB Vice-President Urges Authorities to Build Releasable Capital Buffers",
     "ECB Expected to Raise Rates to 2.75% at Dec. 17 Meeting",
     "ECB Plans EUR 3,000 Cap on Digital Euro Holdings"
@@ -158,10 +156,10 @@
     "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
     "Bank of England poised to hike in December, but cuts still likely in 2027",
     "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
-    "Bank of England Deputy Governor Says No Rush for Digital Pound",
     "Bank of England predicted to follow Federal Reserve with interest rate hike",
+    "Bank of England Deputy Governor Says No Rush for Digital Pound",
+    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "Bank of England Weekly Report 9 December 2026",
-    "Bank of England Decision 17 December 2026 Preview: Hike or Hold at 4%?",
     "Standard Chartered says Bank of England to raise interest rates next week"
    ]
   },
@@ -170,10 +168,22 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 6,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of Canada hikes rates, says it is well placed to manage risks",
+    "Bank of Canada's new forecasting model contributes to more aggressive rate hikes",
+    "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
+    "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
+    "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
+    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+    "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
+    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks",
+    "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
+    "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance"
+   ]
   },
   {
    "id": "gn_snb",
@@ -193,7 +203,7 @@
     "Swiss National Bank's Schlegel stands ready to take policy action to safeguard price stability.",
     "SNB will continue to monitor for wider spread of inflation, says Schlegel",
     "Introductory remarks by the SNB Governing Board",
-    "SNB holds rates at 0 percent: Switzerland takes zero rates into 2027 \u2013 What the decision means for the franc, the SMI, UBS and mortgages",
+    "SNB holds rates at zero and raises 2027\u201328 inflation forecasts to 0.9%",
     "SNB chair rules out pre-emptive rate hikes to create room to cut"
    ]
   },
@@ -207,6 +217,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Ending the Fed in favour of AI is a bad idea",
     "November inflation data underpins Fed\u2019s hawkish shift",
     "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
     "Does the Federal Reserve need a bigger balance sheet?",
@@ -215,8 +226,7 @@
     "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
     "BoE needs a broader range of experience on rate-setting panel, say economists",
     "The real challenge for Hern\u00e1ndez de Cos at ECB",
-    "The Fed should kill calendar-based forecasting, not forward guidance",
-    "Nearly half of BoE policymakers to leave within a week next year"
+    "The Fed should kill calendar-based forecasting, not forward guidance"
    ]
   },
   {
