@@ -423,28 +423,28 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "open",
-    "note": "Not prejudging; stubborn inflation could force more aggressive hikes.",
-    "how": "said",
-    "quote": "does not want to prejudge what happens with monetary policy",
-    "qsrc": "headline (investingLive), Nov 12"
+    "call": "hike",
+    "how": "implied",
+    "note": "Dec 11: backs raising rates further, says inflation is the problem and the Fed risks falling behind the curve.",
+    "quote": "Inflation is the problem",
+    "qsrc": "Investing.com report of Chicago Fed event, Dec 11"
    },
    "following": {
     "call": "",
     "note": ""
    },
    "path": {
-    "total": "open",
+    "total": "more hikes; steeper if inflation persists",
     "by": "",
-    "note": "Fed is not on a path back to 2% and must re-establish credibility."
+    "note": "Dec 11: pace of further hikes depends on incoming price data; may need to be more aggressive."
    },
-   "view": "Inflation is borderline disturbingly high with no clear path back to 2%; the Fed must keep the AI surge from overheating the economy and won't rule out larger hikes.",
-   "shift": "More hawkish: from 'not prejudging' size (Nov 12) to not ruling out larger hikes (Nov 19).",
-   "last": "2026-11-19",
-   "ev": "Remarks, Chicago Fed",
+   "view": "Inflation has at best stalled and may be worsening, with services inflation borderline disturbing; backs further hikes and says the Fed may have been late.",
+   "shift": "More hawkish: from not prejudging (Nov 12) and not ruling out larger hikes (Nov 19) to backing more hikes and warning of being behind the curve (Dec 11).",
+   "last": "2026-12-11",
+   "ev": "Interview with Kai Ryssdal (Marketplace), Chicago Fed event",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-12-09"
+   "asof": "2026-12-11"
   },
   "Fed|Barkin": {
    "votes": {

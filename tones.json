@@ -14985,6 +14985,106 @@
    "why": "Speech of Dec 4 (AI summit, Paris), republished by BIS Dec 11",
    "at": "2026-12-11T11:49:43Z",
    "by": "claude"
+  },
+  "360ee3aad7ff": {
+   "drop": "recap",
+   "why": "Lone POLITICO Pro item, no wire; bailout view aired at July testimony and Dec 9 presser",
+   "at": "2026-12-11T16:00:00Z",
+   "by": "claude"
+  },
+  "79adf4b7b4fe": {
+   "drop": "recap",
+   "why": "Lone FF News item, no wire or official remark Dec 11; likely recap of Dec 9 presser",
+   "at": "2026-12-11T16:00:00Z",
+   "by": "claude"
+  },
+  "8b7342d3ee66": {
+   "tone": "hawk",
+   "score": 7,
+   "read": "Goolsbee backs more hikes and warns the Fed risks falling behind the curve.",
+   "sum": "Goolsbee says inflation has at best stalled and may be worsening, backs further rate hikes and warns the Fed risks falling behind the curve.",
+   "pts": [
+    "Inflation has at best stalled and may be moving in the wrong direction.",
+    "Called the recent uptick in services inflation borderline disturbing.",
+    "Said inflation is the problem and supports raising rates.",
+    "Said it is definitely possible the Fed was late in hiking.",
+    "A steeper hike path may be needed if price pressures persist, set by incoming price data."
+   ],
+   "rr": "Hawkish for a 2027 voter: supports pricing of further hikes after Dec 9 and leans against any pause in January; adds upside risk to the two-hike 2027 median. Only news paraphrases were available.",
+   "ev": "Interview with Kai Ryssdal (Marketplace), Chicago Fed event",
+   "basis": "reports",
+   "at": "2026-12-11T16:00:00Z",
+   "by": "claude"
+  },
+  "200a3911e503": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Says inflation has at best stalled and may be worsening, keeping hikes in play.",
+   "lead": "8b7342d3ee66",
+   "at": "2026-12-11T16:00:00Z",
+   "by": "claude"
+  },
+  "77c52721726e": {
+   "tone": "hawk",
+   "score": 7,
+   "read": "Concedes the Fed may have been late hiking, a behind-the-curve warning.",
+   "lead": "8b7342d3ee66",
+   "at": "2026-12-11T16:00:00Z",
+   "by": "claude"
+  },
+  "1cb6baf35bd8": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Inflation may be moving the wrong way, supporting further tightening.",
+   "lead": "8b7342d3ee66",
+   "at": "2026-12-11T16:00:00Z",
+   "by": "claude"
+  },
+  "2ec498a74aad": {
+   "tone": "hawk",
+   "score": 7,
+   "read": "Says the Fed may need more aggressive hikes if inflation worsens.",
+   "lead": "8b7342d3ee66",
+   "at": "2026-12-11T16:00:00Z",
+   "by": "claude"
+  },
+  "201837518c9b": {
+   "tone": "hawk",
+   "score": 7,
+   "read": "Backs further rate hikes and warns inflation is overheating.",
+   "lead": "8b7342d3ee66",
+   "at": "2026-12-11T16:00:00Z",
+   "by": "claude"
+  },
+  "3393f7c98f0d": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Upbeat on consumers and jobs; no rate signal, mildly supportive of hike pricing.",
+   "sum": "Barkin says consumer spending remains vibrant, with people employed and wages flat to rising.",
+   "pts": [
+    "Consumer spending has remained vibrant.",
+    "People have jobs and wages are flat to up."
+   ],
+   "rr": "No direct rate guidance; a resilient consumer backs the case for the further hikes priced for 2027 without adding urgency. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-11T16:00:00Z",
+   "by": "claude"
+  },
+  "fde591a3ce25": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Post-decision interview; no new rate signal beyond the Dec 10 hold identified.",
+   "sum": "Schlegel's Die Volkswirtschaft interview, published the day after the Dec 10 hold; the text could not be read, so no new policy signal is recorded.",
+   "pts": [
+    "Published a day after the SNB held at 0% on Dec 10.",
+    "Interview text could not be retrieved for this run."
+   ],
+   "rr": "No change to the read from Dec 10: SNB on hold at 0% with readiness to act if inflation broadens. Only news paraphrases were available.",
+   "ev": "Interview, Die Volkswirtschaft",
+   "basis": "reports",
+   "at": "2026-12-11T16:00:00Z",
+   "by": "claude"
   }
  }
 }
