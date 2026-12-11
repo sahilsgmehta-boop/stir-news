@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T02:22:00Z",
+ "built": "2026-12-11T02:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -65,15 +65,15 @@
    "added": 1,
    "error": "",
    "near_misses": [
-    "Fed Raises Rates Again and Plans for More",
     "Trump blames Fed\u2019s \u2018INSANE\u2019 rates policy for stock market slide",
-    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
+    "Fed Raises Rates Again and Plans for More",
     "How the Fed's interest rate hike could affect consumer prices",
-    "COMMENTARY: Fed's hawkish surprise isn't hawkish enough",
+    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "Why the bull market is likely to survive the Fed\u2019s latest interest-rate hike",
+    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "Trump criticizes Fed's interest rate policy, blames it for stock market decline",
     "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
-    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
+    "The Fed\u2019s latest rate hike puts CFOs\u2019 2027 budgets to the test",
     "Factbox-What is in the Fed's new bank capital rules?"
    ]
   },
@@ -82,10 +82,22 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 43,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
+    "Fed Raises Rates Again and Plans for More",
+    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
+    "How Fed chairman Warsh is viewing financial risk",
+    "Fed rate hike puts Trump's patience with Warsh to the test",
+    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
+    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
+    "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+    "Fed rate hike exposes Trump's dimming influence over US central bank",
+    "Fed raises rates, sees more to come in '27"
+   ]
   },
   {
    "id": "gn_ecb",
@@ -114,7 +126,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 47,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -148,7 +160,7 @@
     "Poll: BoE rates hold at 4% favored by economists \u2013 Reuters",
     "Reuters poll: Economists favour BoE keeping rates unchanged at 4%",
     "Sterling eyes fourth straight day of gains ahead of Fed rate call",
-    "FTSE 100 Approaches Record High as Investors Await Federal Reserve Interest Rate Decision"
+    "FCA and Bank of England set 18-step roadmap for UK tokenized securities"
    ]
   },
   {
@@ -168,9 +180,9 @@
     "Bank of Canada raises key rate to 2.75% as governor warns of higher prices",
     "News of the day: Bank of Canada raises rate, homebuying on hold, economists\u2019 expectations, CIBC\u2019s 2030 targets, Porter pilot strike and more",
     "On Hold For 2027? Interest Rate Outlook After BoC Hike",
+    "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
     "Bank of Canada to Hike as Inflation Fears Linger. Here\u2019s Your Decision Guide",
-    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks",
-    "Bank of Canada Hikes to 2.75%, Says It\u2019s Positioned to Handle Risks Ahead"
+    "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks"
    ]
   },
   {
