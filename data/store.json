@@ -199,7 +199,9 @@
 "src": "Yahoo Finance",
 "tier": "comment",
 "tone": "hawk",
-"also": [],
+"also": [
+"Yahoo! Finance Canada"
+],
 "desc": "",
 "id": "5e35d47e0909",
 "score": 4,
@@ -35157,27 +35159,6 @@
 ],
 "rr": "More hawkish than the statement: calling policy non-restrictive and flagging pass-through keeps a December hike live and supports pricing further tightening into 2027. Only news paraphrases were available.",
 "ev": "Press conference, Monetary Policy Report (Ottawa)",
-"basis": "reports",
-"drop": ""
-},
-{
-"t": "2026-10-28T14:16:49Z",
-"bank": "BoE",
-"speaker": "",
-"hl": "Remit for the Monetary Policy Committee - October 2026",
-"url": "https://www.bankofengland.co.uk/letter/2026/mpc-remit-2026",
-"src": "Bank of England news",
-"tier": "official",
-"tone": "neutral",
-"also": [],
-"desc": "Letter from the Chancellor to the Governor",
-"id": "366b13df0e71",
-"score": 0,
-"read": "Annual remit letter from the Chancellor; no rate signal reported.",
-"sum": "The Chancellor sent the Governor the MPC's annual remit letter for October 2026.",
-"pts": [],
-"rr": "No implication for Bank Rate pricing could be read from the available text. Only news paraphrases were available.",
-"ev": "Letter, Chancellor to Governor",
 "basis": "reports",
 "drop": ""
 }

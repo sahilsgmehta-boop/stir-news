@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T14:07:00Z",
+ "built": "2026-12-12T14:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 54,
+   "kept": 55,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -71,8 +71,8 @@
     "Arthur Hayes Loads Up On UNI, HYPE, ENA And ZEC After Fed's $10B Treasury Bill Move",
     "Inflation worsening in \u2018disturbing\u2019 ways and central bank is falling behind, according to Chicago Fed president",
     "Fed\u2019s interest-rate hike makes S.F. housing harder to build, developers say",
-    "How The Fed's Rate Hike Could Affect Wallets In California",
-    "Fed is not making a mistake, says Fmr. St. Louis Fed President James Bullard"
+    "Fed is not making a mistake, says Fmr. St. Louis Fed President James Bullard",
+    "How The Fed's Rate Hike Could Affect Wallets In California"
    ]
   },
   {
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 50,
+   "kept": 49,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -145,11 +145,12 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 33,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "BofA Forecasts Two Further Bank of England Rate Increases With Inflation Expected to Peak at 4.5% in 2027",
     "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
     "Healey Open to Diverse Views on New Bank of England Rate-Setters",
     "Standard Chartered says Bank of England to raise interest rates next week",
@@ -158,8 +159,7 @@
     "Bank of England Aims to Accept Digital Gilt as Collateral",
     "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
     "Bank of England: December hike likely to be the last - TD Securities",
-    "UK public inflation expectations rise, BoE/Savanta survey shows",
-    "BOE Surveys Show Wages, Inflation Expectations Are Under Control"
+    "UK public inflation expectations rise, BoE/Savanta survey shows"
    ]
   },
   {
@@ -167,7 +167,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "kept": 0,
    "added": 0,
    "error": "",
