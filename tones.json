@@ -15170,7 +15170,8 @@
     "Speech focused on improving financial stability analysis.",
     "Said the financial system is resilient amid recent volatility.",
     "Cited AI as a top risk to financial stability.",
-    "Said policy tightening so far is not enough and more hikes are in order."
+    "Said policy tightening so far is not enough and more hikes are in order.",
+    "Said at least two or three more hikes are in order; fears unanchored inflation expectations, though not seen so far."
    ],
    "rr": "Supports pricing of a follow-up hike in January and more in 2027; reinforces the hawkish governor bloc after the Dec 9 hike. Only news paraphrases were available.",
    "ev": "Speech, New York Association for Business Economics",
@@ -15275,6 +15276,90 @@
    "read": "Waller on DeFi and trust; no rate signal.",
    "lead": "d87eb11dfcc4",
    "at": "2026-12-12T02:35:00Z",
+   "by": "claude"
+  },
+  "143174c01d10": {
+   "tone": "hawk",
+   "score": 7,
+   "read": "Goolsbee warns officials risk being behind on inflation, backing further hikes.",
+   "lead": "8b7342d3ee66",
+   "at": "2026-12-12T06:50:12Z",
+   "by": "claude"
+  },
+  "a1d8df74dea0": {
+   "tone": "hawk",
+   "score": 7,
+   "read": "Cook says at least two or three more hikes are in order after December.",
+   "lead": "6256d5536e71",
+   "at": "2026-12-12T06:50:12Z",
+   "by": "claude"
+  },
+  "b5a75c65bb60": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Cook says tightening so far is not enough, pointing to more hikes.",
+   "lead": "6256d5536e71",
+   "at": "2026-12-12T06:50:12Z",
+   "by": "claude"
+  },
+  "4c74906d50ed": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Cook signals more rate hikes ahead, supporting follow-up tightening pricing.",
+   "lead": "6256d5536e71",
+   "at": "2026-12-12T06:50:12Z",
+   "by": "claude"
+  },
+  "bee63c31289b": {
+   "tone": "hawk",
+   "score": 7,
+   "read": "Cook sees two or three more hikes needed, above the two-hike 2027 median.",
+   "lead": "6256d5536e71",
+   "at": "2026-12-12T06:50:12Z",
+   "by": "claude"
+  },
+  "5e35d47e0909": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Waller says the dots locked in a January hike, equal to a December half-point.",
+   "lead": "d87eb11dfcc4",
+   "at": "2026-12-12T06:50:12Z",
+   "by": "claude"
+  },
+  "493566907daf": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Waller says Trump's email did not alter his rate outlook; no new policy signal.",
+   "lead": "d87eb11dfcc4",
+   "at": "2026-12-12T06:50:12Z",
+   "by": "claude"
+  },
+  "f22052afcb72": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Waller favours steady 25bp steps over a big move; still wants more hikes.",
+   "lead": "d87eb11dfcc4",
+   "at": "2026-12-12T06:50:12Z",
+   "by": "claude"
+  },
+  "d3e92ad27d4a": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Waller describes deleting Trump's rate-cut email; independence story, not policy.",
+   "lead": "d87eb11dfcc4",
+   "at": "2026-12-12T06:50:12Z",
+   "by": "claude"
+  },
+  "d45c95686b58": {
+   "drop": "recap",
+   "why": "Lone IndexBox item; Warsh's no-email remark was made Dec 9, reported Dec 11",
+   "at": "2026-12-12T06:50:12Z",
+   "by": "claude"
+  },
+  "5a2c146e010f": {
+   "drop": "recap",
+   "why": "Warsh AI-threat remarks from Dec 9 press conference, reported Dec 12",
+   "at": "2026-12-12T06:50:12Z",
    "by": "claude"
   }
  }
