@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T12:22:00Z",
+ "built": "2026-12-12T12:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 53,
+   "kept": 55,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -81,16 +81,16 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 49,
+   "kept": 48,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed raises rates, sees more to come in '27",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "How Fed chairman Warsh is viewing financial risk",
     "Fed policymakers express concerns about inflation path",
     "Fed policymakers express concerns about inflation path",
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 41,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -113,7 +113,6 @@
     "ECB set to raise rates in December as higher energy prices keep a March hike in play",
     "ECB set to hike rates (one more time)",
     "Thomas Nagel says a cockroach has interests\u2014and Claude doesn\u2019t",
-    "Digital Euro: Lagarde Deems It Far Superior to Stablecoins",
     "Digital euro: pilot phase begins in September, leading up to the ECB\u2019s test",
     "Lagarde Celebrates \u2013 EU Agrees on Digital Euro",
     "ECB Expected to Raise Rates to 2.75% at Dec. 17 Meeting"
@@ -124,21 +123,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
+   "fetched": 20,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB considers 'cryptographic agility' to protect digital euro",
     "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
+    "ECB Weighs 'Cryptoagility'-Backed Digital Euro To Adapt Over Time",
     "ECB Weighs Digital Euro Encryption Design To Counter Cyber Threats",
     "Only one more to go? Five questions for the ECB",
-    "ECB Considers Crypto-Agile Design for Digital Euro Security",
-    "ECB Weighs 'Cryptoagility'-Backed Digital Euro To Adapt Over Time",
-    "ECB Weighs Cryptoagility for Digital Euro as Security Risks Evolve",
-    "ECB Board Member Outlines Cryptoagility Design for Digital Euro in Milan",
     "ECB Weighs A Programmable Digital Euro With\u201cCrypto Agility,\u201d Report Says",
-    "ECB considers cryptoagility for digital euro against quantum AI threats"
+    "ECB builds \u2018cryptoagility\u2019 into digital euro against AI threats",
+    "ECB Considers Crypto-Agile Design for Digital Euro Security",
+    "ECB Weighs Cryptoagility for Digital Euro as Security Risks Evolve",
+    "ECB Board Member Outlines Cryptoagility Design for Digital Euro in Milan"
    ]
   },
   {
@@ -153,14 +152,14 @@
    "near_misses": [
     "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
     "Healey Open to Diverse Views on New Bank of England Rate-Setters",
-    "Standard Chartered says Bank of England to raise interest rates next week",
     "FILE PHOTO: Bank of England Governor Andrew Bailey",
+    "Standard Chartered says Bank of England to raise interest rates next week",
     "Bank of England poised to hike in December, but cuts still likely in 2027",
-    "Bank of England Aims to Accept Digital Gilt as Collateral",
     "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
+    "Bank of England Aims to Accept Digital Gilt as Collateral",
     "Bank of England: December hike likely to be the last - TD Securities",
     "UK public inflation expectations rise, BoE/Savanta survey shows",
-    "Bank of England likely to end rate rises with December hike - TD Securities"
+    "Bank of England and FCA unveil roadmap to speed up tokenised assets"
    ]
   },
   {
@@ -168,24 +167,36 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 32,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of Canada's new forecasting model contributes to more aggressive rate hikes",
+    "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank",
+    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+    "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
+    "On Hold For 2027? Interest Rate Outlook After BoC Hike",
+    "Interest rates are the Bank of Canada\u2019s one tool to manage inflation",
+    "SCU adjusts interest rates following Bank of Canada move",
+    "Bank of Canada\u2019s New Inflation Model Raises Questions Over Hawkish Rate Policy",
+    "Canadian bonds surge as Macklem adopts a neutral rate stance",
+    "Bank of Canada raises key interest rate to 2.75 per cent"
+   ]
   },
   {
    "id": "gn_snb",
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 9,
+   "fetched": 8,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Swiss National Bank is more cautious, but still no rate hike in sight",
-    "investingLive European session wrap: Post-Fed relief fades as markets brace for US inflation test",
     "SNB: Bank Council proposes electing Silvan Wildhaber to its ranks",
+    "investingLive European session wrap: Post-Fed relief fades as markets brace for US inflation test",
     "The SNB goes it alone by keeping rates at zero, but steps up its vigilance on inflation",
     "Swiss Franc Tumbles as SNB Stays Cautious. Forecast as of 11.12.2026",
     "SNB keeps rates at zero, but inflation isn\u2019t off the hook",
