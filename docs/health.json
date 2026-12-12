@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T07:52:00Z",
+ "built": "2026-12-12T08:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -80,29 +80,17 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 50,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
-    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
-    "Fed policymakers express concerns about inflation path",
-    "Fed raises rates, sees more to come in '27",
-    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates",
-    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Fed policymakers express concerns about inflation path",
-    "News | Fed officials warn inflation could worsen, prompting more rate hikes",
-    "NY Fed to restart reserve management purchases"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -135,10 +123,10 @@
     "ECB Weighs Digital Euro Encryption Design To Counter Cyber Threats",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "ECB Weighs Cryptoagility for Digital Euro as Security Risks Evolve",
-    "ECB Board Member Outlines Cryptoagility Design for Digital Euro in Milan",
+    "ECB weighs quantum safeguards for digital euro",
     "ECB Vice-President Urges Authorities to Build Releasable Capital Buffers",
-    "ECB considers cryptoagility for digital euro against quantum AI threats",
-    "ECB builds \u2018cryptoagility\u2019 into digital euro against AI threats"
+    "ECB Board Member Outlines Cryptoagility Design for Digital Euro in Milan",
+    "ECB considers cryptoagility for digital euro against quantum AI threats"
    ]
   },
   {
@@ -168,10 +156,22 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 34,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
+    "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank",
+    "Bank of Canada's new forecasting model contributes to more aggressive rate hikes",
+    "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+    "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
+    "On Hold For 2027? Interest Rate Outlook After BoC Hike",
+    "Interest rates are the Bank of Canada\u2019s one tool to manage inflation",
+    "Bank of Canada\u2019s New Inflation Model Raises Questions Over Hawkish Rate Policy",
+    "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
+    "SCU adjusts interest rates following Bank of Canada move"
+   ]
   },
   {
    "id": "gn_snb",
@@ -343,7 +343,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
