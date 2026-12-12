@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T08:22:00Z",
+ "built": "2026-12-12T08:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 53,
+   "kept": 52,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -69,10 +69,10 @@
     "Fed governor\u2019s lawyer warns Trump hearing could be an ambush",
     "Fed\u2019s interest-rate hike makes S.F. housing harder to build, developers say",
     "How The Fed's Rate Hike Could Affect Wallets In California",
-    "Better Markets Amends Lawsuit Now That Fed\u2019s Capital Rules Cover-up Is Complete",
     "Fed's hawkish tilt warrants more caution, says Crescent Grove's Andrew Krei",
     "Stay invested despite Fed's hawkish 2027 outlook, says Citi's Olaolu Aganga",
-    "Mike on the Money: Fed's Interest Rate Decision"
+    "Better Markets Amends Lawsuit Now That Fed\u2019s Capital Rules Cover-up Is Complete",
+    "Fed's future unclear as Cook fight rages on"
    ]
   },
   {
@@ -80,17 +80,29 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 50,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
+    "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
+    "Fed raises rates, sees more to come in '27",
+    "Fed policymakers express concerns about inflation path",
+    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates",
+    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Fed policymakers express concerns about inflation path",
+    "News | Fed officials warn inflation could worsen, prompting more rate hikes",
+    "NY Fed to restart reserve management purchases"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 45,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -142,8 +154,8 @@
     "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
     "Healey Open to Diverse Views on New Bank of England Rate-Setters",
     "Bank of England Aims to Accept Digital Gilt as Collateral",
-    "Standard Chartered says Bank of England to raise interest rates next week",
     "Bank of England poised to hike in December, but cuts still likely in 2027",
+    "Standard Chartered says Bank of England to raise interest rates next week",
     "FILE PHOTO: Bank of England Governor Andrew Bailey",
     "Bank of England: December hike likely to be the last - TD Securities",
     "UK public inflation expectations rise, BoE/Savanta survey shows",
@@ -156,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -165,11 +177,11 @@
     "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank",
     "Bank of Canada's new forecasting model contributes to more aggressive rate hikes",
     "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
-    "On Hold For 2027? Interest Rate Outlook After BoC Hike",
     "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
-    "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
+    "On Hold For 2027? Interest Rate Outlook After BoC Hike",
     "Bank of Canada\u2019s New Inflation Model Raises Questions Over Hawkish Rate Policy",
     "SCU adjusts interest rates following Bank of Canada move",
+    "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
     "Interest rates are the Bank of Canada\u2019s one tool to manage inflation"
    ]
   },
@@ -178,7 +190,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 21,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -192,7 +204,7 @@
     "Introductory remarks by the SNB Governing Board",
     "The SNB goes it alone by keeping rates at zero, but steps up its vigilance on inflation",
     "SNB holds rates at zero and raises 2027\u201328 inflation forecasts to 0.9%",
-    "SNB chair rules out pre-emptive rate hikes to create room to cut"
+    "Swiss National Bank's Schlegel stands ready to take policy action to safeguard price stability."
    ]
   },
   {
