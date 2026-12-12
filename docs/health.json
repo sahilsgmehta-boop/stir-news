@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T13:07:00Z",
+ "built": "2026-12-12T13:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,22 +58,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 56,
-   "added": 2,
-   "error": "",
-   "near_misses": [
-    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
-    "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
-    "Fed's future unclear as Cook fight rages on",
-    "Fed's future unclear as Cook fight rages on",
-    "Inflation worsening in \u2018disturbing\u2019 ways and central bank is falling behind, according to Chicago Fed president",
-    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
-    "Arthur Hayes Loads Up On UNI, HYPE, ENA And ZEC After Fed's $10B Treasury Bill Move",
-    "Fed\u2019s interest-rate hike makes S.F. housing harder to build, developers say",
-    "How The Fed's Rate Hike Could Affect Wallets In California",
-    "Fed is not making a mistake, says Fmr. St. Louis Fed President James Bullard"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -81,20 +69,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 51,
+   "kept": 49,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed raises rates, sees more to come in '27",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Fed policymakers express concerns about inflation path",
     "Fed policymakers express concerns about inflation path",
-    "How Fed chairman Warsh is viewing financial risk",
-    "News | Fed officials warn inflation could worsen, prompting more rate hikes"
+    "News | Fed officials warn inflation could worsen, prompting more rate hikes",
+    "NY Fed to restart reserve management purchases"
    ]
   },
   {
@@ -102,7 +90,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
+   "fetched": 42,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -160,7 +148,7 @@
     "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
     "Bank of England: December hike likely to be the last - TD Securities",
     "UK public inflation expectations rise, BoE/Savanta survey shows",
-    "Bank of England likely to end rate rises with December hike - TD Securities"
+    "BOE Surveys Show Wages, Inflation Expectations Are Under Control"
    ]
   },
   {
@@ -168,7 +156,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 33,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -195,12 +183,12 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Swiss National Bank is more cautious, but still no rate hike in sight",
     "The SNB goes it alone by keeping rates at zero, but steps up its vigilance on inflation",
+    "Swiss National Bank is more cautious, but still no rate hike in sight",
     "SNB: Bank Council proposes electing Silvan Wildhaber to its ranks",
     "Swiss Franc Tumbles as SNB Stays Cautious. Forecast as of 11.12.2026",
-    "Swiss National Bank keeps policy rate at 0%",
     "SNB keeps rates at zero, but inflation isn\u2019t off the hook",
+    "Swiss National Bank keeps policy rate at 0%",
     "Swiss National Bank Holds Rate at Zero Despite Inflation Pressure"
    ]
   },
@@ -352,7 +340,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
