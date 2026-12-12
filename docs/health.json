@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T01:37:00Z",
+ "built": "2026-12-12T01:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,20 +59,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 51,
+   "kept": 50,
    "added": 2,
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
-    "Inflation worsening in \u2018disturbing\u2019 ways and central bank is falling behind, according to Chicago Fed president",
     "Fed governor\u2019s lawyer warns Trump hearing could be an ambush",
+    "Inflation worsening in \u2018disturbing\u2019 ways and central bank is falling behind, according to Chicago Fed president",
     "Fed\u2019s interest-rate hike makes S.F. housing harder to build, developers say",
     "Fed is not making a mistake, says Fmr. St. Louis Fed President James Bullard",
-    "Fed\u2019s latest rate hike raises questions about the future of the bull market",
     "Fed's hawkish tilt warrants more caution, says Crescent Grove's Andrew Krei",
     "Stay invested despite Fed's hawkish 2027 outlook, says Citi's Olaolu Aganga",
     "Fed's future unclear as Cook fight rages on",
-    "Mike on the Money: Fed's Interest Rate Decision"
+    "Mike on the Money: Fed's Interest Rate Decision",
+    "Fed's future unclear as Cook fight rages on"
    ]
   },
   {
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 52,
+   "kept": 51,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -94,7 +94,7 @@
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "Inflation worsening in \u2018disturbing\u2019 ways and central bank is falling behind, according to Chicago Fed president",
-    "Bill Ackman is worried the Fed\u2019s rate hike is a recession-size mistake\u2014and some on Wall Street are inclined to agree"
+    "Chicago Fed Chief Warns Inflation Is 'Getting Worse' As Central Bank Members See More Hikes Next Year"
    ]
   },
   {
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 46,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 32,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -159,8 +159,8 @@
     "Bank of England: December hike likely to be the last - TD Securities",
     "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
     "UK public inflation expectations rise, BoE/Savanta survey shows",
-    "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
-    "FILE PHOTO: Bank of England Governor Andrew Bailey"
+    "Bank of England likely to end rate rises with December hike - TD Securities",
+    "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?"
    ]
   },
   {
@@ -355,7 +355,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
