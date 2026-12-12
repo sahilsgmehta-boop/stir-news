@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T07:22:00Z",
+ "built": "2026-12-12T07:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 51,
-   "added": 2,
+   "added": 3,
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 49,
+   "kept": 51,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -102,8 +102,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
-   "kept": 6,
+   "fetched": 42,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -124,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 19,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -137,8 +137,8 @@
     "ECB Weighs Cryptoagility for Digital Euro as Security Risks Evolve",
     "ECB considers cryptoagility for digital euro against quantum AI threats",
     "ECB Vice-President Urges Authorities to Build Releasable Capital Buffers",
-    "ECB builds \u2018cryptoagility\u2019 into digital euro against AI threats",
-    "ECB to Start Pontes Testing Campaign in May 2027 as Participants Grow to 34"
+    "ECB Board Member Outlines Cryptoagility Design for Digital Euro in Milan",
+    "ECB builds \u2018cryptoagility\u2019 into digital euro against AI threats"
    ]
   },
   {
@@ -153,11 +153,11 @@
    "near_misses": [
     "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
     "Healey Open to Diverse Views on New Bank of England Rate-Setters",
-    "Bank of England poised to hike in December, but cuts still likely in 2027",
     "Bank of England Aims to Accept Digital Gilt as Collateral",
+    "Bank of England poised to hike in December, but cuts still likely in 2027",
     "Standard Chartered says Bank of England to raise interest rates next week",
-    "Bank of England: December hike likely to be the last - TD Securities",
     "Why won\u2019t the Bank of England give back $4bn of Venezuelan gold?",
+    "Bank of England: December hike likely to be the last - TD Securities",
     "FILE PHOTO: Bank of England Governor Andrew Bailey",
     "UK public inflation expectations rise, BoE/Savanta survey shows",
     "Bank of England likely to end rate rises with December hike - TD Securities"
@@ -177,12 +177,12 @@
     "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank",
     "Bank of Canada's new forecasting model contributes to more aggressive rate hikes",
     "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
-    "Interest rates are the Bank of Canada\u2019s one tool to manage inflation",
     "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
     "On Hold For 2027? Interest Rate Outlook After BoC Hike",
     "Bank of Canada\u2019s New Inflation Model Raises Questions Over Hawkish Rate Policy",
-    "SCU adjusts interest rates following Bank of Canada move",
-    "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says"
+    "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
+    "Interest rates are the Bank of Canada\u2019s one tool to manage inflation",
+    "SCU adjusts interest rates following Bank of Canada move"
    ]
   },
   {
@@ -355,7 +355,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
