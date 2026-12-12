@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T11:22:01Z",
+ "built": "2026-12-12T11:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,20 +59,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
+   "kept": 58,
    "added": 2,
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
-    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
+    "Fed's future unclear as Cook fight rages on",
+    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "Fed's future unclear as Cook fight rages on",
     "Inflation worsening in \u2018disturbing\u2019 ways and central bank is falling behind, according to Chicago Fed president",
+    "How The Fed's Rate Hike Could Affect Wallets In California",
     "Arthur Hayes Loads Up On UNI, HYPE, ENA And ZEC After Fed's $10B Treasury Bill Move",
     "Fed\u2019s interest-rate hike makes S.F. housing harder to build, developers say",
     "Fed governor\u2019s lawyer warns Trump hearing could be an ambush",
-    "How The Fed's Rate Hike Could Affect Wallets In California",
-    "Fed is not making a mistake, says Fmr. St. Louis Fed President James Bullard",
-    "Fed's hawkish tilt warrants more caution, says Crescent Grove's Andrew Krei"
+    "Fed is not making a mistake, says Fmr. St. Louis Fed President James Bullard"
    ]
   },
   {
@@ -88,11 +88,11 @@
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
     "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut",
     "Fed raises rates, sees more to come in '27",
-    "How Fed chairman Warsh is viewing financial risk",
-    "Fed policymakers express concerns about inflation path",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates",
+    "How Fed chairman Warsh is viewing financial risk",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+    "Fed policymakers express concerns about inflation path",
     "Fed policymakers express concerns about inflation path",
     "News | Fed officials warn inflation could worsen, prompting more rate hikes"
    ]
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 42,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -130,8 +130,8 @@
    "near_misses": [
     "ECB considers 'cryptographic agility' to protect digital euro",
     "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
-    "Only one more to go? Five questions for the ECB",
     "ECB Weighs 'Cryptoagility'-Backed Digital Euro To Adapt Over Time",
+    "Only one more to go? Five questions for the ECB",
     "ECB Weighs Digital Euro Encryption Design To Counter Cyber Threats",
     "ECB Weighs A Programmable Digital Euro With\u201cCrypto Agility,\u201d Report Says",
     "ECB builds \u2018cryptoagility\u2019 into digital euro against AI threats",
@@ -159,7 +159,7 @@
     "Bank of England: December hike likely to be the last - TD Securities",
     "UK public inflation expectations rise, BoE/Savanta survey shows",
     "Bank of England and FCA unveil roadmap to speed up tokenised assets",
-    "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026"
+    "Bank of England likely to end rate rises with December hike - TD Securities"
    ]
   },
   {
@@ -173,15 +173,15 @@
    "error": "",
    "near_misses": [
     "Bank of Canada Signals Wait-and-See Approach to Rate Policy",
-    "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank",
     "Bank of Canada's new forecasting model contributes to more aggressive rate hikes",
+    "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank",
     "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
-    "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
     "On Hold For 2027? Interest Rate Outlook After BoC Hike",
-    "Bank of Canada\u2019s New Inflation Model Raises Questions Over Hawkish Rate Policy",
-    "SCU adjusts interest rates following Bank of Canada move",
+    "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
     "Canadian Dollar's Outlook Brightens as Bank of Canada Signals Policy Pause, SocGen Says",
-    "Interest rates are the Bank of Canada\u2019s one tool to manage inflation"
+    "Interest rates are the Bank of Canada\u2019s one tool to manage inflation",
+    "SCU adjusts interest rates following Bank of Canada move",
+    "Bank of Canada\u2019s New Inflation Model Raises Questions Over Hawkish Rate Policy"
    ]
   },
   {
@@ -189,9 +189,9 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 8,
-   "kept": 0,
-   "added": 0,
+   "fetched": 9,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Swiss National Bank is more cautious, but still no rate hike in sight",
@@ -351,7 +351,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
