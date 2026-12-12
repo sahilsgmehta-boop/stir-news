@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T14:37:01Z",
+ "built": "2026-12-12T14:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -82,7 +82,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 50,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
@@ -145,15 +145,15 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
-   "kept": 0,
-   "added": 0,
+   "fetched": 35,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": [
     "BofA Forecasts Two Further Bank of England Rate Increases With Inflation Expected to Peak at 4.5% in 2027",
-    "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
-    "Healey Open to Diverse Views on New Bank of England Rate-Setters",
     "Standard Chartered says Bank of England to raise interest rates next week",
+    "Healey Open to Diverse Views on New Bank of England Rate-Setters",
+    "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
     "FILE PHOTO: Bank of England Governor Andrew Bailey",
     "Bank of England poised to hike in December, but cuts still likely in 2027",
     "Bank of England Aims to Accept Digital Gilt as Collateral",
@@ -349,7 +349,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
