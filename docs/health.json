@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T05:22:00Z",
+ "built": "2026-12-12T05:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -64,15 +64,15 @@
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
-    "Fed governor\u2019s lawyer warns Trump hearing could be an ambush",
     "Fed's future unclear as Cook fight rages on",
     "Inflation worsening in \u2018disturbing\u2019 ways and central bank is falling behind, according to Chicago Fed president",
-    "Fed's future unclear as Cook fight rages on",
+    "Fed governor\u2019s lawyer warns Trump hearing could be an ambush",
     "Fed\u2019s interest-rate hike makes S.F. housing harder to build, developers say",
-    "Mike on the Money: Fed's Interest Rate Decision",
+    "Fed's future unclear as Cook fight rages on",
     "Fed's hawkish tilt warrants more caution, says Crescent Grove's Andrew Krei",
     "Stay invested despite Fed's hawkish 2027 outlook, says Citi's Olaolu Aganga",
-    "Fed's future unclear as Cook fight rages on"
+    "Fed's rate hike just made your holiday shopping more expensive",
+    "Fed\u2019s latest rate hike raises questions about the future of the bull market"
    ]
   },
   {
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 50,
+   "kept": 48,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -168,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 33,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -355,7 +355,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
