@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T13:22:00Z",
+ "built": "2026-12-12T13:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,10 +58,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 54,
+   "added": 3,
+   "error": "",
+   "near_misses": [
+    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
+    "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
+    "Fed's future unclear as Cook fight rages on",
+    "Fed's future unclear as Cook fight rages on",
+    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+    "Arthur Hayes Loads Up On UNI, HYPE, ENA And ZEC After Fed's $10B Treasury Bill Move",
+    "Inflation worsening in \u2018disturbing\u2019 ways and central bank is falling behind, according to Chicago Fed president",
+    "Fed\u2019s interest-rate hike makes S.F. housing harder to build, developers say",
+    "How The Fed's Rate Hike Could Affect Wallets In California",
+    "Fed is not making a mistake, says Fmr. St. Louis Fed President James Bullard"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -69,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 49,
+   "kept": 50,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -82,7 +94,7 @@
     "Fed policymakers express concerns about inflation path",
     "Fed policymakers express concerns about inflation path",
     "News | Fed officials warn inflation could worsen, prompting more rate hikes",
-    "NY Fed to restart reserve management purchases"
+    "Trump says he received phone call from Warsh ahead of Fed meeting"
    ]
   },
   {
@@ -90,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 41,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -119,13 +131,13 @@
    "near_misses": [
     "ECB considers 'cryptographic agility' to protect digital euro",
     "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
-    "ECB Weighs 'Cryptoagility'-Backed Digital Euro To Adapt Over Time",
     "ECB Weighs Digital Euro Encryption Design To Counter Cyber Threats",
     "Only one more to go? Five questions for the ECB",
-    "ECB Weighs A Programmable Digital Euro With\u201cCrypto Agility,\u201d Report Says",
     "ECB Considers Crypto-Agile Design for Digital Euro Security",
+    "ECB Weighs A Programmable Digital Euro With\u201cCrypto Agility,\u201d Report Says",
     "ECB Weighs Cryptoagility for Digital Euro as Security Risks Evolve",
     "ECB Board Member Outlines Cryptoagility Design for Digital Euro in Milan",
+    "ECB Weighs 'Cryptoagility'-Backed Digital Euro To Adapt Over Time",
     "ECB considers cryptoagility for digital euro against quantum AI threats"
    ]
   },
@@ -141,11 +153,11 @@
    "near_misses": [
     "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
     "Healey Open to Diverse Views on New Bank of England Rate-Setters",
-    "Standard Chartered says Bank of England to raise interest rates next week",
     "FILE PHOTO: Bank of England Governor Andrew Bailey",
+    "Standard Chartered says Bank of England to raise interest rates next week",
     "Bank of England poised to hike in December, but cuts still likely in 2027",
-    "Bank of England Aims to Accept Digital Gilt as Collateral",
     "The Bank of England\u2019s wholesale cash distribution market oversight regime - Annual Report 2026",
+    "Bank of England Aims to Accept Digital Gilt as Collateral",
     "Bank of England: December hike likely to be the last - TD Securities",
     "UK public inflation expectations rise, BoE/Savanta survey shows",
     "BOE Surveys Show Wages, Inflation Expectations Are Under Control"
@@ -166,11 +178,11 @@
     "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
     "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
     "On Hold For 2027? Interest Rate Outlook After BoC Hike",
-    "SCU adjusts interest rates following Bank of Canada move",
     "Interest rates are the Bank of Canada\u2019s one tool to manage inflation",
+    "SCU adjusts interest rates following Bank of Canada move",
     "Bank of Canada\u2019s New Inflation Model Raises Questions Over Hawkish Rate Policy",
     "Canadian bonds surge as Macklem adopts a neutral rate stance",
-    "Bank of Canada raises key interest rate to 2.75 per cent"
+    "Pressure is on for variable mortgage holders after Bank of Canada's rate hike"
    ]
   },
   {
@@ -178,17 +190,16 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 9,
+   "fetched": 8,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "The SNB goes it alone by keeping rates at zero, but steps up its vigilance on inflation",
     "Swiss National Bank is more cautious, but still no rate hike in sight",
     "SNB: Bank Council proposes electing Silvan Wildhaber to its ranks",
+    "The SNB goes it alone by keeping rates at zero, but steps up its vigilance on inflation",
     "Swiss Franc Tumbles as SNB Stays Cautious. Forecast as of 11.12.2026",
     "SNB keeps rates at zero, but inflation isn\u2019t off the hook",
-    "Swiss National Bank keeps policy rate at 0%",
     "Swiss National Bank Holds Rate at Zero Despite Inflation Pressure"
    ]
   },
