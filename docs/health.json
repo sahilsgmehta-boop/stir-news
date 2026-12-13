@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13T15:37:00Z",
+ "built": "2026-12-13T15:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -62,20 +62,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 55,
+   "kept": 60,
    "added": 2,
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
-    "The Fed\u2019s Inflation Fight",
     "The Fed's Inflation Paradox",
-    "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed\u2019s Hawkish Stance",
     "Fed governor\u2019s lawyer warns Trump hearing could be an ambush",
+    "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed\u2019s Hawkish Stance",
     "Fed\u2019s interest-rate hike makes S.F. housing harder to build, developers say",
     "How The Fed's Rate Hike Could Affect Wallets In MD",
     "Inflation worsening in \u2018disturbing\u2019 ways and central bank is falling behind, according to Chicago Fed president",
+    "Better Markets Amends Lawsuit Now That Fed\u2019s Capital Rules Cover-up Is Complete",
     "Fed's future unclear as Cook fight rages on",
-    "Better Markets Amends Lawsuit Now That Fed\u2019s Capital Rules Cover-up Is Complete"
+    "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages"
    ]
   },
   {
@@ -84,20 +84,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 52,
+   "kept": 53,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
     "Fed raises rates, sees more to come in '27",
-    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
+    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates",
     "Word of the year: Fed edition",
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Fed policymakers express concerns about inflation path",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
+    "AI-powered cyberattacks threaten the financial system, Fed chief says"
    ]
   },
   {
@@ -105,21 +105,19 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 35,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde awarded Council of the Inspectors General on Integrity and Efficiency (CIGIE) Website and Infrastructure support contract",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
-    "ECB set to close tumultuous year with third rate hike",
-    "ECB\u2019s dilemma between inflation and growth",
-    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "Thomas Nagel says a cockroach has interests\u2014and Claude doesn\u2019t",
-    "Digital euro: pilot phase begins in September, leading up to the ECB\u2019s test",
     "ECB set to close year with another rate hike amid higher inflation",
     "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit",
-    "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns"
+    "ECB\u2019s dilemma between inflation and growth",
+    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
+    "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
+    "Digital euro: pilot phase begins in September, leading up to the ECB\u2019s test"
    ]
   },
   {
@@ -132,16 +130,16 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
     "ECB Promises Quantum Attack Protection for Digital Euro",
+    "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
-    "News - ECB considers 'cryptographic agility' to protect digital euro",
-    "ECB Set To Raise Rates In December As Higher Energy Prices Keep A March Hike In Play",
     "ECB Weighs Digital Euro Encryption Design To Counter Cyber Threats",
-    "ECB builds \u2018cryptoagility\u2019 into digital euro against AI threats",
-    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
+    "News - ECB considers 'cryptographic agility' to protect digital euro",
     "The ECB has revealed how they plan to protect the digital euro from AI cyberattacks",
-    "ECB\u2019s dilemma between inflation and growth"
+    "QNB: ECB to Hike Rates to 2.75% in December, Then Pause - News and Statistics",
+    "ECB\u2019s dilemma between inflation and growth",
+    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
+    "QNB expects European Central Bank to hike rates in December"
    ]
   },
   {
@@ -149,16 +147,15 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 12,
+   "fetched": 11,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "BofA Forecasts Two Further Bank of England Rate Increases With Inflation Expected to Peak at 4.5% in 2027",
-    "Will the Bank of England raise interest rates next week?",
     "Homeowners brace for a Christmas rate hike that will drive up mortgage costs as Bank of England plays Grinch",
+    "Will the Bank of England raise interest rates next week?",
     "Bank of England finalizes higher capital rules for UK life insurers",
-    "UK public inflation expectations rise, BoE/Savanta survey shows",
     "Bank of England and FCA unveil roadmap to speed up tokenised assets",
     "UK Economy Shows No Growth in October Ahead of Bank of England Meeting"
    ]
@@ -168,7 +165,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 18,
    "kept": 0,
    "added": 0,
    "error": "",
