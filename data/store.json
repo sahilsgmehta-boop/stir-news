@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-13T22:57:08Z",
+"bank": "Fed",
+"speaker": "Warsh",
+"hl": "White House Hearing Could Put Fed Chair Warsh Over Cook Firing",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PT2NrMVRIZGFfRjRVUXFVRXk3T1RDdXZVakM5ODE5aVJhMUd6V21IWm5ucXhFdkhXb3UwMkdza3BGYTNHa0JfSi1OTlZmeGxXVTExLVVrem1GRVU?oc=5",
+"src": "www.tokenpost.com",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "e3c4107e98c8",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-13T22:47:31Z",
 "bank": "Fed",
 "speaker": "Warsh",
@@ -9,7 +30,10 @@
 "src": "CNBC Economy",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"CNBC",
+"cedarnews.net"
+],
 "desc": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
 "id": "44f9771d88ec",
 "score": null,
@@ -53,8 +77,11 @@
 "src": "Barron's",
 "tier": "comment",
 "tone": "hawk",
-"also": [],
-"desc": "",
+"also": [
+"investingLive central banks",
+"investingLive"
+],
+"desc": "Kashkari's remarks back up the hawkish message from Wednesday's decision and the projections behind it. That leaves little room for markets to price an early end to the hiking cycle. The case is supportive for the US dollar and short-end Treasury yields. It's a headwind for gold, which has tended to fall in this environment as higher rates push up the cost of holding it. Against the yen, a Fed still leaning towards more hikes makes it harder for the Bank of Japan's expected move this week to narrow the rate gap, which keeps pressure on USD/JPY. His more measured comments on AI may give tech st",
 "id": "54c8064278bc",
 "score": 3,
 "read": "Calls inflation way too high and pledges to address it; tightening bias intact.",
@@ -145,7 +172,8 @@
 "93.3 The Drive",
 "The Star",
 "Modesto Bee",
-"Rock Hill Herald"
+"Rock Hill Herald",
+"CNA"
 ],
 "desc": "",
 "id": "f528f9bf759f",
@@ -1026,7 +1054,8 @@
 "Kuwait Times",
 "Howl.Link",
 "WTVB",
-"Virginia Business"
+"Virginia Business",
+"WKZO"
 ],
 "desc": "",
 "id": "1b048ef73773",
