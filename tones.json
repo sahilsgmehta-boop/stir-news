@@ -15431,6 +15431,71 @@
    "why": "Profile of Paulson, not her remarks",
    "at": "2026-12-13T21:25:00Z",
    "by": "claude"
+  },
+  "7f1039d648e5": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Reaffirms inflation is far too high and the Fed will finish the job; no new path given.",
+   "sum": "Kashkari said inflation is still way too high and the Fed will do its job, backing the recent hikes without giving a new path.",
+   "pts": [
+    "Said inflation is still way too high and Americans are paying the price.",
+    "Said the Fed has its job to do and will do it; officials will work to bring inflation down.",
+    "Backed the September and December hikes, both unanimous; had dissented for a hike in July.",
+    "Gave no specific number or timing for further hikes in the reports seen.",
+    "Sees no complete AI bubble: some investments may be misguided, but the technology brings real business gains.",
+    "Defended the Fed's independence against political pressure."
+   ],
+   "rr": "Mildly supportive of the further hikes priced for 2027 but adds no timing for January; Kashkari is not a voter in 2027. Only news paraphrases were available.",
+   "ev": "Interview, CBS Face the Nation",
+   "basis": "reports",
+   "at": "2026-12-13T20:49:39Z",
+   "by": "claude"
+  },
+  "db432ec03b9e": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Says officials will work to bring down inflation; reaffirms tightening bias without new guidance.",
+   "lead": "7f1039d648e5",
+   "at": "2026-12-13T20:49:39Z",
+   "by": "claude"
+  },
+  "f528f9bf759f": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "AI comments: sees no bubble; nothing on the rate path.",
+   "lead": "7f1039d648e5",
+   "at": "2026-12-13T20:49:39Z",
+   "by": "claude"
+  },
+  "381562e1243f": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Reaffirms commitment to curbing inflation after the hikes; no new path.",
+   "lead": "7f1039d648e5",
+   "at": "2026-12-13T20:49:39Z",
+   "by": "claude"
+  },
+  "54c8064278bc": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Calls inflation way too high and pledges to address it; tightening bias intact.",
+   "lead": "7f1039d648e5",
+   "at": "2026-12-13T20:49:39Z",
+   "by": "claude"
+  },
+  "84941d804403": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Financial stability remarks from her Dec 11 speech; nothing new on rates.",
+   "lead": "6256d5536e71",
+   "at": "2026-12-13T20:49:39Z",
+   "by": "claude"
+  },
+  "84991bb18dd4": {
+   "drop": "not a remark",
+   "why": "Politics story about Waller and a White House aide's email, not his remarks.",
+   "at": "2026-12-13T20:49:39Z",
+   "by": "claude"
   }
  }
 }
