@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13T18:37:01Z",
+ "built": "2026-12-13T18:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -64,19 +64,19 @@
    "ok": true,
    "fetched": 100,
    "kept": 54,
-   "added": 1,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-    "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
     "The Fed's Inflation Paradox",
+    "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
+    "WSJ Opinion: The Fed\u2019s Inflation Fight",
     "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed\u2019s Hawkish Stance",
     "RETIREMENT TIPS: How the Fed\u2019s Interest Rate Hike Affects You",
     "Fed\u2019s interest-rate hike makes S.F. housing harder to build, developers say",
     "Inflation worsening in \u2018disturbing\u2019 ways and central bank is falling behind, according to Chicago Fed president",
-    "How The Fed's Rate Hike Could Affect Wallets In VA",
     "Fed's future unclear as Cook fight rages on",
-    "Fed's future unclear as Cook fight rages on"
+    "How The Fed's Rate Hike Could Affect Wallets In VA"
    ]
   },
   {
@@ -111,9 +111,9 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "ECB set to close year with another rate hike amid higher inflation",
     "Lagarde awarded Council of the Inspectors General on Integrity and Efficiency (CIGIE) Website and Infrastructure support contract",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
+    "ECB set to close year with another rate hike amid higher inflation",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
     "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit",
     "ECB\u2019s dilemma between inflation and growth",
@@ -169,7 +169,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -341,7 +341,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
