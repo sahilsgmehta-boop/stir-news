@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13T20:07:00Z",
+ "built": "2026-12-13T20:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -63,7 +63,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 48,
+   "kept": 46,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -86,14 +86,14 @@
    "ok": true,
    "fetched": 100,
    "kept": 56,
-   "added": 0,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
     "Cramer says Warsh ended the Fed put, and the S&P 500 sold off",
-    "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
     "Fed raises rates, sees more to come in '27",
+    "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates",
@@ -114,13 +114,13 @@
     "Lagarde awarded Council of the Inspectors General on Integrity and Efficiency (CIGIE) Website and Infrastructure support contract",
     "ECB set to close year with another rate hike amid higher inflation",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
-    "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
     "ECB\u2019s dilemma between inflation and growth",
-    "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
-    "ECB Weighs Digital Euro Encryption Design To Counter Cyber Threats",
+    "ECB set to close tumultuous year with third rate hike",
     "Digital euro: pilot phase begins in September, leading up to the ECB\u2019s test",
-    "Persistent inflation puts the ECB at risk of a third interest rate hike."
+    "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit",
+    "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
+    "ECB Weighs Digital Euro Encryption Design To Counter Cyber Threats"
    ]
   },
   {
@@ -128,7 +128,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 28,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -137,12 +137,12 @@
     "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "ECB Weighs Digital Euro Encryption Design To Counter Cyber Threats",
-    "ECB Weighs A Programmable Digital Euro With\u201cCrypto Agility,\u201d Report Says",
     "The ECB has revealed how they plan to protect the digital euro from AI cyberattacks",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "ECB\u2019s dilemma between inflation and growth",
     "QNB: ECB to Hike Rates to 2.75% in December, Then Pause - News and Statistics",
-    "ECB Weighs 'Cryptoagility'-Backed Digital Euro To Adapt Over Time"
+    "ECB\u2019s dilemma between inflation and growth",
+    "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026",
+    "EUR/USD Resilience Exposes the Limits of the Fed\u2019s Hawkish Rate Policy"
    ]
   },
   {
@@ -158,10 +158,10 @@
     "Higher interest rates are not the Bank of England\u2019s fault",
     "Bank of England expected to raise interest rates for second month in row",
     "BofA Forecasts Two Further Bank of England Rate Increases With Inflation Expected to Peak at 4.5% in 2027",
-    "Will the Bank of England raise interest rates next week?",
     "Homeowners brace for a Christmas rate hike that will drive up mortgage costs as Bank of England plays Grinch",
     "Bank of England finalizes higher capital rules for UK life insurers",
     "Bank of England and FCA unveil roadmap to speed up tokenised assets",
+    "Will the Bank of England raise interest rates next week?",
     "UK Economy Shows No Growth in October Ahead of Bank of England Meeting"
    ]
   },
@@ -341,7 +341,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
