@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13T01:07:00Z",
+ "built": "2026-12-13T01:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 53,
+   "kept": 51,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -104,8 +104,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
-   "kept": 2,
+   "fetched": 31,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -123,8 +123,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
-   "kept": 1,
+   "fetched": 19,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -133,11 +133,11 @@
     "ECB Weighs Digital Euro Encryption Design To Counter Cyber Threats",
     "ECB considers 'cryptographic agility' to protect digital euro",
     "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
+    "ECB builds \u2018cryptoagility\u2019 into digital euro against AI threats",
     "ECB Considers Crypto-Agile Design for Digital Euro Security",
     "ECB Weighs Cryptoagility for Digital Euro as Security Risks Evolve",
     "ECB considers cryptoagility for digital euro against quantum AI threats",
-    "ECB Board Member Outlines Cryptoagility Design for Digital Euro in Milan",
-    "ECB builds \u2018cryptoagility\u2019 into digital euro against AI threats"
+    "ECB Board Member Outlines Cryptoagility Design for Digital Euro in Milan"
    ]
   },
   {
@@ -156,8 +156,8 @@
     "Bank of England poised to hike in December, but cuts still likely in 2027",
     "Bank of England Aims to Accept Digital Gilt as Collateral",
     "Bank of England: December hike likely to be the last - TD Securities",
-    "Bank of England likely to end rate rises with December hike - TD Securities",
     "UK public inflation expectations rise, BoE/Savanta survey shows",
+    "Bank of England likely to end rate rises with December hike - TD Securities",
     "Bank of England finalizes higher capital rules for UK life insurers",
     "UK economy fails to grow as car sales fall back and Bank of England weighs another rate hike"
    ]
@@ -167,7 +167,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 33,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -189,7 +189,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 6,
+   "fetched": 5,
    "kept": 0,
    "added": 0,
    "error": "",
