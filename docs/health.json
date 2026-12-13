@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13T17:07:00Z",
+ "built": "2026-12-13T17:14:14Z",
  "sources": [
   {
    "id": "il_cb",
@@ -63,7 +63,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 54,
+   "kept": 55,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -85,7 +85,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 52,
+   "kept": 54,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -95,10 +95,10 @@
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates",
-    "AI-powered cyberattacks threaten the financial system, Fed chief says",
+    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "How Fed chairman Warsh is viewing financial risk",
-    "Word of the year: Fed edition"
+    "AI-powered cyberattacks threaten the financial system, Fed chief says",
+    "How Fed chairman Warsh is viewing financial risk"
    ]
   },
   {
@@ -132,16 +132,16 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
     "ECB Promises Quantum Attack Protection for Digital Euro",
+    "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
+    "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "ECB Weighs Digital Euro Encryption Design To Counter Cyber Threats",
     "News - ECB considers 'cryptographic agility' to protect digital euro",
-    "ECB Weighs A Programmable Digital Euro With\u201cCrypto Agility,\u201d Report Says",
-    "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
-    "ECB builds \u2018cryptoagility\u2019 into digital euro against AI threats",
     "The ECB has revealed how they plan to protect the digital euro from AI cyberattacks",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "ECB\u2019s dilemma between inflation and growth"
+    "QNB: ECB to Hike Rates to 2.75% in December, Then Pause - News and Statistics",
+    "ECB\u2019s dilemma between inflation and growth",
+    "EUR/USD Resilience Exposes the Limits of the Fed\u2019s Hawkish Rate Policy"
    ]
   },
   {
@@ -149,11 +149,12 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 11,
+   "fetched": 12,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Higher interest rates are not the Bank of England\u2019s fault",
     "Bank of England expected to raise interest rates for second month in row",
     "BofA Forecasts Two Further Bank of England Rate Increases With Inflation Expected to Peak at 4.5% in 2027",
     "Will the Bank of England raise interest rates next week?",

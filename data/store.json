@@ -13,7 +13,8 @@
 "Yahoo Finance",
 "Reuters",
 "The Lufkin Daily News",
-"Investing.com"
+"Investing.com",
+"93.3 The Drive"
 ],
 "desc": "",
 "id": "f528f9bf759f",
@@ -119,7 +120,9 @@
 "src": "Stocktwits",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Yahoo Finance"
+],
 "desc": "",
 "id": "7ab0f86aa32c",
 "score": null,
