@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13T13:07:01Z",
+ "built": "2026-12-13T13:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,13 +61,13 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 56,
+   "kept": 58,
    "added": 2,
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
-    "How The Fed's Rate Hike Could Affect Wallets In MD",
     "Fed governor\u2019s lawyer warns Trump hearing could be an ambush",
+    "How The Fed's Rate Hike Could Affect Wallets In MD",
     "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
     "Fed\u2019s interest-rate hike makes S.F. housing harder to build, developers say",
     "Inflation worsening in \u2018disturbing\u2019 ways and central bank is falling behind, according to Chicago Fed president",
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 51,
+   "kept": 53,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -93,10 +93,10 @@
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "AI-powered cyberattacks threaten the financial system, Fed chief says",
-    "How Fed chairman Warsh is viewing financial risk"
+    "Word of the year: Fed edition",
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Fed policymakers express concerns about inflation path",
+    "AI-powered cyberattacks threaten the financial system, Fed chief says"
    ]
   },
   {
@@ -104,28 +104,17 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
-    "Lagarde awarded Council of the Inspectors General on Integrity and Efficiency (CIGIE) Website and Infrastructure support contract",
-    "ECB set to close year with another rate hike amid higher inflation",
-    "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit",
-    "ECB\u2019s dilemma between inflation and growth",
-    "ECB set to close tumultuous year with third rate hike",
-    "Thomas Nagel says a cockroach has interests\u2014and Claude doesn\u2019t",
-    "Digital euro: pilot phase begins in September, leading up to the ECB\u2019s test",
-    "Persistent inflation puts the ECB at risk of a third interest rate hike."
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
+   "fetched": 20,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -135,11 +124,11 @@
     "ECB Weighs Digital Euro Encryption Design To Counter Cyber Threats",
     "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
     "ECB\u2019s dilemma between inflation and growth",
-    "ECB considers cryptographic agility to protect digital euro",
     "QNB expects European Central Bank to hike rates in December",
     "ECB Considers Crypto-Agile Design for Digital Euro Security",
+    "ECB builds \u2018cryptoagility\u2019 into digital euro against AI threats",
     "ECB Weighs Cryptoagility for Digital Euro as Security Risks Evolve",
-    "ECB builds \u2018cryptoagility\u2019 into digital euro against AI threats"
+    "ECB considers cryptoagility for digital euro against quantum AI threats"
    ]
   },
   {
@@ -147,7 +136,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 13,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -167,7 +156,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 22,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -177,8 +166,7 @@
     "U.S. Fed Governor read and \u2018deleted\u2019 e-mail on rate demands from Trump",
     "Canadian dollar remains near 20-month low as Fed rate outlook props up greenback",
     "Stellantis reverses sale of Brampton plant, Bank of Canada hikes rates, Canada and India to finalize trade deal: Must-read business and investing stories for th",
-    "Bank of Canada Hits 2.75% as Economists Split on 2027 Rate Path",
-    "Bank of Canada raises key rate to 2.75 per cent as inflation pressures persist"
+    "Bank of Canada Hits 2.75% as Economists Split on 2027 Rate Path"
    ]
   },
   {
@@ -342,7 +330,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
