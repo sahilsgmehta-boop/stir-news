@@ -10,7 +10,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"marketscreener.com"
+"marketscreener.com",
+"Reuters"
 ],
 "desc": "",
 "id": "32ed974d0ce8",
@@ -132,7 +133,8 @@
 "also": [
 "CNBC",
 "investingLive",
-"FXStreet"
+"FXStreet",
+"www.tmgm.com"
 ],
 "desc": "The economy is strong, the labor market is balanced; core inflation is near 3.5% and broad based The best thing the Fed can do is bring inflation down Monetary policy is meant to tighten financial conditions Sense is that financial conditions are not restrictive now; capital markets and banks are providing a healthy amount of financing Says on CNBC that Fed still has to remove more accommodation Committed to reaching 2%; there is a big distance with where core inflation is today Moving the inflation goalpost would detract from the Fed's credibility and erode purchasing power The dot plot is a ",
 "id": "81f56d439a1f",
@@ -33282,58 +33284,6 @@
 "ev": "",
 "basis": "",
 "drop": ""
-},
-{
-"t": "2026-10-30T15:05:39Z",
-"bank": "Fed",
-"speaker": "Barkin",
-"hl": "Fed’s Barkin says US central bank’s direction ’straightforward,’ the question is pace, SiriusXM reports By Reuters",
-"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbm8xR2E1MTExVzNSR09GbUFSQXRNZDVUVVJvdHNfcy1Zd3ZQSHA1UGVmMTB5azlrMi1JTzBOaFJtNVhGenlYdTY3d0VYQUMtOW12ZGRwOHZLaWVxRTRqTWdQdlVLVk9oNmt3WXBHUWJqc18xTmJINDNITUxBOEsxaG12SThiVldEQkxQTlZfeUMyOWFuUl9Md2ZXR2U3TGJkbm1MY1hZQkdkNkdsc19wQ1pSNzhubC1aTFlwb01NYVdVd3FtOXVjei1rOFdEV0l2WW5ROGF2ZHI1S2JoenZmbXdWTQ?oc=5",
-"src": "Investing.com",
-"tier": "comment",
-"tone": "hawk",
-"also": [
-"marketscreener.com",
-"Centre Daily Times",
-"Breakingthenews.net",
-"Forex Factory",
-"Yahoo Finance",
-"Reuters",
-"Investify",
-"AOL.com",
-"Business Recorder"
-],
-"desc": "",
-"id": "a61aa94abbaf",
-"score": 4,
-"read": "Direction straightforward, question is pace.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-10-30T15:02:24Z",
-"bank": "ECB",
-"speaker": "Lagarde",
-"hl": "Christine Lagarde: A politician among bankers",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDY0SjFRSEs0NHR2d2g4ZHQteDhkUk1YY1hyaWFOVjNvQ3ZtUXNobDZEQnJScllpaEdCSC1HZE43WHl0YUp4VXhvZXU4THFfVkVKSGMySXl1Y0p2WHAxYXlMT2lYV3YyTTY3YTdUcWRHbl84bzFkOWJYN1FFQjNQUTgxMXQyVFhvaWxwSdIBfkFVX3lxTE5DY2xZY3FWY0Y2YnBaMmg3dmpLSzEwc1dMZFVweTBuT01lbGI1T1cwSzVkTEVHMWNibmdHVC1Bc2Y1cEo1MVZUWUxfZUdFUUxYWkZUUGV6dE05NWpQOUtSVVdfekpzcTZJWkU5SzNZLXppUndhelRyems4aEZZUQ?oc=5",
-"src": "vijesti.me",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "4527f8b7822e",
-"score": 0,
-"read": "Not a policy remark.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": "not a remark"
 }
 ]
 }
