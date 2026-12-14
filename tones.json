@@ -15755,7 +15755,8 @@
     "Core inflation is near 3.5% and broad-based, a big distance from the 2% target.",
     "Financial conditions are not restrictive; banks and capital markets are still financing freely.",
     "The Fed still has to remove more accommodation; sees a few more hikes by spring.",
-    "Moving the inflation goalpost would hurt credibility and erode purchasing power."
+    "Moving the inflation goalpost would hurt credibility and erode purchasing power.",
+    "Aims to bring inflation back to 2% by the second half of 2028."
    ],
    "rr": "Leans on the hawkish side of the median 2027 dot (two more hikes), backing hikes in January or March. Supports pricing of further tightening in H1 2027 but Musalem does not vote in 2026 or 2027. Only news paraphrases were available.",
    "ev": "Interview, CNBC",
@@ -15808,6 +15809,54 @@
    "ev": "Remarks on AI",
    "basis": "reports",
    "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "b2345d367282": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Says rates are still not restrictive and need to move higher.",
+   "lead": "ed93f9092de7",
+   "at": "2026-12-15T02:25:00Z",
+   "by": "claude"
+  },
+  "7fd1d709a25a": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Sees a few more hikes, aiming for 2% inflation by the second half of 2028.",
+   "lead": "ed93f9092de7",
+   "at": "2026-12-15T02:25:00Z",
+   "by": "claude"
+  },
+  "e05f1dce66b1": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "More rate increases likely because inflation is running hot.",
+   "lead": "ed93f9092de7",
+   "at": "2026-12-15T02:25:00Z",
+   "by": "claude"
+  },
+  "20fc9e6b0ac9": {
+   "drop": "not a remark",
+   "why": "White House probe of Cook; political story, not her remarks",
+   "at": "2026-12-15T02:25:00Z",
+   "by": "claude"
+  },
+  "d9eb43ace915": {
+   "drop": "not a remark",
+   "why": "DOJ/legal story on effort to remove Cook; not her remarks",
+   "at": "2026-12-15T02:25:00Z",
+   "by": "claude"
+  },
+  "d72f94944037": {
+   "drop": "not a remark",
+   "why": "Warren criticism of Cook removal process; not Cook's remarks",
+   "at": "2026-12-15T02:25:00Z",
+   "by": "claude"
+  },
+  "64c85c957c43": {
+   "drop": "not a remark",
+   "why": "News roundup on Cook probe; not her remarks",
+   "at": "2026-12-15T02:25:00Z",
    "by": "claude"
   }
  }
