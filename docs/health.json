@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T17:22:01Z",
+ "built": "2026-12-14T17:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,10 +60,10 @@
    "ok": true,
    "fetched": 100,
    "kept": 63,
-   "added": 3,
+   "added": 2,
    "error": "",
    "near_misses": [
-    "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook",
+    "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
     "Fed\u2019s Real Problem Is The Borrowing Binge",
     "The Fed's Financial Accounts: What Are Uncle Sam's Largest Assets?",
     "Fed's Capital Relief to Boost Goldman: Buy, Hold or Sell GS Stock?",
@@ -89,11 +89,11 @@
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "A Fed governor says he read Trump's email pushing rate cuts \u2014 and deleted it",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "Word of the year: Fed edition",
-    "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
     "Fed raises rates by quarter percentage point, sees multiple hikes in 2027"
    ]
   },
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 31,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -110,9 +110,9 @@
     "ECB Endorses De Cos to Take Over From Lagarde as President",
     "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections",
     "European markets mixed ahead of ECB's policy decision (EUR:USD)",
-    "ECB to unveil future euro banknote designs",
     "ECB Governing Council clears Pablo Hernandez de Cos to succeed Lagarde as President in February 2027",
     "ECB's Governing Council Says No Objection to New President, Two Executive Board Members",
+    "EUR/USD Price Forecast \u2014 EURUSD (1.0764) 1.0900 Upside Target on ECB's 2.75% Hike and 181 bp Rate Gap",
     "ECB Picks Bird-and-River Design for New Euro-Area Banknotes",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "ECB\u2019s dilemma between inflation and growth",
@@ -124,17 +124,29 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Only one more to go? Five questions for the ECB",
+    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
+    "ECB considers cryptographic agility to protect digital euro",
+    "ECB preview: December rate hike looks certain, should mark the end of the cycle",
+    "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
+    "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
+    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
+    "ECB\u2019s dilemma between inflation and growth",
+    "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus",
+    "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 29,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -143,8 +155,8 @@
     "3 calls for the Bank of England\u2019s December meeting",
     "Here\u2019s how many Bank of England moves are expected in 2027",
     "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
-    "Bank of England set to raise rates again to tackle Iran war inflation risks",
     "Higher interest rates are not the Bank of England\u2019s fault",
+    "Bank of England set to raise rates again to tackle Iran war inflation risks",
     "Sterling Dips as Bank of England Rate Decision Looms | Finance News",
     "Bank of England set to hike interest rates in knife-edge vote",
     "Sterling under pressure as Bank of England decision looms: Sterling Update",
@@ -156,10 +168,17 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 24,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Cooling inflation gives Bank of Canada clear signal to pause rate hikes in 2027, economists say",
+    "Bank of Canada's new forecasting model tilts policy toward rate hikes",
+    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
+    "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
+    "Bank of Canada Hits 2.75% as Economists Split on 2027 Rate Path"
+   ]
   },
   {
    "id": "gn_snb",
