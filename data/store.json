@@ -116,7 +116,10 @@
 "Estes Park Trail-Gazette",
 "marketscreener.com",
 "Bradenton Herald",
-"Daily Breeze"
+"Daily Breeze",
+"Tri-City Herald",
+"Fresno Bee",
+"The Lufkin Daily News"
 ],
 "desc": "",
 "id": "cad9473d6172",
@@ -401,7 +404,8 @@
 "Euronext Markets: Real-time Stock Market Data | live",
 "WHBL News",
 "Livemint",
-"Durham Herald Sun"
+"Durham Herald Sun",
+"CNBC TV18"
 ],
 "desc": "",
 "id": "075114cdc3f1",
@@ -32741,83 +32745,6 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
-},
-{
-"t": "2026-10-30T18:34:20Z",
-"bank": "ECB",
-"speaker": "Lane",
-"hl": "ECB's Lane: AI-related price pressures becoming visible",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXpiakd5dDlUT3gtSS1Yam4wd2hCZ2NPbjZ4SEI2V2szc3oxVnJlVDVkbjhiTG52WE5SY3ZYQVVLWU1lVjJfWDlFdkd0d2R1TzBUM2JiTGhBMUh6WGl3REhRamRDNjRqM0t6RGdXY0FaSUtVcmEwX2JBZWJxejVZaHAxVlFlcU96QzZtWjltVzdkYUR4ZjBkSzBZVE1kc3lXcmx5Z2YyZEdsWU0?oc=5",
-"src": "marketscreener.com",
-"tier": "comment",
-"tone": "hawk",
-"also": [
-"Newsquawk"
-],
-"desc": "",
-"id": "ccd712fa47ab",
-"score": 3,
-"read": "Flags AI-related price pressures becoming visible.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-10-30T18:31:50Z",
-"bank": "Fed",
-"speaker": "Logan",
-"hl": "Fed Needs to Implement at Least Two More Rate Increases, Dallas Fed’s Logan Says",
-"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaF9ya09COUkxYUpqejFnc1JnYThRdVlSMDhJWjJKSU5kU0o1UmlhbmE0Z3F1cXVMT3pSTEtFcDd3VS1kSUY0MTl3NnBvY1dnQ3RQanNnVWItOXZvNTlaZEtET29NR2ppTzlQWWNpcnBZVHJieTFpenpFT0RQTXEwMzRTUjladnYtZm5UZ1g4SHBIZ1lUd2NwbURjZmRSYTU2VzhVeS1FLUVNVUprU05ZQlBhTXBXcXBadzI4WmlHYVVCZzdRVEVEN1hsVQ?oc=5",
-"src": "WSJ",
-"tier": "comment",
-"tone": "hawk",
-"also": [
-"www.marketscreener.com",
-"Reuters",
-"marketscreener.com",
-"TOKENPOST"
-],
-"desc": "",
-"id": "69e0641e1651",
-"score": 7,
-"read": "Calls for at least two more rate increases.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-10-30T18:30:00Z",
-"bank": "Fed",
-"speaker": "Logan",
-"hl": "Remarks to Davidson College students",
-"url": "https://www.dallasfed.org/news/speeches/logan/2026/lkl261030",
-"src": "Dallas Fed speeches",
-"tier": "official",
-"tone": "hawk",
-"also": [],
-"desc": "Dallas Fed President Lorie Logan delivered these remarks on a visit to Davidson College.",
-"id": "e74ed1eba982",
-"score": 7,
-"read": "A 2026 voter calls for at least two more quarter-point hikes; the October skip changes nothing.",
-"sum": "Logan said the Fed needs at least two more quarter-point hikes to reach a modestly restrictive stance, and skipping a meeting does not change that destination.",
-"pts": [
-"Said the Fed needs at least two more 25bp rate hikes.",
-"Said skipping a meeting does not change the policy destination.",
-"End goal is to make policy modestly restrictive.",
-"Called it 'unacceptable' that inflation is not headed back to 2%.",
-"Prefers a gradual pace so households, businesses and investors can adapt to higher rates.",
-"Said a clear rate destination helps the economy adapt and capture the benefits of a skip."
-],
-"rr": "A voter explicitly sizing 50bp or more of further hikes supports the December hike and argues for a follow-up in early 2027; 'gradual' rules out bigger steps but not the destination. Only news paraphrases were available.",
-"ev": "Remarks to Davidson College students",
-"basis": "reports",
 "drop": ""
 }
 ]
