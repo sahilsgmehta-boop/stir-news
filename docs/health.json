@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T09:52:01Z",
+ "built": "2026-12-14T10:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,10 +17,12 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 3,
+   "kept": 2,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "Bitcoin's recovery stalls as hawkish Fed and geopolitical uncertainty limit the upside"
+   ]
   },
   {
    "id": "cnbc",
@@ -50,8 +52,7 @@
    "error": "",
    "near_misses": [
     "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
-    "Markets fear tighter Fed policy will choke economic growth. These gauges show it\u2019s already happening.",
-    "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse."
+    "Markets fear tighter Fed policy will choke economic growth. These gauges show it\u2019s already happening."
    ]
   },
   {
@@ -59,9 +60,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 94,
+   "fetched": 93,
    "kept": 41,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
@@ -125,21 +126,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 19,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
-    "Only one more to go? Five questions for the ECB By Reuters",
+    "Only one more to go? Five questions for the ECB",
     "ECB considers cryptographic agility to protect digital euro",
-    "ECB Promises Quantum Attack Protection for Digital Euro",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
     "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
     "The ECB has revealed how they plan to protect the digital euro from AI cyberattacks",
     "ECB\u2019s dilemma between inflation and growth",
-    "QNB: ECB to Hike Rates to 2.75% in December, Then Pause - News and Statistics"
+    "QNB: ECB to Hike Rates to 2.75% in December, Then Pause - News and Statistics",
+    "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus"
    ]
   },
   {
@@ -147,24 +148,34 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 15,
+   "kept": 1,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
+    "Bank of England set to raise rates again to tackle Iran war inflation risks",
+    "Higher interest rates are not the Bank of England\u2019s fault",
+    "Higher interest rates are not the Bank of England\u2019s fault",
+    "BofA Forecasts Two Further Bank of England Rate Increases With Inflation Expected to Peak at 4.5% in 2027",
+    "Bank of England expected to raise interest rates for second month in row",
+    "Will the Bank of England raise interest rates next week?",
+    "Homeowners brace for a Christmas rate hike that will drive up mortgage costs as Bank of England plays Grinch",
+    "Bank of England finalizes higher capital rules for UK life insurers"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 14,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
-    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
+    "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
     "Bank of Canada Hits 2.75% as Economists Split on 2027 Rate Path"
    ]
   },
@@ -329,7 +340,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
