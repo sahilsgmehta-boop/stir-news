@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T07:37:01Z",
+ "built": "2026-12-14T07:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,8 +59,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 41,
+   "fetched": 99,
+   "kept": 40,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -69,9 +69,9 @@
     "The Fed's Inflation Paradox",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "ECB And BOE Expected to Match Fed's Hike, But Not Its Guidance",
-    "What the Fed's Rate Rise Means for Australian Household Budgets Before the RBA's February Meeting",
-    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
     "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
+    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
+    "What the Fed's Rate Rise Means for Australian Household Budgets Before the RBA's February Meeting",
     "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed\u2019s Hawkish Stance",
     "How The Fed's Rate Hike Could Affect Wallets In VA"
    ]
@@ -82,8 +82,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
-   "added": 2,
+   "kept": 58,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
@@ -91,11 +91,11 @@
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Fed raises rates, sees more to come in '27",
     "Cramer says Warsh ended the Fed put, and the S&P 500 sold off",
-    "Cramer Says Warsh\u2019s Fed Stance Changes How Investors Position Stocks",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
-    "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Trump says he received phone call from Warsh ahead of Fed meeting"
+    "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates"
    ]
   },
   {
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 27,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -111,10 +111,10 @@
     "ECB Rate Decision: What to Expect on Dec. 17",
     "ECB set to close year with another rate hike amid higher inflation",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
-    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "ECB\u2019s dilemma between inflation and growth",
     "New euro notes: do I need to swap my old ones? No \u2013 the ECB reveals the new design today",
     "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit",
+    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
+    "ECB\u2019s dilemma between inflation and growth",
     "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
     "Persistent inflation puts the ECB at risk of a third interest rate hike.",
     "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026"
@@ -125,7 +125,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 22,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -135,11 +135,11 @@
     "ECB considers cryptographic agility to protect digital euro",
     "ECB Promises Quantum Attack Protection for Digital Euro",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
+    "ECB Weighs A Programmable Digital Euro With\u201cCrypto Agility,\u201d Report Says",
+    "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "Further ECB rate hike now locked in",
-    "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
-    "The ECB has revealed how they plan to protect the digital euro from AI cyberattacks",
-    "ECB\u2019s dilemma between inflation and growth"
+    "The ECB has revealed how they plan to protect the digital euro from AI cyberattacks"
    ]
   },
   {
@@ -147,13 +147,13 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 15,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
     "Bank of England set to raise rates again to tackle Iran war inflation risks",
+    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
     "Higher interest rates are not the Bank of England\u2019s fault",
     "Higher interest rates are not the Bank of England\u2019s fault",
     "Bank of England expected to raise interest rates for second month in row",
@@ -175,7 +175,6 @@
    "near_misses": [
     "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
-    "Stellantis reverses sale of Brampton plant, Bank of Canada hikes rates, Canada and India to finalize trade deal: Must-read business and investing stories for th",
     "Bank of Canada Hits 2.75% as Economists Split on 2027 Rate Path"
    ]
   },
