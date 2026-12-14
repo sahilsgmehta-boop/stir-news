@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T04:52:00Z",
+ "built": "2026-12-14T05:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -20,9 +20,7 @@
    "kept": 3,
    "added": 0,
    "error": "",
-   "near_misses": [
-    "investingLive Americas FX news wrap 11 Dec: It\u2019s a Wrap: Fed talks hikes as oil slides 6%"
-   ]
+   "near_misses": []
   },
   {
    "id": "cnbc",
@@ -62,7 +60,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 99,
-   "kept": 40,
+   "kept": 41,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -72,10 +70,10 @@
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
     "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
+    "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed\u2019s Hawkish Stance",
     "How The Fed's Rate Hike Could Affect Wallets In VA",
     "The Fed and markets are on a collision course as AI boom splutters",
-    "RETIREMENT TIPS: How the Fed\u2019s Interest Rate Hike Affects You",
-    "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed\u2019s Hawkish Stance"
+    "RETIREMENT TIPS: How the Fed\u2019s Interest Rate Hike Affects You"
    ]
   },
   {
@@ -84,20 +82,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 56,
+   "kept": 57,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
+    "SPY, QQQ, TLT In Focus: Bond Markets Signal Potential Fed Pivot Even As Kashkari Sticks To Hawkish Stance",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Cramer says Warsh ended the Fed put, and the S&P 500 sold off",
     "Fed raises rates, sees more to come in '27",
+    "Cramer says Warsh ended the Fed put, and the S&P 500 sold off",
+    "AI-powered cyberattacks threaten the financial system, Fed chief says",
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
-    "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates",
-    "Trump says he received phone call from Warsh ahead of Fed meeting"
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike"
    ]
   },
   {
@@ -116,8 +114,8 @@
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
     "ECB\u2019s dilemma between inflation and growth",
     "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
-    "Persistent inflation puts the ECB at risk of a third interest rate hike.",
     "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus",
+    "Persistent inflation puts the ECB at risk of a third interest rate hike.",
     "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026"
    ]
   },
@@ -134,12 +132,12 @@
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
     "ECB considers cryptographic agility to protect digital euro",
     "ECB Promises Quantum Attack Protection for Digital Euro",
-    "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
+    "ECB Weighs A Programmable Digital Euro With\u201cCrypto Agility,\u201d Report Says",
+    "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "Further ECB rate hike now locked in",
     "The ECB has revealed how they plan to protect the digital euro from AI cyberattacks",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "QNB: ECB to Hike Rates to 2.75% in December, Then Pause - News and Statistics",
     "ECB\u2019s dilemma between inflation and growth"
    ]
   },
@@ -156,8 +154,8 @@
     "Higher interest rates are not the Bank of England\u2019s fault",
     "Bank of England expected to raise interest rates for second month in row",
     "BofA Forecasts Two Further Bank of England Rate Increases With Inflation Expected to Peak at 4.5% in 2027",
-    "Will the Bank of England raise interest rates next week?",
     "Homeowners brace for a Christmas rate hike that will drive up mortgage costs as Bank of England plays Grinch",
+    "Will the Bank of England raise interest rates next week?",
     "Bank of England finalizes higher capital rules for UK life insurers"
    ]
   },
@@ -166,14 +164,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 13,
+   "fetched": 12,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
-    "Stellantis reverses sale of Brampton plant, Bank of Canada hikes rates, Canada and India to finalize trade deal: Must-read business and investing stories for th",
     "Bank of Canada Hits 2.75% as Economists Split on 2027 Rate Path"
    ]
   },
@@ -182,13 +179,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "SNB: Bank Council proposes electing Silvan Wildhaber to its ranks"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
