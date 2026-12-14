@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T17:52:01Z",
+ "built": "2026-12-14T18:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,22 +58,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 62,
-   "added": 2,
-   "error": "",
-   "near_misses": [
-    "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
-    "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
-    "Fed\u2019s Real Problem Is The Borrowing Binge",
-    "Fed's Capital Relief to Boost Goldman: Buy, Hold or Sell GS Stock?",
-    "The Fed's Financial Accounts: What Are Uncle Sam's Largest Assets?",
-    "Why the Fed's Hawkish Hike Has S&P and NQ Hunting for a Bottom",
-    "The Fed\u2019s Hawkish Tilt; India\u2019s Electricity Demand Rises; and Who Controls the AI Chips",
-    "The Fed\u2019s Inflation Fight",
-    "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027",
-    "Fed's Capital Relief to Boost Goldman: Buy, Hold or Sell GS Stock?"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -81,11 +69,10 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 61,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -94,7 +81,8 @@
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "Word of the year: Fed edition",
     "Fed raises rates by quarter percentage point, sees multiple hikes in 2027",
-    "Fed policymakers express concerns about inflation path"
+    "Fed policymakers express concerns about inflation path",
+    "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates"
    ]
   },
   {
@@ -109,10 +97,10 @@
    "near_misses": [
     "ECB Endorses De Cos to Take Over From Lagarde as President",
     "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections",
-    "ECB unveils new euro banknotes featuring rivers and birds to replace bridges and windows",
     "European markets mixed ahead of ECB's policy decision (EUR:USD)",
     "ECB Governing Council clears Pablo Hernandez de Cos to succeed Lagarde as President in February 2027",
     "ECB's Governing Council Says No Objection to New President, Two Executive Board Members",
+    "EUR/USD Price Forecast \u2014 EURUSD (1.0764) 1.0900 Upside Target on ECB's 2.75% Hike and 181 bp Rate Gap",
     "ECB Picks Bird-and-River Design for New Euro-Area Banknotes",
     "ECB Rate Decision: What to Expect on Dec. 17",
     "ECB to unveil future euro banknote designs",
@@ -124,7 +112,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 18,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -146,7 +134,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 30,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -158,8 +146,8 @@
     "Higher interest rates are not the Bank of England\u2019s fault",
     "Bank of England set to raise rates again to tackle Iran war inflation risks",
     "Sterling Dips as Bank of England Rate Decision Looms | Finance News",
-    "Bank of England set to hike interest rates in knife-edge vote",
     "Sterling under pressure as Bank of England decision looms: Sterling Update",
+    "Bank of England set to hike interest rates in knife-edge vote",
     "Higher interest rates are not the Bank of England\u2019s fault"
    ]
   },
