@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T02:07:00Z",
+ "built": "2026-12-14T02:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -62,7 +62,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 41,
+   "kept": 40,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -105,7 +105,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 29,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -126,10 +126,22 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 25,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB Promises Quantum Attack Protection for Digital Euro",
+    "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
+    "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
+    "Further ECB rate hike now locked in",
+    "The ECB has revealed how they plan to protect the digital euro from AI cyberattacks",
+    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
+    "QNB: ECB to Hike Rates to 2.75% in December, Then Pause - News and Statistics",
+    "ECB\u2019s dilemma between inflation and growth",
+    "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026",
+    "QNB expects European Central Bank to hike rates in December"
+   ]
   },
   {
    "id": "gn_boe",
@@ -157,7 +169,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 12,
+   "fetched": 13,
    "kept": 0,
    "added": 0,
    "error": "",
