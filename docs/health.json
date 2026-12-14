@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T09:41:42Z",
+ "built": "2026-12-14T09:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,9 +59,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 95,
+   "fetched": 94,
    "kept": 41,
-   "added": 0,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
@@ -69,10 +69,10 @@
     "The Fed's Inflation Paradox",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "ECB And BOE Expected to Match Fed's Hike, But Not Its Guidance",
-    "What the Fed's Rate Rise Means for Australian Household Budgets Before the RBA's February Meeting",
     "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-    "How The Fed's Rate Hike Could Affect Wallets In VA",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
+    "What the Fed's Rate Rise Means for Australian Household Budgets Before the RBA's February Meeting",
+    "How The Fed's Rate Hike Could Affect Wallets In VA",
     "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages"
    ]
   },
@@ -87,15 +87,15 @@
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Fed raises rates, sees more to come in '27",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Cramer says Warsh ended the Fed put, and the S&P 500 sold off",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
-    "Word of the year: Fed edition",
-    "Fed raises rates by quarter percentage point, sees multiple hikes in 2027"
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
+    "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages"
    ]
   },
   {
@@ -147,21 +147,10 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
-    "Bank of England set to raise rates again to tackle Iran war inflation risks",
-    "Higher interest rates are not the Bank of England\u2019s fault",
-    "Higher interest rates are not the Bank of England\u2019s fault",
-    "BofA Forecasts Two Further Bank of England Rate Increases With Inflation Expected to Peak at 4.5% in 2027",
-    "Bank of England expected to raise interest rates for second month in row",
-    "Will the Bank of England raise interest rates next week?",
-    "Homeowners brace for a Christmas rate hike that will drive up mortgage costs as Bank of England plays Grinch",
-    "Bank of England finalizes higher capital rules for UK life insurers"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
