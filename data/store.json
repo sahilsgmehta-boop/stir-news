@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-14T13:23:53Z",
+"bank": "Fed",
+"speaker": "Musalem",
+"hl": "Fed's Musalem: The best thing for the economy is to bring inflation down",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYTNyaEF2SnRaOXpfMHpPc01mZnp5am80YmJUdkgxUFFSeE0yMkNOUXFmQWxVMEVsNU9lNHNTV2J3TWlGWENmX0tnYmpIekdNSThxWXAxVy1UMGVxWnVjb0RqRmthYkJqUC1uMlJJTVNXcDdjT2lsVDNtOUxqdmZZMGplbWZXSEQxNGJER0l30gGTAUFVX3lxTE9VSHU0ekZiVm5yN054RXRCOTQ2empDWXBYTWU4ZWpXeklJRmZEMnVvUE5NNFQ1WDBYOENoZmZkQ2lSbDZudmltcHFxSjduT29VWGtYMkR1RjdUaEdjd1NXQ3daZ1BvZHV3TTVMQ1ZkT1RLNkU1NlJMamJFTWVpSEhSYzl4YVBlcmZWejF3YXZac1hqbw?oc=5",
+"src": "Forex Factory",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "ed93f9092de7",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-14T13:17:53Z",
 "bank": "BoE",
 "speaker": "Bailey",
@@ -9,9 +30,32 @@
 "src": "www.marketscreener.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Reuters"
+],
 "desc": "",
 "id": "075114cdc3f1",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-14T13:17:07Z",
+"bank": "Fed",
+"speaker": "Cook",
+"hl": "Hassett Says No Criminal Probe Into Fed’s Cook; Warren Weighs In",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGEycHZCOGFYX3JxbEg2SGVDZ3VIemI0U1hfVTlZWUJXXzJFTEtTUnhiX0VlTXh3RjFKSm9ZajFvTmtBeFRQYVZ1NHVYOXBNY3JiTEc2N2tveTdfUlN1Y3MwcF9rV2tXOHhXQWVuNFI1Q1ZIVExDNW5nakxIOHNjRHdMMnVIeGpNQVd2UGtFaURtUktmeTY0NnNNdjhadVlqSnNydnRpTmZWR2gyZFVSa0hxcXg?oc=5",
+"src": "Bloomberg",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "78d4841318fa",
 "score": null,
 "read": "",
 "sum": "",
@@ -675,7 +719,8 @@
 "Wisevoter",
 "The Edge Malaysia",
 "Jefferson City News Tribune",
-"Tacoma News Tribune"
+"Tacoma News Tribune",
+"The Olympian"
 ],
 "desc": "",
 "id": "f528f9bf759f",
@@ -33148,57 +33193,6 @@
 "ev": "",
 "basis": "",
 "drop": ""
-},
-{
-"t": "2026-10-30T13:34:28Z",
-"bank": "Fed",
-"speaker": "Barkin",
-"hl": "Fed's Barkin: The Fed has signaled a gradual approach",
-"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORzV2RDczRkd2MUZXSVBsbzI3YUlUc0t1d2ttN09NaFFtakp3WmNjTDRObnM5VEtSa0RmaEdEQllHWnQ5VkNPLXhIcVktZEIxZ0xQdHh5clZQX21xWnRBOXdzTWVHQWVMTFFGNVFrQVBhYzloc0h3cGJRWlFqdDFKYVFvdGZqazI2SW5CV9IBkgFBVV95cUxQenNCTm9scWoyNWktdXNMMlBBMGUxdXdBd1ljWU1nMlFGYXJnRFJUaVFJSV9mUm9nR3c4MmdXQTRteldNaGtEQVJnaXpLemV0RW1kMHZqZXRoTkhsa0VVNkMtMEhnVXZPbXQ3MzZtcTAtby1hZjRpMUtRbG1RTUxEdVNLUDhFb3lCeldZWlNpcEtWZw?oc=5",
-"src": "Forex Factory",
-"tier": "comment",
-"tone": "hawk",
-"also": [],
-"desc": "",
-"id": "c12538f58c34",
-"score": 4,
-"read": "Direction is up, but backs a gradual pace of hikes.",
-"sum": "Barkin said the Fed's direction of travel is straightforward and the only question is pace, backing a gradual approach to further rate increases.",
-"pts": [
-"Said the direction of travel is 'straightforward'; the question is pace.",
-"Said a gradual approach is a good way to go right now.",
-"Said many cost pressures are hitting businesses, and years of high inflation make price rises easier to pass on.",
-"Said consumer spending has been surprisingly resilient given relatively flat incomes.",
-"Said the AI investment surge is pressuring supply chains and creating demand-side inflation the Fed can lean against."
-],
-"rr": "Supports further hikes in line with what is priced, but 'gradual' argues against front-loading or larger moves; a 2027 voter, so it shapes next year's path more than December. Only news paraphrases were available.",
-"ev": "Interview, SiriusXM",
-"basis": "reports",
-"drop": ""
-},
-{
-"t": "2026-10-30T13:34:00Z",
-"bank": "BoC",
-"speaker": "Macklem",
-"hl": "Macklem warns U.S. deficits could push up Canadian borrowing costs - CMT News",
-"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY2Nia0h1WV9WQ3NtREctY1Q2dkFzblZLcjFPTDlmNTZsNE5GYVNpQ3ZBNFBhZWtKMVZpb0pUcTN3UWRfVnhYV0UtM2pxLUpjSmJ1SDdfckcxR2xYNFBQLWZZTW15OVRHMWZKTG5TMkswTWFKQTdEMWlXdmJmRGxDWkhNbjRVZzhaX2RpYi1lNUFrX0F2cEEzbEVNZ0VtYm93Njl0VF9PSlQ4U0VOeTVOMVB4NA?oc=5",
-"src": "Canadian Mortgage Trends",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "a902e6c9e347",
-"score": 1,
-"read": "Flags US deficits lifting Canadian yields; no steer on the policy rate.",
-"sum": "Macklem warned that U.S. fiscal deficits could push up Canadian borrowing costs.",
-"pts": [
-"Said U.S. deficits could raise Canadian borrowing costs.",
-"No reported new steer on the policy rate after the 28 October hike."
-],
-"rr": "Points to spillover into Canadian longer-term yields rather than the BoC front end; no change to near-term meeting pricing. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
-"drop": "recap"
 }
 ]
 }

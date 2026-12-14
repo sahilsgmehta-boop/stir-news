@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T13:22:01Z",
+ "built": "2026-12-14T13:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,8 +59,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 51,
-   "added": 0,
+   "kept": 52,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Fed Governor Targeted by Trump to Face Fresh Scrutiny From White House",
@@ -68,8 +68,8 @@
     "The Fed\u2019s Inflation Fight",
     "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027",
     "ECB And BOE Expected to Match Fed's Hike, But Not Its Guidance",
-    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "The Fed's Inflation Paradox",
+    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
     "What the Fed's Rate Rise Means for Australian Household Budgets Before the RBA's February Meeting"
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 56,
+   "kept": 55,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -124,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 15,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -135,7 +135,6 @@
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "QNB Expects European Central Bank To Hike Rates In December",
     "ECB\u2019s dilemma between inflation and growth",
     "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus",
     "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026"
@@ -146,9 +145,9 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 23,
    "kept": 2,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "3 calls for the Bank of England\u2019s December meeting",
@@ -168,7 +167,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 19,
    "kept": 0,
    "added": 0,
    "error": "",
