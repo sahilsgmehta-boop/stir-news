@@ -1,6 +1,29 @@
 {
 "items": [
 {
+"t": "2026-12-14T14:40:16Z",
+"bank": "Fed",
+"speaker": "Musalem",
+"hl": "Fed's Musalem tells CNBC that interest rates need to rise",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd1JFSUdqMzRyaE9FQkp1Y0VkdGdoRFo3ekwyanMzNlJaVnBMS3EySThFa2o3c2dONThwd3VsZ3daNmxyclNnemx5VFQ0VVlmXzZSTXdlOHBuLW9HeHJqNGk4Yy1qU1hyZV9YYmFxYWgwcFhMd3I1bWppMFFFTWlTMzFmaXpHeXZDVlpVdUozNnduNHhCeHdNa3M2eWJXUQ?oc=5",
+"src": "Yahoo Finance",
+"tier": "comment",
+"tone": "",
+"also": [
+"marketscreener.com"
+],
+"desc": "",
+"id": "32ed974d0ce8",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-14T14:00:44Z",
 "bank": "Fed",
 "speaker": "Musalem",
@@ -11,7 +34,10 @@
 "tone": "",
 "also": [
 "Bloomberg",
-"qz.com"
+"qz.com",
+"Quartz",
+"MLQ.ai",
+"Seeking Alpha"
 ],
 "desc": "",
 "id": "87bfec97ca8f",
@@ -64,6 +90,27 @@
 "also": [],
 "desc": "",
 "id": "2e0c63a9613a",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-14T13:49:40Z",
+"bank": "Fed",
+"speaker": "Targeted",
+"hl": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmUThya0s5VDZZZjNRaC1pb2JvbUdHTkp4SmxhTzhsbXBKOXFiRE80UlQxNHRraThxcUt0cDUyY1lzOXd6T2c2ckEwaWhEejE4eXJPRElJb093ZnN5NGptMGpNOWJUSDV2UWJxbDk3bFVMQy1XU180Tkxn?oc=5",
+"src": "The New York Times",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "984673928102",
 "score": null,
 "read": "",
 "sum": "",
@@ -264,7 +311,9 @@
 "src": "qz.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"CBS News"
+],
 "desc": "",
 "id": "58395e26d645",
 "score": null,
@@ -33277,27 +33326,6 @@
 "also": [],
 "desc": "",
 "id": "4527f8b7822e",
-"score": 0,
-"read": "Not a policy remark.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": "not a remark"
-},
-{
-"t": "2026-10-30T14:40:27Z",
-"bank": "ECB",
-"speaker": "Lagarde",
-"hl": "Robert Abela Thanks Christine Lagarde For Her Leadership As ECB President",
-"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNUpTWHpwRzdyczlDWk1fU0s3WnZabm9sTmQxUWg1eFZvcHRIcFRxRHlLR3Axc0padzlpTHk5d28wMF93UTlHWXE2dGJzSUoxV2xBbm9vS09WVGM3N0ZWdlo0YVh5VEg4TXllTGVYVFB1UWhRZ0xJYmRuZGVvR24wTW5vNjBJNDlvc3J3MnN2REkxZGc3RlZ4WFVIZXA0NmZYYVNTdnJIaXdueGpU?oc=5",
-"src": "Lovin Malta",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "c9934a8b6000",
 "score": 0,
 "read": "Not a policy remark.",
 "sum": "",

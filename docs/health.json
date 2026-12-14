@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T14:37:01Z",
+ "built": "2026-12-14T14:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,20 +59,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
-   "added": 1,
+   "kept": 65,
+   "added": 3,
    "error": "",
    "near_misses": [
     "The Fed\u2019s Inflation Fight",
     "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027",
     "Why the Fed's Hawkish Hike Has S&P and NQ Hunting for a Bottom",
-    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-    "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027",
-    "The Fed Just Hiked Rates Again. How Many More Hikes Are in Store?",
     "ECB And BOE Expected to Match Fed's Hike, But Not Its Guidance",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+    "Wealthy ready to pounce as Fed's rate hikes set up a 2027 shakeout",
+    "S&P 500 Risks Being Left Without the Fed\u2019s Put",
     "The Fed's Inflation Paradox",
-    "What the Fed's Rate Rise Means for Australian Household Budgets Before the RBA's February Meeting"
+    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+    "David McNamara: Is Fed chair Kevin Warsh championing Main Street over Wall Street?"
    ]
   },
   {
@@ -81,20 +81,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 56,
+   "kept": 58,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Fed raises rates, sees more to come in '27",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
     "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
-    "Word of the year: Fed edition"
+    "Word of the year: Fed edition",
+    "Fed rate hike puts Trump's patience with Warsh to the test"
    ]
   },
   {
@@ -102,10 +102,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 30,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections",
+    "European markets mixed ahead of ECB's policy decision (EUR:USD)",
+    "ECB Rate Decision: What to Expect on Dec. 17",
+    "ECB To Unveil Future Euro Banknote Designs",
+    "ECB set to close year with another rate hike amid higher inflation",
+    "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
+    "ECB\u2019s dilemma between inflation and growth",
+    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
+    "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit",
+    "New euro notes: do I need to swap my old ones? No \u2013 the ECB reveals the new design today"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -133,10 +145,22 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 26,
+   "kept": 3,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "3 Calls For The Bank of England's December Meeting",
+    "3 calls for the Bank of England\u2019s December meeting",
+    "Bank of England set to raise rates again to tackle Iran war inflation risks",
+    "Panmure Liberum expects Bank of England to raise rates twice as inflation risks persist",
+    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
+    "Higher interest rates are not the Bank of England\u2019s fault",
+    "Sterling Dips as Bank of England Rate Decision Looms | Finance News",
+    "Sterling under pressure as Bank of England decision looms: Sterling Update",
+    "Bank of England set to hike interest rates in knife-edge vote",
+    "Higher interest rates are not the Bank of England\u2019s fault"
+   ]
   },
   {
    "id": "gn_boc",
