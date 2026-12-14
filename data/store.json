@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-14T14:00:44Z",
+"bank": "Fed",
+"speaker": "Musalem",
+"hl": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORExKdlN4dC14R1I4VjA1blNHQTE5VHBINVNKN0pZaENRZk5OT3lfNWdBZDh2Q3c1SDhFMGV5OUtIaS00NDc0TVNTcmFzNlV4dGRhcVhFMGlnRnJwNWVNZHdkYWJTdDZOSEFQUDM1Y2wtUWhoTXBKaXpTY1VVOER0YkwzSFBMWkdOTTUyYTJrVdIBlAFBVV95cUxQWXBDd1pQVEV6alBsdXFaaHdzUUNtV3lPcDBEeE1pdWVUM3ZpQzVkajJsV0ZvaTQ0UG80X3VjWHhGWUZoc1FiTExfS0xrU3FSNzZVbE9nUW5BaTFONjRXRVN4Zy1sUWNibGNFZGJsS09YLVJaMW1iSXlNUkkyLVpQZkozUHRaRjFWYUlCd2ZzRzhBaEIx?oc=5",
+"src": "CNBC",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "87bfec97ca8f",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-14T14:00:00Z",
 "bank": "Fed",
 "speaker": "Cook",
@@ -9,7 +30,13 @@
 "src": "Politico",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"KTAR News 92.3 FM",
+"Bozeman Daily Chronicle",
+"Yahoo",
+"Corsicana Daily Sun",
+"The Spec"
+],
 "desc": "",
 "id": "a35d8eb7eee5",
 "score": null,
@@ -31,7 +58,9 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"CNBC"
+"CNBC",
+"investingLive",
+"FXStreet"
 ],
 "desc": "The economy is strong, the labor market is balanced; core inflation is near 3.5% and broad based The best thing the Fed can do is bring inflation down Monetary policy is meant to tighten financial conditions Sense is that financial conditions are not restrictive now; capital markets and banks are providing a healthy amount of financing Says on CNBC that Fed still has to remove more accommodation Committed to reaching 2%; there is a big distance with where core inflation is today Moving the inflation goalpost would detract from the Fed's credibility and erode purchasing power The dot plot is a ",
 "id": "81f56d439a1f",
@@ -60,6 +89,27 @@
 ],
 "desc": "",
 "id": "30d191c7740b",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-14T13:41:02Z",
+"bank": "Fed",
+"speaker": "Warsh",
+"hl": "Fed Chair Kevin Warsh Just Uttered 11 Words That Terrified The Stock Market. Here's Why Investors Should Be Buying Anyway.",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iNTZSYzBTQy1uNHlCVjMycGdmdU1MTnV3LUpZMXBkQnM1OU5jaEVMLVk2YzRqNWxUcTJ4UGZ1bDZ4eUo0bTZfdWFuNTBCZGprZk9SSjBBVldVSWNITnlnWGdDOEZUVlMwMHhpRFFqd294aTBUY2RiTUZB?oc=5",
+"src": "AOL.com",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "83ee0e5d175c",
 "score": null,
 "read": "",
 "sum": "",
@@ -124,7 +174,8 @@
 "Reuters",
 "The Lufkin Daily News",
 "Euronext Markets: Real-time Stock Market Data | live",
-"WHBL News"
+"WHBL News",
+"Livemint"
 ],
 "desc": "",
 "id": "075114cdc3f1",
@@ -445,7 +496,8 @@
 "also": [
 "AOL.com",
 "The Mirror US",
-"NewsBreak: Local News & Alerts"
+"NewsBreak: Local News & Alerts",
+"PRESS Insider"
 ],
 "desc": "",
 "id": "02faabb3370b",
@@ -574,7 +626,8 @@
 "tone": "",
 "also": [
 "CNBC",
-"cedarnews.net"
+"cedarnews.net",
+"Forex Factory"
 ],
 "desc": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
 "id": "44f9771d88ec",
@@ -818,7 +871,8 @@
 "Columbus Ledger-Enquirer",
 "Centre Daily Times",
 "Bradenton Herald",
-"San Luis Obispo Tribune"
+"San Luis Obispo Tribune",
+"Merced Sun-Star"
 ],
 "desc": "",
 "id": "f528f9bf759f",
@@ -33227,27 +33281,6 @@
 "ev": "",
 "basis": "",
 "drop": "not a remark"
-},
-{
-"t": "2026-10-30T14:07:51Z",
-"bank": "Fed",
-"speaker": "Barkin",
-"hl": "Fed’s Barkin Indicates Backing for ‘Gradual’ Rate Increases",
-"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3JPc1I0V3ktNV9veTdKY2l3SWVkVzA2dkhZM05nUkFKc1JfX2RvWjExbU1DaXlrdnM2Zk5HeHFXVE96aU5DSEhSX3B4anUyVzBKRDNBa2JnVUpMR0xmZmdiMlRrbEt6VXZrYnNiQmZCbUxIZGNwbGdBQ1RjSlU2MGxnTVREU3Nrdm9yR2N1ZWVrWUdwRkFJWV8tcWlEVmFvRlpVRE1ESkhWblpx?oc=5",
-"src": "Bloomberg.com",
-"tier": "comment",
-"tone": "hawk",
-"also": [],
-"desc": "",
-"id": "cdae1483c55e",
-"score": 4,
-"read": "Backs 'gradual' rate increases.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T14:07:00Z",
+ "built": "2026-12-14T14:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 14,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -59,8 +59,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 55,
-   "added": 1,
+   "kept": 64,
+   "added": 2,
    "error": "",
    "near_misses": [
     "The Fed\u2019s Inflation Fight",
@@ -68,11 +68,11 @@
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "The Fed Just Hiked Rates Again. How Many More Hikes Are in Store?",
     "ECB And BOE Expected to Match Fed's Hike, But Not Its Guidance",
-    "The Fed's Inflation Paradox",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+    "The Fed's Inflation Paradox",
+    "What the Fed's Rate Rise Means for Australian Household Budgets Before the RBA's February Meeting",
     "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
-    "What the Fed's Rate Rise Means for Australian Household Budgets Before the RBA's February Meeting"
+    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data"
    ]
   },
   {
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
+   "kept": 56,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -102,21 +102,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 31,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections",
-    "European markets mixed ahead of ECB's policy decision (EUR:USD)",
     "ECB Rate Decision: What to Expect on Dec. 17",
+    "European markets mixed ahead of ECB's policy decision (EUR:USD)",
     "ECB To Unveil Future Euro Banknote Designs",
     "ECB set to close year with another rate hike amid higher inflation",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "ECB\u2019s dilemma between inflation and growth",
+    "ECB set to close tumultuous year with third rate hike",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit",
-    "New euro notes: do I need to swap my old ones? No \u2013 the ECB reveals the new design today"
+    "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit"
    ]
   },
   {
@@ -145,21 +145,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
-   "kept": 3,
+   "fetched": 28,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
-    "3 calls for the Bank of England\u2019s December meeting",
+    "3 Calls For The Bank of England's December Meeting",
     "3 calls for the Bank of England\u2019s December meeting",
     "Bank of England set to raise rates again to tackle Iran war inflation risks",
+    "Panmure Liberum expects Bank of England to raise rates twice as inflation risks persist",
     "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
     "Higher interest rates are not the Bank of England\u2019s fault",
     "Sterling Dips as Bank of England Rate Decision Looms | Finance News",
     "Sterling under pressure as Bank of England decision looms: Sterling Update",
     "Higher interest rates are not the Bank of England\u2019s fault",
-    "Bank of England set to hike interest rates in knife-edge vote",
-    "Bank of England expected to raise interest rates for second month in row"
+    "Bank of England set to hike interest rates in knife-edge vote"
    ]
   },
   {
@@ -167,7 +167,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 19,
    "kept": 0,
    "added": 0,
    "error": "",
