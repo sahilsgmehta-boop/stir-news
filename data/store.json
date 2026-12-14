@@ -8,12 +8,12 @@
 "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQjJLVENDUF9RRVp5NmhZa0oxWU1yOXpiVTJaVmFmM3g3S19DaEttVzVvSHMyYUY5U0piNE1PZnUwSFJTWWRVeTA2blo0NkhITmJQTmlNVUZJeHNMa2NvUjBtc0Z2WnpwbEhqSkVYNi1EX25Ib3lMd2MwdE5aNlpsbzBpb1NUd3JhVHFuM2FoQ3BSOEpCdS1sNmFBdFZ3R1ZDX1ZqM183VUFnZThfY0ZGa0xyTDBiWDEwMS1N?oc=5",
 "src": "TipRanks",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "600318ad6a4b",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Kashkari's Dec 13 view that AI is no bubble; nothing on the rate path.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -29,12 +29,12 @@
 "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUh6S0lyb0Z4amVObDVTX2tyQjdFYmhmZTQzRVctcDc4Q08yUFQtVWh0WVFicHVPTVNmWHd0aGRteHljSnc5enJtM2lfVWVhVEIydzRLUy1Ed2Rqb25MTUo3ZTBDbTFCZnoyQ1dGNVA1aGZ1NXNrM0hVYlVBUHNWUElRY3M?oc=5",
 "src": "JournalArta",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "b9a7f973a8fe",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Kashkari does not see a full AI bubble; no rate content.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -50,12 +50,12 @@
 "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXVFMk9FUVVDZ2RUTnB1UTRVOHlYWFNFYjVQSUdrOHp0MXUtQ0hYZUR4ZTFWZzNtcHhCc2N3UlV5b2xudzJJbVl4Q3VQZFdDQXlvT0FfN2tOak9SQ0hFYXZjNWlTOG5vZmdlbUVQemdWaDJuSTZDUXZmV19UVHNPLVIwWFBDWHE2WWQ2UjU4RGtRUU9qYTRCSW5hTW5uMXVFT0pITmNndXg2aUpEZTh2YTBqOHBiSy1HOEVTX25GWG8xZw?oc=5",
 "src": "Benzinga",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "ce2a1a43c45e",
-"score": null,
-"read": "",
+"score": 0,
+"read": "AI not a complete bubble, short-term hiccups expected; no rate signal.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -82,7 +82,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-14T02:44:53Z",
@@ -107,7 +107,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-14T01:48:49Z",
@@ -117,12 +117,12 @@
 "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMFJnWlR3V0dhelktODBnQ0ZrMG5jT2hfSzI1c3RhMnFEZE5DaXVDQzlvM3E4UFR3RGRYMkhiblFIdjc3WURNZVpvVnNPWUZBNW1pNURjWWI4amZ4c3VfRDM1MGJLREQ3S0pNUUs1SFhTVXQ0ZGpjN0JLSVlWRWRvLWgyYU56cmNjWHZleGpuT2E0dVhOMUlPZmZ2M1piZTdDU1pUWC1Jek15MzhY?oc=5",
 "src": "ActionForex",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "0e6d763cd09b",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Kashkari pushes back on AI bubble fears; nothing on rates.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -149,7 +149,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-13T23:18:18Z",
@@ -170,7 +170,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-13T22:57:08Z",
@@ -191,7 +191,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-13T22:47:31Z",
@@ -215,7 +215,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-13T22:47:15Z",
@@ -225,12 +225,12 @@
 "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZGJRMm83UHAxNXFnUk9RS2dVd0hzNGhndlpmUWFKRDFMVUZic0tvYnlLNWhYczhmaFVzV1JKSVNkd1JCeHlSbEdoRXFXcWh0TGNtQzBTRWZ0TTYxd1g5bzF2SmZtWVY2MjBTWTVzSTRxVzRjRXA4N0JQcnRsc2xGTTdZY2dlbElzc2syY1Q0Z2xId3didnJpV0FQVWtzOXBwd1Q1RGZ1VE1RTU9oQW5FUQ?oc=5",
 "src": "Dosya Haber",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "a473fa4f0764",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Defends Fed independence under Trump pressure; no new rate guidance.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -246,14 +246,14 @@
 "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORnZIQTE3M2JyUEtvdjYzek1hWFZKRU5mZVV1MVV3ZlJWdFZZVS1wSUFxTzBaaENKVURucHVBV1phV09jSVJ1WVR0aV9hd0dIcklaS0prUXplbVFoYnM1c25MeEFxVjdPWG1XV3k5UEhzYi1NMUJlclNiWWN5Nm04d0wyN2lfTFcta2c?oc=5",
 "src": "PrimeXBT",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
 "U.Today"
 ],
 "desc": "",
 "id": "f6c225bdb2c4",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Contrasts AI with crypto, seeing no use case for crypto; no rate signal.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -282,7 +282,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-13T18:59:00Z",
@@ -337,12 +337,12 @@
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hQjJ1YjVuUVJwMFlxRXJKOGxIcVdXMEJYblIxLXR0andqQlh1SEdxSmhTS0hST0pvMnRPVW9rV2toMG5mREFXT1o1NjRzSVZPQWxpdlV1eENNb0k?oc=5",
 "src": "www.tokenpost.com",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "86142510070c",
-"score": null,
-"read": "",
+"score": 3,
+"read": "Reaffirms the inflation fight after the second 2026 hike; tightening bias, no new path.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -369,7 +369,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-13T17:51:30Z",
@@ -518,7 +518,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-13T13:55:03Z",
@@ -581,7 +581,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-13T09:04:00Z",
@@ -671,7 +671,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-12T13:18:00Z",
@@ -795,12 +795,12 @@
 "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5BVkU1U0d3TUpraEJRSkRRZFJEdlhwUHRNTnY1TDltVmVaLXBlVlVxVkNaOXlvTHhIb3BR?oc=5",
 "src": "Howl.Link",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "22ffa360a023",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Waller on cyber risk; no rate-path content.",
 "sum": "",
 "pts": [],
 "rr": "",
