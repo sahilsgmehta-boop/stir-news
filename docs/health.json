@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T02:52:00Z",
+ "built": "2026-12-14T03:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,7 +17,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 4,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -63,7 +63,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 42,
-   "added": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
@@ -84,7 +84,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 56,
+   "kept": 55,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -92,12 +92,12 @@
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "Cramer says Warsh ended the Fed put, and the S&P 500 sold off",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Fed raises rates, sees more to come in '27",
     "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
+    "Fed raises rates, sees more to come in '27",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "What made the Fed change its tune on inflation \u2014 and start talking tough about raising rates"
+    "Trump says he received phone call from Warsh ahead of Fed meeting"
    ]
   },
   {
@@ -126,11 +126,12 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 26,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "ECB considers cryptographic agility to protect digital euro",
     "ECB Promises Quantum Attack Protection for Digital Euro",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
@@ -139,8 +140,7 @@
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
     "QNB: ECB to Hike Rates to 2.75% in December, Then Pause - News and Statistics",
     "ECB\u2019s dilemma between inflation and growth",
-    "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026",
-    "QNB expects European Central Bank to hike rates in December"
+    "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026"
    ]
   },
   {
