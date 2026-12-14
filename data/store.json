@@ -9,7 +9,9 @@
 "src": "Yahoo Finance",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Nasdaq"
+],
 "desc": "",
 "id": "f76366f0f600",
 "score": null,
@@ -33169,30 +33171,6 @@
 "rr": "A dove endorsing more tightening strengthens the December hike already priced and makes a further 2027 move harder to price out; the bond-yield caveat and 'gradual' language cap urgency. Only news paraphrases were available.",
 "ev": "Remarks in Rome",
 "basis": "reports",
-"drop": ""
-},
-{
-"t": "2026-10-30T10:22:49Z",
-"bank": "ECB",
-"speaker": "Nagel",
-"hl": "ECB’s Nagel: Central bank will take decisive action if needed to bring inflation down",
-"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV3ZKTFo4NUdCTF94dTdWai1NSHd1M2ozcFZPbjlzVXNoTHdFeFZCZ2tHMjMwOHQtYzZ4d0ZNcDdwMnprZWVITDFoQWc5Y0VFVFVuY3huZVJ6bHZlbW9WMkxLRHl3N2RwcGJWVVNwemxTS2xBR0ltbWFIV2lzal8wN0RTdXVDRjlscHdNNWRzQzZPLUUwVEp1OFNJdDFTY1VHdmxEVnFHZzZ0U3NrYlZBVWprc2o0NmJ5Y2xHU2VTcmdaLUw4?oc=5",
-"src": "FXStreet",
-"tier": "comment",
-"tone": "hawk",
-"also": [
-"Briefs Finance",
-"www.tmgm.com"
-],
-"desc": "",
-"id": "b83515aff970",
-"score": 3,
-"read": "Same Nagel remarks: decisive action if needed on inflation.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
 "drop": ""
 }
 ]
