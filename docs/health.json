@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T04:12:07Z",
+ "built": "2026-12-14T04:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -62,7 +62,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 42,
+   "kept": 44,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -71,10 +71,10 @@
     "The Fed's Inflation Paradox",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
+    "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed\u2019s Hawkish Stance",
     "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
     "How The Fed's Rate Hike Could Affect Wallets In VA",
     "RETIREMENT TIPS: How the Fed\u2019s Interest Rate Hike Affects You",
-    "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed\u2019s Hawkish Stance",
     "Fed's future unclear as Cook fight rages on"
    ]
   },
@@ -84,20 +84,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
+   "kept": 56,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
+    "SPY, QQQ, TLT In Focus: Bond Markets Signal Potential Fed Pivot Even As Kashkari Sticks To Hawkish Stance",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Cramer says Warsh ended the Fed put, and the S&P 500 sold off",
     "Fed raises rates, sees more to come in '27",
-    "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
-    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'"
+    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+    "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike"
    ]
   },
   {
@@ -105,7 +105,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 29,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -132,15 +132,15 @@
    "error": "",
    "near_misses": [
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
+    "ECB considers cryptographic agility to protect digital euro",
     "ECB Promises Quantum Attack Protection for Digital Euro",
-    "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
     "ECB Weighs A Programmable Digital Euro With\u201cCrypto Agility,\u201d Report Says",
+    "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "Further ECB rate hike now locked in",
     "The ECB has revealed how they plan to protect the digital euro from AI cyberattacks",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "ECB\u2019s dilemma between inflation and growth",
-    "QNB: ECB to Hike Rates to 2.75% in December, Then Pause - News and Statistics"
+    "ECB\u2019s dilemma between inflation and growth"
    ]
   },
   {
@@ -148,7 +148,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 12,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -159,9 +159,7 @@
     "Homeowners brace for a Christmas rate hike that will drive up mortgage costs as Bank of England plays Grinch",
     "Will the Bank of England raise interest rates next week?",
     "Bank of England finalizes higher capital rules for UK life insurers",
-    "Bank of England and FCA unveil roadmap to speed up tokenised assets",
-    "Bank of England, ECB and Bank of Japan Set to Raise Interest Rates in Week of December 14",
-    "UK Economy Shows No Growth in October Ahead of Bank of England Meeting"
+    "Bank of England and FCA unveil roadmap to speed up tokenised assets"
    ]
   },
   {
@@ -169,10 +167,16 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 13,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
+    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
+    "Stellantis reverses sale of Brampton plant, Bank of Canada hikes rates, Canada and India to finalize trade deal: Must-read business and investing stories for th",
+    "Bank of Canada Hits 2.75% as Economists Split on 2027 Rate Path"
+   ]
   },
   {
    "id": "gn_snb",
