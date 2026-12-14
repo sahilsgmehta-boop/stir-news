@@ -19,7 +19,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T11:19:49Z",
@@ -40,7 +40,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T11:00:15Z",
@@ -61,7 +61,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T11:00:00Z",
@@ -82,7 +82,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T10:42:29Z",
@@ -103,7 +103,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T09:26:01Z",
@@ -126,7 +126,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T05:07:28Z",
@@ -299,6 +299,27 @@
 "ev": "",
 "basis": "",
 "drop": "not a remark"
+},
+{
+"t": "2026-12-13T23:02:06Z",
+"bank": "Fed",
+"speaker": "Cook",
+"hl": "Warsh may soon have to decide whether to enforce Trump's firing of Fed Governor Lisa Cook",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa2d6bW1TU2VmS3h3MzlGWmdHRnZqS1IzU1ZsVzVPVXQzQ2ctNFBkd1cwS3luNzlzT29XLU9scUdhZjNMbHZtb05kLTlQRGw0WkhqMS0wZUg2XzJFdlFZQmZPQjZTRHJVb3lMenIwU3RKODM4MlFCWVlrWWFURDJ2eC1TTXc4aWw2ZTdvUlVZVkVTTDVuamViZ2pfTXJtRHFDQWRMeUJzaHRJQnM?oc=5",
+"src": "PrimeXBT",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "3c0b4727e14a",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
 },
 {
 "t": "2026-12-13T22:57:08Z",
@@ -529,14 +550,15 @@
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tb0pURHdQNjBqZnhKa3VMcWZFUTMyUU5TVnMwOE1CdmZRZXhTb0pUWTl1Y2FzVFRRUkVnc1dkWkRTMDJ0bE5SaXBSRmZfa19GT0N4dFR3?oc=5",
 "src": "www.tokenpost.com",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
-"MLQ.ai"
+"MLQ.ai",
+"PrimeXBT"
 ],
 "desc": "",
 "id": "7bb709062353",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Kashkari on AI not being a complete bubble; nothing on the rate path.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -1161,12 +1183,12 @@
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDbWxhTktmaWJCeEFmRUhEbWdaeE15ZmY1UjVyRE9yQXF1UllqTlZNaFJLYVBrZzd6a2dCcWdjNkJhd3NGa3o5VzdValJUa2QtdUgzVl8xcWk0YXc?oc=5",
 "src": "TOKENPOST",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "671c48d29684",
-"score": null,
-"read": "",
+"score": 4,
+"read": "Waller says core inflation is still too high to consider cutting; backs further tightening.",
 "sum": "",
 "pts": [],
 "rr": "",
