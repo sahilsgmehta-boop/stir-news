@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T15:11:43Z",
+ "built": "2026-12-14T15:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,22 +58,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 63,
-   "added": 1,
-   "error": "",
-   "near_misses": [
-    "The Fed\u2019s Inflation Fight",
-    "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027",
-    "Why the Fed's Hawkish Hike Has S&P and NQ Hunting for a Bottom",
-    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-    "Wealthy ready to pounce as Fed's rate hikes set up a 2027 shakeout",
-    "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027",
-    "The Fed Just Hiked Rates Again. How Many More Hikes Are in Store?",
-    "ECB And BOE Expected to Match Fed's Hike, But Not Its Guidance",
-    "The Fed's Inflation Paradox",
-    "Fed holds interest rates steady as inflation hits 3-year high"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -88,13 +76,13 @@
     "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "SPY, QQQ, TLT In Focus: Bond Markets Signal Potential Fed Pivot Even As Kashkari Sticks To Hawkish Stance",
+    "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
     "A Fed governor says he read Trump's email pushing rate cuts \u2014 and deleted it",
-    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "Word of the year: Fed edition",
-    "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages"
+    "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead"
    ]
   },
   {
@@ -107,16 +95,16 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "ECB Endorses De Cos to Take Over From Lagarde as President",
     "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections",
     "European markets mixed ahead of ECB's policy decision (EUR:USD)",
     "ECB Rate Decision: What to Expect on Dec. 17",
+    "ECB's Governing Council Says No Objection to New President, Two Executive Board Members",
     "ECB To Unveil Future Euro Banknote Designs",
     "ECB set to close year with another rate hike amid higher inflation",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "ECB\u2019s dilemma between inflation and growth",
-    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "New euro notes: do I need to swap my old ones? No \u2013 the ECB reveals the new design today",
-    "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit"
+    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans"
    ]
   },
   {
@@ -124,21 +112,10 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Only one more to go? Five questions for the ECB",
-    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
-    "ECB considers cryptographic agility to protect digital euro",
-    "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
-    "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
-    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "ECB\u2019s dilemma between inflation and growth",
-    "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus",
-    "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
@@ -339,7 +316,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
