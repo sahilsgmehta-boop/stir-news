@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T16:52:00Z",
+ "built": "2026-12-14T17:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,20 +59,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
-   "added": 2,
+   "kept": 61,
+   "added": 4,
    "error": "",
    "near_misses": [
+    "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook",
     "Fed\u2019s Real Problem Is The Borrowing Binge",
     "The Fed's Financial Accounts: What Are Uncle Sam's Largest Assets?",
-    "Fed's Capital Relief to Boost Goldman: Buy, Hold or Sell GS Stock?",
+    "The Fed\u2019s Hawkish Tilt; India\u2019s Electricity Demand Rises; and Who Controls the AI Chips",
     "The Fed\u2019s Inflation Fight",
     "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027",
-    "The Fed\u2019s Hawkish Tilt; India\u2019s Electricity Demand Rises; and Who Controls the AI Chips",
     "Why the Fed's Hawkish Hike Has S&P and NQ Hunting for a Bottom",
-    "S&P 500 Risks Being Left Without the Fed\u2019s Put",
+    "Fed's Capital Relief to Boost Goldman: Buy, Hold or Sell GS Stock?",
     "Wealthy ready to pounce as Fed's rate hikes set up a 2027 shakeout",
-    "Fed's Capital Relief to Boost Goldman: Buy, Hold or Sell GS Stock?"
+    "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027"
    ]
   },
   {
@@ -90,11 +90,11 @@
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "A Fed governor says he read Trump's email pushing rate cuts \u2014 and deleted it",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
     "Word of the year: Fed edition",
-    "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
-    "Fed policymakers express concerns about inflation path"
+    "Fed raises rates by quarter percentage point, sees multiple hikes in 2027"
    ]
   },
   {
@@ -113,10 +113,10 @@
     "ECB to unveil future euro banknote designs",
     "ECB Governing Council clears Pablo Hernandez de Cos to succeed Lagarde as President in February 2027",
     "ECB's Governing Council Says No Objection to New President, Two Executive Board Members",
+    "ECB Picks Bird-and-River Design for New Euro-Area Banknotes",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "ECB\u2019s dilemma between inflation and growth",
-    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "ECB set to close tumultuous year with third rate hike"
+    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans"
    ]
   },
   {
@@ -131,13 +131,13 @@
    "near_misses": [
     "Only one more to go? Five questions for the ECB",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
-    "ECB considers cryptographic agility to protect digital euro",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
     "ECB\u2019s dilemma between inflation and growth",
     "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus",
-    "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026"
+    "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026",
+    "ECB considers cryptographic agility to protect digital euro"
    ]
   },
   {
@@ -153,12 +153,12 @@
     "3 calls for the Bank of England\u2019s December meeting",
     "3 calls for the Bank of England\u2019s December meeting",
     "Here\u2019s how many Bank of England moves are expected in 2027",
-    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
     "Higher interest rates are not the Bank of England\u2019s fault",
+    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
     "Bank of England set to raise rates again to tackle Iran war inflation risks",
     "Sterling Dips as Bank of England Rate Decision Looms | Finance News",
-    "Bank of England set to hike interest rates in knife-edge vote",
     "Sterling under pressure as Bank of England decision looms: Sterling Update",
+    "Bank of England set to hike interest rates in knife-edge vote",
     "Higher interest rates are not the Bank of England\u2019s fault"
    ]
   },
@@ -172,9 +172,10 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Cooling inflation gives Bank of Canada clear signal to pause rate hikes in 2027, economists say",
     "Bank of Canada's new forecasting model tilts policy toward rate hikes",
-    "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
+    "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
     "Bank of Canada Hits 2.75% as Economists Split on 2027 Rate Path"
    ]
   },
@@ -183,10 +184,13 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 1,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Chairman of Economiesuisse to become a member of the SNB Bank Council"
+   ]
   },
   {
    "id": "ft_cb",
