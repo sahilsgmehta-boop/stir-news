@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T13:37:01Z",
+ "built": "2026-12-14T13:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,20 +59,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 52,
+   "kept": 53,
    "added": 2,
    "error": "",
    "near_misses": [
     "Fed Governor Targeted by Trump to Face Fresh Scrutiny From White House",
-    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "The Fed\u2019s Inflation Fight",
-    "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027",
-    "ECB And BOE Expected to Match Fed's Hike, But Not Its Guidance",
-    "The Fed's Inflation Paradox",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+    "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027",
+    "The Fed Just Hiked Rates Again. How Many More Hikes Are in Store?",
+    "ECB And BOE Expected to Match Fed's Hike, But Not Its Guidance",
+    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+    "The Fed's Inflation Paradox",
     "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
-    "What the Fed's Rate Rise Means for Australian Household Budgets Before the RBA's February Meeting"
+    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data"
    ]
   },
   {
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 55,
+   "kept": 57,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -90,8 +90,8 @@
     "Fed raises rates, sees more to come in '27",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
-    "Cramer says Warsh ended the Fed put, and the S&P 500 sold off",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "Cramer says Warsh ended the Fed put, and the S&P 500 sold off",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
     "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead"
@@ -102,29 +102,17 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections",
-    "European markets mixed ahead of ECB's policy decision (EUR:USD)",
-    "ECB Rate Decision: What to Expect on Dec. 17",
-    "ECB To Unveil Future Euro Banknote Designs",
-    "ECB set to close year with another rate hike amid higher inflation",
-    "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
-    "ECB\u2019s dilemma between inflation and growth",
-    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit",
-    "New euro notes: do I need to swap my old ones? No \u2013 the ECB reveals the new design today"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -145,16 +133,16 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
-   "kept": 2,
+   "fetched": 25,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "3 calls for the Bank of England\u2019s December meeting",
     "3 calls for the Bank of England\u2019s December meeting",
     "Bank of England set to raise rates again to tackle Iran war inflation risks",
-    "Higher interest rates are not the Bank of England\u2019s fault",
     "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
+    "Higher interest rates are not the Bank of England\u2019s fault",
     "Sterling Dips as Bank of England Rate Decision Looms | Finance News",
     "Sterling under pressure as Bank of England decision looms: Sterling Update",
     "Higher interest rates are not the Bank of England\u2019s fault",
@@ -172,10 +160,9 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
     "Bank of Canada's new forecasting model tilts policy toward rate hikes",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
-    "Stellantis reverses sale of Brampton plant, Bank of Canada hikes rates, Canada and India to finalize trade deal: Must-read business and investing stories for th",
+    "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
     "Bank of Canada Hits 2.75% as Economists Split on 2027 Rate Path"
    ]
   },
