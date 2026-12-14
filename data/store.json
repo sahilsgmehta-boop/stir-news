@@ -38,7 +38,9 @@
 "The Tribune-Democrat",
 "The Joplin Globe",
 "The Spec",
-"WCBD News 2"
+"WCBD News 2",
+"The Seattle Times",
+"SRN News"
 ],
 "desc": "",
 "id": "cad9473d6172",
@@ -65,7 +67,8 @@
 "Reuters",
 "AOL.com",
 "Investing.com",
-"Kitco"
+"Kitco",
+"Fort Worth Star-Telegram"
 ],
 "desc": "",
 "id": "32ed974d0ce8",
@@ -316,7 +319,8 @@
 "The Lufkin Daily News",
 "Euronext Markets: Real-time Stock Market Data | live",
 "WHBL News",
-"Livemint"
+"Livemint",
+"Durham Herald Sun"
 ],
 "desc": "",
 "id": "075114cdc3f1",
@@ -33142,89 +33146,6 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
-},
-{
-"t": "2026-10-30T16:20:51Z",
-"bank": "Fed",
-"speaker": "Musalem",
-"hl": "Fed's Musalem: Not concerned by recent tightening of financial conditions",
-"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYUI5RVlELXBQTG93NlRYaGFHOG5IUld0S3ltZzNkdU1IU2wxaVJIR0ViQVRzVEZhcU04eWRjWF9fNkdBbFNGLVRkdmlqTy10cWlpd2dmMmZXX3ItVDFmWXM3TWFPOVRMc2hCeC16UmdUZUR3YkxYcHdoUElJS3RfbkRBYVlfYnRxdlY4dUp3VE9rcjZ1ZVRLOGFKWjlSLUJxN05GdFFmZU1OejNCclh4TXAtZVM?oc=5",
-"src": "CNBC",
-"tier": "comment",
-"tone": "hawk",
-"also": [],
-"desc": "",
-"id": "c3d21f47b609",
-"score": 7,
-"read": "Says a hike is needed soon and shrugs off tighter financial conditions.",
-"sum": "Musalem said the Fed will need to raise rates again soon, arguing policy is still accommodative and acting earlier is less costly than waiting.",
-"pts": [
-"Said the Fed will need to raise interest rates again 'soon'.",
-"Said moving sooner lessens the risk of a hit to the broader economy; incremental moves beat abrupt ones.",
-"Said inflation is still too high and unlikely to ease without Fed action.",
-"Called monetary policy and overall financial conditions accommodative; tighter, but not by much.",
-"Linked higher long-term yields to expected higher policy rates, and is not concerned by them.",
-"Said restoring price stability is the best thing the Fed can do now."
-],
-"rr": "Pushes firmly for a December hike after the October skip and against reading tighter financial conditions as a substitute; adds weight to further 2027 tightening. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
-"drop": ""
-},
-{
-"t": "2026-10-30T16:13:50Z",
-"bank": "Fed",
-"speaker": "Daly",
-"hl": "Fed’s Daly: AI matters for near- and medium-term policy",
-"url": "https://investinglive.com/central-banks/fed-s-daly-ai-matters-for-near-and-medium-term-policy/",
-"src": "investingLive central banks",
-"tier": "comment",
-"tone": "neutral",
-"also": [
-"investingLive",
-"Forex Factory",
-"Newsquawk",
-"marketscreener.com"
-],
-"desc": "Comments from the Fed’s Daly cross the wires: AI really matters for how we think about policy in near and medium term. AI matters to price stability and employment mandates. Analysis: Daly is putting AI into the monetary policy discussion, with implications for both inflation and employment. The emphasis on the near and medium term suggests she sees it as relevant to policy decisions already facing the Fed. The comments alone offer no clear hawkish or dovish signal. For traders, the missing piece is how she sees AI affecting the balance between inflation pressures and employment risks—and whet",
-"id": "41062bc47aca",
-"score": 0,
-"read": "Puts AI in the policy debate without signalling a direction for rates.",
-"sum": "Daly said AI matters for how the Fed thinks about policy in the near and medium term, touching both the price stability and employment mandates.",
-"pts": [
-"Said AI really matters for how policymakers think about policy in the near and medium term.",
-"Said AI bears on both the price-stability and employment mandates.",
-"Said AI is going to change the economy."
-],
-"rr": "No clear signal for December or the 2027 path; the reported remarks do not say whether AI adds more to inflation or to labour-market risk. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
-"drop": ""
-},
-{
-"t": "2026-10-30T16:13:14Z",
-"bank": "ECB",
-"speaker": "Lane",
-"hl": "ECB's Lane: AI is already supporting euro area activity",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeEFPOXZPeVIyX2daWEUwTk4zeC0xS2pRU0xxRDlKaWxiZ2tJMGFFUEVodThmMkc4MWlSazF0X3FBMmN4dElRUVpxQXVMM1BiM1k5eVZjeFk1OTZNSUQ4YkZZcndxX3FrakFWS2V5YkRUMjU3dWQzUS1EWFY3QUtjVERyVjF0bkpwRTM2Q2xEczVTQWdW0gGUAUFVX3lxTE54QU85dk95UjJfZ1pYRTBOTjN4LTFLalFTTHFEOUppbGJna0kwYUVQRWh1OGYyRzgxaVJrMXRfcUEyY3h0SVFRWnFBdUwzUGIzWTl5VmN4WTU5Nk1JRDhiRllyd3FfcWtqQVZLZXliRFQyNTd1ZDNRLURYVjdBS2NURHJWMXRuSnBFMzZDbERzNVNBZ1Y?oc=5",
-"src": "Forex Factory",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "51640fa151a3",
-"score": 2,
-"read": "AI supports growth and adds visible price pressure; no explicit rate call.",
-"sum": "Lane said AI investment is already supporting euro-area activity and is a significant contributor to growth, while AI-related price pressures are becoming visible.",
-"pts": [
-"Said AI is already supporting euro-area activity.",
-"Called AI a significant contributor to euro-area growth.",
-"Said AI-related price pressures are becoming visible."
-],
-"rr": "Mildly firm for the outlook a day after the hold, as stronger growth and new price pressure weaken the case against a December hike, but no explicit steer on rates. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
 "drop": ""
 }
 ]

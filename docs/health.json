@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T16:07:01Z",
+ "built": "2026-12-14T16:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -64,6 +64,7 @@
    "error": "",
    "near_misses": [
     "The Fed\u2019s Inflation Fight",
+    "Fed's Capital Relief to Boost Goldman: Buy, Hold or Sell GS Stock?",
     "The Fed\u2019s Hawkish Tilt; India\u2019s Electricity Demand Rises; and Who Controls the AI Chips",
     "Why the Fed's Hawkish Hike Has S&P and NQ Hunting for a Bottom",
     "S&P 500 Risks Being Left Without the Fed\u2019s Put",
@@ -71,8 +72,7 @@
     "The Fed Just Hiked Rates Again. How Many More Hikes Are in Store?",
     "Fed's Capital Relief: 5 Bank Stocks Worth Watching for 2027",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-    "ECB And BOE Expected to Match Fed's Hike, But Not Its Guidance",
-    "The Fed's Inflation Paradox"
+    "ECB And BOE Expected to Match Fed's Hike, But Not Its Guidance"
    ]
   },
   {
@@ -94,7 +94,7 @@
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
     "Word of the year: Fed edition",
-    "Fed policymakers express concerns about inflation path"
+    "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead"
    ]
   },
   {
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -114,9 +114,9 @@
     "ECB Governing Council clears Pablo Hernandez de Cos to succeed Lagarde as President in February 2027",
     "ECB's Governing Council Says No Objection to New President, Two Executive Board Members",
     "ECB To Unveil Future Euro Banknote Designs",
-    "ECB set to close year with another rate hike amid higher inflation",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
-    "ECB\u2019s dilemma between inflation and growth"
+    "ECB\u2019s dilemma between inflation and growth",
+    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans"
    ]
   },
   {
@@ -145,20 +145,20 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 27,
-   "kept": 3,
+   "fetched": 26,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "3 calls for the Bank of England\u2019s December meeting",
     "3 calls for the Bank of England\u2019s December meeting",
     "Here\u2019s how many Bank of England moves are expected in 2027",
-    "Bank of England set to raise rates again to tackle Iran war inflation risks",
-    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
     "Higher interest rates are not the Bank of England\u2019s fault",
+    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
     "Sterling Dips as Bank of England Rate Decision Looms | Finance News",
-    "Bank of England set to hike interest rates in knife-edge vote",
+    "Bank of England set to raise rates again to tackle Iran war inflation risks",
     "Sterling under pressure as Bank of England decision looms: Sterling Update",
+    "Bank of England set to hike interest rates in knife-edge vote",
     "Higher interest rates are not the Bank of England\u2019s fault"
    ]
   },
@@ -339,7 +339,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 16,
+   "kept": 17,
    "added": 0,
    "error": ""
   }
