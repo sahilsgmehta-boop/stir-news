@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T10:52:00Z",
+ "built": "2026-12-14T11:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,9 +59,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 99,
-   "kept": 43,
-   "added": 1,
+   "fetched": 100,
+   "kept": 47,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House",
@@ -103,21 +103,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 31,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "European markets mixed ahead of ECB's policy decision (EUR:USD)",
     "ECB Rate Decision: What to Expect on Dec. 17",
+    "ECB to unveil future euro banknote designs",
     "ECB set to close year with another rate hike amid higher inflation",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
-    "ECB\u2019s dilemma between inflation and growth",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
+    "ECB\u2019s dilemma between inflation and growth",
+    "ECB set to close tumultuous year with third rate hike",
     "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit",
-    "New euro notes: do I need to swap my old ones? No \u2013 the ECB reveals the new design today",
-    "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
-    "Persistent inflation puts the ECB at risk of a third interest rate hike."
+    "New euro notes: do I need to swap my old ones? No \u2013 the ECB reveals the new design today"
    ]
   },
   {
@@ -134,11 +134,11 @@
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
     "ECB considers cryptographic agility to protect digital euro",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
-    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
     "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
+    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
     "ECB\u2019s dilemma between inflation and growth",
-    "QNB expects European Central Bank to hike rates in December",
     "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus",
+    "QNB expects European Central Bank to hike rates in December",
     "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026"
    ]
   },
@@ -147,7 +147,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 15,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -157,7 +157,6 @@
     "Higher interest rates are not the Bank of England\u2019s fault",
     "3 calls for the Bank of England\u2019s December meeting",
     "Higher interest rates are not the Bank of England\u2019s fault",
-    "BofA Forecasts Two Further Bank of England Rate Increases With Inflation Expected to Peak at 4.5% in 2027",
     "Bank of England expected to raise interest rates for second month in row",
     "Will the Bank of England raise interest rates next week?",
     "Homeowners brace for a Christmas rate hike that will drive up mortgage costs as Bank of England plays Grinch",
@@ -169,13 +168,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
+    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
     "Bank of Canada Hits 2.75% as Economists Split on 2027 Rate Path"
    ]
   },
@@ -184,7 +184,7 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 2,
    "kept": 0,
    "added": 0,
    "error": "",
