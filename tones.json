@@ -15678,6 +15678,137 @@
    "why": "Market wrap previewing a Musalem speech",
    "at": "2026-12-14T11:49:16Z",
    "by": "claude"
+  },
+  "3c0b4727e14a": {
+   "drop": "not a remark",
+   "why": "Story on Warsh and Trump's bid to fire Cook, not her remarks",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "640c59059a8c": {
+   "drop": "not a remark",
+   "why": "White House statement on Cook's legal status, not her remarks",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "58395e26d645": {
+   "drop": "not a remark",
+   "why": "White House statement on Cook's legal status, not her remarks",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "6b5c137de33f": {
+   "drop": "not a remark",
+   "why": "Hassett on Cook probe, not Cook's own remarks",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "78d4841318fa": {
+   "drop": "not a remark",
+   "why": "Hassett and Warren on Cook probe, not Cook's own remarks",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "ed334f0ea214": {
+   "drop": "not a remark",
+   "why": "White House statement on Cook's legal status, not her remarks",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "984673928102": {
+   "drop": "not a remark",
+   "why": "Story on Cook hearing over her firing, not her remarks",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "a35d8eb7eee5": {
+   "drop": "not a remark",
+   "why": "White House statement before Cook hearing, not her remarks",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "cad9473d6172": {
+   "drop": "not a remark",
+   "why": "White House aide on Cook probe, not Cook's own remarks",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "2e0c63a9613a": {
+   "drop": "recap",
+   "why": "Remarks of Dec 11 (NYABE), reported Dec 14 by aggregator",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "83ee0e5d175c": {
+   "drop": "recap",
+   "why": "Explainer on Warsh's Dec 9 press conference, reported Dec 14",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "ed93f9092de7": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Says rates must rise further and inflation should come down; backs more hikes soon.",
+   "sum": "Musalem says the Fed still has to remove accommodation and sees a few more rate hikes by spring, with core inflation near 3.5% and broad-based.",
+   "pts": [
+    "Economy strong and labour market balanced; strong enough to support further rate hikes.",
+    "Core inflation is near 3.5% and broad-based, a big distance from the 2% target.",
+    "Financial conditions are not restrictive; banks and capital markets are still financing freely.",
+    "The Fed still has to remove more accommodation; sees a few more hikes by spring.",
+    "Moving the inflation goalpost would hurt credibility and erode purchasing power."
+   ],
+   "rr": "Leans on the hawkish side of the median 2027 dot (two more hikes), backing hikes in January or March. Supports pricing of further tightening in H1 2027 but Musalem does not vote in 2026 or 2027. Only news paraphrases were available.",
+   "ev": "Interview, CNBC",
+   "basis": "reports",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "30d191c7740b": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Sees more rate hikes by spring as inflation stays well above target.",
+   "lead": "ed93f9092de7",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "81f56d439a1f": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Economy strong enough for hikes; core inflation near 3.5% and broad-based.",
+   "lead": "ed93f9092de7",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "87bfec97ca8f": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Sees 'a few more' rate hikes needed to bring inflation under control.",
+   "lead": "ed93f9092de7",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "32ed974d0ce8": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Tells CNBC interest rates need to rise further.",
+   "lead": "ed93f9092de7",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
+  },
+  "075114cdc3f1": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Remarks on AI and public trust; nothing on rates ahead of the Dec 17 decision.",
+   "sum": "Bailey says AI needs public trust to turn a profit, in remarks on technology with no comment on monetary policy days before the MPC decision.",
+   "pts": [
+    "Argues AI firms need public trust for the technology to become profitable.",
+    "No comment on inflation, the labour market or the path of Bank Rate."
+   ],
+   "rr": "No read-across for the Dec 17 decision or the curve; nothing said on rates. Only news paraphrases were available.",
+   "ev": "Remarks on AI",
+   "basis": "reports",
+   "at": "2026-12-14T15:54:42Z",
+   "by": "claude"
   }
  }
 }

@@ -510,28 +510,29 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "+25",
-    "note": "Several hikes needed before spring 2027 implies January or March too; not named.",
+    "call": "hike",
     "how": "implied",
-    "quote": "100-150 bps of rate increases before spring 2027",
-    "qsrc": "headline, Nov 17"
+    "note": "Dec 14 (CNBC): sees a few more hikes by spring; Fed still has to remove accommodation. January not named.",
+    "quote": "sees 'a few more' rate hikes",
+    "qsrc": "headline (CNBC), Dec 14"
    },
    "following": {
-    "call": "",
-    "note": ""
+    "call": "hike",
+    "how": "implied",
+    "note": "A few more hikes by spring points to March as well; meeting and size not named."
    },
    "path": {
-    "total": "+100bp, up to +150bp",
+    "total": "a few more hikes",
     "by": "spring 2027",
-    "note": "The funds rate could be up to 100bp below where it needs to be."
+    "note": "Dec 14: a few more hikes by spring; Nov 17 sized it at 100-150bp before spring 2027."
    },
-   "view": "Policy still accommodative; risk of persistent above-target inflation outweighs the risk of tightening too early.",
-   "shift": "More hawkish: Oct 30 wanted a hike 'soon'; now sizes 100-150bp.",
-   "last": "2026-11-17",
-   "ev": "Remarks",
+   "view": "Policy still accommodative and financial conditions not restrictive; with core inflation near 3.5% and broad-based, wants a few more hikes by spring.",
+   "shift": "Steady after the Dec 9 hike: a few more hikes by spring (Dec 14), consistent with 100-150bp before spring 2027 (Nov 17).",
+   "last": "2026-12-14",
+   "ev": "Interview, CNBC",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-12-09"
+   "asof": "2026-12-14"
   },
   "Fed|Schmid": {
    "votes": {
