@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T00:07:00Z",
+ "built": "2026-12-14T00:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 15,
-   "added": 1,
+   "added": 0,
    "error": ""
   },
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 5,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "investingLive Americas FX news wrap 11 Dec: It\u2019s a Wrap: Fed talks hikes as oil slides 6%",
@@ -63,8 +63,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 39,
-   "added": 1,
+   "kept": 40,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
@@ -106,10 +106,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 30,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Lagarde awarded Council of the Inspectors General on Integrity and Efficiency (CIGIE) Website and Infrastructure support contract",
+    "ECB set to close year with another rate hike amid higher inflation",
+    "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
+    "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit",
+    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
+    "ECB\u2019s dilemma between inflation and growth",
+    "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
+    "Persistent inflation puts the ECB at risk of a third interest rate hike.",
+    "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus",
+    "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -122,15 +134,15 @@
    "error": "",
    "near_misses": [
     "ECB Promises Quantum Attack Protection for Digital Euro",
-    "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
-    "ECB Weighs A Programmable Digital Euro With\u201cCrypto Agility,\u201d Report Says",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
+    "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
     "The ECB has revealed how they plan to protect the digital euro from AI cyberattacks",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
     "ECB\u2019s dilemma between inflation and growth",
     "QNB: ECB to Hike Rates to 2.75% in December, Then Pause - News and Statistics",
     "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026",
-    "ECB Weighs 'Cryptoagility'-Backed Digital Euro To Adapt Over Time"
+    "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus",
+    "QNB expects European Central Bank to hike rates in December"
    ]
   },
   {
@@ -158,7 +170,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 11,
+   "fetched": 12,
    "kept": 0,
    "added": 0,
    "error": "",
