@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T22:52:00Z",
+ "built": "2026-12-14T23:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -28,18 +28,11 @@
    "id": "cnbc",
    "name": "CNBC Economy",
    "kind": "headline",
-   "ok": true,
-   "fetched": 30,
-   "kept": 2,
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
-    "Fed survey: After a December hike, inflation worries point to another one by spring",
-    "Peterson: Why this could be the last boring Fed meeting",
-    "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-    "Trump says he received phone call from Warsh ahead of Fed meeting"
-   ]
+   "error": "ParseError: no element found: line 1, column 0"
   },
   {
    "id": "mw",
@@ -58,7 +51,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
+   "kept": 64,
    "added": 4,
    "error": "",
    "near_misses": [
@@ -68,10 +61,10 @@
     "Don't bank on the Fed's interest rate forecast, market expert says",
     "Trump-Installed Fed Chair Defies the President After Desperate Demand to Lower Rates",
     "Fed\u2019s Real Problem Is The Borrowing Binge",
-    "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge",
     "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next",
+    "Bill Ackman Sounds Recession Alarm, Says Fed\u2019s Latest Rate Hike Could Push US Economy Over the Edge",
     "The Bond Market Isn't Buying the Fed's Story with Andreas Steno",
-    "The Fed's Financial Accounts: What Are Uncle Sam's Largest Assets?"
+    "Don't bank on the Fed's interest rate forecast, market expert says"
    ]
   },
   {
@@ -80,19 +73,19 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
-   "added": 2,
+   "kept": 63,
+   "added": 1,
    "error": "",
    "near_misses": [
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "Trump says he received phone call from Warsh ahead of Fed meeting",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-    "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
-    "Fed raises rates by quarter percentage point, sees multiple hikes in 2027",
     "A Fed governor says he read Trump's email pushing rate cuts \u2014 and deleted it",
-    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
-    "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Word of the year: Fed edition",
+    "Fed raises rates by quarter percentage point, sees multiple hikes in 2027",
     "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates"
    ]
   },
@@ -101,7 +94,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -112,10 +105,10 @@
     "ECB Rate Decision: What to Expect on Dec. 17",
     "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections",
     "European markets mixed ahead of ECB's policy decision (EUR:USD)",
-    "ECB's Governing Council Says No Objection to New President, Two Executive Board Members",
     "ECB clears Pablo Hern\u00e1ndez de Cos to succeed Lagarde in February 2027",
     "ECB Picks Bird-and-River Design for New Euro-Area Banknotes",
-    "ECB: Lagarde Leaves Her Mark with the Digital Euro and New Banknotes\u2014Now It's Time for Interest Rates"
+    "ECB: Lagarde Leaves Her Mark with the Digital Euro and New Banknotes\u2014Now It's Time for Interest Rates",
+    "ECB's Governing Council Says No Objection to New President, Two Executive Board Members"
    ]
   },
   {
@@ -123,7 +116,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
+   "fetched": 23,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -132,12 +125,12 @@
     "ECB considers cryptographic agility to protect digital euro",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
     "Global bonds pause near multi-month yield lows before ECB, BoE and BoJ decisions",
+    "New euro notes: do I need to swap my old ones? No \u2013 the ECB reveals the new design today",
     "ECB preview: December rate hike looks certain, should mark the end of the cycle",
     "ECB: Lagarde Leaves Her Mark with the Digital Euro and New Banknotes\u2014Now It's Time for Interest Rates",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
     "ECB: here\u2019s what the new euro banknotes will look like \u2013 \u2018Rivers and Birds\u2019 theme wins",
-    "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
-    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans"
+    "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says"
    ]
   },
   {
@@ -157,8 +150,8 @@
     "Panmure Liberum expects Bank of England to raise rates twice as inflation risks persist",
     "Higher interest rates are not the Bank of England\u2019s fault",
     "Bank of England set to raise rates again to tackle Iran war inflation risks",
-    "Sterling Dips as Bank of England Rate Decision Looms | Finance News",
     "Will the Bank of England Raise Rates? How the MPC Voted",
+    "Sterling Dips as Bank of England Rate Decision Looms | Finance News",
     "Sterling under pressure as Bank of England decision looms: Sterling Update"
    ]
   },
@@ -167,7 +160,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 41,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -178,10 +171,9 @@
     "Bank of Canada could be done hiking for now on \u2018zero evidence\u2019 of spreading inflation, say economists",
     "Bank of Canada's new forecasting model tilts policy toward rate hikes",
     "November inflation drop likely to move BoC to sidelines, but cost pressures remain, economists say",
-    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
     "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
     "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
-    "Bank of Canada Hits 2.75% as Economists Split on 2027 Rate Path"
+    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data"
    ]
   },
   {
