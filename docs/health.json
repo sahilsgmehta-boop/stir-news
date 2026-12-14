@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T10:37:00Z",
+ "built": "2026-12-14T10:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,9 +59,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 97,
-   "kept": 42,
-   "added": 0,
+   "fetched": 99,
+   "kept": 43,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House",
@@ -81,17 +81,29 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 55,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+    "Fed raises rates, sees more to come in '27",
+    "Cramer says Warsh ended the Fed put, and the S&P 500 sold off",
+    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+    "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Trump says he's disappointed in Fed rate hike, Warsh 'doesn't want to take on the board'",
+    "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 29,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -100,8 +112,8 @@
     "ECB Rate Decision: What to Expect on Dec. 17",
     "ECB set to close year with another rate hike amid higher inflation",
     "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
-    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
     "ECB\u2019s dilemma between inflation and growth",
+    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
     "ECB targets 2029 digital euro launch with proposed \u20ac3,000 holding limit",
     "New euro notes: do I need to swap my old ones? No \u2013 the ECB reveals the new design today",
     "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
@@ -125,8 +137,8 @@
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
     "Will the Digital Euro Be Safe From Quantum Computers? What the ECB Says",
     "ECB\u2019s dilemma between inflation and growth",
-    "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus",
     "QNB expects European Central Bank to hike rates in December",
+    "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus",
     "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026"
    ]
   },
@@ -135,7 +147,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 16,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -143,6 +155,7 @@
     "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
     "Bank of England set to raise rates again to tackle Iran war inflation risks",
     "Higher interest rates are not the Bank of England\u2019s fault",
+    "3 calls for the Bank of England\u2019s December meeting",
     "Higher interest rates are not the Bank of England\u2019s fault",
     "BofA Forecasts Two Further Bank of England Rate Increases With Inflation Expected to Peak at 4.5% in 2027",
     "Bank of England expected to raise interest rates for second month in row",
