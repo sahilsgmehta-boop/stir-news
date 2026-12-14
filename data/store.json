@@ -37,7 +37,8 @@
 "Post Register",
 "The Tribune-Democrat",
 "The Joplin Globe",
-"The Spec"
+"The Spec",
+"WCBD News 2"
 ],
 "desc": "",
 "id": "cad9473d6172",
@@ -48,7 +49,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T14:40:16Z",
@@ -58,17 +59,18 @@
 "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd1JFSUdqMzRyaE9FQkp1Y0VkdGdoRFo3ekwyanMzNlJaVnBMS3EySThFa2o3c2dONThwd3VsZ3daNmxyclNnemx5VFQ0VVlmXzZSTXdlOHBuLW9HeHJqNGk4Yy1qU1hyZV9YYmFxYWgwcFhMd3I1bWppMFFFTWlTMzFmaXpHeXZDVlpVdUozNnduNHhCeHdNa3M2eWJXUQ?oc=5",
 "src": "Yahoo Finance",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "marketscreener.com",
 "Reuters",
 "AOL.com",
-"Investing.com"
+"Investing.com",
+"Kitco"
 ],
 "desc": "",
 "id": "32ed974d0ce8",
-"score": null,
-"read": "",
+"score": 6,
+"read": "Tells CNBC interest rates need to rise further.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -84,7 +86,7 @@
 "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORExKdlN4dC14R1I4VjA1blNHQTE5VHBINVNKN0pZaENRZk5OT3lfNWdBZDh2Q3c1SDhFMGV5OUtIaS00NDc0TVNTcmFzNlV4dGRhcVhFMGlnRnJwNWVNZHdkYWJTdDZOSEFQUDM1Y2wtUWhoTXBKaXpTY1VVOER0YkwzSFBMWkdOTTUyYTJrVdIBlAFBVV95cUxQWXBDd1pQVEV6alBsdXFaaHdzUUNtV3lPcDBEeE1pdWVUM3ZpQzVkajJsV0ZvaTQ0UG80X3VjWHhGWUZoc1FiTExfS0xrU3FSNzZVbE9nUW5BaTFONjRXRVN4Zy1sUWNibGNFZGJsS09YLVJaMW1iSXlNUkkyLVpQZkozUHRaRjFWYUlCd2ZzRzhBaEIx?oc=5",
 "src": "CNBC",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "Bloomberg",
 "qz.com",
@@ -96,8 +98,8 @@
 ],
 "desc": "",
 "id": "87bfec97ca8f",
-"score": null,
-"read": "",
+"score": 6,
+"read": "Sees 'a few more' rate hikes needed to bring inflation under control.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -136,7 +138,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T13:59:38Z",
@@ -157,7 +159,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-14T13:49:40Z",
@@ -178,7 +180,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T13:48:51Z",
@@ -188,7 +190,7 @@
 "url": "https://investinglive.com/central-banks/fed-s-musalem-economy-strong-enough-to-support-rate-hikes-core-inflation-near-3-5-and-broad/",
 "src": "investingLive central banks",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "CNBC",
 "investingLive",
@@ -197,8 +199,8 @@
 ],
 "desc": "The economy is strong, the labor market is balanced; core inflation is near 3.5% and broad based The best thing the Fed can do is bring inflation down Monetary policy is meant to tighten financial conditions Sense is that financial conditions are not restrictive now; capital markets and banks are providing a healthy amount of financing Says on CNBC that Fed still has to remove more accommodation Committed to reaching 2%; there is a big distance with where core inflation is today Moving the inflation goalpost would detract from the Fed's credibility and erode purchasing power The dot plot is a ",
 "id": "81f56d439a1f",
-"score": null,
-"read": "",
+"score": 6,
+"read": "Economy strong enough for hikes; core inflation near 3.5% and broad-based.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -214,7 +216,7 @@
 "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUk14SkZsSnBEUVc3QU5pSWkzVHlUTjVISXVweWNDLS15eld5VmMyd3BMQ0ZNR2k0LVdtOTBYOWNldFVlZllPaFpWX2NFQnVBWW8xZF9UNmVvcGhEWG5GaWlIXzVtTEItcllaa3JnUkJNWGdoXzBaS211ZEE5T1l6UzYxMDhyUGxkTE5PQ0pqVjdaS0E?oc=5",
 "src": "Breakingthenews.net",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "Bloomberg",
 "Seeking Alpha",
@@ -222,8 +224,8 @@
 ],
 "desc": "",
 "id": "30d191c7740b",
-"score": null,
-"read": "",
+"score": 6,
+"read": "Sees more rate hikes by spring as inflation stays well above target.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -250,7 +252,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-14T13:40:06Z",
@@ -271,7 +273,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T13:23:53Z",
@@ -281,17 +283,23 @@
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYTNyaEF2SnRaOXpfMHpPc01mZnp5am80YmJUdkgxUFFSeE0yMkNOUXFmQWxVMEVsNU9lNHNTV2J3TWlGWENmX0tnYmpIekdNSThxWXAxVy1UMGVxWnVjb0RqRmthYkJqUC1uMlJJTVNXcDdjT2lsVDNtOUxqdmZZMGplbWZXSEQxNGJER0l30gGTAUFVX3lxTE9VSHU0ekZiVm5yN054RXRCOTQ2empDWXBYTWU4ZWpXeklJRmZEMnVvUE5NNFQ1WDBYOENoZmZkQ2lSbDZudmltcHFxSjduT29VWGtYMkR1RjdUaEdjd1NXQ3daZ1BvZHV3TTVMQ1ZkT1RLNkU1NlJMamJFTWVpSEhSYzl4YVBlcmZWejF3YXZac1hqbw?oc=5",
 "src": "Forex Factory",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "ed93f9092de7",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 6,
+"read": "Says rates must rise further and inflation should come down; backs more hikes soon.",
+"sum": "Musalem says the Fed still has to remove accommodation and sees a few more rate hikes by spring, with core inflation near 3.5% and broad-based.",
+"pts": [
+"Economy strong and labour market balanced; strong enough to support further rate hikes.",
+"Core inflation is near 3.5% and broad-based, a big distance from the 2% target.",
+"Financial conditions are not restrictive; banks and capital markets are still financing freely.",
+"The Fed still has to remove more accommodation; sees a few more hikes by spring.",
+"Moving the inflation goalpost would hurt credibility and erode purchasing power."
+],
+"rr": "Leans on the hawkish side of the median 2027 dot (two more hikes), backing hikes in January or March. Supports pricing of further tightening in H1 2027 but Musalem does not vote in 2026 or 2027. Only news paraphrases were available.",
+"ev": "Interview, CNBC",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -302,7 +310,7 @@
 "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObnFGcGF1RWVWRHU1ZXplSzNXOXZSRUFhbXkxMzZITk80R0phS29ESW1fQlNKVW1uc1NQMmhnWklPV2dyVmFjeGRmNjZpRmZaSVIwSERXZ2VvUDAzMjc1WE5yaE5aWDhLaWRvWkxlM2lQcXBXWGZxbGZhWEt5RmpBZE0xYXUxbUR5X1lFRmJKV2RuWGJFSUJpN1hfRmNIdm5IQUpHd0NUeVBrYWl1c2h6U1RPdS1DSUhnRjdIemV3?oc=5",
 "src": "www.marketscreener.com",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
 "Reuters",
 "The Lufkin Daily News",
@@ -312,13 +320,16 @@
 ],
 "desc": "",
 "id": "075114cdc3f1",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 0,
+"read": "Remarks on AI and public trust; nothing on rates ahead of the Dec 17 decision.",
+"sum": "Bailey says AI needs public trust to turn a profit, in remarks on technology with no comment on monetary policy days before the MPC decision.",
+"pts": [
+"Argues AI firms need public trust for the technology to become profitable.",
+"No comment on inflation, the labour market or the path of Bank Rate."
+],
+"rr": "No read-across for the Dec 17 decision or the curve; nothing said on rates. Only news paraphrases were available.",
+"ev": "Remarks on AI",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -340,7 +351,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T12:39:35Z",
@@ -361,7 +372,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T12:33:07Z",
@@ -384,7 +395,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T12:08:48Z",
@@ -405,7 +416,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-14T11:20:53Z",
@@ -727,7 +738,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-13T22:57:08Z",
@@ -1349,7 +1360,8 @@
 "Fresno Bee",
 "Rock Hill Herald",
 "The Detroit News",
-"Digg"
+"Digg",
+"Yahoo Finance"
 ],
 "desc": "",
 "id": "d3e92ad27d4a",
@@ -33214,50 +33226,6 @@
 "ev": "",
 "basis": "reports",
 "drop": ""
-},
-{
-"t": "2026-10-30T16:05:05Z",
-"bank": "Fed",
-"speaker": "Barkin",
-"hl": "Fed’s Barkin favors gradual approach as inflation pressure spreads",
-"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc2liRktQYTV2RzllUDRlR004Y2FaaWVsVTItenFvNmYwcVBPYnlzazFYSklULUtISkMwSVhWMDlmNXJaYkdoSktIbTZ3bEtzZnhGTXZyVU5yWW5WWnRsVW9sRGYxQTlQeDIxZlU5Z3BrbDRxQkRjbVVtTE5FckFwVVc0UFRGU0tpdnptOUttUmdjaU1aaXV6R2Z6NVBKQjdiZGN1OXVzUWdWSlJW?oc=5",
-"src": "FXStreet",
-"tier": "comment",
-"tone": "hawk",
-"also": [
-"www.tmgm.com"
-],
-"desc": "",
-"id": "b12b3cd5dffb",
-"score": 4,
-"read": "Favors gradual hikes as inflation pressure spreads.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-10-30T16:04:05Z",
-"bank": "ECB",
-"speaker": "Lagarde",
-"hl": "Keravnos Praises Outgoing ECB President Lagarde’s Leadership",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVUFVOVlzdUs5OUozX2VrWlJyeVRwMVJIWjliOTMxSjlEY0FwMUtHbGNOcWo1dWpRNnRFOFVRZUhXbnNrUjI2MWhLenpkZ29ldzF1bmtrRVJkWXM2WDZPMlFVOTZQaGpOOWtza0lFdExiVTNWOXhpRnk3OVNTaXN6WXZrNUlvQUV2YmVWMURlX1IwMlVvZ2oyTXhDZw?oc=5",
-"src": "Cyprus Inform",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "895b95920787",
-"score": 0,
-"read": "Not a policy remark.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": "not a remark"
 }
 ]
 }
