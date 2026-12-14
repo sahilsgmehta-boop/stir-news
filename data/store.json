@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-14T15:48:52Z",
+"bank": "Fed",
+"speaker": "Cook",
+"hl": "Trump White House Holding 'Illegitimate Show Trial' to Oust Fed Governor Lisa Cook: Warren",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QRVRYaU1VeEtFLWFpX0pfNlNZZ0wxT1ZkWTRCcnoxN0NkV202b3hvOHBiUVh0QjNiVTNOeVRWRXZmMjNOeEhxNTJCWGhIUlFHR2F0UjROZHktSWt1bUU1ZGRBc09HQ0hZ?oc=5",
+"src": "Common Dreams",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "d72f94944037",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-14T15:30:52Z",
 "bank": "Fed",
 "speaker": "Cook",
@@ -9,7 +30,15 @@
 "src": "Yahoo",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Reuters",
+"AP News",
+"The Oakland Press",
+"Post Register",
+"The Tribune-Democrat",
+"The Joplin Globe",
+"The Spec"
+],
 "desc": "",
 "id": "cad9473d6172",
 "score": null,
@@ -62,7 +91,8 @@
 "Quartz",
 "MLQ.ai",
 "Seeking Alpha",
-"The Edge Malaysia"
+"The Edge Malaysia",
+"The Edge Singapore"
 ],
 "desc": "",
 "id": "87bfec97ca8f",
@@ -799,7 +829,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"Kuwait Times"
+"Kuwait Times",
+"Seeking Alpha"
 ],
 "desc": "",
 "id": "d772af9fceff",
@@ -33227,51 +33258,6 @@
 "ev": "",
 "basis": "",
 "drop": "not a remark"
-},
-{
-"t": "2026-10-30T15:50:32Z",
-"bank": "Fed",
-"speaker": "Barkin",
-"hl": "Fed's Barkin: Rate Hike Direction Clear, Pace Uncertain - News and Statistics",
-"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZmJKUlJqMDBpQ09NaWZ5cTlJdGpLWnNGYjlWYXZfdHN5X1dpb3lkRnM3cTM2eWFiWmlLdG4zOGQwc2NKVWhDZUQ1WlllSE1KY09FZ1hxLThsRGIwbkFBTGE1eVVZNWJEYmFWWTZXN3Rib1RNTlpqdkdHV3gtVXQ2YWdaV2R3MFlOVldwVWtXWXAwNU9jdm9pZjgwc05EN1FqRUFVUk5fdEphQQ?oc=5",
-"src": "IndexBox",
-"tier": "comment",
-"tone": "hawk",
-"also": [],
-"desc": "",
-"id": "85443eee0846",
-"score": 4,
-"read": "Hike direction clear, only the pace is uncertain.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-10-30T15:45:15Z",
-"bank": "ECB",
-"speaker": "Stournaras",
-"hl": "Stournaras: ‘Lagarde made doves and hawks converge’",
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGhhR2hjOEZjaG1PMmdTdkE4SDVIVm94VDh6ZXc2WV9NbFhwakMxS2dDN01Na2o1eFVhYWtxWGlBUlJpeGJna0RsVG5hdVZpQjRUcGd1cTlvLTgxckg5ZFlscmhXYUxSdGJ1VDE0NHNVVkZEMUVlZHphNElmbmpuXzFFdjJVelVDQThrM3VyNmVlLVJ1NXBpajBR?oc=5",
-"src": "eKathimerini.com",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "06782d0a8f7b",
-"score": 0,
-"read": "Comments on Lagarde bringing hawks and doves together; no rate signal.",
-"sum": "Stournaras praised Lagarde for making the Governing Council's doves and hawks converge, in remarks after her early-exit announcement.",
-"pts": [
-"Said Lagarde made doves and hawks on the Governing Council converge.",
-"Remarks focus on her legacy after the resignation news, not the rate outlook."
-],
-"rr": "No signal for December or the 2027 path. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
-"drop": ""
 }
 ]
 }
