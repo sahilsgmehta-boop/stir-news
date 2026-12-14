@@ -119,7 +119,8 @@
 "Daily Breeze",
 "Tri-City Herald",
 "Fresno Bee",
-"The Lufkin Daily News"
+"The Lufkin Daily News",
+"Colorado Hometown Weekly"
 ],
 "desc": "",
 "id": "cad9473d6172",
@@ -350,7 +351,9 @@
 "src": "NOTUS",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"ABC News - Breaking News, Latest News and Videos"
+],
 "desc": "",
 "id": "ed334f0ea214",
 "score": null,
@@ -32721,27 +32724,6 @@
 "id": "e7fceae5a65e",
 "score": 6,
 "read": "Says the October hold does not change the tightening direction.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-10-30T19:04:27Z",
-"bank": "Fed",
-"speaker": "Musalem",
-"hl": "Fed's Musalem says it's key to prevent broader spread of inflation pressure",
-"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQclZES19zU19EVktnd0s4cU1JY0VyVGNFUXdkMnpKdE5BeXJJTEtMMUs3OXI3SUpPZzY5bFlIQnViaURVM3d0VEhXMWQ1OGRtMDk0dUV6cG9LNlBHWXJaOWJXZDkwS3N0Y2IxdnNydVBGTmp1ZlVrZVduUXM5U2xWdTEzQi04TXVjV2daRUJ0Rmdzd2ROMmFHdlBJdHVaeWpxNks0TjJPMFJ6LW5Cbnp1TVU0Y1ZIWjhYaTl3TllmaTI2azA4T1Mw?oc=5",
-"src": "marketscreener.com",
-"tier": "comment",
-"tone": "hawk",
-"also": [],
-"desc": "",
-"id": "de27dc6a9e53",
-"score": 5,
-"read": "Stresses preventing inflation pressure from spreading more broadly.",
 "sum": "",
 "pts": [],
 "rr": "",
