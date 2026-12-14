@@ -1,6 +1,50 @@
 {
 "items": [
 {
+"t": "2026-12-14T14:00:00Z",
+"bank": "Fed",
+"speaker": "Cook",
+"hl": "Fed's Cook not under criminal probe, White House says before hearing to consider her firing",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3RuYW5YSzhESWlmelBTX01vVHJJeHR5ZmhGUGFtdThjR1FwVzE1VWRRYzF3ekx4VE9KSERiQWxLWndXbjFPU0c0NlB4OE5GMko4VmRweGZhMmFjaGxsQ2FEeURwOHFMWmhrWGJ1eWNURUE4NXo1QVZYcEFqdzFXbzU0LUJGUTBYamtveldSNlphUHpfV19J?oc=5",
+"src": "Politico",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "a35d8eb7eee5",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-14T13:48:51Z",
+"bank": "Fed",
+"speaker": "Musalem",
+"hl": "Fed's Musalem: Economy strong enough to support rate hikes, core inflation near 3.5% and broad",
+"url": "https://investinglive.com/central-banks/fed-s-musalem-economy-strong-enough-to-support-rate-hikes-core-inflation-near-3-5-and-broad/",
+"src": "investingLive central banks",
+"tier": "comment",
+"tone": "",
+"also": [
+"CNBC"
+],
+"desc": "The economy is strong, the labor market is balanced; core inflation is near 3.5% and broad based The best thing the Fed can do is bring inflation down Monetary policy is meant to tighten financial conditions Sense is that financial conditions are not restrictive now; capital markets and banks are providing a healthy amount of financing Says on CNBC that Fed still has to remove more accommodation Committed to reaching 2%; there is a big distance with where core inflation is today Moving the inflation goalpost would detract from the Fed's credibility and erode purchasing power The dot plot is a ",
+"id": "81f56d439a1f",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-14T13:44:00Z",
 "bank": "Fed",
 "speaker": "Musalem",
@@ -11,7 +55,8 @@
 "tone": "",
 "also": [
 "Bloomberg",
-"Seeking Alpha"
+"Seeking Alpha",
+"FXStreet"
 ],
 "desc": "",
 "id": "30d191c7740b",
@@ -78,7 +123,8 @@
 "also": [
 "Reuters",
 "The Lufkin Daily News",
-"Euronext Markets: Real-time Stock Market Data | live"
+"Euronext Markets: Real-time Stock Market Data | live",
+"WHBL News"
 ],
 "desc": "",
 "id": "075114cdc3f1",
@@ -769,7 +815,10 @@
 "Tacoma News Tribune",
 "The Olympian",
 "Fort Worth Star-Telegram",
-"Columbus Ledger-Enquirer"
+"Columbus Ledger-Enquirer",
+"Centre Daily Times",
+"Bradenton Herald",
+"San Luis Obispo Tribune"
 ],
 "desc": "",
 "id": "f528f9bf759f",
@@ -1739,7 +1788,9 @@
 "src": "Fortune",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Yahoo Finance"
+],
 "desc": "",
 "id": "ffd76e1885da",
 "score": null,
@@ -33191,27 +33242,6 @@
 "id": "cdae1483c55e",
 "score": 4,
 "read": "Backs 'gradual' rate increases.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-10-30T14:00:00Z",
-"bank": "ECB",
-"speaker": "",
-"hl": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-"url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261030~e40f864093.en.html",
-"src": "ECB press, speeches, interviews",
-"tier": "official",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "a664ad024dba",
-"score": 0,
-"read": "Non-rate Governing Council decisions; no policy signal in the headline.",
 "sum": "",
 "pts": [],
 "rr": "",
