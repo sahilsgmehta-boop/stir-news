@@ -82,7 +82,9 @@
 "The Spec",
 "WCBD News 2",
 "The Seattle Times",
-"SRN News"
+"SRN News",
+"WHEC.com",
+"WPXI"
 ],
 "desc": "",
 "id": "cad9473d6172",
@@ -140,7 +142,8 @@
 "MLQ.ai",
 "Seeking Alpha",
 "The Edge Malaysia",
-"The Edge Singapore"
+"The Edge Singapore",
+"Briefs Finance"
 ],
 "desc": "",
 "id": "87bfec97ca8f",
@@ -516,7 +519,10 @@
 "src": "Chicago Tribune",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Tulsa World",
+"Buffalo News"
+],
 "desc": "",
 "id": "61c8e539174c",
 "score": null,
