@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T12:37:00Z",
+ "built": "2026-12-15T12:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -62,20 +62,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
+   "kept": 65,
    "added": 4,
    "error": "",
    "near_misses": [
     "ECB And BOE Expected to Match Fed\u2019s Hike, But Not Its Guidance",
     "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
-    "The Fed's Money Printer Is Back In Business (NYSEARCA:SPY)",
     "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
+    "The Fed's Money Printer Is Back In Business (NYSEARCA:SPY)",
     "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
     "The Fed's Rate Hikes Are Becoming an AI Stress Test",
+    "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next",
     "What advisors should tell clients about the Fed\u2019s latest interest rate hike",
     "Ron Johnson traces inflation to government spending after Fed's latest rate hike",
-    "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next",
-    "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook"
+    "Don't bank on the Fed's interest rate forecast, market expert says"
    ]
   },
   {
@@ -84,20 +84,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 64,
-   "added": 1,
+   "kept": 57,
+   "added": 0,
    "error": "",
    "near_misses": [
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Tech outages could freeze the US economy, Fed official warns | CNN Business",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
+    "Fed policymakers express concerns about inflation path",
     "Fed raises rates by quarter percentage point, sees multiple hikes in 2027",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)"
+    "A Fed governor says he read Trump's email pushing rate cuts \u2014 and deleted it"
    ]
   },
   {
@@ -105,21 +105,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 63,
+   "fetched": 67,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "MEPs endorse Pablo Hern\u00e1ndez de Cos for European Central Bank president | Nyheter | Europaparlamentet",
     "ECB presents new euro banknotes",
     "ECB endorses de Cos to take over from Lagarde as president",
     "Who is Pablo Hern\u00e1ndez de Cos, the ECB Governing Council\u2019s Pick to Succeed Lagarde?",
     "ECB Endorses De Cos to Take Over From Lagarde as President",
-    "ECB: Governing Council raises no objections regarding the post-Lagarde era",
-    "European markets mixed ahead of ECB's policy decision (EUR:USD)",
-    "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections",
     "ECB Rate Decision: What to Expect on Dec. 17",
-    "European Parliament backs Pablo Hern\u00e1ndez de Cos as next ECB president"
+    "ECB: Governing Council raises no objections regarding the post-Lagarde era",
+    "ECB selects design for new euro banknotes",
+    "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections"
    ]
   },
   {
@@ -127,7 +127,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 25,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -136,11 +136,11 @@
     "ECB: Governing Council raises no objections regarding the post-Lagarde era",
     "ECB considers cryptographic agility to protect digital euro",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
+    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
+    "Only one more to go? Five questions for the ECB",
     "EUR/USD Price Forecast \u2014 EURUSD (1.0853) 1.1010 Upside Target on Fed Hike, CPI and ECB 2.75% Move",
     "ECB unveils new euro banknotes featuring birds and rivers",
-    "Only one more to go? Five questions for the ECB By Reuters",
     "Global bonds pause near multi-month yield lows before ECB, BoE and BoJ decisions",
-    "ECB unveils new euro banknotes",
     "ECB preview: December rate hike looks certain, should mark the end of the cycle"
    ]
   },
@@ -149,12 +149,13 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 46,
    "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
     "The Bank of England\u2019s response to the Independent Evaluation Office\u2019s evaluation of the Bank\u2019s approach to FMIs",
+    "Bank of England has no specific plans for an AI bubble pop",
     "Bank of England paper says AI's value depends on public trust",
     "3 Calls For The Bank of England's December Meeting",
     "3 calls for the Bank of England\u2019s December meeting",
@@ -162,8 +163,7 @@
     "3 calls for the Bank of England\u2019s December meeting",
     "Bank of England set to raise rates again to tackle Iran war inflation risks",
     "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
-    "Higher interest rates are not the Bank of England\u2019s fault",
-    "UK Unemployment Rises to 4.7% Ahead of BoE Rate Decision"
+    "Higher interest rates are not the Bank of England\u2019s fault"
    ]
   },
   {
@@ -211,7 +211,6 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Fed independence triumphs over Trump",
     "Ending the Fed in favour of AI is a bad idea",
     "November inflation data underpins Fed\u2019s hawkish shift",
     "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
@@ -220,7 +219,8 @@
     "Will the Fed drop any hints about the path of interest rates in 2027?",
     "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
     "BoE needs a broader range of experience on rate-setting panel, say economists",
-    "The real challenge for Hern\u00e1ndez de Cos at ECB"
+    "The real challenge for Hern\u00e1ndez de Cos at ECB",
+    "The Fed should kill calendar-based forecasting, not forward guidance"
    ]
   },
   {
