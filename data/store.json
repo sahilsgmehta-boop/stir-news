@@ -158,7 +158,9 @@
 "Toronto Star",
 "CTV News",
 "CityNews Calgary",
-"Yahoo News Canada"
+"Yahoo News Canada",
+"CBC",
+"MLQ.ai"
 ],
 "desc": "",
 "id": "382a694f3a70",
@@ -351,7 +353,8 @@
 "Idaho Statesman",
 "The Lufkin Daily News",
 "Kitco",
-"Investing.com"
+"Investing.com",
+"Yahoo Finance"
 ],
 "desc": "Comments from Williams, who is a permanent voter: 'Some further tightening' of monetary policy likely in 2027 Fed must get inflation to 2%, rate hikes will help that happen Economy is strong, labor market is solid Inflation expectations are well anchored US growth this year likely to be 2.75%-3% Disinflation in core services has stalled US economy likely to grow 2.5% in 2027 Expects inflation to ease in future, ebb to 2% in 2029 Expects to see 2.5% inflation in 2027 Sees jobless rate ebbing to 3.75% over next couple of years 'Some further tightening' of US monetary policy likely Compared with ",
 "id": "da29bc51addd",
@@ -896,6 +899,27 @@
 "ev": "",
 "basis": "",
 "drop": "not a remark"
+},
+{
+"t": "2026-12-14T21:21:34Z",
+"bank": "Fed",
+"speaker": "Bowman",
+"hl": "Fed’s Bowman Says Supervisors Are Engaging Banks on AI Risks",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xd1ZYZ0xZOW9JWjRNODdYN3NZM0ZTNnpyODd1QlFsc09rRnZvMnl1cEk3dktibGkxcVlFckQ0X1o3Y3VleTBLN1J2R0ljVWRfQWVsMHF1WGwwdVU?oc=5",
+"src": "www.tokenpost.com",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "acba6c7f00af",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
 },
 {
 "t": "2026-12-14T16:38:00Z",
