@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T13:22:00Z",
+ "built": "2026-12-15T13:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -70,11 +70,11 @@
    "id": "gn_fed2",
    "name": "Google News: Fed names",
    "kind": "news",
-   "ok": false,
+   "ok": true,
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
@@ -136,6 +136,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Fed independence triumphs over Trump",
     "Ending the Fed in favour of AI is a bad idea",
     "November inflation data underpins Fed\u2019s hawkish shift",
     "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
@@ -144,8 +145,7 @@
     "Will the Fed drop any hints about the path of interest rates in 2027?",
     "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
     "BoE needs a broader range of experience on rate-setting panel, say economists",
-    "The real challenge for Hern\u00e1ndez de Cos at ECB",
-    "The Fed should kill calendar-based forecasting, not forward guidance"
+    "The real challenge for Hern\u00e1ndez de Cos at ECB"
    ]
   },
   {
@@ -274,7 +274,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 12,
+   "kept": 13,
    "added": 0,
    "error": ""
   }
