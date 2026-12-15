@@ -32,7 +32,9 @@
 "src": "Yahoo! Finance Canada",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"BNN Bloomberg"
+],
 "desc": "",
 "id": "382a694f3a70",
 "score": null,
@@ -79,6 +81,27 @@
 ],
 "desc": "",
 "id": "e5f6cc3ceb5d",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-15T18:55:21Z",
+"bank": "Fed",
+"speaker": "Williams",
+"hl": "Fed's Williams (Voter) expects the AI buildout to continue and to be a big driver of solid growth",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYncybUQ3cTBLRGpBUWNvMTFCb3JqM1FmNGVUVG9fM2MyeWw4cG9HcEdBRjJIYlpfbkxrbHM2X2VVWHRxUHBWcVR0ZFRoNHVkUTlndXkxdTNmWmlSOUE1YWhLX0NFOW40TTE4Vm1pOWREQjJnUDdTYUU5LWN1SlpCQVBhWHlWRnl0Mjd4ZGVJYVRubEFfQ2tYMmZyQkwxVUNpMWM4UHlaX0pZQ1FoODQ0SC1JMFVtemhPOEwwLXFpcWF4QnROSmdmS3ZB?oc=5",
+"src": "Newsquawk",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "f4525cdf4cfc",
 "score": null,
 "read": "",
 "sum": "",
@@ -668,7 +691,10 @@
 "src": "Rural Radio Network",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"ABC News - Breaking News, Latest News and Videos",
+"Bloomberg.com"
+],
 "desc": "",
 "id": "c698eca19cbf",
 "score": null,
@@ -906,7 +932,8 @@
 "Yahoo Finance UK",
 "Forex Factory",
 "Rich Picks Daily",
-"Yahoo Finance"
+"Yahoo Finance",
+"Bloomberg.com"
 ],
 "desc": "",
 "id": "87bfec97ca8f",
