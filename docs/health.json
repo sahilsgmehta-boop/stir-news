@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T22:37:00Z",
+ "built": "2026-12-15T22:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,11 +60,11 @@
    "ok": true,
    "fetched": 100,
    "kept": 64,
-   "added": 3,
+   "added": 2,
    "error": "",
    "near_misses": [
-    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "New York Federal Reserve president forecasts more rate hikes in 2027",
+    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
     "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
     "The Fed\u2019s Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard",
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
+   "kept": 63,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -91,10 +91,10 @@
     "Inflation to ease, Boston Fed chief says after Maine business check-ins",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Tech outages could freeze the US economy, Fed official warns",
+    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
     "Morgan Stanley (still) says buy the dip, JPMorgan cuts its target: one Fed, two S&P 500 views",
-    "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
-    "Trump criticizes Fed rate hike, says Warsh won't challenge board"
+    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026"
    ]
   },
   {
@@ -124,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 29,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -136,9 +136,9 @@
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
     "ECB unveils new euro banknotes featuring birds and rivers",
-    "EUR/USD Price Forecast \u2014 EURUSD (1.0853) 1.1010 Upside Target on Fed Hike, CPI and ECB 2.75% Move",
     "Global bonds pause near multi-month yield lows before ECB, BoE and BoJ decisions",
-    "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%"
+    "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%",
+    "ECB unveils new euro banknote designs in first major redesign since launch"
    ]
   },
   {
@@ -168,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 48,
    "kept": 9,
    "added": 0,
    "error": "",
@@ -176,10 +176,10 @@
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
-    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
-    "\u2018Nobody likes to lose money\u2019: AI could hurt Canadian financial system if not managed properly, warns Bank of Canada",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
     "Bank of Canada Chief Urges Cash Holdings Amid Cyber Attack Risks",
+    "\u2018Nobody likes to lose money\u2019: AI could hurt Canadian financial system if not managed properly, warns Bank of Canada",
+    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
+    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
     "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- 2nd Update",
     "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed"
@@ -346,7 +346,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 14,
+   "kept": 12,
    "added": 0,
    "error": ""
   }
