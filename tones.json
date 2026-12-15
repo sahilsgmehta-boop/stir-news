@@ -15936,6 +15936,36 @@
    "why": "BoC press conference statement of Dec 9, published by BIS Dec 15",
    "at": "2026-12-15T11:49:13Z",
    "by": "claude"
+  },
+  "f29e49507ca4": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Mostly about technology outages; AI seen as inflationary now and disinflationary later, with nothing on rates.",
+   "sum": "Barkin warned that heavy reliance on technology has made the US economy fragile, and said AI investment is adding to inflation in the short term.",
+   "pts": [
+    "He is not confident the economy could get through a major technology outage.",
+    "He wants strong cyber defence and recovery at the Fed and the banks it supervises.",
+    "AI investment is inflationary for now: demand for chips, building materials and skilled trades exceeds supply.",
+    "In the medium term AI could be disinflationary by lowering the cost of living.",
+    "Data centres compete with other sectors for labour and materials but employ far fewer people than factories."
+   ],
+   "rr": "No signal for the next meetings: coverage reports nothing on the rate path. The short-term AI inflation point is a mild upside risk, offset by his medium-term disinflation view. Only news paraphrases were available.",
+   "ev": "Interview, CNN",
+   "basis": "reports",
+   "at": "2026-12-15T15:49:25Z",
+   "by": "claude"
+  },
+  "8a94b686d042": {
+   "drop": "not a remark",
+   "why": "Bloomberg commentary on Lagarde's early exit; ECB quiet period before the Dec 17 decision",
+   "at": "2026-12-15T15:49:25Z",
+   "by": "claude"
+  },
+  "e27f95ed9a8f": {
+   "drop": "not a remark",
+   "why": "FXStreet currency preview published before Macklem spoke on Dec 15",
+   "at": "2026-12-15T15:49:25Z",
+   "by": "claude"
   }
  }
 }
