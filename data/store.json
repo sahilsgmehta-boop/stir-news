@@ -132,7 +132,8 @@
 "The Globe and Mail",
 "Toronto Star",
 "CTV News",
-"CityNews Calgary"
+"CityNews Calgary",
+"Yahoo News Canada"
 ],
 "desc": "",
 "id": "382a694f3a70",
@@ -2173,7 +2174,9 @@
 "src": "Fox Business",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Yahoo Finance"
+],
 "desc": "",
 "id": "9781da81ec0a",
 "score": null,
