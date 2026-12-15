@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T14:07:00Z",
+ "built": "2026-12-15T14:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -21,6 +21,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Morning Kickstart | PPI day puts the Fed\u2019s inflation gauge in focus",
     "Gold remains trapped in a range amid hawkish Fed and Iran tensions as focus shifts to US PMIs",
     "Spain inflation cools in November but the ECB can't take much comfort just yet",
     "The central bank bonanza rolls on with BOE, ECB and BOJ up next this week"
@@ -58,11 +59,11 @@
    "id": "gn_fed",
    "name": "Google News: Fed",
    "kind": "news",
-   "ok": false,
+   "ok": true,
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -134,6 +135,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "Fed independence triumphs over Trump",
     "Ending the Fed in favour of AI is a bad idea",
     "November inflation data underpins Fed\u2019s hawkish shift",
     "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
@@ -142,8 +144,7 @@
     "Will the Fed drop any hints about the path of interest rates in 2027?",
     "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
     "BoE needs a broader range of experience on rate-setting panel, say economists",
-    "The real challenge for Hern\u00e1ndez de Cos at ECB",
-    "The Fed should kill calendar-based forecasting, not forward guidance"
+    "The real challenge for Hern\u00e1ndez de Cos at ECB"
    ]
   },
   {
@@ -272,7 +273,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 13,
+   "kept": 14,
    "added": 0,
    "error": ""
   }
