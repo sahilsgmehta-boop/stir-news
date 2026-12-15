@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T13:07:00Z",
+ "built": "2026-12-15T13:11:15Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,142 +60,71 @@
    "id": "gn_fed",
    "name": "Google News: Fed",
    "kind": "news",
-   "ok": true,
-   "fetched": 100,
-   "kept": 63,
-   "added": 4,
-   "error": "",
-   "near_misses": [
-    "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
-    "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
-    "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-    "The Fed's Money Printer Is Back In Business (NYSEARCA:SPY)",
-    "The Fed's Rate Hikes Are Becoming an AI Stress Test",
-    "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next",
-    "Ron Johnson traces inflation to government spending after Fed's latest rate hike",
-    "What advisors should tell clients about the Fed\u2019s latest interest rate hike",
-    "Don't bank on the Fed's interest rate forecast, market expert says",
-    "Atlanta Fed's Bostic ruled out of December dot plot's lower 2027 rate projection: WSJ"
-   ]
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gn_fed2",
    "name": "Google News: Fed names",
    "kind": "news",
-   "ok": true,
-   "fetched": 100,
-   "kept": 63,
-   "added": 1,
-   "error": "",
-   "near_misses": [
-    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Tech outages could freeze the US economy, Fed official warns | CNN Business",
-    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
-    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-    "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
-    "Fed policymakers express concerns about inflation path",
-    "A Fed governor says he read Trump's email pushing rate cuts \u2014 and deleted it",
-    "Fed raises rates by quarter percentage point, sees multiple hikes in 2027"
-   ]
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
-   "ok": true,
-   "fetched": 67,
-   "kept": 1,
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
-    "MEPs endorse Pablo Hern\u00e1ndez de Cos for European Central Bank president | Nyheter | Europaparlamentet",
-    "ECB presents new euro banknotes",
-    "ECB endorses de Cos to take over from Lagarde as president",
-    "Who is Pablo Hern\u00e1ndez de Cos, the ECB Governing Council\u2019s Pick to Succeed Lagarde?",
-    "ECB Endorses De Cos to Take Over From Lagarde as President",
-    "ECB Rate Decision: What to Expect on Dec. 17",
-    "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections",
-    "ECB selects design for new euro banknotes",
-    "ECB: Governing Council raises no objections regarding the post-Lagarde era"
-   ]
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
-   "ok": true,
-   "fetched": 23,
+   "ok": false,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
-    "ECB considers cryptographic agility to protect digital euro",
-    "ECB: Governing Council raises no objections regarding the post-Lagarde era",
-    "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
-    "ECB unveils new euro banknotes featuring birds and rivers",
-    "Only one more to go? Five questions for the ECB",
-    "Global bonds pause near multi-month yield lows before ECB, BoE and BoJ decisions",
-    "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%",
-    "ECB preview: December rate hike looks certain, should mark the end of the cycle"
-   ]
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
-   "ok": true,
-   "fetched": 48,
-   "kept": 7,
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "The Bank of England\u2019s response to the Independent Evaluation Office\u2019s evaluation of the Bank\u2019s approach to FMIs",
-    "Bank of England has no specific plans for an AI bubble pop",
-    "Bank of England paper says AI's value depends on public trust",
-    "3 calls for the Bank of England\u2019s December meeting",
-    "3 Calls For The Bank of England's December Meeting",
-    "3 calls for the Bank of England\u2019s December meeting",
-    "Here\u2019s how many Bank of England moves are expected in 2027",
-    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
-    "Bank of England set to raise rates again to tackle Iran war inflation risks",
-    "Higher interest rates are not the Bank of England\u2019s fault"
-   ]
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
-   "ok": true,
-   "fetched": 42,
-   "kept": 1,
-   "added": 1,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say",
-    "BOC Likely to Raise Neutral Rate Estimate in April, CIBC Says",
-    "National home sales fell 4.4 per cent in November after first Bank of Canada rate hike",
-    "Is the Bank of Canada on Hold Now?",
-    "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
-    "Bank of Canada's new forecasting model tilts policy toward rate hikes",
-    "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
-    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
-    "November inflation drop likely to move BoC to sidelines, but cost pressures remain, economists say"
-   ]
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gn_snb",
    "name": "Google News: SNB",
    "kind": "news",
-   "ok": true,
+   "ok": false,
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "ft_cb",
@@ -207,7 +136,6 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Fed independence triumphs over Trump",
     "Ending the Fed in favour of AI is a bad idea",
     "November inflation data underpins Fed\u2019s hawkish shift",
     "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
@@ -216,7 +144,8 @@
     "Will the Fed drop any hints about the path of interest rates in 2027?",
     "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
     "BoE needs a broader range of experience on rate-setting panel, say economists",
-    "The real challenge for Hern\u00e1ndez de Cos at ECB"
+    "The real challenge for Hern\u00e1ndez de Cos at ECB",
+    "The Fed should kill calendar-based forecasting, not forward guidance"
    ]
   },
   {
