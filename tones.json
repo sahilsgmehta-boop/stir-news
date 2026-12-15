@@ -15966,6 +15966,179 @@
    "why": "FXStreet currency preview published before Macklem spoke on Dec 15",
    "at": "2026-12-15T15:49:25Z",
    "by": "claude"
+  },
+  "c698eca19cbf": {
+   "drop": "not a remark",
+   "why": "White House hearing on removing Cook, not her policy remarks",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "6a2206ef4805": {
+   "drop": "not a remark",
+   "why": "Political story about the hearing on Cook, not her remarks",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "ce76a9597437": {
+   "drop": "not a remark",
+   "why": "Analyst commentary on the Dec 9 hike; no policymaker speaking",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "c5f7c75ba08e": {
+   "drop": "recap",
+   "why": "Kashkari CBS interview of Dec 13, republished Dec 15",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "e2fe385b5573": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Expects some further tightening in 2027 with inflation risks tilted up, though timing is left to data.",
+   "sum": "Williams said some further tightening will likely be appropriate in 2027 because inflation is much too high, but the timing depends on the data.",
+   "pts": [
+    "Inflation is about 3.75%, with risks tilted to the upside; core services disinflation has stalled.",
+    "Sees inflation at about 2.5% in 2027 and 2.25% in 2028, reaching 2% only in 2029.",
+    "Called AI-related price pressure a persistent driver of inflation; new tariffs will add to goods prices over the next year or so.",
+    "Labour market is solid and improving; sees unemployment falling from 4% to 3.75% over two years.",
+    "Sees growth of 2.75-3% this year and about 2.5% in 2027, with inflation expectations well anchored.",
+    "Afterwards he said data, not the meeting calendar, will drive policy, and that now is not the time for forward guidance."
+   ],
+   "rr": "Supports pricing of more hikes in 2027, in line with the two in the median December dot, and leans against early cuts. Gives no signal for January, so the timing of the next move stays tied to the data. The speech text was read in full; the comments afterwards come from news reports.",
+   "ev": "Speech, GIC College of Central Bankers Symposium, New York",
+   "basis": "verbatim",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "67277447c302": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Points to more hikes and names AI as a persistent source of inflation pressure.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "da29bc51addd": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Some further tightening likely in 2027, with core services disinflation stalled and 2% inflation only in 2029.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "272c46316dc5": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Says more hikes are likely needed to bring inflation down.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "30708e9273e2": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Signals further hikes in 2027, without giving a number or timing.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "cc3581560642": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Baseline outlook assumes further tightening next year.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "f4525cdf4cfc": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "AI buildout seen driving solid growth; mildly supportive of higher rates, no direct signal.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "95d46f373897": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Declines to give forward guidance; policy will respond to the data.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "e5f6cc3ceb5d": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Tariffs have complicated the return to 2% inflation; no new rate signal.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "a8c9c381f1d6": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Still expects hikes, but data rather than the calendar will decide when.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "9e33cc6df7dd": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Signals more hikes may be needed next year as inflation stays stubborn.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "6970b1430464": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Speech on AI and financial stability; no signal on the policy rate found in reports.",
+   "sum": "Macklem warned that debt-funded AI investment could turn a tech correction into a wider financial shock, but gave no reported signal on rates.",
+   "pts": [
+    "AI projects rely increasingly on debt and long-term commitments, raising the risk of leverage on leverage.",
+    "A sharper AI correction could spread well beyond tech stocks, although some repricing can be healthy.",
+    "Canadian banks' direct exposure to AI is modest but growing quickly.",
+    "AI makes cyberattacks faster and cheaper; the Bank is working with OSFI and the banks on resilience.",
+    "AI is not having a major impact on inflation, and economy-wide productivity gains are not yet visible."
+   ],
+   "rr": "Little for the January meeting: the remarks were about financial stability, and AI is not seen as a major inflation driver. The December 9 message of a well-placed policy rate stands. Only news paraphrases were available.",
+   "ev": "Speech, Greater Vancouver Board of Trade",
+   "basis": "reports",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "800c56cbbde5": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Summary of the AI financial stability speech; no rate signal.",
+   "lead": "6970b1430464",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "e388e82e31ae": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Warns AI leverage could amplify a tech correction; says AI is not a major inflation driver.",
+   "lead": "6970b1430464",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "382a694f3a70": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "AI cyber and financial stability risks; nothing on rates.",
+   "lead": "6970b1430464",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
+  },
+  "7b061bc7310c": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "AI selloff could tighten credit: a downside risk, not a rate signal.",
+   "lead": "6970b1430464",
+   "at": "2026-12-15T20:54:56Z",
+   "by": "claude"
   }
  }
 }
