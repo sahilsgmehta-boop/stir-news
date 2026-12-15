@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-15T20:21:22Z",
+"bank": "BoC",
+"speaker": "Macklem",
+"hl": "AI selloff could tighten credit, Macklem warns",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR2hGanhrTFZMQXhpWExnTE1IZXYzdk5TWGNwVVNOek1BWktPbjJQWEhxT1lVZDFKSFgwLTBybUJCNElhU2lKcHhvNWczUmg5Y0dnSUI1UUVpYVE5anFpem1MUGs1X3BUNDF5bFZXREhzVW9KNWROcGhUcTgybGd5NTI4OWc4QVd5R3FEbTFXQnpYdGxpTlFpRm5rVmY2SmVEUm9aLUVBT2Y?oc=5",
+"src": "Canadian Mortgage Trends",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "7b061bc7310c",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-15T20:04:01Z",
 "bank": "Fed",
 "speaker": "Williams",
@@ -9,7 +30,9 @@
 "src": "StreetInsider",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Yahoo Finance"
+],
 "desc": "",
 "id": "a8c9c381f1d6",
 "score": null,
@@ -54,7 +77,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"BNN Bloomberg"
+"BNN Bloomberg",
+"National Newswatch"
 ],
 "desc": "",
 "id": "382a694f3a70",
@@ -956,7 +980,8 @@
 "Forex Factory",
 "Rich Picks Daily",
 "Yahoo Finance",
-"Bloomberg.com"
+"Bloomberg.com",
+"Yahoo Finance Singapore"
 ],
 "desc": "",
 "id": "87bfec97ca8f",

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T20:07:01Z",
+ "built": "2026-12-15T20:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,19 +61,19 @@
    "ok": true,
    "fetched": 100,
    "kept": 67,
-   "added": 4,
+   "added": 3,
    "error": "",
    "near_misses": [
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
-    "The Fed's Money Printer Is Back In Business (NYSEARCA:SPY)",
     "The Fed\u2019s Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard",
+    "The Fed's Money Printer Is Back In Business (NYSEARCA:SPY)",
     "US Dollar: What the Fed's 2027 dot plot means for the Greenback's 21-month record high",
     "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
-    "The Fed's Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard",
     "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
     "The Fed's Rate Hikes Are Becoming an AI Stress Test",
-    "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next"
+    "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next",
+    "Atlanta Fed's Bostic ruled out of December dot plot's lower 2027 rate projection: WSJ"
    ]
   },
   {
@@ -81,17 +81,29 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 62,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
+    "Inflation to ease, Boston Fed chief says after Maine business check-ins",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Tech outages could freeze the US economy, Fed official warns",
+    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
+    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+    "Tech outages could freeze the US economy, Fed official warns",
+    "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
+    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 78,
+   "fetched": 79,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -99,13 +111,13 @@
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
     "MEPs endorse Pablo Hern\u00e1ndez de Cos for European Central Bank president",
-    "ECB presents new euro banknotes",
     "European Parliament backs Spain\u2019s Pablo Hern\u00e1ndez de Cos as ECB president",
     "De Cos Backed by European Parliament to Become ECB President",
     "Who is Pablo Hern\u00e1ndez de Cos, the ECB Governing Council\u2019s Pick to Succeed Lagarde?",
-    "ECB selects design for new euro banknotes",
     "ECB Endorses De Cos to Take Over From Lagarde as President",
-    "ECB endorses de Cos to take over from Lagarde as president"
+    "ECB selects design for new euro banknotes",
+    "ECB endorses de Cos to take over from Lagarde as president",
+    "European Parliament backs de Cos as next ECB president"
    ]
   },
   {
@@ -118,15 +130,15 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
-    "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
     "ECB considers cryptographic agility to protect digital euro",
     "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
-    "ECB unveils new euro banknotes featuring birds and rivers",
     "ECB: Governing Council raises no objections regarding the post-Lagarde era",
-    "Global bonds pause near multi-month yield lows before ECB, BoE and BoJ decisions",
+    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
+    "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
+    "ECB unveils new euro banknotes featuring birds and rivers",
     "Only one more to go? Five questions for the ECB By Reuters",
+    "Global bonds pause near multi-month yield lows before ECB, BoE and BoJ decisions",
     "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%"
    ]
   },
@@ -140,11 +152,11 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "The Bank of England\u2019s response to the Independent Evaluation Office\u2019s evaluation of the Bank\u2019s approach to FMIs",
     "Bank of England has no specific plans for an AI bubble pop",
+    "The Bank of England\u2019s response to the Independent Evaluation Office\u2019s evaluation of the Bank\u2019s approach to FMIs",
     "Bank of England paper says AI's value depends on public trust",
-    "MPR preview: Bank of England\u2019s December meeting",
     "3 calls for the Bank of England\u2019s December meeting",
+    "MPR preview: Bank of England\u2019s December meeting",
     "3 Calls For The Bank of England's December Meeting",
     "3 calls for the Bank of England\u2019s December meeting",
     "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
@@ -157,17 +169,17 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 37,
    "kept": 4,
-   "added": 0,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
-    "Bank of Canada Governor Tiff Macklem Speaks in Vancouver",
     "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed",
+    "Bank of Canada Governor Tiff Macklem Speaks in Vancouver",
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
     "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say",
-    "Canadian Dollar Weakens as Cooling Inflation Lowers Expectations of Bank of Canada Hikes, Commerzbank Says",
+    "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
     "BOC Likely to Raise Neutral Rate Estimate in April, CIBC Says",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
     "Is the Bank of Canada on Hold Now?",
@@ -335,7 +347,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 14,
+   "kept": 12,
    "added": 0,
    "error": ""
   }
