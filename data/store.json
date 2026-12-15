@@ -120,6 +120,27 @@
 "drop": ""
 },
 {
+"t": "2026-12-15T20:00:37Z",
+"bank": "Fed",
+"speaker": "Williams",
+"hl": "Fed's Williams: Data that drove Fed to hike last week was crystal clear",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcTNWR0t1WUtKYVU2WHdlQzFMN2lwYmlJMDRicndoMmdaUElTNTZlZ0pQQ1FyRWgtN3MxaktEaTdsVkVwUWZyMzRyMlZNOGFFbFdpZk53NV9hYXhQWl9FWnhZNS1jZlhKM0lQaUJ4UEFEek1rTm82SnNGbmdXbnM3U1JUbGxaWE82Y1Rv0gGQAUFVX3lxTE9PdUZDVHYyMWR0Q3VBX2lhUm9DUTktRzd4X2xPcWRvOXJYOFR3VDJTWEF6dGdtaVQ2T2VRSGV4M2J5VXpSY0x3bkJDNUtHN3JrTEdmZmNBRkdaY25MVmh5LTlzNU81MHhvdmdybl9RSkNpSU5lX2ZNQzNtMGo2bmxEbUpyYUdqazJ1ZEJBUFpjdA?oc=5",
+"src": "Forex Factory",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "2a8c3ac1d2d7",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-15T19:27:00Z",
 "bank": "Fed",
 "speaker": "Cook",
@@ -271,7 +292,8 @@
 "tier": "comment",
 "tone": "hawk",
 "also": [
-"CNBC"
+"CNBC",
+"PrimeXBT"
 ],
 "desc": "",
 "id": "cc3581560642",
@@ -397,7 +419,9 @@
 "src": "Bloomberg.com",
 "tier": "comment",
 "tone": "hawk",
-"also": [],
+"also": [
+"Bloomberg"
+],
 "desc": "",
 "id": "e2fe385b5573",
 "score": 4,
