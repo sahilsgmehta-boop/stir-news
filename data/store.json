@@ -19,7 +19,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-15T12:00:01Z",
@@ -40,7 +40,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-15T11:55:00Z",
@@ -50,17 +50,23 @@
 "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZUlJU1Nua2NEM1NmMG9RWGpoMW10aXc1Y0diYjVCLUdGQl9mVEIxSEpxTDVPYlE1Tnc2NnpHS2pEVXo4eldZVkN3SnRGSVNENzk5MncyOWtzVXpPYk96R2NWQ0R2MFFfNGVIXy1GRFQwbXh0dUJ0eC1qcFhnYm1RV3h6T290VkZqVGx5VDhYSE5CcVVnb2otbFdHMFliU2U4ci1XRWY5N2ZnYUxnZWl1V0FpbXg5M01zeU9NRmF6TUhZaVMtX191aWdMWmJoQ0NlbHR2Tk5qTFl4WFpxekdZa19oVjdESldoSzFCelB5VFVNbGJ5YTJGMTVR?oc=5",
 "src": "Stocktwits",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "f29e49507ca4",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 0,
+"read": "Mostly about technology outages; AI seen as inflationary now and disinflationary later, with nothing on rates.",
+"sum": "Barkin warned that heavy reliance on technology has made the US economy fragile, and said AI investment is adding to inflation in the short term.",
+"pts": [
+"He is not confident the economy could get through a major technology outage.",
+"He wants strong cyber defence and recovery at the Fed and the banks it supervises.",
+"AI investment is inflationary for now: demand for chips, building materials and skilled trades exceeds supply.",
+"In the medium term AI could be disinflationary by lowering the cost of living.",
+"Data centres compete with other sectors for labour and materials but employ far fewer people than factories."
+],
+"rr": "No signal for the next meetings: coverage reports nothing on the rate path. The short-term AI inflation point is a mild upside risk, offset by his medium-term disinflation view. Only news paraphrases were available.",
+"ev": "Interview, CNN",
+"basis": "reports",
 "drop": ""
 },
 {

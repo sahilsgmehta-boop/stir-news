@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T15:37:00Z",
+ "built": "2026-12-15T15:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,11 +59,11 @@
    "id": "gn_fed",
    "name": "Google News: Fed",
    "kind": "news",
-   "ok": true,
+   "ok": false,
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gn_fed2",
