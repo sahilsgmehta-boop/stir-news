@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T09:22:00Z",
+ "built": "2026-12-15T09:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,8 +61,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 65,
-   "added": 5,
+   "kept": 61,
+   "added": 4,
    "error": "",
    "near_misses": [
     "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
@@ -70,11 +70,11 @@
     "The Fed's Rate Hikes Are Becoming an AI Stress Test",
     "Ron Johnson traces inflation to government spending after Fed's latest rate hike",
     "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook",
-    "What advisors should tell clients about the Fed\u2019s latest interest rate hike",
     "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next",
+    "What advisors should tell clients about the Fed\u2019s latest interest rate hike",
+    "Trump-Installed Fed Chair Defies the President After Desperate Demand to Lower Rates",
     "Don't bank on the Fed's interest rate forecast, market expert says",
-    "Money Monday: What the Fed\u2019s higher interest rate means for your money?",
-    "Trump-Installed Fed Chair Defies the President After Desperate Demand to Lower Rates"
+    "Money Monday: What the Fed\u2019s higher interest rate means for your money?"
    ]
   },
   {
@@ -87,16 +87,16 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
     "Fed raises rates by quarter percentage point, sees multiple hikes in 2027",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "A Fed governor says he read Trump's email pushing rate cuts \u2014 and deleted it",
+    "Trump Says Warsh Doesn\u2019t Want to Take on Fed Board on Rates (3)",
     "Kevin Warsh Just Said the Fed \"Will Deliver Price Stability\" -- That Could Be Bad News for Wall Street",
-    "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates"
+    "A Fed governor says he read Trump's email pushing rate cuts \u2014 and deleted it",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent"
    ]
   },
   {
@@ -104,29 +104,17 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 54,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "ECB Endorses De Cos to Take Over From Lagarde as President",
-    "ECB selects design for new euro banknotes",
-    "ECB presents new euro banknotes",
-    "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections",
-    "ECB: Governing Council raises no objections regarding the post-Lagarde era",
-    "ECB Rate Decision: What to Expect on Dec. 17",
-    "ECB Picks Bird-and-River Design for New Euro-Area Banknotes",
-    "European markets mixed ahead of ECB's policy decision (EUR:USD)",
-    "ECB clears Pablo Hern\u00e1ndez de Cos to succeed Lagarde in February 2027",
-    "ECB's Governing Council Says No Objection to New President, Two Executive Board Members"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 30,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -136,11 +124,11 @@
     "ECB considers cryptographic agility to protect digital euro",
     "Only one more to go? Five questions for the ECB By Reuters",
     "ECB Set to Raise Rates Again, Dashing Hopes for Cheaper Loans",
-    "ECB expected to raise deposit rate to 2.75% next Thursday, its third hike in 2026",
     "EUR/USD Price Forecast \u2014 EURUSD (1.0853) 1.1010 Upside Target on Fed Hike, CPI and ECB 2.75% Move",
     "ECB unveils new euro banknotes featuring birds and rivers",
     "Global bonds pause near multi-month yield lows before ECB, BoE and BoJ decisions",
-    "ECB unveils new euro banknotes"
+    "ECB unveils new euro banknotes",
+    "ECB preview: December rate hike looks certain, should mark the end of the cycle"
    ]
   },
   {
@@ -148,7 +136,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
+   "fetched": 40,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -161,8 +149,8 @@
     "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
     "Bank of England set to raise rates again to tackle Iran war inflation risks",
     "Higher interest rates are not the Bank of England\u2019s fault",
-    "Will the Bank of England Raise Rates? How the MPC Voted",
-    "Sterling Dips as Bank of England Rate Decision Looms | Finance News"
+    "Sterling Dips as Bank of England Rate Decision Looms | Finance News",
+    "UK unemployment rises ahead of Bank of England rate call"
    ]
   },
   {
@@ -182,7 +170,8 @@
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
     "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
     "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
-    "November inflation drop likely to move BoC to sidelines, but cost pressures remain, economists say"
+    "November inflation drop likely to move BoC to sidelines, but cost pressures remain, economists say",
+    "Canadian Dollar underperforms as softer inflation strengthens case for BoC pause"
    ]
   },
   {
@@ -346,7 +335,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 14,
+   "kept": 13,
    "added": 1,
    "error": ""
   }
