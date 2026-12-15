@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T12:07:00Z",
+ "built": "2026-12-15T12:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -62,19 +62,19 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 66,
+   "kept": 65,
    "added": 4,
    "error": "",
    "near_misses": [
-    "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
     "ECB And BOE Expected to Match Fed\u2019s Hike, But Not Its Guidance",
+    "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
+    "The Fed's Money Printer Is Back In Business (NYSEARCA:SPY)",
+    "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
     "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
     "The Fed's Rate Hikes Are Becoming an AI Stress Test",
-    "The Fed's Money Printer Is Back In Business (NYSEARCA:SPY)",
     "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next",
-    "Ron Johnson traces inflation to government spending after Fed's latest rate hike",
     "What advisors should tell clients about the Fed\u2019s latest interest rate hike",
-    "Don't bank on the Fed's interest rate forecast, market expert says",
+    "Ron Johnson traces inflation to government spending after Fed's latest rate hike",
     "White House says there is no active criminal investigation of Federal Reserve governor Lisa Cook"
    ]
   },
@@ -85,7 +85,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 64,
-   "added": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
@@ -105,21 +105,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 59,
+   "fetched": 62,
    "kept": 1,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
+    "MEPs endorse Pablo Hern\u00e1ndez de Cos for European Central Bank president | Nyheter | Europaparlamentet",
     "ECB presents new euro banknotes",
     "ECB endorses de Cos to take over from Lagarde as president",
     "Who is Pablo Hern\u00e1ndez de Cos, the ECB Governing Council\u2019s Pick to Succeed Lagarde?",
     "ECB Endorses De Cos to Take Over From Lagarde as President",
+    "European Parliament backs Pablo Hern\u00e1ndez de Cos as next ECB president",
     "ECB: Governing Council raises no objections regarding the post-Lagarde era",
-    "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections",
     "ECB Rate Decision: What to Expect on Dec. 17",
-    "European markets mixed ahead of ECB's policy decision (EUR:USD)",
-    "ECB Picks Bird-and-River Design for New Euro-Area Banknotes",
-    "ECB clears Pablo Hern\u00e1ndez de Cos to succeed Lagarde in February 2027"
+    "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections",
+    "European markets mixed ahead of ECB's policy decision (EUR:USD)"
    ]
   },
   {
@@ -127,7 +127,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 26,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -149,11 +149,12 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 45,
    "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
+    "The Bank of England\u2019s response to the Independent Evaluation Office\u2019s evaluation of the Bank\u2019s approach to FMIs",
     "Bank of England paper says AI's value depends on public trust",
     "3 Calls For The Bank of England's December Meeting",
     "3 calls for the Bank of England\u2019s December meeting",
@@ -162,8 +163,7 @@
     "Bank of England set to raise rates again to tackle Iran war inflation risks",
     "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
     "Higher interest rates are not the Bank of England\u2019s fault",
-    "UK Unemployment Rises to 4.7% Ahead of BoE Rate Decision",
-    "Sterling Dips as Bank of England Rate Decision Looms | Finance News"
+    "Will the Bank of England Raise Rates? How the MPC Voted"
    ]
   },
   {
@@ -171,13 +171,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 45,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "BOC Likely to Raise Neutral Rate Estimate in April, CIBC Says",
     "Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say",
+    "BOC Likely to Raise Neutral Rate Estimate in April, CIBC Says",
     "National home sales fell 4.4 per cent in November after first Bank of Canada rate hike",
     "Is the Bank of Canada on Hold Now?",
     "Week Ahead: BOE, BOJ and ECB Meetings; G20 Summit; Canada, Japan, U.K. and India CPIs; U.S. and China Activity Data; U.K. and Australia Jobs Data",
@@ -349,7 +349,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 13,
+   "kept": 14,
    "added": 0,
    "error": ""
   }
