@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T02:22:00Z",
+ "built": "2026-12-15T02:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 69,
-   "added": 5,
+   "added": 4,
    "error": "",
    "near_misses": [
     "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -112,10 +112,10 @@
     "ECB presents new euro banknotes",
     "ECB: Governing Council raises no objections regarding the post-Lagarde era",
     "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections",
-    "ECB Rate Decision: What to Expect on Dec. 17",
     "European markets mixed ahead of ECB's policy decision (EUR:USD)",
-    "ECB clears Pablo Hern\u00e1ndez de Cos to succeed Lagarde in February 2027",
+    "ECB Rate Decision: What to Expect on Dec. 17",
     "ECB Picks Bird-and-River Design for New Euro-Area Banknotes",
+    "ECB clears Pablo Hern\u00e1ndez de Cos to succeed Lagarde in February 2027",
     "ECB's Governing Council Says No Objection to New President, Two Executive Board Members"
    ]
   },
@@ -153,14 +153,14 @@
    "near_misses": [
     "3 calls for the Bank of England\u2019s December meeting",
     "3 Calls For The Bank of England's December Meeting",
-    "Here\u2019s how many Bank of England moves are expected in 2027",
     "3 calls for the Bank of England\u2019s December meeting",
+    "Here\u2019s how many Bank of England moves are expected in 2027",
     "Bank of England set to raise rates again to tackle Iran war inflation risks",
-    "Higher interest rates are not the Bank of England\u2019s fault",
     "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
-    "Sterling Dips as Bank of England Rate Decision Looms | Finance News",
+    "Higher interest rates are not the Bank of England\u2019s fault",
     "Will the Bank of England Raise Rates? How the MPC Voted",
-    "Bank of England set to hike interest rates in knife-edge vote"
+    "Sterling Dips as Bank of England Rate Decision Looms | Finance News",
+    "Sterling under pressure as Bank of England decision looms: Sterling Update"
    ]
   },
   {
@@ -168,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -345,7 +345,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 17,
+   "kept": 16,
    "added": 0,
    "error": ""
   }
