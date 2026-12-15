@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-15T23:44:44Z",
+"bank": "BoC",
+"speaker": "Macklem",
+"hl": "BoC's Macklem: Economy has been more resilient than expected",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVExNkFXcGducy1pVHljWXhBbGVTYWN3X05Ca2hZMmgweG85ajJ3UGZ4d2FCMm8xQ1BrcXJiaFBtSWxLQzJhOTBCZVlDYjdOeDVNNF9zbTRiOU9ZcVJ5M1ZqYTNmV2pwb2l1bmFiU3FjaXhLVG84U195ZjZzMlE2UGtlOG9PLWU5MW9WVUNzaVNOOFFNd3NUMHBxZG4wUkJfNmpr?oc=5",
+"src": "FXStreet",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "fa7771d8b073",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-15T22:59:00Z",
 "bank": "Fed",
 "speaker": "Kashkari",
@@ -181,7 +202,8 @@
 "CityNews Calgary",
 "Yahoo News Canada",
 "CBC",
-"MLQ.ai"
+"MLQ.ai",
+"thecanadianpressnews.ca"
 ],
 "desc": "",
 "id": "382a694f3a70",
@@ -1619,7 +1641,8 @@
 "tone": "",
 "also": [
 "Tulsa World",
-"Buffalo News"
+"Buffalo News",
+"Orlando Sentinel"
 ],
 "desc": "",
 "id": "61c8e539174c",
