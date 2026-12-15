@@ -2153,8 +2153,10 @@
 "src": "Federal Reserve speeches",
 "tier": "official",
 "tone": "hawk",
-"also": [],
-"desc": "Speech At the New York Association for Business Economics, New York, New York",
+"also": [
+"BIS central bankers' speeches"
+],
+"desc": "Speech by Ms Lisa D Cook, Member of the Board of Governors of the Federal Reserve System, at the New York Association for Business Economics, New York City, 11 December 2026.",
 "id": "6256d5536e71",
 "score": 5,
 "read": "Cook's NYABE appearance: financial system resilient, but tightening so far is not enough.",
