@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T07:08:44Z",
+ "built": "2026-12-16T11:13:15Z",
  "corra": {
   "2026-03-30": 2.27,
   "2026-03-31": 2.27,
@@ -1094,7 +1094,8 @@
   "2026-12-08": 3.9856,
   "2026-12-09": 3.9856,
   "2026-12-10": 3.9857,
-  "2026-12-11": 3.9863
+  "2026-12-11": 3.9863,
+  "2026-12-14": 3.9862
  },
  "status": {
   "corra": "ok, 135 fixings, latest 2026-12-14",
@@ -1102,6 +1103,6 @@
   "estr": "ok, 142 fixings, latest 2026-12-15",
   "saron": "ok, 140 fixings, latest 2026-12-11 via snb:snbgwdzid (2dp; SIX failed: hsrron.csv: no rows [<!doctype html><html lang=\"en\"><head><meta http-equiv=\"Content-Security-Policy\" content=\" default-src 'self'; script-src 'self' https://code.jquery.com https://cdn.cookielaw.org https://www.google.com]; h_saron.csv: no rows [<!doctype html><html lang=\"en\"><head><meta http-equiv=\"Content-Security-Policy\" content=\" default-src 'self'; script-src 'self' https://code.jquery.com https://cdn.cookielaw.org https://www.google.com]; saron.csv: no rows [<!doctype html><html lang=\"en\"><head><meta http-equiv=\"Content-Security-Policy\" content=\" default-src 'self'; script-src 'self' https://code.jquery.com https://cdn.cookielaw.org https://www.google.com]; links seen: )",
   "sofr": "ok, 135 fixings, latest 2026-12-14",
-  "sonia": "FAILED (HTTP Error 500: Internal Server Error), kept 180 stored"
+  "sonia": "ok, 140 fixings, latest 2026-12-14"
  }
 }
