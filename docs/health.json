@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T00:37:01Z",
+ "built": "2026-12-16T00:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 64,
+   "kept": 65,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -80,20 +80,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 65,
-   "added": 0,
+   "kept": 64,
+   "added": 1,
    "error": "",
    "near_misses": [
     "New York Federal Reserve president forecasts more rate hikes in 2027",
     "NY Fed president says more tightening needed to curb inflation",
-    "Inflation to ease, Boston Fed chief says after Maine business check-ins",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
+    "Inflation to ease, Boston Fed chief says after Maine business check-ins",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Tech outages could freeze the US economy, Fed official warns",
     "Morgan Stanley (still) says buy the dip, JPMorgan cuts its target: one Fed, two S&P 500 views",
-    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "Tech outages could freeze the US economy, Fed official warns",
-    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says"
+    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
+    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026"
    ]
   },
   {
@@ -101,10 +101,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 83,
+   "kept": 1,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
+    "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
+    "ECB presents new euro banknotes",
+    "ECB selects design for new euro banknotes",
+    "EU Parliament backs Hern\u00e1ndez de Cos to lead ECB, replacing Lagarde in 2027",
+    "De Cos Backed by European Parliament to Become ECB President",
+    "European Parliament backs Spain\u2019s Pablo Hern\u00e1ndez de Cos as ECB president",
+    "MEPs endorse Pablo Hern\u00e1ndez de Cos for European Central Bank president",
+    "ECB Endorses De Cos to Take Over From Lagarde as President",
+    "Who is Pablo Hern\u00e1ndez de Cos, the ECB Governing Council\u2019s Pick to Succeed Lagarde?"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -122,9 +134,9 @@
     "Only one more to go? Five questions for the ECB",
     "ECB considers cryptographic agility to protect digital euro",
     "ECB unveils new euro banknotes featuring birds and rivers",
-    "ECB: Governing Council raises no objections regarding the post-Lagarde era",
     "EUR/USD Price Forecast \u2014 EURUSD (1.0853) 1.1010 Upside Target on Fed Hike, CPI and ECB 2.75% Move",
     "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
+    "ECB: Governing Council raises no objections regarding the post-Lagarde era",
     "Global bonds pause near multi-month yield lows before ECB, BoE and BoJ decisions"
    ]
   },
@@ -155,7 +167,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 52,
+   "fetched": 53,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -167,8 +179,8 @@
     "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "\u2018Nobody likes to lose money\u2019: AI could hurt Canadian financial system if not managed properly, warns Bank of Canada",
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update",
     "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed",
+    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update",
     "Falling gas prices ease inflation risks, but pressures remain: Macklem"
    ]
   },
