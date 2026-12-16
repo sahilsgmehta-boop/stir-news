@@ -16139,6 +16139,114 @@
    "lead": "6970b1430464",
    "at": "2026-12-15T20:54:56Z",
    "by": "claude"
+  },
+  "575e2f8e115a": {
+   "drop": "recap",
+   "why": "Lone TokenPost item; Warsh's last rate remarks found are the Dec 9 press conference",
+   "at": "2026-12-16T06:50:04Z",
+   "by": "claude"
+  },
+  "31c1ae6b16ac": {
+   "drop": "recap",
+   "why": "Warsh's remark about the Trump email was made Dec 9, reported again Dec 15",
+   "at": "2026-12-16T06:50:04Z",
+   "by": "claude"
+  },
+  "e82a224ae9e5": {
+   "drop": "not a remark",
+   "why": "XRP feature using a ChatGPT reply to Kashkari, not his own words that day",
+   "at": "2026-12-16T06:50:04Z",
+   "by": "claude"
+  },
+  "15ab1c9f8227": {
+   "drop": "not a remark",
+   "why": "Political story on the panel weighing Cook's removal, not her remarks",
+   "at": "2026-12-16T06:50:04Z",
+   "by": "claude"
+  },
+  "2a8c3ac1d2d7": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Defends the December hike as clearly justified by the data; adds nothing on the next move.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-16T06:50:04Z",
+   "by": "claude"
+  },
+  "1420e50916a2": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Further rate increases likely as inflation stays high; repeats his speech message.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-16T06:50:04Z",
+   "by": "claude"
+  },
+  "e7128e8e151f": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Repeats that more tightening is likely needed in 2027; no January signal.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-16T06:50:04Z",
+   "by": "claude"
+  },
+  "e1eef3c2f03f": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "More tightening likely in 2027, with AI-driven price pressure delaying 2% inflation until 2029.",
+   "lead": "e2fe385b5573",
+   "at": "2026-12-16T06:50:04Z",
+   "by": "claude"
+  },
+  "acba6c7f00af": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Supervision testimony on AI and cyber risk; nothing on rates or the economy.",
+   "sum": "Bowman told the Senate that Fed supervisors are engaging banks and their service providers on frontier AI, agentic tools and related cyber threats; she did not address monetary policy.",
+   "pts": [
+    "The Fed is discussing frontier models, agentic tools and cyber threats with firms and service providers.",
+    "The Board has finalised the risk-based capital and GSIB surcharge rules, with leverage ratios largely back to a backstop role.",
+    "Stress test results will be averaged over two years to make capital buffers less volatile.",
+    "Fed supervision is being restructured to clarify accountability after a second review of the SVB failure."
+   ],
+   "rr": "No read for the next meetings: the testimony covers regulation and supervision only. Leverage ratios returning to a backstop role matter for bank balance-sheet capacity rather than the policy path.",
+   "ev": "Testimony, Senate Banking Committee (text released ahead of Dec 15 hearing)",
+   "basis": "verbatim",
+   "at": "2026-12-16T06:50:04Z",
+   "by": "claude"
+  },
+  "ca14f2503c0e": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Welcomes softer inflation data but still sees a risk of broad energy pass-through; balanced on rates.",
+   "sum": "Macklem welcomed Monday's softer inflation data and lower gas prices, but said inflation has been too high and broad pass-through from energy costs is still a risk.",
+   "pts": [
+    "Inflation slowed to 2.4% in November; lower gas prices take out some of the inflation risk.",
+    "Price pressures have built up and will keep some upward pressure on inflation.",
+    "The economy has been more resilient than expected; growth should slow in Q4, then pick up again.",
+    "The Bank is focused on headline inflation 6 to 12 months ahead.",
+    "The Canadian dollar is weighed when setting policy, but its weakness reflects broad US dollar strength.",
+    "Private credit worries are not big enough to be systemic."
+   ],
+   "rr": "Balanced for January: softer inflation lowers the urgency for a third straight hike, while resilience and pass-through risk argue against pricing cuts. He gave no steer on the next move. Only news paraphrases were available.",
+   "ev": "Remarks after AI speech, Vancouver",
+   "basis": "reports",
+   "at": "2026-12-16T06:50:04Z",
+   "by": "claude"
+  },
+  "fa7771d8b073": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Economy more resilient than expected, but he also noted good inflation data; no rate signal.",
+   "lead": "ca14f2503c0e",
+   "at": "2026-12-16T06:50:04Z",
+   "by": "claude"
+  },
+  "71f43e7c20d0": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "AI financing and cyber risks to financial stability; nothing on rates.",
+   "lead": "6970b1430464",
+   "at": "2026-12-16T06:50:04Z",
+   "by": "claude"
   }
  }
 }
