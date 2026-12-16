@@ -170,7 +170,8 @@
 "Investing.com",
 "Reuters",
 "SRN News",
-"Bradenton Herald"
+"Bradenton Herald",
+"Raleigh News & Observer"
 ],
 "desc": "",
 "id": "a8c9c381f1d6",
@@ -267,7 +268,8 @@
 "Yahoo News Canada",
 "CBC",
 "MLQ.ai",
-"thecanadianpressnews.ca"
+"thecanadianpressnews.ca",
+"CityNews Toronto"
 ],
 "desc": "",
 "id": "382a694f3a70",
@@ -1086,7 +1088,9 @@
 "src": "Common Dreams",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"AOL.com"
+],
 "desc": "",
 "id": "d72f94944037",
 "score": null,
