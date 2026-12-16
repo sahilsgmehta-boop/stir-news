@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T16:22:00Z",
+ "built": "2026-12-16T16:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -63,13 +63,13 @@
     "New York Fed president signals more rate hikes needed to fight AI inflation",
     "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
     "Watch Pimco Says Bonds Signal Confidence in Fed\u2019s Inflation Fight",
+    "Nvidia Stock Is Down 43% Since The Fed\u2019s First Hike. Tech Spending Survived The Last Six",
     "Despite Fed\u2019s rate plans, mortgage stability forecast",
     "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
     "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails",
     "Who Watches the Banks\u2019 Watchdog? The Case for Oversight of the Fed\u2019s Regulatory Role",
     "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
-    "Fed's Richmond Chief Warns Tech Outages Could Freeze the Economy",
-    "White House holds hearing on Lisa Cook in latest effort to oust Fed governor"
+    "Fed's Richmond Chief Warns Tech Outages Could Freeze the Economy"
    ]
   },
   {
@@ -78,7 +78,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
+   "kept": 64,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -87,11 +87,11 @@
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "New York Fed president signals more rate hikes needed to fight AI inflation",
     "NY Fed president says more tightening needed to curb inflation",
+    "Fed's Richmond Chief Warns Tech Outages Could Freeze the Economy",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "Fed Is Regaining Credibility As An \u2018Inflation Fighter,\u2019 Says Charlie Bilello \u2013 But Critics Flag Overcorrection Concerns",
     "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails",
-    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
-    "New York Federal Reserve president forecasts more rate hikes in 2027"
+    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says"
    ]
   },
   {
@@ -110,9 +110,9 @@
     "ECB selects design for new euro banknotes",
     "Europe backs Hern\u00e1ndez de Cos as next ECB president",
     "PREVIEW: ECB Policy Announcement, December 2026",
-    "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
-    "European Parliament backs Spain\u2019s Pablo Hern\u00e1ndez de Cos as ECB president",
+    "The Most Fashionable Woman In Finance - 2011-08-17 - Christine Lagarde's Power Dressing",
+    "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
     "ECB presents new euro banknotes"
    ]
   },
@@ -121,50 +121,27 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "PREVIEW: ECB set to raise interest rate again",
-    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
-    "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
-    "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
-    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
-    "ECB unveils new euro banknotes featuring birds and rivers",
-    "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%",
-    "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
-    "ECB Unveils New Euro Banknote Designs Featuring Rivers and Birds"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
-   "kept": 3,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "What the latest inflation figure means for the Bank of England's rate call",
-    "Report on new appointee to Bank of England FPC published",
-    "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
-    "Bank of England: Hold expected before final February hike - Societe Generale",
-    "Has UK inflation gone down? No, it held at 3.6% in November, a day before the Bank of England's rate decision",
-    "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs",
-    "Bank of England told to hold interest rates in shock call from top economists",
-    "Interest rate hike a \u2018close call\u2019 for Bank of England after inflation steadies",
-    "BoE Rate Decision: UK Inflation, Wages & Rate Outlook",
-    "Stick to Your Knitting, Bank of England"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 67,
+   "fetched": 65,
    "kept": 12,
    "added": 0,
    "error": "",
