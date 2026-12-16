@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T01:22:01Z",
+ "built": "2026-12-16T01:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -80,7 +80,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
+   "kept": 65,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -90,10 +90,10 @@
     "Inflation to ease, Boston Fed chief says after Maine business check-ins",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Morgan Stanley (still) says buy the dip, JPMorgan cuts its target: one Fed, two S&P 500 views",
-    "Tech outages could freeze the US economy, Fed official warns",
     "Trump criticizes Fed rate hike, says Warsh won't challenge board",
-    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
-    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026"
+    "Tech outages could freeze the US economy, Fed official warns",
+    "Tech outages could freeze the US economy, Fed official warns",
+    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says"
    ]
   },
   {
@@ -101,22 +101,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 84,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
-    "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
-    "ECB presents new euro banknotes",
-    "ECB selects design for new euro banknotes",
-    "European Parliament backs Spain\u2019s Pablo Hern\u00e1ndez de Cos as ECB president",
-    "EU Parliament backs Hern\u00e1ndez de Cos to lead ECB, replacing Lagarde in 2027",
-    "De Cos Backed by European Parliament to Become ECB President",
-    "MEPs endorse Pablo Hern\u00e1ndez de Cos for European Central Bank president",
-    "ECB Endorses De Cos to Take Over From Lagarde as President",
-    "Who is Pablo Hern\u00e1ndez de Cos, the ECB Governing Council\u2019s Pick to Succeed Lagarde?"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -134,9 +122,9 @@
     "Only one more to go? Five questions for the ECB",
     "ECB considers cryptographic agility to protect digital euro",
     "ECB unveils new euro banknotes featuring birds and rivers",
-    "ECB: Governing Council raises no objections regarding the post-Lagarde era",
     "EUR/USD Price Forecast \u2014 EURUSD (1.0853) 1.1010 Upside Target on Fed Hike, CPI and ECB 2.75% Move",
     "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
+    "ECB: Governing Council raises no objections regarding the post-Lagarde era",
     "Global bonds pause near multi-month yield lows before ECB, BoE and BoJ decisions"
    ]
   },
@@ -154,12 +142,12 @@
     "MPR preview: Bank of England\u2019s December meeting",
     "3 calls for the Bank of England\u2019s December meeting",
     "Bank of England paper says AI's value depends on public trust",
-    "3 Calls For The Bank of England's December Meeting",
     "The Bank of England\u2019s response to the Independent Evaluation Office\u2019s evaluation of the Bank\u2019s approach to FMIs",
-    "Bank of England finalises systemic stablecoin rules",
+    "3 Calls For The Bank of England's December Meeting",
     "3 calls for the Bank of England\u2019s December meeting",
-    "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs",
-    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes"
+    "Bank of England finalises systemic stablecoin rules",
+    "Bank of England Rhetoric Fuels Expectation of Back-to-Back Hikes",
+    "Bank of England set to raise rates again to tackle Iran war inflation risks"
    ]
   },
   {
@@ -167,7 +155,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 55,
+   "fetched": 54,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -176,8 +164,8 @@
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
     "Bank of Canada Chief Urges Cash Holdings Amid Cyber Attack Risks",
-    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
+    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "\u2018Nobody likes to lose money\u2019: AI could hurt Canadian financial system if not managed properly, warns Bank of Canada",
     "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update",
@@ -345,7 +333,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 12,
+   "kept": 14,
    "added": 0,
    "error": ""
   }
