@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T11:52:00Z",
+ "built": "2026-12-16T12:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
+   "kept": 64,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -102,21 +102,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 86,
+   "fetched": 87,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
+    "De Cos Backed by European Parliament to Become ECB President",
     "ECB selects design for new euro banknotes",
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
     "EU Parliament backs Hern\u00e1ndez de Cos to lead ECB, replacing Lagarde in 2027",
     "European Parliament backs Spain\u2019s Pablo Hern\u00e1ndez de Cos as ECB president",
     "In Pink Chanel: The Ultimate Power Jacket - 2011-08-17 - Christine Lagarde's Power Dressing",
-    "De Cos Backed by European Parliament to Become ECB President",
     "ECB presents new euro banknotes",
-    "MEPs endorse Pablo Hern\u00e1ndez de Cos for European Central Bank president | Nyheter | Europaparlamentet"
+    "Lagarde to strike 'non-committal' tone with all eyes on the ECB's updated economic projections"
    ]
   },
   {
@@ -124,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 21,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -136,8 +136,8 @@
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
     "ECB unveils new euro banknotes featuring birds and rivers",
     "ECB: Governing Council raises no objections regarding the post-Lagarde era",
-    "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%",
     "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
+    "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%",
     "ECB Unveils New Euro Banknote Designs Featuring Rivers and Birds"
    ]
   },
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 58,
+   "fetched": 57,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -176,10 +176,10 @@
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
     "Bank of Canada Chief Urges Cash Holdings Amid Cyber Attack Risks",
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
+    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
     "\u2018Nobody likes to lose money\u2019: AI could hurt Canadian financial system if not managed properly, warns Bank of Canada",
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
-    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update",
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
     "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed"
@@ -190,13 +190,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Swiss National Bank Holds Rate at 0% as Inflation Forecast Rises"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
