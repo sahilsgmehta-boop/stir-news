@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T07:52:00Z",
+ "built": "2026-12-16T08:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -21,6 +21,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "UK inflation comes in a touch softer in November but the BOE is unlikely to budge",
     "UK inflation to offer one last test for the BOE before tomorrow"
    ]
   },
@@ -57,22 +58,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 70,
-   "added": 3,
-   "error": "",
-   "near_misses": [
-    "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
-    "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
-    "Who Watches the Banks\u2019 Watchdog? The Case for Oversight of the Fed\u2019s Regulatory Role",
-    "The Fed\u2019s Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard",
-    "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
-    "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-    "The Fed's Money Printer Is Back In Business (NYSEARCA:SPY)",
-    "US Dollar: What the Fed's 2027 dot plot means for the Greenback's 21-month record high",
-    "The Fed\u2019s Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard",
-    "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -101,7 +90,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 86,
+   "fetched": 85,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -123,7 +112,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 27,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -131,13 +120,13 @@
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
+    "Only one more to go? Five questions for the ECB",
     "ECB unveils new euro banknotes featuring birds and rivers",
-    "EUR/USD Price Forecast \u2014 EURUSD (1.0853) 1.1010 Upside Target on Fed Hike, CPI and ECB 2.75% Move",
     "ECB: Governing Council raises no objections regarding the post-Lagarde era",
     "Global bonds pause near multi-month yield lows before ECB, BoE and BoJ decisions",
     "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
     "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%",
-    "ECB picks rivers and birds design for new euro notes, existing ones stay valid"
+    "ECB: here\u2019s what the new euro banknotes will look like \u2013 \u2018Rivers and Birds\u2019 theme wins"
    ]
   },
   {
@@ -152,14 +141,14 @@
    "near_misses": [
     "Has UK inflation gone down? No, it held at 3.6% in November, a day before the Bank of England's rate decision",
     "3 calls for the Bank of England\u2019s December meeting",
-    "Bank of England has no specific plans for an AI bubble pop",
     "3 Calls For The Bank of England's December Meeting",
-    "3 calls for the Bank of England\u2019s December meeting",
+    "Bank of England has no specific plans for an AI bubble pop",
     "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs",
     "The Bank of England\u2019s response to the Independent Evaluation Office\u2019s evaluation of the Bank\u2019s approach to FMIs",
     "Bank of England paper says AI's value depends on public trust",
+    "Bank of England finalises systemic stablecoin rules",
     "Will the Bank of England cut interest rates on Thursday? A rise to 4.25% is more likely, at noon",
-    "Bank of England finalises systemic stablecoin rules"
+    "The Bank of England is right to lower capital requirements"
    ]
   },
   {
@@ -345,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 13,
+   "kept": 14,
    "added": 0,
    "error": ""
   }
