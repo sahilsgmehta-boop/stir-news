@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T18:07:00Z",
+ "built": "2026-12-16T18:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -18,7 +18,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 2,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": []
   },
@@ -48,9 +48,7 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": [
-    "Fed rate hikes may not quickly bring down inflation \u2014 and could damage the economy instead"
-   ]
+   "near_misses": []
   },
   {
    "id": "gn_fed",
@@ -58,20 +56,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 68,
+   "kept": 70,
    "added": 2,
    "error": "",
    "near_misses": [
     "The Fed's \"family fight,\" in two speeches",
     "New York Fed president signals more rate hikes needed to fight AI inflation",
+    "Nvidia Stock Is Down 43% Since The Fed\u2019s First Hike. Tech Spending Survived The Last Six",
     "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
     "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
     "Watch Pimco Says Bonds Signal Confidence in Fed\u2019s Inflation Fight",
-    "Nvidia Stock Is Down 43% Since The Fed\u2019s First Hike. Tech Spending Survived The Last Six",
     "Despite Fed\u2019s rate plans, mortgage stability forecast",
     "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
     "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails",
-    "Who Watches the Banks\u2019 Watchdog? The Case for Oversight of the Fed\u2019s Regulatory Role"
+    "White House holds hearing on Lisa Cook in latest effort to oust Fed governor"
    ]
   },
   {
@@ -93,7 +91,7 @@
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "Fed Is Regaining Credibility As An \u2018Inflation Fighter,\u2019 Says Charlie Bilello \u2013 But Critics Flag Overcorrection Concerns",
     "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
-    "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails"
+    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026"
    ]
   },
   {
@@ -101,7 +99,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 68,
+   "fetched": 65,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -144,8 +142,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 2,
+   "fetched": 44,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -157,8 +155,8 @@
     "Has UK inflation gone down? No, it held at 3.6% in November, a day before the Bank of England's rate decision",
     "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs",
     "Bank of England told to hold interest rates in shock call from top economists",
-    "BoE Rate Decision: UK Inflation, Wages & Rate Outlook",
-    "Stick to Your Knitting, Bank of England"
+    "Stocks hit by growth worry ahead of Bank of England rate call",
+    "BoE Rate Decision: UK Inflation, Wages & Rate Outlook"
    ]
   },
   {
@@ -166,7 +164,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 67,
+   "fetched": 66,
    "kept": 12,
    "added": 0,
    "error": "",
