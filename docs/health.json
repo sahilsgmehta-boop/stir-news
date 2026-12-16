@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T17:37:00Z",
+ "built": "2026-12-16T17:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,10 +57,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 69,
+   "added": 2,
+   "error": "",
+   "near_misses": [
+    "The Fed's \"family fight,\" in two speeches",
+    "New York Fed president signals more rate hikes needed to fight AI inflation",
+    "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
+    "Watch Pimco Says Bonds Signal Confidence in Fed\u2019s Inflation Fight",
+    "Nvidia Stock Is Down 43% Since The Fed\u2019s First Hike. Tech Spending Survived The Last Six",
+    "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
+    "Despite Fed\u2019s rate plans, mortgage stability forecast",
+    "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
+    "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails",
+    "Who Watches the Banks\u2019 Watchdog? The Case for Oversight of the Fed\u2019s Regulatory Role"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -68,20 +80,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 67,
-   "added": 1,
+   "kept": 66,
+   "added": 0,
    "error": "",
    "near_misses": [
+    "The Fed's \"family fight,\" in two speeches",
     "Top Fed official sees more tightening in 2027",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "New York Fed president signals more rate hikes needed to fight AI inflation",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "NY Fed president says more tightening needed to curb inflation",
     "Fed's Richmond Chief Warns Tech Outages Could Freeze the Economy",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "Fed Is Regaining Credibility As An \u2018Inflation Fighter,\u2019 Says Charlie Bilello \u2013 But Critics Flag Overcorrection Concerns",
     "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
-    "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails",
-    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026"
+    "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails"
    ]
   },
   {
@@ -89,7 +101,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 73,
+   "fetched": 71,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -100,8 +112,8 @@
     "Europe backs Hern\u00e1ndez de Cos as next ECB president",
     "PREVIEW: ECB Policy Announcement, December 2026",
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
-    "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
     "The Most Fashionable Woman In Finance - 2011-08-17 - Christine Lagarde's Power Dressing",
+    "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
     "MEPs endorse Pablo Hern\u00e1ndez de Cos for European Central Bank president | Nyheter | Europaparlamentet",
     "ECB presents new euro banknotes"
    ]
@@ -111,7 +123,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 18,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -119,11 +131,11 @@
     "PREVIEW: ECB set to raise interest rate again",
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
+    "First Spaniard to lead ECB wins lawmakers\u2019 backing by wide margin",
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
     "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
     "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%",
     "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
-    "European Parliament approves Pablo Hern\u00e1ndez de Cos as next ECB president, with 477 votes in favour",
     "ECB Unveils New Euro Banknote Designs Featuring Rivers and Birds"
    ]
   },
@@ -133,7 +145,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 44,
-   "kept": 2,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -154,7 +166,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 68,
+   "fetched": 67,
    "kept": 12,
    "added": 0,
    "error": "",
@@ -163,12 +175,12 @@
     "Bank of Canada Chief Urges Cash Holdings Amid Cyber Attack Risks",
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
     "\u2018Nobody likes to lose money\u2019: AI could hurt Canadian financial system if not managed properly, warns Bank of Canada",
-    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
     "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
+    "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead",
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
-    "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead"
+    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update"
    ]
   },
   {
