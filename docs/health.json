@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T08:07:00Z",
+ "built": "2026-12-16T08:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -68,29 +68,17 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 66,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "New York Federal Reserve president forecasts more rate hikes in 2027",
-    "NY Fed president says more tightening needed to curb inflation",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Inflation to ease, Boston Fed chief says after Maine business check-ins",
-    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
-    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
-    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-    "Tech outages could freeze the US economy, Fed official warns",
-    "Tech outages could freeze the US economy, Fed official warns"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 85,
+   "fetched": 86,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -121,12 +109,12 @@
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
     "Only one more to go? Five questions for the ECB",
-    "ECB unveils new euro banknotes featuring birds and rivers",
     "ECB: Governing Council raises no objections regarding the post-Lagarde era",
-    "Global bonds pause near multi-month yield lows before ECB, BoE and BoJ decisions",
+    "ECB unveils new euro banknotes featuring birds and rivers",
     "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
+    "Global bonds pause near multi-month yield lows before ECB, BoE and BoJ decisions",
     "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%",
-    "ECB: here\u2019s what the new euro banknotes will look like \u2013 \u2018Rivers and Birds\u2019 theme wins"
+    "ECB picks rivers and birds design for new euro notes, existing ones stay valid"
    ]
   },
   {
@@ -134,7 +122,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
+   "fetched": 55,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -144,9 +132,9 @@
     "3 Calls For The Bank of England's December Meeting",
     "Bank of England has no specific plans for an AI bubble pop",
     "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs",
+    "UK inflation holds at 3.6% in November ahead of BoE rate decision",
     "The Bank of England\u2019s response to the Independent Evaluation Office\u2019s evaluation of the Bank\u2019s approach to FMIs",
     "Bank of England paper says AI's value depends on public trust",
-    "Bank of England finalises systemic stablecoin rules",
     "Will the Bank of England cut interest rates on Thursday? A rise to 4.25% is more likely, at noon",
     "The Bank of England is right to lower capital requirements"
    ]
@@ -156,7 +144,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 65,
+   "fetched": 63,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -166,11 +154,11 @@
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
     "\u2018Nobody likes to lose money\u2019: AI could hurt Canadian financial system if not managed properly, warns Bank of Canada",
-    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
-    "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed",
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says"
+    "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed",
+    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
+    "How much cash should Canadians keep at home? Ottawa and the Bank of Canada give no dollar figure"
    ]
   },
   {
@@ -334,7 +322,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 14,
+   "kept": 12,
    "added": 0,
    "error": ""
   }
