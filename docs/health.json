@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T13:52:01Z",
+ "built": "2026-12-16T14:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,20 +59,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 66,
-   "added": 2,
+   "kept": 67,
+   "added": 3,
    "error": "",
    "near_misses": [
     "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
     "Despite Fed\u2019s rate plans, mortgage stability forecast",
     "Watch Pimco Says Bonds Signal Confidence in Fed\u2019s Inflation Fight",
-    "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails",
     "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
     "Who Watches the Banks\u2019 Watchdog? The Case for Oversight of the Fed\u2019s Regulatory Role",
+    "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails",
     "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
-    "The Fed\u2019s Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard",
     "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-    "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next"
+    "The Fed\u2019s Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard",
+    "The Fed's Money Printer Is Back In Business (NYSEARCA:SPY)"
    ]
   },
   {
@@ -80,29 +80,17 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 64,
-   "added": 1,
-   "error": "",
-   "near_misses": [
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "NY Fed president says more tightening needed to curb inflation",
-    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "Fed Is Regaining Credibility As An \u2018Inflation Fighter,\u2019 Says Charlie Bilello \u2013 But Critics Flag Overcorrection Concerns",
-    "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails",
-    "New York Federal Reserve president forecasts more rate hikes in 2027",
-    "Inflation to ease, Boston Fed chief says after Maine business check-ins",
-    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
-    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-    "Trump criticizes Fed rate hike, says Warsh won't challenge board"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 84,
+   "fetched": 83,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -124,7 +112,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 20,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -132,8 +120,9 @@
     "PREVIEW: ECB set to raise interest rate again",
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
-    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
+    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
+    "ECB unveils new euro banknotes featuring birds and rivers",
     "ECB: Governing Council raises no objections regarding the post-Lagarde era",
     "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%",
     "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
@@ -145,17 +134,29 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 52,
+   "kept": 4,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "What the latest inflation figure means for the Bank of England's rate call",
+    "Has UK inflation gone down? No, it held at 3.6% in November, a day before the Bank of England's rate decision",
+    "Bank of England told to hold interest rates in shock call from top economists",
+    "UK inflation holds at 3.6% in November ahead of BoE rate decision",
+    "Promotion: City watch - Bank of England rates face inflation pressure",
+    "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs",
+    "Bank of England has no specific plans for an AI bubble pop",
+    "Will the Bank of England cut interest rates on Thursday? A rise to 4.25% is more likely, at noon",
+    "Bank of England paper says AI's value depends on public trust",
+    "Bank of England Caps Stablecoins at \u00a340B: What the Rules Mean"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 63,
+   "fetched": 65,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -165,11 +166,11 @@
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
     "\u2018Nobody likes to lose money\u2019: AI could hurt Canadian financial system if not managed properly, warns Bank of Canada",
-    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
+    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update",
-    "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says"
+    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
+    "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed"
    ]
   },
   {
@@ -213,8 +214,8 @@
    "kind": "official",
    "ok": true,
    "fetched": 15,
-   "kept": 11,
-   "added": 0,
+   "kept": 12,
+   "added": 1,
    "error": ""
   },
   {

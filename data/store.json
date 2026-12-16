@@ -1,6 +1,50 @@
 {
 "items": [
 {
+"t": "2026-12-16T14:06:10Z",
+"bank": "Fed",
+"speaker": "Bowman",
+"hl": "Fed's Bowman says closely watching inflation for clues for next rate move",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMW5kWEdRc3I3aHhCRjRuWlJ1RmZ5WGl1R0UtQXg3Vmhpbk9NRHp5ZjBPdFktdTRLUnNydDh2eGZ5QUs1QjY4ak1yaG5kXzR1ZVhOV3k2Q2JwWERkd0Jsc0xMNC1BdGFyZXJyY3ZYbzMxRmFnR2ZOTGNLZ0tfWFlUSUUzM1FUNHhMWDVuOHhZTVFwUVVlTTdaRGxjTGpBQVd2ZHQxd003SzYzSVNLVFl3djBIUDZTeWhjdFh1cklZMVQwZw?oc=5",
+"src": "StreetInsider",
+"tier": "comment",
+"tone": "",
+"also": [
+"www.marketscreener.com"
+],
+"desc": "",
+"id": "b9318e5950ca",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-16T14:00:00Z",
+"bank": "Fed",
+"speaker": "Bowman",
+"hl": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+"url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+"src": "Federal Reserve speeches",
+"tier": "official",
+"tone": "",
+"also": [],
+"desc": "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York",
+"id": "bdb8f2e26fb2",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-16T10:00:00Z",
 "bank": "BoE",
 "speaker": "",
@@ -1699,7 +1743,8 @@
 "Durham Herald Sun",
 "CNBC TV18",
 "AI Insider",
-"IDNFinancials"
+"IDNFinancials",
+"WHTC"
 ],
 "desc": "",
 "id": "075114cdc3f1",
