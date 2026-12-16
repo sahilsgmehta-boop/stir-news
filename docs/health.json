@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T10:22:01Z",
+ "built": "2026-12-16T10:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,15 +59,15 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 67,
-   "added": 3,
+   "kept": 66,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
-    "Watch Pimco Says Bonds Signal Confidence in Fed\u2019s Inflation Fight",
-    "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails",
-    "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
     "Who Watches the Banks\u2019 Watchdog? The Case for Oversight of the Fed\u2019s Regulatory Role",
+    "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails",
+    "Watch Pimco Says Bonds Signal Confidence in Fed\u2019s Inflation Fight",
+    "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
     "Despite Fed\u2019s rate plans, mortgage stability forecast",
     "The Fed\u2019s Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard",
     "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
@@ -80,10 +80,22 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 61,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "NY Fed president says more tightening needed to curb inflation",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Inflation to ease, Boston Fed chief says after Maine business check-ins",
+    "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails",
+    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
+    "New York Federal Reserve president forecasts more rate hikes in 2027",
+    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
+    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
+    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+    "Tech outages could freeze the US economy, Fed official warns"
+   ]
   },
   {
    "id": "gn_ecb",
@@ -98,9 +110,9 @@
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "ECB selects design for new euro banknotes",
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
-    "European Parliament backs Spain\u2019s Pablo Hern\u00e1ndez de Cos as ECB president",
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
     "EU Parliament backs Hern\u00e1ndez de Cos to lead ECB, replacing Lagarde in 2027",
+    "European Parliament backs Spain\u2019s Pablo Hern\u00e1ndez de Cos as ECB president",
     "In Pink Chanel: The Ultimate Power Jacket - 2011-08-17 - Christine Lagarde's Power Dressing",
     "De Cos Backed by European Parliament to Become ECB President",
     "ECB presents new euro banknotes",
@@ -112,20 +124,19 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
+   "fetched": 20,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
-    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
+    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
     "ECB unveils new euro banknotes featuring birds and rivers",
     "ECB: Governing Council raises no objections regarding the post-Lagarde era",
     "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
     "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%",
-    "ECB set for December rate rise as markets expect a 3% peak in 2027",
     "ECB Unveils New Euro Banknote Designs Featuring Rivers and Birds"
    ]
   },
@@ -134,7 +145,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 61,
+   "fetched": 59,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -142,13 +153,13 @@
     "Has UK inflation gone down? No, it held at 3.6% in November, a day before the Bank of England's rate decision",
     "3 calls for the Bank of England\u2019s December meeting",
     "3 Calls For The Bank of England's December Meeting",
-    "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs",
+    "UK inflation holds at 3.6% in November ahead of BoE rate decision",
     "Bank of England has no specific plans for an AI bubble pop",
-    "The Bank of England\u2019s response to the Independent Evaluation Office\u2019s evaluation of the Bank\u2019s approach to FMIs",
-    "Will the Bank of England cut interest rates on Thursday? A rise to 4.25% is more likely, at noon",
+    "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs",
     "The Bank of England is right to lower capital requirements",
-    "Bank of England finalises systemic stablecoin rules",
-    "Here\u2019s how many Bank of England moves are expected in 2027"
+    "Will the Bank of England cut interest rates on Thursday? A rise to 4.25% is more likely, at noon",
+    "The Bank of England\u2019s response to the Independent Evaluation Office\u2019s evaluation of the Bank\u2019s approach to FMIs",
+    "Bank of England finalises systemic stablecoin rules"
    ]
   },
   {
