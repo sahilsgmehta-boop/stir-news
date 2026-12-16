@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T05:52:00Z",
+ "built": "2026-12-16T06:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -21,7 +21,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Morgan Stanley (still) says buy the dip, JPMorgan cuts its target: one Fed, two S&P 500 views"
+    "UK inflation to offer one last test for the BOE before tomorrow"
    ]
   },
   {
@@ -58,8 +58,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 65,
-   "added": 3,
+   "kept": 66,
+   "added": 4,
    "error": "",
    "near_misses": [
     "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
@@ -80,12 +80,12 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 61,
    "added": 0,
    "error": "",
    "near_misses": [
-    "NY Fed president says more tightening needed to curb inflation",
     "New York Federal Reserve president forecasts more rate hikes in 2027",
+    "NY Fed president says more tightening needed to curb inflation",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "Inflation to ease, Boston Fed chief says after Maine business check-ins",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
@@ -110,8 +110,8 @@
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
     "ECB selects design for new euro banknotes",
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
-    "European Parliament backs Spain\u2019s Pablo Hern\u00e1ndez de Cos as ECB president",
     "EU Parliament backs Hern\u00e1ndez de Cos to lead ECB, replacing Lagarde in 2027",
+    "European Parliament backs Spain\u2019s Pablo Hern\u00e1ndez de Cos as ECB president",
     "De Cos Backed by European Parliament to Become ECB President",
     "In Pink Chanel: The Ultimate Power Jacket - 2011-08-17 - Christine Lagarde's Power Dressing",
     "MEPs endorse Pablo Hern\u00e1ndez de Cos for European Central Bank president | Nyheter | Europaparlamentet",
@@ -135,9 +135,9 @@
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
     "ECB unveils new euro banknotes featuring birds and rivers",
+    "EUR/USD Price Forecast \u2014 EURUSD (1.0853) 1.1010 Upside Target on Fed Hike, CPI and ECB 2.75% Move",
     "Global bonds pause near multi-month yield lows before ECB, BoE and BoJ decisions",
-    "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%",
-    "European Parliament backs de Cos as next ECB president"
+    "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%"
    ]
   },
   {
@@ -145,7 +145,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 52,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -167,22 +167,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 60,
-   "kept": 11,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
-    "Bank of Canada Chief Urges Cash Holdings Amid Cyber Attack Risks",
-    "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
-    "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
-    "\u2018Nobody likes to lose money\u2019: AI could hurt Canadian financial system if not managed properly, warns Bank of Canada",
-    "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update",
-    "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
-    "How much cash should Canadians keep at home? Ottawa and the Bank of Canada give no dollar figure"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
@@ -345,7 +333,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 12,
+   "kept": 14,
    "added": 0,
    "error": ""
   }
