@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T16:45:22Z",
+ "built": "2026-12-16T16:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,14 +58,14 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 68,
-   "added": 3,
+   "kept": 69,
+   "added": 2,
    "error": "",
    "near_misses": [
     "New York Fed president signals more rate hikes needed to fight AI inflation",
+    "Nvidia Stock Is Down 43% Since The Fed\u2019s First Hike. Tech Spending Survived The Last Six",
     "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
     "Watch Pimco Says Bonds Signal Confidence in Fed\u2019s Inflation Fight",
-    "Nvidia Stock Is Down 43% Since The Fed\u2019s First Hike. Tech Spending Survived The Last Six",
     "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
     "Despite Fed\u2019s rate plans, mortgage stability forecast",
     "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
@@ -101,7 +101,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 74,
+   "fetched": 75,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -111,10 +111,10 @@
     "EU Parliament backs Hern\u00e1ndez de Cos to lead ECB, replacing Lagarde in 2027",
     "Europe backs Hern\u00e1ndez de Cos as next ECB president",
     "PREVIEW: ECB Policy Announcement, December 2026",
-    "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
+    "The Most Fashionable Woman In Finance - 2011-08-17 - Christine Lagarde's Power Dressing",
+    "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
     "MEPs endorse Pablo Hern\u00e1ndez de Cos for European Central Bank president | Nyheter | Europaparlamentet",
-    "In Pink Chanel: The Ultimate Power Jacket - 2011-08-17 - Christine Lagarde's Power Dressing",
     "ECB presents new euro banknotes"
    ]
   },
@@ -123,7 +123,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 18,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -133,7 +133,6 @@
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
     "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
-    "ECB unveils new euro banknotes featuring birds and rivers",
     "ECB: Closes 2026 with a third interest rate hike on Thursday \u2013 Deposit rate rises to 2.75%",
     "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
     "ECB Unveils New Euro Banknote Designs Featuring Rivers and Birds"
@@ -144,19 +143,19 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 45,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "What the latest inflation figure means for the Bank of England's rate call",
     "Report on new appointee to Bank of England FPC published",
+    "Interest rate hike a \u2018close call\u2019 for Bank of England after inflation steadies",
     "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
     "Bank of England: Hold expected before final February hike - Societe Generale",
     "Has UK inflation gone down? No, it held at 3.6% in November, a day before the Bank of England's rate decision",
     "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs",
     "Bank of England told to hold interest rates in shock call from top economists",
-    "Interest rate hike a \u2018close call\u2019 for Bank of England after inflation steadies",
     "BoE Rate Decision: UK Inflation, Wages & Rate Outlook",
     "Stick to Your Knitting, Bank of England"
    ]
@@ -175,12 +174,12 @@
     "Bank of Canada Chief Urges Cash Holdings Amid Cyber Attack Risks",
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
     "\u2018Nobody likes to lose money\u2019: AI could hurt Canadian financial system if not managed properly, warns Bank of Canada",
+    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
     "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead",
-    "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update"
+    "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed"
    ]
   },
   {
@@ -188,13 +187,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Swiss National Bank Holds Rate at 0% as Inflation Forecast Rises"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
