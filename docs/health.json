@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T12:22:00Z",
+ "built": "2026-12-16T12:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 66,
+   "kept": 67,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -67,12 +67,12 @@
     "Despite Fed\u2019s rate plans, mortgage stability forecast",
     "Watch Pimco Says Bonds Signal Confidence in Fed\u2019s Inflation Fight",
     "Amid the Fed\u2019s recent rate hike, here are the 10 best savings accounts \u2014 earn up to 4.6%",
-    "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails",
     "Who Watches the Banks\u2019 Watchdog? The Case for Oversight of the Fed\u2019s Regulatory Role",
+    "Fed Governor Sees New Fragility in FIs; Worries Over Economy's Ability to Function if Critical Tech Fails",
     "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
     "The Fed\u2019s Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard",
     "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-    "Home Equity Borrowing Just Boomed, and the Fed's December Hike Means Higher HELOC Rates Next"
+    "The IBEX 35 extends decline as market focuses on the Fed's hawkish turn and the AI setback"
    ]
   },
   {
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
+   "kept": 61,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 86,
+   "fetched": 85,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -146,29 +146,17 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 59,
-   "kept": 6,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "What the latest inflation figure means for the Bank of England's rate call",
-    "Has UK inflation gone down? No, it held at 3.6% in November, a day before the Bank of England's rate decision",
-    "Bank of England told to hold interest rates in shock call from top economists",
-    "3 Calls For The Bank of England's December Meeting",
-    "UK inflation holds at 3.6% in November ahead of BoE rate decision",
-    "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs",
-    "Will the Bank of England cut interest rates on Thursday? A rise to 4.25% is more likely, at noon",
-    "Promotion: City watch - Bank of England rates face inflation pressure",
-    "Bank of England has no specific plans for an AI bubble pop",
-    "The Bank of England\u2019s response to the Independent Evaluation Office\u2019s evaluation of the Bank\u2019s approach to FMIs"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 62,
+   "fetched": 60,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -181,8 +169,8 @@
     "\u2018Nobody likes to lose money\u2019: AI could hurt Canadian financial system if not managed properly, warns Bank of Canada",
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
-    "Bank of Canada Warns: AI Financing Chains Growing More Complex; Tech Stock Sell-Offs Could Trigger Broader Economic Shock"
+    "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed",
+    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says"
    ]
   },
   {
