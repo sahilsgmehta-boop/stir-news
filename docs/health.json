@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T17:07:00Z",
+ "built": "2026-12-17T17:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,20 +60,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
-   "added": 0,
+   "kept": 59,
+   "added": 1,
    "error": "",
    "near_misses": [
     "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
     "The Fed\u2019s Real Target May Not Be Inflation",
     "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy",
-    "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening",
     "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn",
-    "What Trump's efforts to fire Lisa Cook could mean for Federal Reserve independence",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "Kansas City Fed's annual economic symposium in Jackson Hole",
+    "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
-    "Chicago Fed president warns AI spending is fueling persistent inflation"
+    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "Chicago Fed president warns AI spending is fueling persistent inflation",
+    "What Trump's efforts to fire Lisa Cook could mean for Federal Reserve independence"
    ]
   },
   {
@@ -81,22 +81,10 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 64,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "The Fed's \"family fight,\" in two speeches",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "New York Federal Reserve president forecasts more rate hikes in 2027",
-    "NY Fed president says more tightening needed to curb inflation",
-    "Top Fed official sees more tightening in 2027"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
@@ -114,10 +102,10 @@
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "Lagarde speech: Headline inflation to remain somewhat above target in 2028",
-    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
     "VIEW ECB raises rates for third time this year",
-    "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "ECB Officials Weigh Further Tightening on Sticky Inflation"
+    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
+    "Lagarde speech: Should stick to a measured approach",
+    "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president"
    ]
   },
   {
@@ -125,7 +113,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 22,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -137,8 +125,8 @@
     "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
     "The ECB raises rates due to the conflict in the Middle East in the last meeting of the year",
     "Breaking: ECB hikes interest rates for third time in six months",
+    "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
     "Spanish banking veteran de Cos appointed new head of European Central Bank",
-    "EU leaders appoint De Cos as next ECB head",
     "PREVIEW: ECB set to raise interest rate again"
    ]
   },
@@ -148,8 +136,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 1,
-   "added": 0,
+   "kept": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019",
@@ -169,7 +157,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 69,
+   "fetched": 68,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -179,11 +167,11 @@
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
+    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "Bank of England holds interest rates at 4% as energy prices ease",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update",
-    "Bank of Canada Governor Tiff Macklem Speaks in Vancouver"
+    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update"
    ]
   },
   {
@@ -346,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 12,
    "added": 0,
    "error": ""
   }
