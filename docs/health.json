@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T23:37:01Z",
+ "built": "2026-12-17T23:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,20 +57,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 51,
+   "kept": 50,
    "added": 0,
    "error": "",
    "near_misses": [
     "The Fed's Rate Hike Cuts Both Ways for Credit Unions",
+    "Chicago Fed president warns AI spending is fueling persistent inflation",
     "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
-    "The Fed\u2019s Rate Hike and a 10% Credit Card Cap, Explained",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
     "Fed officials united on inflation fight, but keeping rate view cards close",
     "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening",
-    "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn",
-    "The Fed\u2019s Real Target May Not Be Inflation"
+    "The Fed\u2019s Rate Hike and a 10% Credit Card Cap, Explained",
+    "The Fed\u2019s Real Target May Not Be Inflation",
+    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
+    "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn"
    ]
   },
   {
@@ -122,22 +122,10 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
-    "EU leaders appoint De Cos as next ECB head",
-    "EU leaders appoint De Cos as next ECB head",
-    "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
-    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
-    "European Council appoints Hern\u00e1ndez de Cos as head of European Central Bank",
-    "Breaking: ECB hikes interest rates for third time in six months",
-    "New ECB President: Fiscal Hawk, Monetary Dove",
-    "Spanish banking veteran de Cos appointed new head of European Central Bank",
-    "EU appoints De Cos as next ECB president"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
@@ -158,7 +146,7 @@
     "In surprise decision, Bank of England opts to keep interest rates on hold",
     "Bank of England holds rates steady at 4%",
     "Bank of England wrong-foots investors by holding rates but could move in February",
-    "Bank of England\u2019s Next Move Hangs on Whether Inflation Hits Home"
+    "What the BoE\u2019s Hawkish Hold Means for You"
    ]
   },
   {
@@ -166,17 +154,17 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
-   "kept": 5,
+   "fetched": 36,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
     "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
-    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
     "Bank of England holds interest rates at 4% as energy prices ease",
+    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead",
     "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Trumpflation forces Bank of Canada to slow the country\u2019s struggling economy",
