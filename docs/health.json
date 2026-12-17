@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T10:52:01Z",
+ "built": "2026-12-17T11:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 13,
-   "added": 0,
+   "added": 1,
    "error": ""
   },
   {
@@ -17,13 +17,13 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 0,
-   "added": 0,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": [
+    "BoE preview: surprise hold remains a risk, with markets focusing on vote split and guidance",
     "European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB",
-    "The BOE and ECB take centre stage as the central bank bonanza comes back into focus today",
-    "ECB set to lift rates to 2.75%, but is the third hike of 2026 also the last?"
+    "The BOE and ECB take centre stage as the central bank bonanza comes back into focus today"
    ]
   },
   {
@@ -61,7 +61,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 61,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -70,8 +70,8 @@
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "The Fed's \"family fight,\" in two speeches",
     "The Fed\u2019s Real Target May Not Be Inflation",
-    "What Trump's efforts to fire Lisa Cook could mean for Federal Reserve independence",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
+    "What Trump's efforts to fire Lisa Cook could mean for Federal Reserve independence",
     "Credit Fed Chair for defying Trump's interest-rate bluster",
     "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
     "New York Fed president signals more rate hikes needed to fight AI inflation"
@@ -83,8 +83,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 66,
-   "added": 0,
+   "kept": 64,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
@@ -94,8 +94,8 @@
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "Fed Raises Rates Again and Plans for More",
-    "New York Fed president signals more rate hikes needed to fight AI inflation",
     "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
+    "NY Fed president says more tightening needed to curb inflation",
     "New York Federal Reserve president forecasts more rate hikes in 2027"
    ]
   },
@@ -111,14 +111,14 @@
    "near_misses": [
     "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
-    "ECB to hike interest rates again as investors look ahead to 2027",
     "The ECB\u2019s wise owls face an easy choice",
     "European Council appoints Pablo Hernandez de Cos as next ECB president",
+    "ECB to hike interest rates again as investors look ahead to 2027",
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "Experts agree: ECB\u2019s tightening cycle will likely end after Thursday\u2019s rate hike",
-    "Pablo Hernandez de Cos officially appointed as ECB president",
+    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
-    "EU appoints Spainard de Cos new head of European Central Bank"
+    "Stock Futures Rise Ahead of ECB Rate Hike, but Lagarde\u2019s Outlook Is the Real Test"
    ]
   },
   {
@@ -126,12 +126,13 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 22,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
+    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
     "EU leaders appoint De Cos as next ECB head",
     "EU leaders appoint De Cos as next ECB head",
     "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
@@ -139,8 +140,7 @@
     "Spanish banking veteran de Cos appointed new head of European Central Bank",
     "PREVIEW: ECB set to raise interest rate again",
     "EU leaders appoint next ECB head",
-    "EU leaders have appointed de Cos as the next President of the ECB, with effect from 8 February 2027",
-    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?"
+    "EU leaders have appointed de Cos as the next President of the ECB, with effect from 8 February 2027"
    ]
   },
   {
@@ -148,7 +148,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 49,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -156,13 +156,13 @@
     "Bank of England likely to raise interest rates despite steadier inflation",
     "Bank of England set to raise rates even as slowdown signs gather",
     "Can the Bank of England\u2019s reforms reduce FX settlement risk and liquidity costs?",
-    "Bank of England expected to raise interest rates again but decision set to be close",
     "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-    "Five Bank of England tests for AI finance: what UK boards can ask",
     "Bank of England expected to raise interest rates again but decision set to be close",
+    "Five Bank of England tests for AI finance: what UK boards can ask",
     "Bank of England Rates Decision Hangs in the Balance: Guide",
     "Bank of England expected to raise interest rates again but decision set to be close",
-    "Bank of England set to raise UK interest rates but vote could be close"
+    "Bank of England expected to raise interest rates again but decision set to be close",
+    "Bank of England preview: a rise to 4.25% is favoured, but it could come down to one vote"
    ]
   },
   {
@@ -170,7 +170,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 70,
+   "fetched": 73,
    "kept": 13,
    "added": 0,
    "error": "",
@@ -180,11 +180,11 @@
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
+    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
     "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed",
-    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
-    "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead"
+    "Falling gas prices ease inflation risks, but pressures remain: Macklem"
    ]
   },
   {
@@ -192,10 +192,13 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 1,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Swiss Government Lifts Inflation Forecast After SNB Warning"
+   ]
   },
   {
    "id": "ft_cb",
