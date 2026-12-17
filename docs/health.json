@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T12:37:01Z",
+ "built": "2026-12-17T12:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,14 +61,14 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
-   "added": 1,
+   "kept": 62,
+   "added": 3,
    "error": "",
    "near_misses": [
-    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
     "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
-    "The Fed\u2019s Real Target May Not Be Inflation",
+    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
     "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy",
+    "The Fed\u2019s Real Target May Not Be Inflation",
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "The Fed's \"family fight,\" in two speeches",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
@@ -83,13 +83,13 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
+   "kept": 66,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "The Fed's \"family fight,\" in two speeches",
     "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+    "The Fed's \"family fight,\" in two speeches",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Top Fed official sees more tightening in 2027",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
@@ -116,7 +116,7 @@
     "LSE alumnus Markus Brunnermeier appointed ECB Chief Economist | LSE",
     "Experts agree: ECB\u2019s tightening cycle will likely end after Thursday\u2019s rate hike",
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
-    "Stock Futures Rise Ahead of ECB Rate Hike, but Lagarde\u2019s Outlook Is the Real Test",
+    "EU leaders appoint De Cos as next ECB head",
     "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
     "EU leaders give final approval to Hern\u00e1ndez de Cos as next ECB president"
    ]
@@ -140,7 +140,7 @@
     "Spanish banking veteran de Cos appointed new head of European Central Bank",
     "PREVIEW: ECB set to raise interest rate again",
     "EU leaders appoint next ECB head",
-    "EU leaders have appointed de Cos as the next President of the ECB, with effect from 8 February 2027"
+    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?"
    ]
   },
   {
@@ -148,21 +148,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 87,
+   "fetched": 96,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of England set to raise rates even as slowdown signs gather",
-    "Bank of England holds interest rates at 4% but warns another hike possible",
     "RECAP: How the Bank of England reached its latest decision",
+    "Bank of England holds interest rates at 4% but warns another hike possible",
     "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
     "QUOTES-Bank of England policymakers set out views after December rates decision",
     "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019",
     "Can the Bank of England\u2019s reforms reduce FX settlement risk and liquidity costs?",
     "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
     "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
-    "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes"
+    "Bank of England Policymakers Debate December 2023 Rate Decision"
    ]
   },
   {
@@ -170,7 +170,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 73,
+   "fetched": 74,
    "kept": 13,
    "added": 0,
    "error": "",
@@ -348,7 +348,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 12,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
