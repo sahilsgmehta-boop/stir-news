@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T14:52:00Z",
+ "built": "2026-12-17T15:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,7 +7,7 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 15,
+   "kept": 16,
    "added": 0,
    "error": ""
   },
@@ -17,7 +17,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 8,
+   "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -51,7 +51,7 @@
    "ok": true,
    "fetched": 10,
    "kept": 1,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": []
   },
@@ -61,8 +61,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
-   "added": 1,
+   "kept": 66,
+   "added": 2,
    "error": "",
    "near_misses": [
     "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
@@ -83,13 +83,13 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 68,
+   "kept": 67,
    "added": 0,
    "error": "",
    "near_misses": [
     "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "The Fed's \"family fight,\" in two speeches",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
@@ -114,11 +114,11 @@
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "ECB hikes interest rates again and brings deposit rate to 2.75%",
     "Lagarde speech: Headline inflation to remain somewhat above target in 2028",
-    "ECB Raises Main Refinancing Rate to 2.90% as Lagarde Takes Focus",
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
-    "VIEW ECB raises rates for third time this year"
+    "VIEW ECB raises rates for third time this year",
+    "ECB raises key rate to 2.75% in final decision of 2026",
+    "ECB raises interest rates again as inflation looks stubborn"
    ]
   },
   {
@@ -126,10 +126,22 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 25,
+   "kept": 1,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
+    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
+    "EU leaders appoint De Cos as next ECB head",
+    "EU leaders appoint De Cos as next ECB head",
+    "The ECB raises rates due to the conflict in the Middle East in the last meeting of the year",
+    "Breaking: ECB hikes interest rates for third time in six months",
+    "European Council appoints Hern\u00e1ndez de Cos as head of European Central Bank",
+    "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
+    "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
+    "EU leaders appoint De Cos as next ECB head"
+   ]
   },
   {
    "id": "gn_boe",
@@ -137,20 +149,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 0,
-   "added": 0,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": [
-    "Bank of England policymakers set out views after December rates decision",
     "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019",
+    "Bank of England policymakers set out views after December rates decision",
     "Bank of England holds interest rates at 4%, against expectations",
     "News | Bank of England holds interest rates at 4%",
-    "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
     "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
+    "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
     "RECAP: How the Bank of England reached its latest decision",
-    "In surprise decision, Bank of England opts to keep interest rates on hold",
-    "In surprise decision, Bank of England opts to keep interest rates on hold"
+    "Bank of England Holds Rates, Says February Hike \u2018Possible\u2019",
+    "Bank of England review \u2013 A pause before further tightening"
    ]
   },
   {
@@ -158,7 +170,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 70,
+   "fetched": 68,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -168,11 +180,11 @@
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
+    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
-    "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed",
-    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update"
+    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update",
+    "Falling gas prices ease inflation risks, but pressures remain: Macklem"
    ]
   },
   {
@@ -194,8 +206,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 1,
-   "added": 0,
+   "kept": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Fed independence triumphs over Trump",
@@ -206,8 +218,7 @@
     "Economists expect back-to-back rate rises from Fed, FT poll shows",
     "Will the Fed drop any hints about the path of interest rates in 2027?",
     "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
-    "BoE needs a broader range of experience on rate-setting panel, say economists",
-    "The real challenge for Hern\u00e1ndez de Cos at ECB"
+    "BoE needs a broader range of experience on rate-setting panel, say economists"
    ]
   },
   {
@@ -336,7 +347,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 12,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
