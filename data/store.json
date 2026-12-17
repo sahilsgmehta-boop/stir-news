@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-17T17:14:10Z",
+"bank": "ECB",
+"speaker": "",
+"hl": "European stocks rally as the ECB hikes and the Bank of England holds",
+"url": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/",
+"src": "investingLive",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "As London and European traders head home, the major indices are higher across the board, led by Italy’s FTSE MIB (+2.04%) and Germany’s DAX (+1.40%). The ECB raised its deposit rate by 25 basis points to 2.75%, as expected. The Bank of England delivered the surprise, holding Bank Rate at 4.00% in a 5–4 vote when economists expected a quarter-point hike. Bond yields still moved higher across Europe, and U.S. stocks extended their gains with Nvidia up more than 10%. ecb.europa.eu ECB hikes as the energy shock lasts longer than expected The ECB raised its deposit rate to 2.75%, its main refinanci",
+"id": "e2d8706bdc06",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-17T17:07:34Z",
 "bank": "BoE",
 "speaker": "Bailey",
@@ -396,7 +417,9 @@
 "src": "Forex Factory",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Newsquawk"
+],
 "desc": "",
 "id": "74ece6d18a3f",
 "score": null,
