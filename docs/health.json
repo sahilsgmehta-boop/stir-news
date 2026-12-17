@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T07:52:00Z",
+ "built": "2026-12-17T08:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -66,8 +66,8 @@
    "error": "",
    "near_misses": [
     "The Fed's \"family fight,\" in two speeches",
-    "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy",
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
+    "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy",
     "What Trump's efforts to fire Lisa Cook could mean for Federal Reserve independence",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "Credit Fed Chair for defying Trump's interest-rate bluster",
@@ -104,20 +104,20 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 92,
+   "fetched": 93,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
-    "EU leaders give final approval to Hern\u00e1ndez de Cos as next ECB president",
+    "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "ECB to hike rates again as investors look ahead to 2027",
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "EU appoints Spainard de Cos new head of European Central Bank",
-    "European Council appoints Pablo Hernandez de Cos as next ECB president",
     "Pablo Hern\u00e1ndez de Cos takes the helm of the European Central Bank, succeeding Christine Lagarde",
-    "EU leaders appoint Pablo Hernandez de Cos as next ECB president",
+    "European Council appoints Pablo Hernandez de Cos as next ECB president",
+    "EU leaders give final approval to Hern\u00e1ndez de Cos as next ECB president",
     "EU leaders appoint De Cos as next ECB head"
    ]
   },
@@ -126,20 +126,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "EU leaders appoint De Cos as next ECB head",
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
-    "ECB considers 'cryptographic agility' to protect digital euro",
+    "EU leaders appoint De Cos as next ECB head",
+    "EU leaders appoint De Cos as next ECB head",
     "EU leaders appoint De Cos as next ECB head",
     "PREVIEW: ECB set to raise interest rate again",
+    "Spanish banking veteran de Cos appointed new head of European Central Bank",
     "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
     "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
     "EU appoints De Cos as next ECB president",
-    "ECB: It\u2019s Official\u2014de Cos Is the New President"
+    "ECB considers \u2018cryptographic agility\u2019 to protect digital euro"
    ]
   },
   {
@@ -147,13 +148,13 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 52,
+   "fetched": 51,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Bank of England expected to raise interest rates again but decision set to be close",
     "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+    "Bank of England expected to raise interest rates again but decision set to be close",
     "Bank of England expected to raise interest rates again but decision set to be close",
     "Bank of England Rates Decision Hangs in the Balance: Guide",
     "Bank of England expected to raise interest rates again but decision set to be close",
@@ -169,7 +170,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
+   "fetched": 71,
    "kept": 13,
    "added": 0,
    "error": "",
@@ -191,13 +192,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Swiss National Bank Holds Rate at 0% as Inflation Forecast Rises"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
