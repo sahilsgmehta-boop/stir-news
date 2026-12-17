@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T03:22:00Z",
+ "built": "2026-12-17T03:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,18 +60,18 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
+   "kept": 59,
    "added": 1,
    "error": "",
    "near_misses": [
+    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "The Fed's \"family fight,\" in two speeches",
     "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy",
-    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "What Trump's efforts to fire Lisa Cook could mean for Federal Reserve independence",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "Credit Fed Chair for defying Trump's interest-rate bluster",
-    "New York Fed president signals more rate hikes needed to fight AI inflation",
     "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
+    "New York Fed president signals more rate hikes needed to fight AI inflation",
     "Nvidia Stock Is Down 43% Since The Fed\u2019s First Hike. Tech Spending Survived The Last Six",
     "Watch Pimco Says Bonds Signal Confidence in Fed\u2019s Inflation Fight"
    ]
@@ -88,14 +88,14 @@
    "near_misses": [
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "The Fed's \"family fight,\" in two speeches",
-    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Top Fed official sees more tightening in 2027",
+    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "New York Fed president signals more rate hikes needed to fight AI inflation",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "New York Federal Reserve president forecasts more rate hikes in 2027",
+    "New York Fed president signals more rate hikes needed to fight AI inflation",
+    "Fed Raises Rates Again and Plans for More",
     "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
-    "Trump criticizes Fed rate hike, says Warsh won't challenge board"
+    "NY Fed president says more tightening needed to curb inflation"
    ]
   },
   {
@@ -114,10 +114,10 @@
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "European Council appoints Pablo Hernandez de Cos as next ECB president",
     "EU appoints De Cos as next ECB president",
+    "European Council approves Pablo Hern\u00e1ndez de Cos as ECB president",
     "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
-    "EU leaders appoint De Cos as next ECB head",
-    "De Cos Backed by European Parliament to Become ECB President"
+    "Europe backs Hern\u00e1ndez de Cos as next ECB president"
    ]
   },
   {
@@ -131,14 +131,14 @@
    "error": "",
    "near_misses": [
     "EU leaders appoint De Cos as next ECB head",
-    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
+    "ECB considers 'cryptographic agility' to protect digital euro",
+    "EU leaders appoint De Cos as next ECB head",
     "PREVIEW: ECB set to raise interest rate again",
     "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
+    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "ECB: It\u2019s Official\u2014de Cos Is the New President",
     "EU leaders have appointed de Cos as the next President of the ECB, with effect from 8 February 2027",
     "EU appoints De Cos as next ECB president",
-    "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
-    "EU leaders appoint De Cos as next ECB head",
     "ECB Unveils New Euro Banknote Designs Featuring Rivers and Birds"
    ]
   },
@@ -147,7 +147,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 49,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -159,9 +159,9 @@
     "Report on new appointee to Bank of England FPC published",
     "Bank of England: Hold expected before final February hike - Societe Generale",
     "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
-    "Bank of England told to hold interest rates in shock call from top economists",
     "Dame Meg Hillier's committee endorses Daniel Pinto for Bank of England role",
-    "Interest rate hike a \u2018close call\u2019 for Bank of England after inflation steadies"
+    "Bank of England told to hold interest rates in shock call from top economists",
+    "Has UK inflation gone down? No, it held at 3.6% in November, a day before the Bank of England's rate decision"
    ]
   },
   {
@@ -169,7 +169,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 73,
+   "fetched": 71,
    "kept": 13,
    "added": 0,
    "error": "",
@@ -191,13 +191,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Swiss National Bank Holds Rate at 0% as Inflation Forecast Rises"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
