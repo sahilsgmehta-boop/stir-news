@@ -127,6 +127,27 @@
 "drop": ""
 },
 {
+"t": "2026-12-17T00:00:00Z",
+"bank": "Fed",
+"speaker": "Williams",
+"hl": "Undiscovered country",
+"url": "https://www.bis.org/speeches/20261217-undiscovered-country",
+"src": "BIS central bankers' speeches",
+"tier": "official",
+"tone": "",
+"also": [],
+"desc": "Remarks by Mr John C Williams, President and Chief Executive Officer of the Federal Reserve Bank of New York, at the GIC College of Central Bankers Symposium, New York City, 15 December 2026.",
+"id": "5371dd1376e4",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-16T21:53:06Z",
 "bank": "ECB",
 "speaker": "Lagarde",
@@ -1468,8 +1489,10 @@
 "src": "Bank of Canada speeches",
 "tier": "official",
 "tone": "neutral",
-"also": [],
-"desc": "Governor Tiff Macklem discusses how Canada can manage AI's emerging risks to financial stability while harnessing its economic benefits.",
+"also": [
+"BIS central bankers' speeches"
+],
+"desc": "Remarks by Mr Tiff Macklem, Governor of the Bank of Canada, to the Greater Vancouver Board of Trade, Vancouver, British Columbia, 15 December 2026.",
 "id": "6970b1430464",
 "score": 0,
 "read": "Speech on AI and financial stability; no signal on the policy rate found in reports.",
