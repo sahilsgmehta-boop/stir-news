@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T23:52:01Z",
+ "built": "2026-12-17T00:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,7 +17,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 2,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": []
@@ -78,14 +78,14 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
+   "kept": 62,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "The Fed's \"family fight,\" in two speeches",
-    "Top Fed official sees more tightening in 2027",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+    "Top Fed official sees more tightening in 2027",
     "New York Fed president signals more rate hikes needed to fight AI inflation",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
@@ -99,21 +99,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 76,
+   "fetched": 75,
    "kept": 4,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
-    "European Council appoints Pablo Hernandez de Cos as next ECB president",
     "EU leaders appoint De Cos as next ECB head",
+    "European Council appoints Pablo Hernandez de Cos as next ECB president",
     "ECB to hike rates again as investors look ahead to 2027",
-    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "EU appoints De Cos as next ECB president",
+    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "EU Parliament backs Hern\u00e1ndez de Cos to lead ECB, replacing Lagarde in 2027",
     "Europe backs Hern\u00e1ndez de Cos as next ECB president",
     "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
-    "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019"
+    "Pablo Hern\u00e1ndez de Cos approved as ECB President by the European Parliament with 79.1% of the votes"
    ]
   },
   {
@@ -121,13 +121,12 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 13,
+   "fetched": 12,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "EU leaders appoint De Cos as next ECB head",
-    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "PREVIEW: ECB set to raise interest rate again",
     "EU leaders appoint De Cos as next ECB head",
     "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
@@ -154,8 +153,8 @@
     "Bank of England told to hold interest rates in shock call from top economists",
     "Dame Meg Hillier's committee endorses Daniel Pinto for Bank of England role",
     "Has UK inflation gone down? No, it held at 3.6% in November, a day before the Bank of England's rate decision",
-    "Interest rate hike a \u2018close call\u2019 for Bank of England after inflation steadies",
     "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs",
+    "Interest rate hike a \u2018close call\u2019 for Bank of England after inflation steadies",
     "BoE Rate Decision: UK Inflation, Wages & Rate Outlook"
    ]
   },
@@ -164,7 +163,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
+   "fetched": 70,
    "kept": 12,
    "added": 0,
    "error": "",
