@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T10:37:00Z",
+ "built": "2026-12-17T10:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -104,10 +104,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 4,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
+    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
+    "ECB to hike interest rates again as investors look ahead to 2027",
+    "The ECB\u2019s wise owls face an easy choice",
+    "European Council appoints Pablo Hernandez de Cos as next ECB president",
+    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
+    "Experts agree: ECB\u2019s tightening cycle will likely end after Thursday\u2019s rate hike",
+    "Pablo Hernandez de Cos officially appointed as ECB president",
+    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
+    "EU appoints Spainard de Cos new head of European Central Bank"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -123,12 +135,12 @@
     "EU leaders appoint De Cos as next ECB head",
     "EU leaders appoint De Cos as next ECB head",
     "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
+    "EU leaders appoint De Cos as next ECB head",
     "Spanish banking veteran de Cos appointed new head of European Central Bank",
     "PREVIEW: ECB set to raise interest rate again",
     "EU leaders appoint next ECB head",
     "EU leaders have appointed de Cos as the next President of the ECB, with effect from 8 February 2027",
-    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
-    "ECB considers \u2018cryptographic agility\u2019 to protect digital euro"
+    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?"
    ]
   },
   {
@@ -141,8 +153,8 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Bank of England set to raise rates even as slowdown signs gather",
     "Bank of England likely to raise interest rates despite steadier inflation",
+    "Bank of England set to raise rates even as slowdown signs gather",
     "Can the Bank of England\u2019s reforms reduce FX settlement risk and liquidity costs?",
     "Bank of England expected to raise interest rates again but decision set to be close",
     "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
@@ -168,11 +180,11 @@
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
-    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
     "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed",
-    "Falling gas prices ease inflation risks, but pressures remain: Macklem"
+    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
+    "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead"
    ]
   },
   {
@@ -180,13 +192,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Swiss Government Lifts Inflation Forecast After SNB Warning"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
@@ -336,7 +345,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 12,
    "added": 0,
    "error": ""
   }
