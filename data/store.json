@@ -9,7 +9,12 @@
 "src": "StreetInsider",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Reuters",
+"The Lufkin Daily News",
+"Bloomberg.com",
+"Investing.com"
+],
 "desc": "",
 "id": "2197e3d034ec",
 "score": null,
@@ -30,9 +35,32 @@
 "src": "FXStreet",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"CNBC"
+],
 "desc": "",
 "id": "739e5dd40f8d",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-17T12:00:28Z",
+"bank": "BoE",
+"speaker": "",
+"hl": "BOE surprises in holding bank rate unchanged at 4.00% in December decision amid 4-5 vote split",
+"url": "https://investinglive.com/central-banks/boe-surprises-in-holding-bank-rate-unchanged-at-4-00-in-december-decision-amid-4-5-vote-split/",
+"src": "investingLive",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "Bank rate decision 4.00% Prior 4.00% Bank rate vote 4-5-0 vs 5-4-0 expected Greene, Lombardelli, Mann, Pill voted to raise bank rate to 4.25% Breeden, Dhingra, Ramsden, Taylor, Bailey voted to keep bank rate unchanged at 4.00% Evidence since November did not justify back-to-back rate hikes this meeting But a further increase as soon as February is possible It was a close decision, have to assess energy prices and their impact at each meeting Sees some scope to wait for evidence of second-round effects, although there is cost of waiting to tighten policy Indicators of underlying inflation remai",
+"id": "6b1aacf6bcd0",
 "score": null,
 "read": "",
 "sum": "",
@@ -807,7 +835,9 @@
 "Hilton Head Island Packet",
 "Kansas City Star",
 "PrimeXBT",
-"Yahoo! Finance Canada"
+"Yahoo! Finance Canada",
+"Belleville News-Democrat",
+"The State"
 ],
 "desc": "",
 "id": "b9318e5950ca",
@@ -3367,7 +3397,8 @@
 "Centre Daily Times",
 "Bradenton Herald",
 "San Luis Obispo Tribune",
-"Merced Sun-Star"
+"Merced Sun-Star",
+"Kitco"
 ],
 "desc": "",
 "id": "f528f9bf759f",
@@ -34350,27 +34381,6 @@
 "rr": "Neutral for December hike pricing; the uncertainty framing from a centrist keeps options open rather than pushing either way. Only news paraphrases were available.",
 "ev": "",
 "basis": "reports",
-"drop": ""
-},
-{
-"t": "2026-11-02T13:01:46Z",
-"bank": "ECB",
-"speaker": "Makhlouf",
-"hl": "Makhlouf says Philip Lane would be ‘great’ candidate to succeed Lagarde",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV3JRVXlvRWt5RlpxR08yUFRhT25rNE9BZlBsMVlwdklCeGItU2FtZkxFWW9YUmVaTmJueTNfX2lzcWllN2dPX2N6d3JENmFrVlh5RmU5YWpPNHI4RnVaN19jUmxzSU0xVW5KeUo4ZlI2N2RVX0JmcjhtWkdQQjdERGxKWDRZWDdkN0FldTRqM0tEay1mSWk2b1hadS02TS1UdG1adGlNV045MFhwaTd3S0treFpoeFE2?oc=5",
-"src": "The Irish Times",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "5a8ad31aedc3",
-"score": 0,
-"read": "Succession comment on Lane; not a rate signal.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
 "drop": ""
 }
 ]
