@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T08:22:00Z",
+ "built": "2026-12-17T08:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
+   "kept": 62,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -104,21 +104,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 97,
+   "fetched": 98,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
     "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
     "ECB to hike interest rates again as investors look ahead to 2027",
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
+    "European Council appoints Pablo Hernandez de Cos as next ECB president",
     "EU appoints Spainard de Cos new head of European Central Bank",
     "Pablo Hern\u00e1ndez de Cos takes the helm of the European Central Bank, succeeding Christine Lagarde",
-    "European Council appoints Pablo Hernandez de Cos as next ECB president",
-    "EU leaders appoint De Cos as next ECB head"
+    "EU leaders appoint De Cos as next ECB head",
+    "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide"
    ]
   },
   {
@@ -126,7 +126,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 19,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -138,8 +138,8 @@
     "PREVIEW: ECB set to raise interest rate again",
     "Spanish banking veteran de Cos appointed new head of European Central Bank",
     "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
     "EU leaders have appointed de Cos as the next President of the ECB, with effect from 8 February 2027",
+    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
     "EU appoints De Cos as next ECB president"
    ]
   },
@@ -148,15 +148,15 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 52,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Bank of England expected to raise interest rates again but decision set to be close",
     "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
     "Bank of England expected to raise interest rates again but decision set to be close",
     "Can the Bank of England\u2019s reforms reduce FX settlement risk and liquidity costs?",
+    "Bank of England expected to raise interest rates again but decision set to be close",
     "Bank of England Rates Decision Hangs in the Balance: Guide",
     "Bank of England expected to raise interest rates again but decision set to be close",
     "Bank of England expected to raise interest rates again but decision set to be close",
@@ -180,8 +180,8 @@
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
-    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
+    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
     "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed"
@@ -349,7 +349,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 12,
    "added": 0,
    "error": ""
   }
