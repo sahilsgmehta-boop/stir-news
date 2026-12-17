@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T13:07:00Z",
+ "built": "2026-12-17T13:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,7 +7,7 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 13,
+   "kept": 14,
    "added": 0,
    "error": ""
   },
@@ -18,7 +18,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 3,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "investingLive European session wrap: BOE surprises with a hold, stocks surge as dollar retreats",
@@ -37,7 +37,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Bank of England holds interest rates at 4%, against expectations",
+    "European Central Bank follows Fed with interest rate hike",
     "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
     "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
     "Fed survey: After a December hike, inflation worries point to another one by spring",
@@ -62,14 +62,14 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 61,
+   "kept": 59,
    "added": 1,
    "error": "",
    "near_misses": [
     "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
     "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
-    "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy",
     "The Fed\u2019s Real Target May Not Be Inflation",
+    "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy",
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "The Fed's \"family fight,\" in two speeches",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
@@ -84,20 +84,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 64,
+   "kept": 65,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "The Fed's \"family fight,\" in two speeches",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-    "Top Fed official sees more tightening in 2027",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Top Fed official sees more tightening in 2027",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "New York Federal Reserve president forecasts more rate hikes in 2027",
     "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
-    "NY Fed president says more tightening needed to curb inflation"
+    "NY Fed president says more tightening needed to curb inflation",
+    "New York Federal Reserve president forecasts more rate hikes in 2027"
    ]
   },
   {
@@ -115,10 +115,10 @@
     "European Council appoints Pablo Hernandez de Cos as next ECB president",
     "LSE alumnus Markus Brunnermeier appointed ECB Chief Economist | LSE",
     "Experts agree: ECB\u2019s tightening cycle will likely end after Thursday\u2019s rate hike",
+    "Cristian Mungiu & Christine Lagarde Honored at Aspen Gala",
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President",
     "EU leaders appoint De Cos as next ECB head",
-    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB"
    ]
   },
@@ -127,7 +127,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 19,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -137,11 +137,11 @@
     "EU leaders appoint De Cos as next ECB head",
     "EU leaders appoint De Cos as next ECB head",
     "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "EU leaders appoint De Cos as next ECB head",
     "Spanish banking veteran de Cos appointed new head of European Central Bank",
     "PREVIEW: ECB set to raise interest rate again",
     "EU leaders appoint next ECB head",
-    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?"
+    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
+    "ECB considers \u2018cryptographic agility\u2019 to protect digital euro"
    ]
   },
   {
@@ -161,9 +161,9 @@
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
     "RECAP: How the Bank of England reached its latest decision",
     "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019",
-    "In surprise decision, Bank of England opts to keep interest rates on hold",
     "Bank of England likely to raise interest rates despite steadier inflation",
-    "QUOTES-Bank of England policymakers set out views after December rates decision"
+    "Bank of England Holds Rates, Says February Hike \u2018Possible\u2019",
+    "Can the Bank of England\u2019s reforms reduce FX settlement risk and liquidity costs?"
    ]
   },
   {
@@ -171,7 +171,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 76,
+   "fetched": 75,
    "kept": 12,
    "added": 0,
    "error": "",
@@ -180,12 +180,12 @@
     "Bank of Canada Chief Urges Cash Holdings Amid Cyber Attack Risks",
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
-    "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- 2nd Update",
+    "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
     "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update"
+    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow"
    ]
   },
   {
@@ -270,7 +270,7 @@
    "ok": true,
    "fetched": 15,
    "kept": 6,
-   "added": 0,
+   "added": 1,
    "error": ""
   },
   {
