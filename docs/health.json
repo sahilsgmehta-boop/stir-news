@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T03:42:33Z",
+ "built": "2026-12-17T03:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
+   "kept": 61,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -70,10 +70,10 @@
     "What Trump's efforts to fire Lisa Cook could mean for Federal Reserve independence",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "Credit Fed Chair for defying Trump's interest-rate bluster",
-    "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
     "New York Fed president signals more rate hikes needed to fight AI inflation",
-    "Watch Pimco Says Bonds Signal Confidence in Fed\u2019s Inflation Fight",
-    "Nvidia Stock Is Down 43% Since The Fed\u2019s First Hike. Tech Spending Survived The Last Six"
+    "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
+    "Nvidia Stock Is Down 43% Since The Fed\u2019s First Hike. Tech Spending Survived The Last Six",
+    "Watch Pimco Says Bonds Signal Confidence in Fed\u2019s Inflation Fight"
    ]
   },
   {
@@ -81,22 +81,10 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 63,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "The Fed's \"family fight,\" in two speeches",
-    "Top Fed official sees more tightening in 2027",
-    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "New York Fed president signals more rate hikes needed to fight AI inflation",
-    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
-    "NY Fed president says more tightening needed to curb inflation",
-    "New York Federal Reserve president forecasts more rate hikes in 2027"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
@@ -109,15 +97,15 @@
    "error": "",
    "near_misses": [
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
+    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "ECB to hike rates again as investors look ahead to 2027",
     "EU appoints Spainard de Cos new head of European Central Bank",
-    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "European Council appoints Pablo Hernandez de Cos as next ECB president",
+    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "EU appoints De Cos as next ECB president",
+    "Pablo Hern\u00e1ndez de Cos approved as ECB President by the European Parliament with 79.1% of the votes",
     "European Council approves Pablo Hern\u00e1ndez de Cos as ECB president",
-    "EU Parliament backs Hern\u00e1ndez de Cos to lead ECB, replacing Lagarde in 2027",
-    "EU leaders appoint De Cos as next ECB head",
-    "De Cos Backed by European Parliament to Become ECB President"
+    "EU leaders appoint De Cos as next ECB head"
    ]
   },
   {
@@ -132,13 +120,13 @@
    "near_misses": [
     "EU leaders appoint De Cos as next ECB head",
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
+    "EU leaders appoint De Cos as next ECB head",
     "PREVIEW: ECB set to raise interest rate again",
     "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
     "ECB: It\u2019s Official\u2014de Cos Is the New President",
     "EU leaders have appointed de Cos as the next President of the ECB, with effect from 8 February 2027",
     "EU appoints De Cos as next ECB president",
     "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
-    "EU leaders appoint De Cos as next ECB head",
     "ECB Unveils New Euro Banknote Designs Featuring Rivers and Birds"
    ]
   },
@@ -147,7 +135,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 45,
    "kept": 0,
    "added": 0,
    "error": "",
