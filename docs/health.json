@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T13:52:00Z",
+ "built": "2026-12-17T14:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,14 +17,13 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 3,
-   "added": 0,
+   "kept": 8,
+   "added": 4,
    "error": "",
    "near_misses": [
     "investingLive European session wrap: BOE surprises with a hold, stocks surge as dollar retreats",
     "BoE preview: surprise hold remains a risk, with markets focusing on vote split and guidance",
-    "European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB",
-    "The BOE and ECB take centre stage as the central bank bonanza comes back into focus today"
+    "European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB"
    ]
   },
   {
@@ -61,22 +60,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 60,
-   "added": 2,
-   "error": "",
-   "near_misses": [
-    "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
-    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
-    "The Fed\u2019s Real Target May Not Be Inflation",
-    "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy",
-    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "The Fed's \"family fight,\" in two speeches",
-    "What Trump's efforts to fire Lisa Cook could mean for Federal Reserve independence",
-    "[Live preview]Pre-Market 30Min | How Will the Fed\u2019s Hawkish Signals Move Markets Today?",
-    "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -85,19 +72,19 @@
    "ok": true,
    "fetched": 100,
    "kept": 64,
-   "added": 0,
+   "added": 1,
    "error": "",
    "near_misses": [
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "The Fed's \"family fight,\" in two speeches",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "Top Fed official sees more tightening in 2027",
+    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
-    "NY Fed president says more tightening needed to curb inflation"
+    "New York Federal Reserve president forecasts more rate hikes in 2027",
+    "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says"
    ]
   },
   {
@@ -106,20 +93,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 4,
-   "added": 0,
+   "kept": 6,
+   "added": 2,
    "error": "",
    "near_misses": [
-    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
     "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
     "VIEW ECB raises rates for third time this year",
     "ECB Raises Main Refinancing Rate to 2.90% as Lagarde Takes Focus",
     "The ECB\u2019s wise owls face an easy choice",
+    "Lagarde speech: Headline inflation to remain somewhat above target in 2028",
     "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President",
+    "Lagarde comments at ECB press conference",
     "European Council appoints Pablo Hernandez de Cos as next ECB president",
     "LSE alumnus Markus Brunnermeier appointed ECB Chief Economist | LSE",
-    "Experts agree: ECB\u2019s tightening cycle will likely end after Thursday\u2019s rate hike",
-    "ECB hikes interest rates again and brings deposit rate to 2.75%"
+    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB"
    ]
   },
   {
@@ -127,10 +114,22 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 22,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
+    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
+    "EU leaders appoint De Cos as next ECB head",
+    "EU leaders appoint De Cos as next ECB head",
+    "The ECB raises rates due to the conflict in the Middle East in the last meeting of the year",
+    "Breaking: ECB hikes interest rates for third time in six months",
+    "European Council appoints Hern\u00e1ndez de Cos as head of European Central Bank",
+    "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
+    "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President",
+    "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019"
+   ]
   },
   {
    "id": "gn_boe",
@@ -148,10 +147,10 @@
     "News | Bank of England holds interest rates at 4%",
     "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
+    "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
     "RECAP: How the Bank of England reached its latest decision",
     "In surprise decision, Bank of England opts to keep interest rates on hold",
-    "In surprise decision, Bank of England opts to keep interest rates on hold",
-    "Bank of England likely to raise interest rates despite steadier inflation"
+    "In surprise decision, Bank of England opts to keep interest rates on hold"
    ]
   },
   {
@@ -159,7 +158,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 73,
+   "fetched": 70,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -258,7 +257,7 @@
    "ok": true,
    "fetched": 15,
    "kept": 6,
-   "added": 0,
+   "added": 1,
    "error": ""
   },
   {
@@ -337,7 +336,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 12,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
