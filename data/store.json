@@ -34369,55 +34369,6 @@
 "ev": "Press conference, Berlin",
 "basis": "reports",
 "drop": "recap"
-},
-{
-"t": "2026-11-02T09:30:00Z",
-"bank": "ECB",
-"speaker": "Vujcic",
-"hl": "Boris Vujčić: Integrated, open and resilient: Europe’s strengths in a fragmenting world",
-"url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp.261102~70003226e9.en.html",
-"src": "ECB press, speeches, interviews",
-"tier": "official",
-"tone": "neutral",
-"also": [
-"BIS central bankers' speeches"
-],
-"desc": "Speech by Mr Boris Vujčić, Vice-President of the European Central Bank, at the 5th Financial System Conference, organised by the Central Bank of Ireland, Dublin, 2 November 2026.",
-"id": "ab4c32c28811",
-"score": 0,
-"read": "Structural speech on European integration and fragmentation; no rate signal visible.",
-"sum": "Vice-President Vujčić spoke on Europe's strengths of integration, openness and resilience in a fragmenting world; the text could not be read this run.",
-"pts": [
-"Theme is Europe's integration, openness and resilience amid global fragmentation.",
-"Title points to a structural, not a near-term monetary policy, speech."
-],
-"rr": "No visible steer for the December meeting or the curve. Only news paraphrases were available.",
-"ev": "Speech",
-"basis": "reports",
-"drop": ""
-},
-{
-"t": "2026-11-02T09:26:01Z",
-"bank": "Fed",
-"speaker": "Warsh",
-"hl": "2 Words From Fed Chair Kevin Warsh Are Echoing Through Wall Street and Unnerving Investors",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd2ZTQWY4c3BVT3kwNEFhVUNOYkJBWjNFdlZuc2tCSmNROElwUEN2RE85WTJzdi01cnhqdExod0t2MWZPSTgtVUM0eGRGdVVXVXE5dGdLbEJaNWhkZzdCbG5YRDdlaEFrcXd5aFpNNTFYb2FIMnIxUjdncTFKOEdVekN2NUlVMXlrWTFHcE1vZmN2QQ?oc=5",
-"src": "Yahoo Finance",
-"tier": "comment",
-"tone": "neutral",
-"also": [
-"AOL.com"
-],
-"desc": "",
-"id": "e532f1af50ae",
-"score": 0,
-"read": "Not a policy remark.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": "not a remark"
 }
 ]
 }
