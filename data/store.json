@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-17T21:42:14Z",
+"bank": "Fed",
+"speaker": "",
+"hl": "UBS sees two more Fed hikes but says 10-year Treasury yield has probably peaked",
+"url": "https://investinglive.com/central-banks/ubs-sees-two-more-fed-hikes-but-says-10-year-treasury-yield-has-probably-peaked/",
+"src": "investingLive central banks",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "A 10-year yield that holds below 5% would ease one of the main pressures on equity valuations, especially for growth and AI stocks, and remove some support for the US dollar. A clean break higher would do the reverse, and would also be a headwind for gold, which pays no income. USD/JPY is particularly sensitive because the gap between US and Japanese yields has helped keep the yen weak. Oil is the wildcard: another Iran war-driven jump in crude would feed inflation worries and could lift long-term yields whatever the Fed does. --- Earlier: Fed's Goolsbee: Inflation drivers shifting from supply",
+"id": "c551ea582fc1",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-17T20:28:56Z",
 "bank": "Fed",
 "speaker": "Warsh",
@@ -1914,7 +1935,9 @@
 "src": "24/7 Wall St.",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Webull"
+],
 "desc": "",
 "id": "e82a224ae9e5",
 "score": null,
@@ -2166,7 +2189,8 @@
 "thecanadianpressnews.ca",
 "CityNews Toronto",
 "CityNews Edmonton",
-"Dosya Haber"
+"Dosya Haber",
+"MoneySense"
 ],
 "desc": "",
 "id": "382a694f3a70",
