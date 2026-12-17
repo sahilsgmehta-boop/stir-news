@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T06:07:01Z",
+ "built": "2026-12-17T06:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,8 +7,8 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 12,
-   "added": 0,
+   "kept": 13,
+   "added": 1,
    "error": ""
   },
   {
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 87,
+   "fetched": 85,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -115,7 +115,7 @@
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "EU appoints Spainard de Cos new head of European Central Bank",
     "European Council appoints Pablo Hernandez de Cos as next ECB president",
-    "EU leaders appoint Pablo Hernandez de Cos as next ECB president",
+    "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
     "EU appoints De Cos as next ECB president",
     "EU leaders appoint De Cos as next ECB head",
     "De Cos Backed by European Parliament to Become ECB President"
@@ -147,10 +147,22 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 51,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of England expected to raise interest rates again but decision set to be close",
+    "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+    "Bank of England expected to raise interest rates again but decision set to be close",
+    "Bank of England Rates Decision Hangs in the Balance: Guide",
+    "Bank of England expected to raise interest rates again but decision set to be close",
+    "Bank of England preview: a rise to 4.25% is favoured, but it could come down to one vote",
+    "What the latest inflation figure means for the Bank of England's rate call",
+    "Bank of England, ECB Expected to Raise Rates Thursday as Inflation Stays High",
+    "Bank of England set to raise UK interest rates in close vote",
+    "Bank of England likely to raise interest rates despite steadier inflation"
+   ]
   },
   {
    "id": "gn_boc",
@@ -169,9 +181,9 @@
     "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
     "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
-    "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead",
+    "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
-    "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada"
+    "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed"
    ]
   },
   {
