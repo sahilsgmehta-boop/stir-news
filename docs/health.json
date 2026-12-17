@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T11:52:00Z",
+ "built": "2026-12-17T12:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,8 +17,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 1,
-   "added": 0,
+   "kept": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "BoE preview: surprise hold remains a risk, with markets focusing on vote split and guidance",
@@ -61,7 +61,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
+   "kept": 61,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -111,12 +111,12 @@
    "near_misses": [
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
     "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "ECB to hike interest rates again as investors look ahead to 2027",
     "The ECB\u2019s wise owls face an easy choice",
     "European Council appoints Pablo Hernandez de Cos as next ECB president",
     "LSE alumnus Markus Brunnermeier appointed ECB Chief Economist | LSE",
-    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "Experts agree: ECB\u2019s tightening cycle will likely end after Thursday\u2019s rate hike",
+    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
+    "EU leaders appoint De Cos as next ECB head",
     "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
     "Pablo Hernandez de Cos officially appointed as ECB president"
    ]
@@ -126,31 +126,43 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 20,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
+    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
+    "EU leaders appoint De Cos as next ECB head",
+    "EU leaders appoint De Cos as next ECB head",
+    "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
+    "EU leaders appoint De Cos as next ECB head",
+    "Spanish banking veteran de Cos appointed new head of European Central Bank",
+    "PREVIEW: ECB set to raise interest rate again",
+    "EU leaders appoint next ECB head",
+    "The European Central Bank will raise interest rates on Thursday; will this be the last increase?"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 51,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Bank of England likely to raise interest rates despite steadier inflation",
+    "RECAP: How the Bank of England reached its latest decision",
     "Bank of England set to raise rates even as slowdown signs gather",
+    "Bank of England likely to raise interest rates despite steadier inflation",
     "Can the Bank of England\u2019s reforms reduce FX settlement risk and liquidity costs?",
-    "Bank of England expected to raise interest rates again but decision set to be close",
     "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+    "Bank of England expected to raise interest rates again but decision set to be close",
+    "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019",
     "Five Bank of England tests for AI finance: what UK boards can ask",
     "Bank of England expected to raise interest rates again but decision set to be close",
-    "Bank of England Rates Decision Hangs in the Balance: Guide",
-    "Bank of England preview: a rise to 4.25% is favoured, but it could come down to one vote",
-    "Bank of England set to raise UK interest rates but vote could be close"
+    "Bank of England expected to raise interest rates again but decision set to be close"
    ]
   },
   {
@@ -180,13 +192,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Swiss Government Lifts Inflation Forecast After SNB Warning"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
@@ -266,8 +275,8 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 13,
-   "added": 8,
+   "kept": 12,
+   "added": 7,
    "error": ""
   },
   {
