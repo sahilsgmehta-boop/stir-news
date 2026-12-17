@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T16:52:00Z",
+ "built": "2026-12-17T17:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 59,
+   "kept": 60,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -82,19 +82,19 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 65,
+   "kept": 64,
    "added": 0,
    "error": "",
    "near_misses": [
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
+    "The Fed's \"family fight,\" in two speeches",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "The Fed's \"family fight,\" in two speeches",
-    "NY Fed president says more tightening needed to curb inflation",
     "New York Federal Reserve president forecasts more rate hikes in 2027",
+    "NY Fed president says more tightening needed to curb inflation",
     "Top Fed official sees more tightening in 2027"
    ]
   },
@@ -103,17 +103,29 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 15,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Lagarde comments at ECB press conference",
+    "Lagarde comments at ECB press conference",
+    "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
+    "Lagarde comments at ECB press conference",
+    "Lagarde comments at ECB press conference",
+    "Lagarde speech: Headline inflation to remain somewhat above target in 2028",
+    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
+    "VIEW ECB raises rates for third time this year",
+    "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
+    "ECB Officials Weigh Further Tightening on Sticky Inflation"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 23,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -125,9 +137,9 @@
     "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
     "The ECB raises rates due to the conflict in the Middle East in the last meeting of the year",
     "Breaking: ECB hikes interest rates for third time in six months",
-    "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
     "Spanish banking veteran de Cos appointed new head of European Central Bank",
-    "EU leaders appoint De Cos as next ECB head"
+    "EU leaders appoint De Cos as next ECB head",
+    "PREVIEW: ECB set to raise interest rate again"
    ]
   },
   {
@@ -165,13 +177,13 @@
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
     "Bank of Canada Chief Urges Cash Holdings Amid Cyber Attack Risks",
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
-    "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
-    "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
-    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
-    "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
+    "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
+    "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
+    "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "Bank of England holds interest rates at 4% as energy prices ease",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update"
+    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update",
+    "Bank of Canada Governor Tiff Macklem Speaks in Vancouver"
    ]
   },
   {
@@ -334,7 +346,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 12,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
