@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T04:37:00Z",
+ "built": "2026-12-17T04:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
+   "kept": 62,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 82,
+   "fetched": 84,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -114,10 +114,10 @@
     "EU appoints Spainard de Cos new head of European Central Bank",
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "European Council appoints Pablo Hernandez de Cos as next ECB president",
+    "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
     "EU appoints De Cos as next ECB president",
-    "Lagarde\u2019s last ECB rate hike, according to \u2018Milton Friedman\u2019",
-    "EU leaders appoint De Cos as next ECB head",
-    "De Cos Backed by European Parliament to Become ECB President"
+    "Pablo Hern\u00e1ndez de Cos approved as ECB President by the European Parliament with 79.1% of the votes",
+    "EU leaders appoint De Cos as next ECB head"
    ]
   },
   {
@@ -130,15 +130,14 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "ECB considers 'cryptographic agility' to protect digital euro",
     "EU leaders appoint De Cos as next ECB head",
     "PREVIEW: ECB set to raise interest rate again",
     "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
-    "ECB: It\u2019s Official\u2014de Cos Is the New President",
-    "EU leaders have appointed de Cos as the next President of the ECB, with effect from 8 February 2027",
-    "EU appoints De Cos as next ECB president",
-    "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
     "EU leaders appoint De Cos as next ECB head",
+    "ECB: It\u2019s Official\u2014de Cos Is the New President",
+    "EU appoints De Cos as next ECB president",
     "ECB Unveils New Euro Banknote Designs Featuring Rivers and Birds"
    ]
   },
@@ -147,17 +146,29 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 46,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+    "Bank of England likely to raise interest rates despite steadier inflation",
+    "Bank of England Rates Decision Hangs in the Balance: Guide",
+    "Bank of England preview: a rise to 4.25% is favoured, but it could come down to one vote",
+    "What the latest inflation figure means for the Bank of England's rate call",
+    "Report on new appointee to Bank of England FPC published",
+    "Bank of England: Hold expected before final February hike - Societe Generale",
+    "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
+    "Bank of England told to hold interest rates in shock call from top economists",
+    "Dame Meg Hillier's committee endorses Daniel Pinto for Bank of England role"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 70,
+   "fetched": 69,
    "kept": 13,
    "added": 0,
    "error": "",
@@ -170,8 +181,8 @@
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
     "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
-    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
-    "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff"
+    "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
+    "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed"
    ]
   },
   {
