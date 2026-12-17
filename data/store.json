@@ -9,7 +9,10 @@
 "src": "Reuters",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Investing.com",
+"The Lufkin Daily News"
+],
 "desc": "",
 "id": "dcf0e957faec",
 "score": null,
@@ -2205,7 +2208,8 @@
 "tone": "neutral",
 "also": [
 "Investing.com",
-"Yahoo Finance"
+"Yahoo Finance",
+"StreetInsider"
 ],
 "desc": "",
 "id": "e5f6cc3ceb5d",
