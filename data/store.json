@@ -1171,7 +1171,9 @@
 "src": "News 5 Cleveland WEWS",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Hoodline"
+],
 "desc": "",
 "id": "540550a29eee",
 "score": null,
@@ -35136,31 +35138,6 @@
 "ev": "",
 "basis": "",
 "drop": "not a remark"
-},
-{
-"t": "2026-11-02T22:25:00Z",
-"bank": "Fed",
-"speaker": "",
-"hl": "Innovation in the relationships between central banks and central counterparties",
-"url": "https://www.dallasfed.org/news/speeches/speeches-leaders/2026/261102ssw",
-"src": "Dallas Fed speeches",
-"tier": "official",
-"tone": "neutral",
-"also": [],
-"desc": "Remarks delivered by Sam Schulhofer-Wohl at the Federal Reserve Bank of Chicago Financial Markets Group Fall Conference.",
-"id": "ba736fdb1483",
-"score": 0,
-"read": "Market-plumbing speech on central bank ties to clearing houses; no policy-rate signal.",
-"sum": "Dallas Fed First VP Schulhofer-Wohl spoke on how central bank relationships with central counterparties are evolving, a market-plumbing topic rather than rate policy.",
-"pts": [
-"Speech topic is innovation in central bank relationships with central counterparties (CCPs).",
-"Delivered by the Dallas Fed First Vice President, who is not an FOMC voter.",
-"The feed description carries no remarks on inflation, the labour market or the rate path."
-],
-"rr": "No read-through for December FOMC pricing or the curve; relevant to funding-market plumbing rather than the policy rate. Only news paraphrases were available.",
-"ev": "Remarks, Chicago Fed Financial Markets Group Fall Conference",
-"basis": "reports",
-"drop": ""
 }
 ]
 }

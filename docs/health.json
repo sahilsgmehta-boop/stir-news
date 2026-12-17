@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T22:22:00Z",
+ "built": "2026-12-17T22:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -84,15 +84,15 @@
    "error": "",
    "near_misses": [
     "AI-enabled attacks top of mind for the Fed: Bowman",
-    "Chicago Fed president warns AI spending is fueling persistent inflation",
     "Fed officials united on inflation fight, but keeping rate view cards close",
-    "Top Federal Reserve official warns of threat to financial stability from AI boom",
+    "Chicago Fed president warns AI spending is fueling persistent inflation",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh",
+    "Top Federal Reserve official warns of threat to financial stability from AI boom",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+    "Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh",
     "Trump says he is disappointed so far with Warsh as Fed chairman",
-    "The Fed's \"family fight,\" in two speeches",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns"
    ]
   },
   {
@@ -122,21 +122,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 24,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
-    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
     "EU leaders appoint De Cos as next ECB head",
     "EU leaders appoint De Cos as next ECB head",
     "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
+    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
     "Breaking: ECB hikes interest rates for third time in six months",
+    "European Council appoints Hern\u00e1ndez de Cos as head of European Central Bank",
     "New ECB President: Fiscal Hawk, Monetary Dove",
     "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "Spanish banking veteran de Cos appointed new head of European Central Bank",
-    "EU appoints De Cos as next ECB president"
+    "Spanish banking veteran de Cos appointed new head of European Central Bank"
    ]
   },
   {
@@ -144,17 +144,29 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 2,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019",
+    "RECAP: How the Bank of England reached its latest decision",
+    "News | Bank of England holds interest rates at 4%",
+    "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
+    "QUOTES-Bank of England policymakers set out views after December rates decision",
+    "In surprise decision, Bank of England opts to keep interest rates on hold",
+    "Bank of England holds rates steady at 4%",
+    "Bank of England\u2019s Next Move Hangs on Whether Inflation Hits Home",
+    "Bank of England wrong-foots investors by holding rates but could move in February",
+    "What the BoE\u2019s Hawkish Hold Means for You"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 43,
    "kept": 6,
    "added": 0,
    "error": "",
