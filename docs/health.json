@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T16:22:00Z",
+ "built": "2026-12-17T16:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
+   "kept": 59,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -68,11 +68,11 @@
     "The Fed\u2019s Real Target May Not Be Inflation",
     "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy",
     "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening",
-    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "What Trump's efforts to fire Lisa Cook could mean for Federal Reserve independence",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
+    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "The Fed's \"family fight,\" in two speeches",
-    "Chicago Fed president warns AI spending is fueling persistent inflation",
     "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn"
    ]
   },
@@ -88,13 +88,13 @@
    "near_misses": [
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
+    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "The Fed's \"family fight,\" in two speeches",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "New York Federal Reserve president forecasts more rate hikes in 2027",
     "NY Fed president says more tightening needed to curb inflation",
+    "New York Federal Reserve president forecasts more rate hikes in 2027",
     "Top Fed official sees more tightening in 2027"
    ]
   },
@@ -103,29 +103,17 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 14,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lagarde comments at ECB press conference",
-    "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
-    "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference",
-    "Lagarde speech: Headline inflation to remain somewhat above target in 2028",
-    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
-    "VIEW ECB raises rates for third time this year",
-    "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "Lagarde speech: Exchange rate one of factors adding to inflation pressures"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 23,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -134,12 +122,12 @@
     "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
     "EU leaders appoint De Cos as next ECB head",
     "EU leaders appoint De Cos as next ECB head",
+    "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
     "The ECB raises rates due to the conflict in the Middle East in the last meeting of the year",
     "Breaking: ECB hikes interest rates for third time in six months",
     "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
     "Spanish banking veteran de Cos appointed new head of European Central Bank",
-    "PREVIEW: ECB set to raise interest rate again",
-    "EU leaders appoint next ECB head"
+    "PREVIEW: ECB set to raise interest rate again"
    ]
   },
   {
@@ -156,9 +144,9 @@
     "Bank of England policymakers set out views after December rates decision",
     "News | Bank of England holds interest rates at 4%",
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
+    "In surprise decision, Bank of England opts to keep interest rates on hold",
     "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
     "RECAP: How the Bank of England reached its latest decision",
-    "In surprise decision, Bank of England opts to keep interest rates on hold",
     "Bank of England holds rates steady at 4%",
     "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
     "Bank of England wrong-foots investors by holding rates but could move in February"
@@ -177,13 +165,13 @@
     "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
     "Bank of Canada Chief Urges Cash Holdings Amid Cyber Attack Risks",
     "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
-    "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
-    "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
-    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
-    "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
+    "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
+    "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
+    "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "Bank of England holds interest rates at 4% as energy prices ease",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update"
+    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update",
+    "Bank of Canada Governor Tiff Macklem Speaks in Vancouver"
    ]
   },
   {
