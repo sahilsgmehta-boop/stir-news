@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T14:41:53Z",
+ "built": "2026-12-17T14:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -50,8 +50,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 10,
-   "kept": 0,
-   "added": 0,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": []
   },
@@ -61,7 +61,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 65,
+   "kept": 63,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -71,10 +71,10 @@
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "The Fed's \"family fight,\" in two speeches",
     "What Trump's efforts to fire Lisa Cook could mean for Federal Reserve independence",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
-    "[Live preview]Pre-Market 30Min | How Will the Fed\u2019s Hawkish Signals Move Markets Today?",
-    "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move"
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
+    "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn",
+    "[Live preview]Pre-Market 30Min | How Will the Fed\u2019s Hawkish Signals Move Markets Today?"
    ]
   },
   {
@@ -94,9 +94,9 @@
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "Top Fed official sees more tightening in 2027",
+    "New York Federal Reserve president forecasts more rate hikes in 2027",
     "NY Fed president says more tightening needed to curb inflation",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "New York Federal Reserve president forecasts more rate hikes in 2027"
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019"
    ]
   },
   {
@@ -104,32 +104,32 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 13,
+   "added": 1,
+   "error": "",
+   "near_misses": [
+    "Lagarde comments at ECB press conference",
+    "Lagarde comments at ECB press conference",
+    "Lagarde comments at ECB press conference",
+    "Lagarde comments at ECB press conference",
+    "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
+    "ECB hikes interest rates again and brings deposit rate to 2.75%",
+    "Lagarde speech: Headline inflation to remain somewhat above target in 2028",
+    "ECB Raises Main Refinancing Rate to 2.90% as Lagarde Takes Focus",
+    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
+    "VIEW ECB raises rates for third time this year"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
-    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
-    "EU leaders appoint De Cos as next ECB head",
-    "EU leaders appoint De Cos as next ECB head",
-    "The ECB raises rates due to the conflict in the Middle East in the last meeting of the year",
-    "Breaking: ECB hikes interest rates for third time in six months",
-    "European Council appoints Hern\u00e1ndez de Cos as head of European Central Bank",
-    "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
-    "MEPs back Hern\u00e1ndez de Cos for ECB chief by wider margin than Lagarde got in 2019",
-    "EU leaders appoint De Cos as next ECB head"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
@@ -149,7 +149,7 @@
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
     "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
     "RECAP: How the Bank of England reached its latest decision",
-    "Bank of England wrong-foots investors by holding rates but could move in February",
+    "In surprise decision, Bank of England opts to keep interest rates on hold",
     "In surprise decision, Bank of England opts to keep interest rates on hold"
    ]
   },
@@ -171,8 +171,8 @@
     "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
     "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed",
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update",
-    "Bank of Canada Governor Tiff Macklem Speaks in Vancouver"
+    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
+    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says -- Update"
    ]
   },
   {

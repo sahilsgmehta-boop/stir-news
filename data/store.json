@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-17T14:45:00Z",
+"bank": "ECB",
+"speaker": "",
+"hl": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
+"url": "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34?mod=mw_rss_topstories",
+"src": "MarketWatch",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "The European Central Bank delivered its third interest-rate increase this year to fight high inflation, warning that the energy shock from the Iran war “has proved more persistent” in recent months.",
+"id": "3c350b3d0ff6",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-17T14:24:51Z",
 "bank": "Fed",
 "speaker": "Goolsbee",
@@ -96,6 +117,27 @@
 "also": [],
 "desc": "",
 "id": "88a12aee7b8b",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-17T14:01:30Z",
+"bank": "ECB",
+"speaker": "Lagarde",
+"hl": "ECB's Lagarde: Inflation to remain somewhat above target in 2028",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUW1MOUVybUxYWk5FakJnTkUzS2E3bDdLcGt5Q1ZpVlpINWxadDExRGI1dzVyQ1dJdWxmbHdVa2hrTHpHT2g1a09ZaFlod1Y0dVRmR2llWUJObzFhVEJ0OHdnZmd4QUU4eDA4SXhTaFpDb3hlVXZwMVR1b0VqWXBJSWh2b29IclN2dFZ5aHpOcUhJSHN6dF9jdWJsZE1UYmJRV2VMbE5Ubw?oc=5",
+"src": "investingLive",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "73934c11928a",
 "score": null,
 "read": "",
 "sum": "",
@@ -376,7 +418,9 @@
 "Yahoo",
 "investingLive",
 "investingLive central banks",
-"Seeking Alpha"
+"Seeking Alpha",
+"Miami Herald",
+"SRN News"
 ],
 "desc": "Cleveland Fed President Beth Hammack said in a LinkedIn post today that she expects the Federal Reserve to raise interest rates a few more times in 2027 to bring inflation back to its 2% target in a timely manner. She expressed growing concerns that an inflationary mindset could take hold among businesses and consumers, making it increasingly difficult for the Fed to restore price stability. When businesses expect costs to increase, they may raise prices preemptively, while workers demand higher wages to protect their purchasing power. This could create a self-reinforcing inflationary cycle. A",
 "id": "2197e3d034ec",
@@ -399,7 +443,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"CNBC"
+"CNBC",
+"Mitrade"
 ],
 "desc": "",
 "id": "739e5dd40f8d",
@@ -3185,7 +3230,8 @@
 "WGN Radio 720",
 "FOX40",
 "KSN.com",
-"FOX8 WGHP"
+"FOX8 WGHP",
+"FOX 2"
 ],
 "desc": "",
 "id": "640c59059a8c",
