@@ -93,7 +93,10 @@
 "src": "CNBC",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"qz.com",
+"MLQ.ai"
+],
 "desc": "",
 "id": "d2f78ce2013a",
 "score": null,
@@ -529,7 +532,8 @@
 "Miami Herald",
 "SRN News",
 "mpamag.com",
-"Lexington Herald Leader"
+"Lexington Herald Leader",
+"Forex Factory"
 ],
 "desc": "Cleveland Fed President Beth Hammack said in a LinkedIn post today that she expects the Federal Reserve to raise interest rates a few more times in 2027 to bring inflation back to its 2% target in a timely manner. She expressed growing concerns that an inflationary mindset could take hold among businesses and consumers, making it increasingly difficult for the Fed to restore price stability. When businesses expect costs to increase, they may raise prices preemptively, while workers demand higher wages to protect their purchasing power. This could create a self-reinforcing inflationary cycle. A",
 "id": "2197e3d034ec",
@@ -1155,6 +1159,27 @@
 "also": [],
 "desc": "",
 "id": "d2106f28d2c1",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-16T15:12:05Z",
+"bank": "Fed",
+"speaker": "Bowman",
+"hl": "Fed's Michelle Bowman: The rise in core inflation linked to higher energy",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWZYOTl3VUMzZHVKa0IzbFRxbTZIMDZlWmxyaHdrSnpUWXYtXzA4N1ozWHFnWU0zbnNzc1RrLWFoeVowUEdGR0ZLbGlraGhuVHFZUTlycVVFNWlpZWE5NTd1dTRTMlVKdWl0TjZvUWdxOTVDX2NPaFoxY25CQmY2c0hoXy04ZVFXSFVVSmk1dkVyM2k1Z2dFQWFwMFZzN3BjSUpQRWl1a1N3YUdNM1lyejNzZXQ?oc=5",
+"src": "CNBC",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "2e9e2f1c415f",
 "score": null,
 "read": "",
 "sum": "",
@@ -34924,30 +34949,6 @@
 "ev": "",
 "basis": "",
 "drop": "not a remark"
-},
-{
-"t": "2026-11-02T15:18:51Z",
-"bank": "ECB",
-"speaker": "Escriva",
-"hl": "ECB's Escriva: High complexity on the rates scenario",
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3kwZmlBbTkwM1BvZ2ZXdkU4dTBaelR0ZUh4VERrQmUwN0d2R2dCMWI3M25zWW9mUWpNRklMY0hqYmFkc2pzRUpTRjRKYXpYM2p0V1RMM191RTloWG1aR0psUS1GUlBtUy10bG9YdjJZWXplRGVweWdScEQtRmJpYWtQMnF5RFNLOGVaUlBNcDhsVVB5NkpF0gGcAUFVX3lxTE9KWWRRNnpqV21uNFJhRkFTel8teEQycUNYWnBROTN0Rm81eUtsYkNUejZYaFB3SktKRGs5THZ1ZHVYbm5jNEdic3YyZXZUcjVJdkdsOF9aMkJia19YNmJyVVRLZF80dWFCS2lkTEowejNtRnUyX0p2QTd4YVlSeElNbTRrX093VHBCaVFycEdKTlJ1TFNPS3NlMVpaaA?oc=5",
-"src": "Forex Factory",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "3eb853ac4ee4",
-"score": 0,
-"read": "Stresses complexity of the rate outlook without leaning either way.",
-"sum": "Escrivá said the rates scenario is highly complex, giving no clear direction on the December decision.",
-"pts": [
-"Described the outlook for interest rates as highly complex.",
-"No reported view on whether a December hike is needed."
-],
-"rr": "Neutral for December hike pricing; the uncertainty framing from a centrist keeps options open rather than pushing either way. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
-"drop": ""
 }
 ]
 }
