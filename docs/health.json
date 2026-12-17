@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T02:07:00Z",
+ "built": "2026-12-17T02:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,8 +7,8 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 11,
-   "added": 0,
+   "kept": 12,
+   "added": 1,
    "error": ""
   },
   {
@@ -60,7 +60,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
+   "kept": 61,
    "added": 1,
    "error": "",
    "near_misses": [
@@ -69,11 +69,11 @@
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "What Trump's efforts to fire Lisa Cook could mean for Federal Reserve independence",
+    "Credit Fed Chair for defying Trump's interest-rate bluster",
     "New York Fed president signals more rate hikes needed to fight AI inflation",
     "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
     "Watch Pimco Says Bonds Signal Confidence in Fed\u2019s Inflation Fight",
-    "Nvidia Stock Is Down 43% Since The Fed\u2019s First Hike. Tech Spending Survived The Last Six",
-    "Poll shows low approval for Trump and Fed\u2019s rate hike"
+    "Nvidia Stock Is Down 43% Since The Fed\u2019s First Hike. Tech Spending Survived The Last Six"
    ]
   },
   {
@@ -82,7 +82,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
+   "kept": 63,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -91,11 +91,11 @@
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Top Fed official sees more tightening in 2027",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "New York Fed president signals more rate hikes needed to fight AI inflation",
-    "Fed Raises Rates Again and Plans for More",
+    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
+    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
     "Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says",
-    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026"
+    "NY Fed president says more tightening needed to curb inflation"
    ]
   },
   {
@@ -103,22 +103,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 77,
-   "kept": 4,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
-    "EU leaders appoint De Cos as next ECB head",
-    "EU appoints Spainard de Cos new head of European Central Bank",
-    "ECB to hike rates again as investors look ahead to 2027",
-    "European Council appoints Pablo Hernandez de Cos as next ECB president",
-    "EU appoints De Cos as next ECB president",
-    "Lagarde, the ECB\u2019s \u00abowl\u00bb",
-    "EU Parliament backs Hern\u00e1ndez de Cos to lead ECB, replacing Lagarde in 2027",
-    "Europe backs Hern\u00e1ndez de Cos as next ECB president",
-    "PREVIEW: ECB Policy Announcement, December 2026"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -131,13 +119,13 @@
    "error": "",
    "near_misses": [
     "EU leaders appoint De Cos as next ECB head",
+    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "PREVIEW: ECB set to raise interest rate again",
     "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
-    "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
-    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "ECB: It\u2019s Official\u2014de Cos Is the New President",
     "EU leaders have appointed de Cos as the next President of the ECB, with effect from 8 February 2027",
     "EU appoints De Cos as next ECB president",
+    "ECB considers \u2018cryptographic agility\u2019 to protect digital euro",
     "EU leaders appoint De Cos as next ECB head",
     "ECB Unveils New Euro Banknote Designs Featuring Rivers and Birds"
    ]
@@ -147,7 +135,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 47,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -156,12 +144,12 @@
     "What the latest inflation figure means for the Bank of England's rate call",
     "Bank of England preview: a rise to 4.25% is favoured, but it could come down to one vote",
     "Report on new appointee to Bank of England FPC published",
-    "Bank of England: Hold expected before final February hike - Societe Generale",
     "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
-    "Has UK inflation gone down? No, it held at 3.6% in November, a day before the Bank of England's rate decision",
+    "Bank of England: Hold expected before final February hike - Societe Generale",
     "Bank of England told to hold interest rates in shock call from top economists",
+    "Has UK inflation gone down? No, it held at 3.6% in November, a day before the Bank of England's rate decision",
     "Dame Meg Hillier's committee endorses Daniel Pinto for Bank of England role",
-    "Interest rate hike a \u2018close call\u2019 for Bank of England after inflation steadies"
+    "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs"
    ]
   },
   {
@@ -169,7 +157,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
+   "fetched": 73,
    "kept": 12,
    "added": 0,
    "error": "",
@@ -180,10 +168,10 @@
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
     "Falling gas prices ease inflation risks, but pressures remain: Macklem",
+    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
     "Bank of Canada Governor Macklem Delivers Address on Financial Stability and AI",
     "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead",
-    "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
-    "David Rosenberg: The evidence is in \u2014 and the Bank of Canada\u2019s Tiff has whiffed"
+    "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff"
    ]
   },
   {
