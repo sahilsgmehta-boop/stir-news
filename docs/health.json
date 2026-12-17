@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T08:07:00Z",
+ "built": "2026-12-17T08:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 64,
+   "kept": 63,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -104,20 +104,20 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 93,
+   "fetched": 97,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
     "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
+    "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
+    "ECB to hike interest rates again as investors look ahead to 2027",
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
-    "ECB to hike rates again as investors look ahead to 2027",
     "Lagarde, the ECB\u2019s \u00abowl\u00bb",
     "EU appoints Spainard de Cos new head of European Central Bank",
     "Pablo Hern\u00e1ndez de Cos takes the helm of the European Central Bank, succeeding Christine Lagarde",
     "European Council appoints Pablo Hernandez de Cos as next ECB president",
-    "EU leaders give final approval to Hern\u00e1ndez de Cos as next ECB president",
     "EU leaders appoint De Cos as next ECB head"
    ]
   },
@@ -126,7 +126,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 18,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -139,8 +139,8 @@
     "Spanish banking veteran de Cos appointed new head of European Central Bank",
     "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President",
     "The European Central Bank will raise interest rates on Thursday; will this be the last increase?",
-    "EU appoints De Cos as next ECB president",
-    "ECB considers \u2018cryptographic agility\u2019 to protect digital euro"
+    "EU leaders have appointed de Cos as the next President of the ECB, with effect from 8 February 2027",
+    "EU appoints De Cos as next ECB president"
    ]
   },
   {
@@ -148,21 +148,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 50,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Bank of England expected to raise interest rates again but decision set to be close",
     "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
     "Bank of England expected to raise interest rates again but decision set to be close",
-    "Bank of England expected to raise interest rates again but decision set to be close",
+    "Can the Bank of England\u2019s reforms reduce FX settlement risk and liquidity costs?",
     "Bank of England Rates Decision Hangs in the Balance: Guide",
     "Bank of England expected to raise interest rates again but decision set to be close",
     "Bank of England expected to raise interest rates again but decision set to be close",
     "Bank of England set to raise UK interest rates but vote could be close",
     "Bank of England preview: a rise to 4.25% is favoured, but it could come down to one vote",
-    "What the latest inflation figure means for the Bank of England's rate call",
-    "Interest rate hike a \u2018close call\u2019 for Bank of England after inflation steadies"
+    "What the latest inflation figure means for the Bank of England's rate call"
    ]
   },
   {
@@ -192,10 +192,14 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 2,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Swiss Government Lifts Inflation Forecast After SNB Warning",
+    "Swiss National Bank Holds Rate at 0% as Inflation Forecast Rises"
+   ]
   },
   {
    "id": "ft_cb",
@@ -345,7 +349,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 12,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
