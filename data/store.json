@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-18T21:12:36Z",
+"bank": "BoC",
+"speaker": "Macklem",
+"hl": "Macklem says payment systems could go down for days: ‘Be prepared’",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWXdQSUJGMU8zaFd2Qll4eV9FS0g1VENWY2NncjJiVGVjUWFtM1E0bXVqRkdycnZEb2hYU2JCcWNIQjZpVDBUamZpRzNwTWpmblRLLVI1a1FFOE5jZWZRcnptTjVlM2RlNDE2LWw5SUYyR01DcE8xdFBGVmJrUkFZVnFobDdvRFhxTFZWS1N3ZzZyZw?oc=5",
+"src": "Global News",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "5762a2cb2a4a",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-18T20:37:00Z",
 "bank": "Fed",
 "speaker": "Williams",
@@ -1435,6 +1456,27 @@
 "id": "0be021b505ae",
 "score": 0,
 "read": "Declines to pin down neutral, so gives no guide to the end point.",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-17T14:22:39Z",
+"bank": "ECB",
+"speaker": "Lagarde",
+"hl": "ECB President Lagarde (Press Conference): Financial conditions have eased slightly since previous meeting, somewhat offsetting prior tightening",
+"url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMW0xcWF1SnE0Ukp4ZlJvM19wS2dhMmJKUzVGbndIRlc4MzY2d0RnUm02TDA0c3RRRXl4VGlBR0tmSVgxWFNtcVBFdVhsdk80ZDJfSmpLRUNsRjI5c2NVTlhBNkpHYmlZcEsxWnF3WGxRdE16UnNHQ3kzM2tDRmdVUjl4bFZuX1U5ZjFfMGM3bDNrRVQ4bHBSV2hISVlWejdod25NSG5JTWxwNGJkcm1GMHdwMnFvbFNFZTZEUGtQVkVJRkVIOEZWLWhHaWV5dGNQRzBtR0xnYlR4YW9zUWRGVXJvcEpWakpTalZXSEdwaXBuQS1yWGRNbHVUSWdvVEx1NDlFYkZMaw?oc=5",
+"src": "Newsquawk",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "470fcf7d4429",
+"score": null,
+"read": "",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -35901,29 +35943,6 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-03T21:13:38Z",
-"bank": "ECB",
-"speaker": "Kocher",
-"hl": "ECB's Kocher: Risks to inflation remain elevated",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOHVZOUV3eVMzZFVvQWEyU2R0d0xZWFhtcUFwNmVLQ0Q2MHlsdGtwNm9WMTR6M3RlWDlJUG1DLUQyYWVIdW0tS01rOHplMWV3SVV1M3ZwR09jRE1lQVlkWDNKRnBnc2NYQ3dJUWpxOV9oWjJtdDB6RWR5MllSVC1TSkF6SXJjZFk3VV81cHBKMVNXZ9IBlwFBVV95cUxQaURpY3BYSWZQQ0R1Um1jZXFiMzdnRUNyS2YwUlZqU1NORXhzU2E0bmdvU19HWTdNOU84SXA1UExfRDMxYVBMRlFSTF8yQURKNHV5TkU4SEhxZ20tcjA2RnpqU3B2ZnBkVjJEYzhVUFRjR0hEcENUNkNLNjZRLVlGcERxeGVNZTVwRlpjSkhlcWdVZFNacXhJ?oc=5",
-"src": "Forex Factory",
-"tier": "comment",
-"tone": "hawk",
-"also": [],
-"desc": "",
-"id": "e806c54f229c",
-"score": 3,
-"read": "Stresses inflation risks remain elevated, backing the case for further tightening.",
-"sum": "Kocher said risks to inflation remain elevated, adding to the chorus of ECB officials keeping a December hike in play.",
-"pts": [
-"Risks to inflation remain elevated."
-],
-"rr": "Leans toward the December hike that markets mostly expect, without committing to it; only the headline was available, so the signal is weak. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
 "drop": ""
 }
 ]

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T21:07:01Z",
+ "built": "2026-12-18T21:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -66,11 +66,11 @@
    "error": "",
    "near_misses": [
     "The Fed's warnings about AI inflation are getting louder",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
+    "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
     "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
     "The Fed's payment system faces new AI hacking fears",
-    "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
     "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "The Fed\u2019s Dot Plot Muddles the Message on Inflation",
     "Trump to decide Lisa Cook\u2019s fate after Fed governor skips White House hearing",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
+   "kept": 56,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -91,12 +91,12 @@
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
     "Fed officials united on inflation fight, but keeping rate view cards close",
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
+    "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
     "AI-enabled attacks top of mind for the Fed: Bowman",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "New York Federal Reserve president forecasts more rate hikes in 2027"
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019"
    ]
   },
   {
@@ -105,17 +105,17 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 23,
-   "added": 0,
+   "kept": 25,
+   "added": 1,
    "error": "",
    "near_misses": [
     "ECB's Kazimir says more policy tightening may be needed",
     "The European Council Appoints Pablo Hern\u00e1ndez de Cos President of the ECB",
     "Exclusive-ECB policymakers sparred over higher inflation projections, sources say",
-    "ECB Hikes Rates as BoE Remains Firm",
     "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
     "Lagarde comments at ECB press conference",
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
+    "ECB Hikes Rates as BoE Remains Firm",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president"
@@ -126,8 +126,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
-   "kept": 21,
+   "fetched": 25,
+   "kept": 20,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -163,15 +163,16 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
-   "kept": 0,
-   "added": 0,
+   "fetched": 29,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": [
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
+    "What would it take for the Bank of Canada to cut rates again?",
     "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
     "Bank of England holds interest rates at 4% as energy prices ease",
+    "Spanish banking veteran de Cos appointed new head of European Central Bank",
     "Bank of Canada Governor Says \u201cKeep Some Cash on Hand\u201d In Case of Outages"
    ]
   },
@@ -180,10 +181,14 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 2,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Continuity at the top of the SNB, change on the Bank Council",
+    "Swiss Government Lifts Inflation Forecast After SNB Warning"
+   ]
   },
   {
    "id": "ft_cb",
