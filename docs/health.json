@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T06:52:00Z",
+ "built": "2026-12-18T07:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,7 +17,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 2,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": []
@@ -56,10 +56,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 54,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
+    "The Fed's Rate Hike Cuts Both Ways for Credit Unions",
+    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "Fed officials united on inflation fight, but keeping rate view cards close",
+    "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "The Fed\u2019s Rate Hike and a 10% Credit Card Cap, Explained",
+    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
+    "The Fed's \"family fight,\" in two speeches",
+    "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn",
+    "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -67,7 +79,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 61,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -78,9 +90,9 @@
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "The Fed's \"family fight,\" in two speeches",
-    "Wall Street's biggest blind spot for 2027? Jefferies' Chris Wood warns investors against fighting the Fed",
-    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns"
+    "Wall Street's biggest blind spot for 2027? Jefferies' Chris Wood warns investors against fighting the Fed"
    ]
   },
   {
@@ -90,7 +102,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 13,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde comments at ECB press conference",
@@ -98,11 +110,11 @@
     "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
+    "Lagarde comments at ECB press conference",
     "Statements from the property sector on the ECB\u2019s interest rate decision",
     "Lagarde comments at ECB press conference",
     "VIEW ECB raises rates for third time this year",
-    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
-    "ECB Officials Weigh Further Tightening on Sticky Inflation"
+    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB"
    ]
   },
   {
@@ -124,7 +136,7 @@
     "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
     "European Council appoints Hern\u00e1ndez de Cos as head of European Central Bank",
     "Breaking: ECB hikes interest rates for third time in six months",
-    "Spanish banking veteran de Cos appointed new head of European Central Bank"
+    "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President"
    ]
   },
   {
@@ -162,9 +174,9 @@
     "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
     "Falling gas prices ease inflation risks, but pressures remain: Macklem",
+    "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
     "Bank of England holds interest rates at 4% as energy prices ease",
-    "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead",
     "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "What Does the Bank of Canada's Commentary on AI Financing Mean for Celestica (TSX:CLS) Shareholders?"
    ]
