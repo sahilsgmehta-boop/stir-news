@@ -34,7 +34,8 @@
 "London South East",
 "Reuters",
 "Zawya",
-"AOL.com"
+"AOL.com",
+"US News Money"
 ],
 "desc": "",
 "id": "cd9185119114",
@@ -1395,7 +1396,8 @@
 "also": [
 "Eagle-Tribune",
 "The Wenatchee World",
-"TheDailyNewsOnline.com"
+"TheDailyNewsOnline.com",
+"The Daily News of Newburyport"
 ],
 "desc": "",
 "id": "654198facf20",
@@ -35329,33 +35331,6 @@
 "ev": "",
 "basis": "reports",
 "drop": "recap"
-},
-{
-"t": "2026-11-03T11:10:00Z",
-"bank": "SNB",
-"speaker": "Schlegel",
-"hl": "SNB's Schlegel: Price pressure higher than in Q2",
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXMyckVVb2FGVnBLUGsxazBoXzQ1ZlBuaGVVUGVVZzVUUXJKMWQ1UTFfZmxEaEpxRkRjWTNfUWM4X0ZEX3pUSDZYdHdzdDlzekljTW5FWUZlWTA2T3V4Y01IQU42NTBtM3pTeGtnUG56eW4xbE50ZkItQmUtN21GLTV2NUxGOUNfbkJsc2tKVnhfVFFkWUUyZg?oc=5",
-"src": "Breakingthenews.net",
-"tier": "comment",
-"tone": "hawk",
-"also": [
-"Newsquawk"
-],
-"desc": "",
-"id": "4dc394cb886c",
-"score": 3,
-"read": "Chair says inflation pressure is higher than in June, a day of a hot Swiss CPI beat.",
-"sum": "SNB Chair Schlegel said Swiss inflationary pressure in the September assessment was slightly higher than in June, nudging away from any need for easing.",
-"pts": [
-"Said inflation pressure was slightly higher than at the June (Q2) assessment.",
-"Came on the day Swiss October CPI printed 1.5% y/y versus 1.3% expected (core 0.5%, in line).",
-"No new remarks on the policy rate or FX intervention were reported."
-],
-"rr": "Takes a return to negative rates further off the table and modestly supports pricing of an eventual SNB hike from 0%; CHF gains from the CPI beat later pared. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
-"drop": ""
 }
 ]
 }
