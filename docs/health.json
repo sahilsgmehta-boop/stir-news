@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T12:07:00Z",
+ "built": "2026-12-18T12:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 52,
+   "kept": 53,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -82,7 +82,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 61,
+   "kept": 60,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -109,15 +109,15 @@
    "error": "",
    "near_misses": [
     "ECB's Kazimir says more policy tightening may be needed",
-    "ECB Hikes Rates as BoE Remains Firm",
     "Exclusive-ECB policymakers sparred over higher inflation projections, sources say",
+    "ECB Hikes Rates as BoE Remains Firm",
     "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference",
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
-    "VIEW ECB raises rates for third time this year"
+    "European Central Bank's inflation, growth risks collide amid recession fears on path for 2027",
+    "Lagarde comments at ECB press conference"
    ]
   },
   {
@@ -125,17 +125,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
-   "kept": 13,
-   "added": 0,
+   "fetched": 20,
+   "kept": 14,
+   "added": 1,
    "error": "",
    "near_misses": [
     "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
     "ECB policymakers put further rate hike on the table",
-    "De Cos Steps Down as BIS Chief Ahead of His Switch to Lead ECB",
     "ECB officials warn of mounting inflation risks",
-    "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
-    "Breaking: ECB hikes interest rates for third time in six months",
     "EU leaders appoint De Cos as next ECB head"
    ]
   },
@@ -152,13 +149,13 @@
     "Bank of England\u2019s Next Move Hangs on Whether Inflation Hits Home",
     "Goldman, Citi shift BoE rate hike bets to February after December surprise",
     "Bank of England's 5-4 hold 'a meaningful surprise' as inflation forecast is scaled back dramatically",
-    "ECB Hikes Rates as BoE Remains Firm",
     "RECAP: How the Bank of England reached its latest decision",
+    "ECB Hikes Rates as BoE Remains Firm",
     "Bank of England holds rates at 4%, signals possible February hike",
     "What the BoE\u2019s Hawkish Hold Means for You",
     "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote",
-    "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
-    "Bank of England wrong-foots investors by holding rates but could move in February"
+    "Bank of England wrong-foots investors by holding rates but could move in February",
+    "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019"
    ]
   },
   {
@@ -339,7 +336,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 12,
    "added": 0,
    "error": ""
   }
