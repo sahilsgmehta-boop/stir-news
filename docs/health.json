@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T04:07:00Z",
+ "built": "2026-12-18T04:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,7 +57,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 51,
+   "kept": 50,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -100,17 +100,29 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 12,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Lagarde comments at ECB press conference",
+    "ECB Hikes Rates as BoE Remains Firm",
+    "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
+    "Lagarde comments at ECB press conference",
+    "Lagarde comments at ECB press conference",
+    "Statements from the property sector on the ECB\u2019s interest rate decision",
+    "ECB hikes interest rates again and brings deposit rate to 2.75%",
+    "Lagarde comments at ECB press conference",
+    "VIEW ECB raises rates for third time this year",
+    "ECB Officials Weigh Further Tightening on Sticky Inflation"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 28,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -124,7 +136,7 @@
     "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
     "European Council appoints Hern\u00e1ndez de Cos as head of European Central Bank",
     "Breaking: ECB hikes interest rates for third time in six months",
-    "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President"
+    "New ECB President: Fiscal Hawk, Monetary Dove"
    ]
   },
   {
@@ -200,8 +212,7 @@
     "Does the Federal Reserve need a bigger balance sheet?",
     "Economists expect back-to-back rate rises from Fed, FT poll shows",
     "Will the Fed drop any hints about the path of interest rates in 2027?",
-    "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB",
-    "BoE needs a broader range of experience on rate-setting panel, say economists"
+    "Pablo Hern\u00e1ndez de Cos is the right choice for the ECB"
    ]
   },
   {
