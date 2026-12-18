@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T03:52:01Z",
+ "built": "2026-12-18T04:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -100,22 +100,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 12,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lagarde comments at ECB press conference",
-    "ECB Hikes Rates as BoE Remains Firm",
-    "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
-    "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference",
-    "Statements from the property sector on the ECB\u2019s interest rate decision",
-    "Lagarde comments at ECB press conference",
-    "VIEW ECB raises rates for third time this year",
-    "ECB Officials Weigh Further Tightening on Sticky Inflation",
-    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -134,8 +122,8 @@
     "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
     "EU Council appoints Spain's Pablo Hern\u00e1ndez de Cos President of ECB",
     "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
-    "Breaking: ECB hikes interest rates for third time in six months",
     "European Council appoints Hern\u00e1ndez de Cos as head of European Central Bank",
+    "Breaking: ECB hikes interest rates for third time in six months",
     "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President"
    ]
   },
@@ -167,16 +155,15 @@
    "kind": "news",
    "ok": true,
    "fetched": 34,
-   "kept": 4,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
-    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand as Cyberattack Risks Grow",
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
+    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "\u2018Flashing yellow light\u2019: AI poses risk to financial system if not managed properly, warns Bank of Canada",
     "Bank of England holds interest rates at 4% as energy prices ease",
-    "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead",
     "Falling gas prices ease inflation risks, but pressures remain: Macklem",
     "Trumpflation forces Bank of Canada to slow the country\u2019s struggling economy",
