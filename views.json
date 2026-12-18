@@ -864,13 +864,13 @@
     "by": "",
     "note": ""
    },
-   "view": "Now sees a December hike as probably necessary, despite earlier calling policy measured.",
-   "shift": "More hawkish: from no December view and calling policy measured (Oct 30) to a hike probably necessary (Dec 6).",
-   "last": "2026-12-06",
-   "ev": "Remarks reported by Investing.com",
+   "view": "Says 2.75% is still very moderate compared with expected 2027 inflation, and that hikes are unlikely to stifle French growth.",
+   "shift": "More hawkish: from a December hike being probably necessary (Dec 6) to rates still being very moderate after it (Dec 18).",
+   "last": "2026-12-18",
+   "ev": "Remarks (reported by Reuters)",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-12-07"
+   "asof": "2026-12-18"
   },
   "ECB|Escriva": {
    "votes": {
@@ -944,17 +944,17 @@
     "note": ""
    },
    "path": {
-    "total": "+25bp in December, more possible in 2027",
+    "total": "more possible in 2027",
     "by": "2027",
-    "note": "Nov 24: further tightening next year needed if inflation persists; depends on inflation and transmission."
+    "note": "Nov 24: further tightening next year needed if inflation persists. December's 25bp has been delivered."
    },
-   "view": "Backs a December hike as prudent given broadening inflation, and keeps further 2027 tightening on the table if pressures persist, without urgency to follow up quickly.",
-   "shift": "Pace clarified: Feb view from open (Nov 16) to no rush after December (Nov 23), while stressing more may be needed.",
-   "last": "2026-11-24",
-   "ev": "Remarks (reported by Bloomberg)",
+   "view": "Says inflation is falling far more slowly than expected (Dec 18); in November he kept further 2027 tightening on the table if pressures persisted, without urgency.",
+   "shift": "Firmer on inflation: from no rush after December (Nov 23) to inflation falling far more slowly than expected (Dec 18).",
+   "last": "2026-12-18",
+   "ev": "Remarks (reported by Forex Factory)",
    "basis": "reports",
-   "conf": "high",
-   "asof": "2026-11-24"
+   "conf": "medium",
+   "asof": "2026-12-18"
   },
   "ECB|Makhlouf": {
    "votes": {
@@ -988,8 +988,11 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "",
-    "note": ""
+    "call": "open",
+    "how": "said",
+    "note": "Dec 18: the ECB can act in the coming months if necessary; no set path.",
+    "quote": "there is no predetermined path",
+    "qsrc": "headline (Newsquawk), Dec 18"
    },
    "following": {
     "call": "",
@@ -998,15 +1001,15 @@
    "path": {
     "total": "",
     "by": "",
-    "note": ""
+    "note": "Dec 18: a further hike in 2027 is possible; size and timing not given."
    },
-   "view": "Says a further hike is necessary and that the softer November inflation print does not change that; warned on Nov 25 against falling behind the curve.",
-   "shift": "Firmer: from readiness to hike again (Nov 25) to calling a further hike necessary despite softer November inflation (Dec 2).",
-   "last": "2026-12-02",
-   "ev": "Remarks (reported by Reuters)",
+   "view": "Sees another hike in 2027 as possible, and says the December move leaves the ECB able to act if needed.",
+   "shift": "Less firm: from calling a further hike necessary (Dec 2) to one being possible in 2027, after the Dec 17 hike (Dec 18).",
+   "last": "2026-12-18",
+   "ev": "Remarks (reported by Investing.com and Newsquawk)",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-12-02"
+   "asof": "2026-12-18"
   },
   "ECB|Zigman": {
    "votes": {
@@ -1081,13 +1084,13 @@
     "by": "",
     "note": "Nov 24: more hikes needed to bring inflation near 2%; size and timing not given."
    },
-   "view": "Says the latest data call for further rate increases, with more than one hike needed to get inflation near 2%.",
-   "shift": "",
-   "last": "2026-11-24",
+   "view": "Finds the outlook more worrying as inflation worsens (Dec 18); said in November that more than one hike was needed to get inflation near 2%.",
+   "shift": "Still hawkish after the December hike: from more hikes needed (Nov 24) to a more worrying outlook (Dec 18).",
+   "last": "2026-12-18",
    "ev": "Remarks (reported by Bloomberg)",
    "basis": "reports",
-   "conf": "high",
-   "asof": "2026-11-25"
+   "conf": "medium",
+   "asof": "2026-12-18"
   },
   "ECB|Santos Pereira": {
    "votes": {
@@ -1202,8 +1205,11 @@
    },
    "stance": "centre",
    "next": {
-    "call": "",
-    "note": ""
+    "call": "open",
+    "how": "said",
+    "note": "Dec 18: too much uncertainty to comment on hikes next year.",
+    "quote": "Too much uncertainty to comment on hikes next year",
+    "qsrc": "headline (Forex Factory), Dec 18"
    },
    "following": {
     "call": "",
@@ -1214,13 +1220,13 @@
     "by": "",
     "note": ""
    },
-   "view": "Open to a December hike, saying the ECB may judge it warranted; no view beyond December.",
-   "shift": "More hawkish: from no December view (Oct 30) to a hike possibly warranted (Dec 3).",
-   "last": "2026-12-03",
-   "ev": "",
+   "view": "Saw the December hike as a precaution against second-round effects and gives no view on 2027.",
+   "shift": "From a December hike possibly warranted (Dec 3) to no view on further hikes (Dec 18).",
+   "last": "2026-12-18",
+   "ev": "Remarks (reported by Newsquawk and MarketScreener)",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-12-03"
+   "asof": "2026-12-18"
   },
   "BoE|Bailey": {
    "votes": {
@@ -1258,24 +1264,26 @@
    "stance": "hawk",
    "next": {
     "call": "+25",
-    "how": "vote",
-    "note": "Dec 17: voted for 25bp to 4.25%, in the minority; had voted for 50bp in November. February not named."
+    "how": "implied",
+    "note": "Dec 18: wants 50bp overall, of which 25bp was delivered in November. Voted for the other 25bp on Dec 17; February not named.",
+    "quote": "to reach my preference for an overall 50 basis point increase",
+    "qsrc": "speech, NIESR, Dec 18"
    },
    "following": {
     "call": "",
     "note": ""
    },
    "path": {
-    "total": "",
+    "total": "50bp overall, 25bp of it delivered in November",
     "by": "",
-    "note": "Wants more and earlier hikes; no level given."
+    "note": "Dec 18: gave no peak and no path beyond this."
    },
-   "view": "Upside risks to inflation expectations call for bigger, earlier hikes; wants the BoE to act rather than signal.",
-   "shift": "Smaller step: from a 50bp vote (Nov 5) to a 25bp vote (Dec 17), still wanting more tightening.",
-   "last": "2026-12-17",
-   "ev": "MPC minutes, December",
-   "basis": "reports",
-   "conf": "medium",
+   "view": "Wants larger, earlier hikes: inflation is above the level at which people notice it, risk premia are high, and bold moves protect credibility and send a clearer signal.",
+   "shift": "Same goal, explained: the 25bp vote on Dec 17 was the second half of the 50bp she voted for on Nov 5, not a softer view (Dec 18).",
+   "last": "2026-12-18",
+   "ev": "Speech, NIESR Christmas Reception",
+   "basis": "verbatim",
+   "conf": "high",
    "asof": "2026-12-18"
   },
   "BoE|Pill": {

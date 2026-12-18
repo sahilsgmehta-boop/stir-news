@@ -16642,6 +16642,346 @@
    "lead": "bdb8f2e26fb2",
    "at": "2026-12-18T06:56:40Z",
    "by": "claude"
+  },
+  "cd9185119114": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Wants larger, earlier hikes and restates her 50bp preference, though her December vote was already known.",
+   "sum": "Mann made the case for front-loaded hikes, saying she voted for 25bp in December to complete the overall 50bp rise in Bank Rate she has wanted since November.",
+   "pts": [
+    "After November's 25bp hike, a second 25bp step in December was the next best way to reach her preferred 50bp.",
+    "Inflation is above her estimated 3% to 3.5% threshold at which people start paying attention to it.",
+    "Her other reasons: lingering past shocks plus new ones, high inflation risk premia, credibility, and the clearer signal a larger move sends.",
+    "Households may try to recover lost real wages in 2027 pay talks, and wage growth needed to slow further.",
+    "The labour market is looser than in 2022 but not especially loose by historical standards.",
+    "She did not name February or give a peak for Bank Rate."
+   ],
+   "rr": "Confirms a firm vote for at least the 25bp that the MPC held back in December, so it supports February hike pricing. The impact is limited because she was already in the minority; the decision rests with Bailey, Breeden and Ramsden.",
+   "ev": "Speech, NIESR Christmas Reception, London",
+   "basis": "verbatim",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "4f1c728d4215": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Calls for an active, early approach to tightening against inflation risks.",
+   "lead": "cd9185119114",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "3eec58488b2e": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "About cyberattacks, with nothing on rates.",
+   "sum": "Bailey warned that not all cyberattacks can be prevented and, after the surprise rate hold, said UK businesses still face a squeeze on margins.",
+   "pts": [
+    "Not every cyberattack can be prevented, he told the City.",
+    "UK businesses are still facing a squeeze on their margins."
+   ],
+   "rr": "No new rate signal in the headlines. Squeezed margins cut both ways: firms may try to pass on costs, or may hold back on hiring and pay. February stays live after the 5-4 hold. Only news paraphrases were available.",
+   "ev": "Remarks after the December MPC decision",
+   "basis": "reports",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "c62d522ad170": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Squeezed margins could mean more cost pass-through or weaker hiring; no clear rate signal.",
+   "lead": "3eec58488b2e",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "bc09bca594f8": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Sees a more worrying outlook as inflation worsens, which points to more tightening.",
+   "sum": "Kaasik said the outlook has become more worrying as inflation worsens, a day after the ECB raised its deposit rate to 2.75%.",
+   "pts": [
+    "The inflation picture has worsened.",
+    "He finds the overall outlook more worrying than before.",
+    "The headlines give no view on February or March."
+   ],
+   "rr": "Leans towards another hike in 2027, in line with his November call for more than one increase, but gives no timing. Supports keeping a further move priced. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "dd1e6653e637": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "A further hike is possible in 2027, but he sets no path.",
+   "sum": "Kocher said another ECB hike is possible in 2027 and that Thursday's move leaves the bank able to act in coming months if necessary, with no predetermined path.",
+   "pts": [
+    "A further rate hike in 2027 is possible.",
+    "Thursday's hike leaves the ECB able to act in the coming months if needed.",
+    "There is no predetermined path for rates."
+   ],
+   "rr": "Keeps a fourth hike alive without favouring February or March. Softer than his pre-meeting line that a further hike was necessary, so it does not add to pricing. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "9c583dc11cf1": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Calling rates still very moderate after the hike suggests room to go higher.",
+   "sum": "Moulin said ECB rates remain very moderate after Thursday's hike, given where inflation is expected to be in 2027, and are unlikely to choke French growth.",
+   "pts": [
+    "A 2.75% deposit rate is still very moderate compared with expected 2027 inflation.",
+    "The rate hikes are unlikely to stifle French economic growth.",
+    "The headlines give no view on the next meetings."
+   ],
+   "rr": "Suggests he does not see policy as restrictive, with real rates near or below zero on the ECB's 2027 inflation forecast. That leaves room for another hike, but he did not call for one. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "c61e99a344d8": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Plays down the growth cost of hikes, removing one argument against more.",
+   "lead": "9c583dc11cf1",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "488a407810a7": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Sees the 2.75% rate as low against expected 2027 inflation.",
+   "lead": "9c583dc11cf1",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "f49b31ffbe51": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Declines to give any view on 2027 hikes.",
+   "sum": "Rehn said there is too much uncertainty to comment on hikes next year, and described Thursday's increase as a precaution against second-round effects.",
+   "pts": [
+    "It is too uncertain to comment on rate hikes in 2027.",
+    "The December hike was a precautionary move against second-round effects."
+   ],
+   "rr": "No steer for February or March. Calling the hike precautionary frames it as insurance rather than one step in a sequence, which leans slightly against pricing a quick follow-up. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "bcd76f081f23": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Frames the hike as insurance, not the start of a longer sequence.",
+   "lead": "f49b31ffbe51",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "7cb5c6a25f62": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Inflation falling far more slowly than expected supports further tightening.",
+   "sum": "Simkus said euro area inflation is falling far more slowly than the ECB had expected.",
+   "pts": [
+    "Disinflation is running well behind expectations.",
+    "The headline gives no view on the timing or size of further moves."
+   ],
+   "rr": "Keeps further 2027 tightening in play: in November he said more would be needed if inflation persisted. He gave no timing, so it supports pricing of another hike rather than February specifically. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "dc1a1548891e": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Will watch energy prices and AI investment; no lean on rates.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "d6e3032adf56": {
+   "tone": "neutral",
+   "score": -2,
+   "read": "AI adoption could lower inflation over time, a mild argument against more hikes.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "c1beb1b15547": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "About financial stability risks from AI building, not rates.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "2e9e2f1c415f": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Ties higher core inflation to energy, which suggests it could fade.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "066d17a125eb": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Wants to see the effect of 50bp of tightening first, which argues for patience.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "ad7636552232": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Will not commit to 2027 cuts; the rest is about data centre financing.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "9379c1155fd7": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Says progress on inflation has stalled, alongside AI financing risks.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "37fb7691af86": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Flags inflation risks but pairs them with AI-linked financial risks.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "5a40e063ea06": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "About data centre financing and financial stability, not rates.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "75a127df3726": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "About AI and financial stability, with no rate signal.",
+   "lead": "6970b1430464",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "22557f5a2f02": {
+   "drop": "recap",
+   "why": "Macklem remarks of Dec 15, reported Dec 16 by a lone aggregator",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "fffc6f285229": {
+   "drop": "recap",
+   "why": "Lone scanx.trade item; matches older Barkin remarks on a firming economy, no wire report on Dec 17",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "d2106f28d2c1": {
+   "drop": "recap",
+   "why": "Barkin CNN interview of Dec 15, reported Dec 16 by Hoodline",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "51002f25bace": {
+   "drop": "recap",
+   "why": "Bowman speech of Dec 16, reported Dec 17",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "21902f40e74d": {
+   "drop": "recap",
+   "why": "Williams speech of Dec 15, reported Dec 16 by aggregators",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "5731f8875a3e": {
+   "drop": "recap",
+   "why": "Explainer on Williams speech of Dec 15",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "8757560c8c9f": {
+   "drop": "not a remark",
+   "why": "Gold market wrap naming Williams",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "32c51f6eb94c": {
+   "drop": "not a remark",
+   "why": "GoldSilver commentary on Bowman and Williams",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "d1ecb310e872": {
+   "drop": "not a remark",
+   "why": "Goldman Sachs rate call, not a policymaker",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "dcf0e957faec": {
+   "drop": "not a remark",
+   "why": "Trump comments about Warsh",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "81da1a27d5a6": {
+   "drop": "not a remark",
+   "why": "Trump comments about Warsh",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "0e97bd7a0796": {
+   "drop": "not a remark",
+   "why": "Trump comments about Warsh",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "7af2b8234c54": {
+   "drop": "not a remark",
+   "why": "Stock-market commentary on Warsh, no new remarks",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "8e1b3a7ff8ff": {
+   "drop": "not a remark",
+   "why": "Commentary on Warsh and Trump",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "654198facf20": {
+   "drop": "not a remark",
+   "why": "Syndicated newspaper editorial about Warsh",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "6cebe7f66359": {
+   "drop": "not a remark",
+   "why": "Market wrap after the BoE decision",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "ba8c6c93a6e4": {
+   "drop": "not a remark",
+   "why": "Preview of the Dec 17 ECB meeting",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
+  },
+  "94e2a1a01f7a": {
+   "drop": "not a remark",
+   "why": "Blog commentary on the digital euro naming Lagarde",
+   "at": "2026-12-18T11:55:43Z",
+   "by": "claude"
   }
  }
 }
