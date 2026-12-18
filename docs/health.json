@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T10:22:00Z",
+ "built": "2026-12-18T10:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -102,18 +102,18 @@
    "ok": true,
    "fetched": 100,
    "kept": 19,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "ECB's Kazimir says more policy tightening may be needed",
     "ECB Hikes Rates as BoE Remains Firm",
+    "ECB's Kazimir says more policy tightening may be needed",
     "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "Exclusive-ECB policymakers sparred over higher inflation projections, sources say",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
-    "VIEW ECB raises rates for third time this year",
     "Lagarde comments at ECB press conference"
    ]
   },
@@ -122,10 +122,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 26,
+   "kept": 13,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB officials warn of mounting inflation risks",
+    "De Cos Steps Down as BIS Chief Ahead of His Switch to Lead ECB",
+    "ECB wage tracker: 2.7% in 2027 (prev. 2.3% in 2026), as the dampening effect of 2024 one-off payments fades",
+    "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
+    "Breaking: ECB hikes interest rates for third time in six months",
+    "EU leaders appoint De Cos as next ECB head",
+    "PREVIEW: ECB set to raise interest rate again",
+    "EU leaders appoint De Cos as next ECB head",
+    "EU confirms Hern\u00e1ndez de Cos as ECB president from February 8"
+   ]
   },
   {
    "id": "gn_boe",
@@ -134,7 +145,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 4,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Bank of England\u2019s Next Move Hangs on Whether Inflation Hits Home",
@@ -154,8 +165,8 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
-   "kept": 2,
+   "fetched": 28,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -327,7 +338,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 12,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
