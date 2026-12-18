@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T01:07:00Z",
+ "built": "2026-12-18T01:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -79,12 +79,12 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 61,
    "added": 0,
    "error": "",
    "near_misses": [
-    "AI-enabled attacks top of mind for the Fed: Bowman",
     "Fed officials united on inflation fight, but keeping rate view cards close",
+    "AI-enabled attacks top of mind for the Fed: Bowman",
     "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
     "Chicago Fed president warns AI spending is fueling persistent inflation",
@@ -188,13 +188,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Swiss Government Lifts Inflation Forecast After SNB Warning"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
