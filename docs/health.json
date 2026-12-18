@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T18:37:00Z",
+ "built": "2026-12-18T18:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,8 +61,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
-   "added": 1,
+   "kept": 60,
+   "added": 2,
    "error": "",
    "near_misses": [
     "The Fed's warnings about AI inflation are getting louder",
@@ -113,12 +113,12 @@
     "Pablo Hernandez de Cos Appointed ECB President By Council",
     "Exclusive-ECB policymakers sparred over higher inflation projections, sources say",
     "ECB Hikes Rates as BoE Remains Firm",
+    "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
     "Lagarde comments at ECB press conference",
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
-    "ECB's Kazimir says more policy tightening may be needed",
-    "Lagarde defends ECB hike, warns of 'cloud of uncertainty'"
+    "ECB's Kazimir says more policy tightening may be needed"
    ]
   },
   {
@@ -126,15 +126,10 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
-   "kept": 20,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "ECB policymakers put further rate hike on the table",
-    "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
-    "EU leaders appoint De Cos as next ECB head"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
@@ -150,11 +145,11 @@
     "Why UBS still favours the pound after BoE\u2019s surprise decision",
     "Bank of England's 5-4 hold 'a meaningful surprise' as inflation forecast is scaled back dramatically",
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
+    "In surprise decision, Bank of England opts to keep interest rates on hold",
+    "QUOTES-Bank of England policymakers set out views after December rates decision",
     "ECB Hikes Rates as BoE Remains Firm",
     "Bank of England holds rates at 4%, signals possible February hike",
-    "In surprise decision, Bank of England opts to keep interest rates on hold",
     "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019",
-    "Bank of England policymakers set out views after December rates decision",
     "Bank of England wrong-foots investors by holding rates but could move in February"
    ]
   },
