@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T18:11:58Z",
+ "built": "2026-12-18T18:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,14 +61,14 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 55,
+   "kept": 57,
    "added": 1,
    "error": "",
    "near_misses": [
     "The Fed's warnings about AI inflation are getting louder",
     "The Fed's payment system faces new AI hacking fears",
-    "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
     "The Fed\u2019s Dot Plot Muddles the Message on Inflation",
+    "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
     "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
     "Trump to decide Lisa Cook\u2019s fate after Fed governor skips White House hearing",
     "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 54,
+   "kept": 55,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -96,7 +96,7 @@
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "The Fed's \"family fight,\" in two speeches",
     "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
-    "Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh"
+    "New York Federal Reserve president forecasts more rate hikes in 2027"
    ]
   },
   {
@@ -126,16 +126,10 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
-   "kept": 20,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "ECB policymakers put further rate hike on the table",
-    "ECB policymakers put further rate hike on the table",
-    "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
-    "EU leaders appoint De Cos as next ECB head"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
@@ -164,12 +158,11 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 29,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
     "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
     "Bank of England holds interest rates at 4% as energy prices ease",
