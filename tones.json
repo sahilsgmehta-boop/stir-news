@@ -16265,6 +16265,383 @@
    "why": "Advance notice of a transcript (the Governor's usual post-decision interview), no remarks",
    "at": "2026-12-16T11:54:26Z",
    "by": "claude"
+  },
+  "9c5d63b510e6": {
+   "tone": "dove",
+   "score": -5,
+   "read": "Surprise 5-4 hold with a hike about 84% priced, though February stays live.",
+   "sum": "The MPC unexpectedly held Bank Rate at 4.00% by 5-4, saying evidence since November did not justify back-to-back hikes but a further increase as soon as February is possible.",
+   "pts": [
+    "Bailey, Breeden, Dhingra, Ramsden and Taylor voted to hold; Greene, Lombardelli, Mann and Pill voted for 25bp.",
+    "CPI is now seen peaking near 4% in mid-2027, down from about 5%, on lower energy prices.",
+    "Evidence of second-round effects in wages and pricing is limited so far, and there is some scope to wait for more.",
+    "The four dissenters see policy as not restrictive enough and fear delay means tighter policy later.",
+    "Ramsden thinks at least one more increase is probable, possibly in February; Bailey still sees a case for one."
+   ],
+   "rr": "Takes out the December hike that was about 84% priced and moves it to February, which is a live meeting. One vote decides it, so pay and energy data carry the pricing; the lower inflation peak argues against pricing many more hikes after that. Only news paraphrases were available.",
+   "ev": "MPC decision and minutes, December 2026",
+   "basis": "reports",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "6b1aacf6bcd0": {
+   "tone": "dove",
+   "score": -5,
+   "read": "Hold surprised a market leaning to a hike; February increase still possible.",
+   "lead": "9c5d63b510e6",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "a918da5c0ce0": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Hike was fully priced, but the energy shock is called more persistent and 2027 inflation is revised up.",
+   "sum": "The ECB raised rates 25bp, taking the deposit rate to 2.75% as expected, and said the energy shock has proved more persistent over recent months.",
+   "pts": [
+    "Deposit rate 2.75%, main refinancing rate 2.90%, marginal lending rate 3.15%; the third hike of 2026.",
+    "The energy shock is expected to create stronger inflation pressure, especially in the near term.",
+    "New projections put headline inflation at 3.1% in 2027 (was 2.5%), 2.3% in 2028 (was 2.1%) and 2.0% in 2029.",
+    "Risks to growth remain on the downside, and the full effects of the energy shock are still unfolding."
+   ],
+   "rr": "The hike itself was priced; the news is the 0.6-point upgrade to 2027 inflation, which keeps a further hike in play for early 2027. German two-year yields rose a little over 10bp to just above 3%. Only news paraphrases were available.",
+   "ev": "Governing Council decision, 17 December 2026",
+   "basis": "reports",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "47784734bac6": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Expected 25bp hike with language stressing a more persistent energy shock.",
+   "lead": "a918da5c0ce0",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "82b4a58cad8c": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Hike as expected, with inflation forecasts revised up despite lower energy prices.",
+   "lead": "a918da5c0ce0",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "0e2da7c80598": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Inflation seen above target through 2028, balanced by uncertainty and no signal on the next move.",
+   "sum": "Lagarde said headline inflation will rise further in coming months and stay somewhat above target in 2028, but stressed high uncertainty and a measured approach.",
+   "pts": [
+    "Headline inflation is set to rise in coming months and remain somewhat above target in 2028.",
+    "Wage pressures were moderate in Q3; the ECB will watch wage deals closely.",
+    "Most measures of longer-term inflation expectations stand around 2%.",
+    "The economy should keep growing modestly but unevenly; the labour market is solid with some softening.",
+    "She called the neutral rate elusive and said minimum reserves were not discussed."
+   ],
+   "rr": "Gives no steer on February or March. Inflation above target through 2028 keeps another hike possible, but the measured approach, moderate wages and anchored expectations argue against pricing a fast sequence. Only news paraphrases were available.",
+   "ev": "ECB press conference, 17 December 2026",
+   "basis": "reports",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "7b71c53a7748": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Expected hike to 2.75%, with Lagarde stressing uncertainty rather than the next step.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "74ece6d18a3f": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Labour market solid but softening slightly; a mild argument against faster hikes.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "18b192c745f4": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Modest growth outlook, in line with the statement; no rate signal.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "b8fa782ae179": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Reprint of the press conference statement; inflation above target, no commitment on rates.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "20977f149e8e": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Inflation to rise further in coming months, which keeps another hike in play.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "73934c11928a": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Inflation still above target in 2028, with 2027 revised up to 3.1%.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "e0d56275d98d": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Stresses uncertainty, which means no commitment on the next move.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "7f94f5394f5b": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Minimum reserves were not discussed; no change for liquidity or rates.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "782ae8aa7b72": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Cybersecurity comment; nothing on rates.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "0be021b505ae": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Declines to pin down neutral, so gives no guide to the end point.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "bd24fc8160f7": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Modest, uneven growth; descriptive and without a rate signal.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "29397bed2bff": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "A measured approach argues against a fast run of hikes.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "739e5dd40f8d": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Wants a few more hikes in 2027, at or above the two in the median dot.",
+   "sum": "Hammack expects the Fed to raise rates a few more times in 2027 to bring inflation back to 2% in a timely manner.",
+   "pts": [
+    "She is increasingly concerned that an inflationary mindset could take hold among businesses and consumers.",
+    "Firms that expect higher costs may raise prices early, while workers seek higher pay to protect purchasing power.",
+    "She says such a cycle would make it harder for the Fed to restore price stability."
+   ],
+   "rr": "Supports pricing at least the two 2027 hikes in the median dot, and leans to more. She names no meeting, and she loses her vote in January, which limits the effect on near-term pricing. Only news paraphrases were available.",
+   "ev": "LinkedIn post",
+   "basis": "reports",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "2197e3d034ec": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Says a few more hikes are needed in 2027 to get inflation to 2%.",
+   "lead": "739e5dd40f8d",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "af2b27e9ba51": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Sees a growing risk that high inflation becomes embedded in pricing and pay behaviour.",
+   "lead": "739e5dd40f8d",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "e61d7f4fd94c": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Signals more hikes in 2027 as inflation risks persist.",
+   "lead": "739e5dd40f8d",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "83c71b95d837": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Calls the job market pretty stable, which leaves the focus on inflation; no rate signal in itself.",
+   "sum": "Goolsbee said inflation is not in a great place and worries its drivers are shifting from supply shocks to demand overheating, but would not commit to a rate path.",
+   "pts": [
+    "The job market feels pretty stable, though low hiring means it does not feel great.",
+    "Rising tech goods prices show the effect of AI investment; overheating there must be watched.",
+    "He is concerned that inflation is moving from supply shocks to demand overheating.",
+    "How steep the hiking path is will depend on inflation progress; the Fed should not commit in advance.",
+    "He remains among the most optimistic about lower rates in the longer run."
+   ],
+   "rr": "Keeps 2027 hikes in play and opens the door to a steeper path if demand drives inflation, but gives no call for January. It matters more than usual because he votes in 2027. Only news paraphrases were available.",
+   "ev": "Interview, CNBC",
+   "basis": "reports",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "c84e7e36ca2a": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Flags AI-driven overheating in prices as an upside inflation risk.",
+   "lead": "83c71b95d837",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "d702ff26ac08": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Demand-driven inflation would call for a steeper path, though he avoids committing to one.",
+   "lead": "83c71b95d837",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "9a8bb8451410": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Unhappy with inflation, but repeats a known concern without a rate call.",
+   "lead": "83c71b95d837",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "88a12aee7b8b": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Rate path depends on how fast inflation falls; no commitment either way.",
+   "lead": "83c71b95d837",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "d2f78ce2013a": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Calls AI a dangerous inflation threat, stressing upside risk from demand.",
+   "lead": "83c71b95d837",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "e807bb562738": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Warns AI-driven demand is keeping inflation persistent.",
+   "lead": "83c71b95d837",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "90a455c6a7ad": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Ties rates to inflation returning to 2%; conditional, with no timing.",
+   "lead": "83c71b95d837",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "bdb8f2e26fb2": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Backed the December hike and sees inflation too high, but expects it to moderate and commits to nothing.",
+   "sum": "Bowman backed the December hike and said progress on inflation has stalled, but expects core inflation to moderate in 2027 and said policy is not on a preset course.",
+   "pts": [
+    "Core PCE inflation was 3.4% and headline 3.7% in November, mainly on energy and AI buildout costs.",
+    "Core inflation should moderate next year as tariff, energy and AI effects fade; it could return to goal soon after energy normalises.",
+    "Unemployment at 4.0% overstates labour market health: job-finding is very low and wage growth has slowed.",
+    "Tighter policy could hit highly financed AI firms and so soften activity and inflation.",
+    "December jobs and inflation reports arrive before the January meeting, and she is ready to adjust her view."
+   ],
+   "rr": "Leaves January open and data-dependent. Her expectation of moderating inflation leans against pricing much beyond the two hikes in the 2027 median dot, but her focus on inflation gives no support for cuts.",
+   "ev": "Speech, Yale CEO Summit, New York",
+   "basis": "verbatim",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "a0b0497a2951": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Progress on inflation has stalled, but she expects core PCE to moderate next year.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "b9318e5950ca": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Next move depends on inflation data; no lean for January.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "05312b18177d": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Wants to watch conditions before hiking again, which leans against a January move.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "a27bdfb829e0": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Sees inflation pressures possibly easing quickly in 2027, reducing the need for more hikes.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "36e2ff6136f9": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Giving energy markets time to adjust argues for patience on the next hike.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "234e8dbf39dd": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "More focused on upside inflation risks than jobs, firmer than her recent patient tone.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "3d37fe57eded": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Wants close monitoring before another hike and time for energy markets to adjust.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "23419978d762": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Backed the December hike and will not commit to future cuts; balanced.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
+  },
+  "4334c746ab85": {
+   "tone": "neutral",
+   "score": -2,
+   "read": "Falling energy or an AI slowdown could lower the rate path next year.",
+   "lead": "bdb8f2e26fb2",
+   "at": "2026-12-18T06:56:40Z",
+   "by": "claude"
   }
  }
 }

@@ -16,7 +16,7 @@
    "note": "Votes: 2026 = governors, Williams, Hammack, Logan, Kashkari, Paulson. From January 2027 the rotating seats pass to Goolsbee (Chicago), Barkin (Richmond), Daly (San Francisco) and the Atlanta Fed president (interim: Cheryl Venable). Dec 9: hiked 25bp to 4.00-4.25% by 12-0 (no dissents); median 2027 dot 4.6% (two more hikes), eight officials at three. Oct 28 hold was 10-2, Cook and Hammack dissenting for a hike. Warsh gives no forward guidance."
   },
   "ECB": {
-   "rate": "deposit rate 2.50%",
+   "rate": "deposit rate 2.75%",
    "meetings": [
     "2026-12-17",
     "2027-02-04",
@@ -31,7 +31,7 @@
    "votes_tbd": [
     "2027-02-04"
    ],
-   "note": "The six Executive Board members always vote; national governors rotate monthly. Not voting in December: Netherlands (Sleijpen), Belgium (Wunsch), Bulgaria, Slovenia (Dolenc), Slovakia and Finland (Rehn). The 2027 rotation is not published yet, so February counts the Executive Board only. Lagarde announced on Oct 29 that she is leaving early (in February). Held at 2.50% on Oct 29 after hiking in September."
+   "note": "The six Executive Board members always vote; national governors rotate monthly. The 2027 rotation is not recorded here yet, so February counts the Executive Board only. Dec 17: hiked 25bp to 2.75%, the third hike of 2026, with 2027 inflation revised up to 3.1% from 2.5%. Lagarde steps down in February; Pablo Hernández de Cos takes over as President on Feb 8, after the Feb 4 meeting."
   },
   "BoE": {
    "rate": "Bank Rate 4.00%",
@@ -46,7 +46,7 @@
     "2027-11-04",
     "2027-12-16"
    ],
-   "note": "All nine MPC members vote at every meeting. Nov 5: hiked to 4.00% by 8-1, Mann voting for 50bp. Views below lean on each member's own explanation in the November minutes plus later remarks."
+   "note": "All nine MPC members vote at every meeting. Dec 17: held at 4.00% by 5-4, a surprise; Greene, Lombardelli, Mann and Pill voted for 25bp. The MPC said a further increase as soon as February is possible and now sees CPI peaking near 4% in mid-2027 (about 5% before). Nov 5: hiked to 4.00%, Mann voting for 50bp."
   },
   "BoC": {
    "rate": "2.75%",
@@ -140,8 +140,11 @@
    },
    "stance": "lean dove",
    "next": {
-    "call": "",
-    "note": ""
+    "call": "open",
+    "how": "said",
+    "note": "Dec 16: no preset course; December jobs and inflation reports come before the January meeting.",
+    "quote": "monetary policy is not on a preset course",
+    "qsrc": "speech, Yale CEO Summit, Dec 16"
    },
    "following": {
     "call": "",
@@ -150,15 +153,15 @@
    "path": {
     "total": "",
     "by": "",
-    "note": "Expects core PCE (about 3.3%) to move closer to 2% next year; financial conditions have tightened, so the costs of further tightening must be weighed."
+    "note": "Dec 16: no path given; expects core PCE (3.4% in November) to moderate in 2027 and could return to goal soon after energy normalises."
    },
-   "view": "Still work to do on inflation, but leans toward patience; will look through temporary energy effects. Voted for the Dec 9 25bp hike (12-0).",
-   "shift": "Oct 14: no urgency, time to wait and see. Unchanged in substance.",
-   "last": "2026-11-10",
-   "ev": "Speech, Council on Foreign Relations",
+   "view": "Inflation is elevated and more persistent than she expected, but should moderate in 2027; wants to watch energy and AI investment before deciding. Supported the Dec 9 25bp hike.",
+   "shift": "Slightly firmer on inflation than in November, calling it more persistent than expected (Dec 16), but still not committed to another hike.",
+   "last": "2026-12-16",
+   "ev": "Speech, Yale CEO Summit",
    "basis": "verbatim",
-   "conf": "medium",
-   "asof": "2026-12-09"
+   "conf": "high",
+   "asof": "2026-12-18"
   },
   "Fed|Waller": {
    "votes": {
@@ -311,26 +314,28 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "+25",
-    "note": "'Gradual' read (by investingLive) as a hike every meeting; she flags bigger moves could become necessary.",
-    "how": "implied"
+    "call": "hike",
+    "how": "implied",
+    "note": "Dec 17: a few more hikes in 2027; January and size not named.",
+    "quote": "'a few more' rate hikes needed",
+    "qsrc": "headline (StreetInsider/Reuters), Dec 17"
    },
    "following": {
     "call": "",
     "note": ""
    },
    "path": {
-    "total": "open",
-    "by": "",
-    "note": "Policy must move to restrictive; unclear how far the Fed has to go; the economy can handle more restriction."
+    "total": "a few more hikes",
+    "by": "2027",
+    "note": "Dec 17: a few more increases in 2027 to return inflation to 2% in a timely manner. Earlier: policy must become restrictive."
    },
-   "view": "The Fed has missed on inflation for years and inflation is heading the wrong way; wants steady hikes into restrictive territory. Voted for the Dec 9 25bp hike (12-0).",
-   "shift": "Steady view since October.",
-   "last": "2026-11-16",
-   "ev": "Interview, Bloomberg TV",
+   "view": "Inflation has been too high for years and an inflationary mindset may be taking hold; wants a few more hikes in 2027. Voted for the Dec 9 25bp hike (12-0).",
+   "shift": "Same direction, more specific: from an open-ended move to restrictive (Nov 16) to a few more hikes in 2027 (Dec 17).",
+   "last": "2026-12-17",
+   "ev": "LinkedIn post",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-12-09"
+   "asof": "2026-12-18"
   },
   "Fed|Logan": {
    "votes": {
@@ -426,11 +431,11 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "hike",
-    "how": "implied",
-    "note": "Dec 11: backs raising rates further, says inflation is the problem and the Fed risks falling behind the curve.",
-    "quote": "Inflation is the problem",
-    "qsrc": "Investing.com report of Chicago Fed event, Dec 11"
+    "call": "open",
+    "how": "said",
+    "note": "Dec 17: the Fed should not commit to a rate path; how steep it is depends on inflation. Dec 11: backed raising rates further.",
+    "quote": "Fed-Rate Path Depends on Disinflation Pace",
+    "qsrc": "headline (Bloomberg), Dec 17"
    },
    "following": {
     "call": "",
@@ -439,15 +444,15 @@
    "path": {
     "total": "more hikes; steeper if inflation persists",
     "by": "",
-    "note": "Dec 11: pace of further hikes depends on incoming price data; may need to be more aggressive."
+    "note": "Dec 17: steepness of the path depends on inflation progress. Dec 11: may need to be more aggressive."
    },
-   "view": "Inflation has at best stalled and may be worsening, with services inflation borderline disturbing; backs further hikes and says the Fed may have been late.",
-   "shift": "More hawkish: from not prejudging (Nov 12) and not ruling out larger hikes (Nov 19) to backing more hikes and warning of being behind the curve (Dec 11).",
-   "last": "2026-12-11",
-   "ev": "Interview with Kai Ryssdal (Marketplace), Chicago Fed event",
+   "view": "Inflation is not in a great place and may be shifting from supply shocks to demand overheating, partly from AI; the job market is stable. Still optimistic on lower rates in the long run.",
+   "shift": "Less explicit on direction: from backing more hikes and warning of falling behind (Dec 11) to no commitment on the path (Dec 17), though more worried about overheating.",
+   "last": "2026-12-17",
+   "ev": "Interview, CNBC",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-12-11"
+   "asof": "2026-12-18"
   },
   "Fed|Barkin": {
    "votes": {
@@ -625,27 +630,27 @@
    "stance": "centre",
    "next": {
     "call": "open",
-    "how": "said",
-    "note": "Dec 9 (FT): measured response has the ECB well placed and markets understand how it proceeds; December to use new projections. Nov 30: no pre-commitment.",
-    "quote": "We are not pre-committing to a particular rate path.",
-    "qsrc": "ECON hearing statement, Nov 30"
+    "how": "implied",
+    "note": "Dec 17: gave no steer reported on February; stressed uncertainty and a measured approach. Feb 4 is her last meeting.",
+    "quote": "We're really under a cloud of uncertainty",
+    "qsrc": "headline (Forex Factory), Dec 17"
    },
    "following": {
     "call": "",
-    "note": "Says she steps down on 7 Feb 2027 (Nov 30), after the Feb 4 meeting; gave no view on it."
+    "note": "Steps down in February, before the March meeting."
    },
    "path": {
     "total": "",
     "by": "",
     "note": ""
    },
-   "view": "Says the measured, data-dependent response to the energy shock leaves the ECB well placed; no pre-commitment, December to lean on new staff projections.",
+   "view": "Sees inflation rising in coming months and somewhat above target in 2028, but favours a measured approach given high uncertainty; calls the neutral rate elusive.",
    "shift": "",
-   "last": "2026-12-09",
-   "ev": "Interview, Financial Times",
+   "last": "2026-12-17",
+   "ev": "ECB press conference",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-12-09"
+   "asof": "2026-12-18"
   },
   "ECB|Vujcic": {
    "votes": {
@@ -654,18 +659,15 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "+25",
-    "note": "Dec 8 (Euronews): measured rate increases appropriate and seen as sufficient to tame inflation. Nov 27-28: December hike pricing fits; act now to avoid falling behind. Nov 18: December hike 'very likely'.",
-    "how": "said",
-    "quote": "ECB has to act now so we don't fall behind",
-    "qsrc": "headline (Breakingthenews.net), Nov 27"
-   },
-   "following": {
     "call": "open",
     "note": "",
     "how": "said",
     "quote": "bets on ECB hike next year don't seem unreasonable",
     "qsrc": "headline (Bloomberg), Nov 16"
+   },
+   "following": {
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "more in 2027",
@@ -687,16 +689,13 @@
    },
    "stance": "centre",
    "next": {
-    "call": "+25",
-    "how": "said",
-    "note": "Dec 8 (Le Monde): a quarter-point December hike to 2.75% would be a proportionate response; repeats Dec 2 view.",
-    "quote": "hike this month would be proportionate response",
-    "qsrc": "headline (Bloomberg), Dec 8"
-   },
-   "following": {
     "call": "open",
     "how": "said",
     "note": "Not addressed Dec 8. Dec 2: inflation peaks early 2027 and tighter financial conditions may ease the need for further rises."
+   },
+   "following": {
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "",
@@ -719,7 +718,7 @@
    "stance": "hawk",
    "next": {
     "call": "",
-    "note": "No recent remark on the December decision."
+    "note": ""
    },
    "following": {
     "call": "",
@@ -746,7 +745,7 @@
    "stance": "lean dove",
    "next": {
     "call": "",
-    "note": "No recent remarks on rates (speeches on the digital euro)."
+    "note": ""
    },
    "following": {
     "call": "",
@@ -773,7 +772,7 @@
    "stance": "centre",
    "next": {
     "call": "",
-    "note": "No recent remarks on rates."
+    "note": ""
    },
    "following": {
     "call": "",
@@ -798,18 +797,15 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "+25",
-    "how": "said",
-    "note": "Dec 9 (Wirtschaftswoche): another hike may be needed; Dec 7: a hike next week should surprise no one; also Nov 27 and Dec 4.",
-    "quote": "ECB Rate Hike Next Week Shouldn’t Come as a Surprise",
-    "qsrc": "headline (Bloomberg), Dec 7"
-   },
-   "following": {
     "call": "open",
     "how": "said",
     "note": "Dec 4: rates may need to rise into restrictive territory; no meeting after December named.",
     "quote": "may need to raise rates into restrictive territory",
     "qsrc": "headline (Investing.com), Dec 4"
+   },
+   "following": {
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "into restrictive territory",
@@ -830,11 +826,8 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "open",
-    "note": "Further increases could prove necessary, calibrated gradually given higher bond yields (Oct 30).",
-    "how": "said",
-    "quote": "more ECB hikes may be needed to stop inflation",
-    "qsrc": "headline (Reuters), Oct 30"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -859,11 +852,8 @@
    },
    "stance": "centre",
    "next": {
-    "call": "hike",
-    "how": "said",
-    "note": "Dec 6: a December rate hike is probably necessary; size not given.",
-    "quote": "December rate hike 'probably necessary'",
-    "qsrc": "headline (Investing.com), Dec 6"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -888,11 +878,8 @@
    },
    "stance": "centre",
    "next": {
-    "call": "open",
-    "note": "Calls the rates outlook highly complex; no direction on December (Nov 2).",
-    "how": "said",
-    "quote": "high complexity on the rates scenario",
-    "qsrc": "headline, Nov 2"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -917,18 +904,15 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "+25",
-    "note": "A December hike is likely; further tightening necessary (Nov 12). Nov 24: rates should be raised to curb inflation.",
-    "how": "said",
-    "quote": "a December rate hike is likely as further tightening is necessary",
-    "qsrc": "headline (investingLive), Nov 12"
-   },
-   "following": {
     "call": "open",
     "note": "Judgements on further hikes are getting 'more nuanced' (Nov 10).",
     "how": "said",
     "quote": "rate-hike judgments getting 'more nuanced'",
     "qsrc": "headline (Bloomberg), Nov 10"
+   },
+   "following": {
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "",
@@ -949,18 +933,15 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "+25",
-    "note": "Nov 24: a hike is prudent as inflation broadens; December hike is his central case (also Nov 23).",
-    "how": "said",
-    "quote": "Prudent to Hike as Inflation Broadens",
-    "qsrc": "headline (Bloomberg), Nov 24"
-   },
-   "following": {
     "call": "hold",
     "note": "Nov 23: no major pressure to move again quickly after December; Nov 24 more tightening in 2027 only if inflation persists.",
     "how": "implied",
     "quote": "major pressure to act quickly again after December",
     "qsrc": "interview with Reuters, Nov 23"
+   },
+   "following": {
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "+25bp in December, more possible in 2027",
@@ -981,11 +962,8 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "+25",
-    "note": "Seriously considered voting for a hike in October and says upside risks remain; has not named December.",
-    "how": "implied",
-    "quote": "seriously considered rate hike this week",
-    "qsrc": "headline, Oct 30"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -1010,11 +988,8 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "hike",
-    "how": "implied",
-    "note": "Dec 2: November's inflation drop won't change the rate-hike outlook; a further hike is necessary. No size given.",
-    "quote": "Further rate hike is necessary",
-    "qsrc": "headline (TMGM), Dec 2"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -1039,11 +1014,8 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "+25",
-    "note": "Sees a 'rather big chance' of a December hike (Nov 5).",
-    "how": "said",
-    "quote": "'rather big chance' of December rate hike",
-    "qsrc": "headline (Bloomberg), Nov 5"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -1068,18 +1040,15 @@
    },
    "stance": "lean dove",
    "next": {
-    "call": "+25",
-    "how": "said",
-    "note": "Dec 2-3: a December hike is highly likely; Dec 3 Bloomberg interview put the size at 25bp (one headline misprinted it as a cut).",
-    "quote": "high probability of a 25 basis point rate",
-    "qsrc": "headline (MarketScreener, citing Bloomberg), Dec 3"
-   },
-   "following": {
     "call": "open",
     "how": "said",
     "note": "Dec 3: high uncertainty leaves the 2027 rate path unclear.",
     "quote": "2027 Path Unsure",
     "qsrc": "headline (Bloomberg), Dec 3"
+   },
+   "following": {
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "",
@@ -1100,11 +1069,8 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "hike",
-    "how": "implied",
-    "note": "Nov 24: latest data show rates must be raised further; meeting and size not named.",
-    "quote": "Rates Must Be Raised Further",
-    "qsrc": "headline (Bloomberg), Nov 24"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -1130,7 +1096,7 @@
    "stance": "lean dove",
    "next": {
     "call": "",
-    "note": "No view given on December."
+    "note": ""
    },
    "following": {
     "call": "",
@@ -1155,18 +1121,15 @@
    },
    "stance": "centre",
    "next": {
-    "call": "hike",
-    "how": "said",
-    "note": "Nov 24: a December hike is likely, the direction is clear; size not given.",
-    "quote": "the direction is clear",
-    "qsrc": "Reuters, Nov 24"
-   },
-   "following": {
     "call": "open",
     "how": "said",
     "note": "Nov 24: meeting by meeting; declined to discuss 2027 given uncertainty.",
     "quote": "meeting-by-meeting approach",
     "qsrc": "Reuters, Nov 24"
+   },
+   "following": {
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "",
@@ -1188,7 +1151,7 @@
    "stance": "hawk",
    "next": {
     "call": "",
-    "note": "No recent remarks on rates."
+    "note": ""
    },
    "following": {
     "call": "",
@@ -1213,11 +1176,8 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "hike",
-    "note": "Nov 27: warned the two hikes so far may not be enough to control inflation; no meeting or size named. Does not vote in December.",
-    "how": "implied",
-    "quote": "two interest rate hikes may not be enough",
-    "qsrc": "headline (Business Upturn), Nov 27"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -1242,11 +1202,8 @@
    },
    "stance": "centre",
    "next": {
-    "call": "hold or +25",
-    "how": "said",
-    "note": "Dec 3: the ECB may conclude a December hike is warranted; hedged, size not stated.",
-    "quote": "ECB May Conclude December Rate Hike Is Warranted",
-    "qsrc": "headline (Bloomberg), Dec 3"
+    "call": "",
+    "note": ""
    },
    "following": {
     "call": "",
@@ -1273,30 +1230,25 @@
    "stance": "centre",
    "next": {
     "call": "hold or +25",
-    "note": "Nov 25 (TSC): further hikes needed if energy prices stay high; a lower inflation peak if they stabilise.",
-    "how": "implied",
-    "quote": "flags further rate hikes if energy prices stay high",
-    "qsrc": "headline (FXStreet), Nov 25"
+    "how": "vote",
+    "note": "Dec 17: voted to hold; still sees a case for another hike, but recent inflation news was a little to the downside."
    },
    "following": {
-    "call": "open",
-    "note": "Nov 18: policy is not on a pre-set path; reviewed meeting by meeting, and the longer energy prices stay high the higher rates likely go.",
-    "how": "said",
-    "quote": "monetary policy is not on a pre-set path",
-    "qsrc": "speech, IED conference, Nov 18"
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "",
     "by": "",
-    "note": "Higher rates the longer energy prices stay high; no pre-set path (Nov 18 speech)."
+    "note": "Dec 17: a further hike could be warranted, then a more conditional approach."
    },
-   "view": "Further tightening depends on energy: hikes needed if prices stay high, while stabilising energy would mean a lower inflation peak than forecast.",
-   "shift": "Slightly softer: from +25 implied (Nov 18) to conditional on energy (Nov 25), as lower oil pulls the peak down.",
-   "last": "2026-11-25",
-   "ev": "Treasury Committee hearing",
+   "view": "Still sees a case for a further hike, but the evidence since November fell short of a second straight move; sticky services inflation and firm activity worry him.",
+   "shift": "Softer in practice: from hikes needed if energy stays high (Nov 25) to a vote to hold (Dec 17), with a further hike still possible.",
+   "last": "2026-12-17",
+   "ev": "MPC minutes, December",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-11-25"
+   "asof": "2026-12-18"
   },
   "BoE|Mann": {
    "votes": {
@@ -1305,16 +1257,13 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "+50",
+    "call": "+25",
     "how": "vote",
-    "note": "Voted 50bp on Nov 5; Nov 25 told MPs the best response is to hike more and sooner; Dec 2 said the BoE needs more action, less talk.",
-    "quote": "a 50-basis point hike in Bank Rate is 'good policy'",
-    "qsrc": "November MPC minutes"
+    "note": "Dec 17: voted for 25bp to 4.25%, in the minority; had voted for 50bp in November. February not named."
    },
    "following": {
-    "call": "hike",
-    "note": "Nov 25: wants rates raised more and sooner; no size named for February.",
-    "how": "implied"
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "",
@@ -1322,12 +1271,12 @@
     "note": "Wants more and earlier hikes; no level given."
    },
    "view": "Upside risks to inflation expectations call for bigger, earlier hikes; wants the BoE to act rather than signal.",
-   "shift": "",
-   "last": "2026-12-02",
-   "ev": "Remarks (reported by Bloomberg)",
+   "shift": "Smaller step: from a 50bp vote (Nov 5) to a 25bp vote (Dec 17), still wanting more tightening.",
+   "last": "2026-12-17",
+   "ev": "MPC minutes, December",
    "basis": "reports",
-   "conf": "high",
-   "asof": "2026-12-02"
+   "conf": "medium",
+   "asof": "2026-12-18"
   },
   "BoE|Pill": {
    "votes": {
@@ -1336,31 +1285,26 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "hold or +25",
-    "note": "Dec 6: says rates not far from a good place; Nov 23 had urged action now to keep inflation credibility.",
-    "how": "implied",
-    "quote": "we have further to go",
-    "qsrc": "interview, Financial Times, Nov 14"
+    "call": "+25",
+    "how": "vote",
+    "note": "Dec 17: voted for 25bp to 4.25%, in the minority. February not named."
    },
    "following": {
-    "call": "open",
-    "note": "Later moves depend on evidence of persistence in pay and pricing.",
-    "how": "said",
-    "quote": "rates probably rise again in 2027",
-    "qsrc": "interview, Financial Times, Nov 14, as reported"
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "limited, size not given",
     "by": "",
     "note": "Dec 6: rates not far from a good place, softer than Nov 14 view that ~90bp priced by end-2027 was not outrageous."
    },
-   "view": "Still worried about inflation persistence but now says Bank Rate at 4.00% is close to where it needs to be.",
-   "shift": "Less hawkish: Nov 23 urged action now; Dec 6 says rates not far from a good place.",
-   "last": "2026-12-06",
-   "ev": "Newspaper interview (UK weekend press)",
+   "view": "Voted to hike in December over inflation persistence, after saying on Dec 6 that rates were not far from a good place.",
+   "shift": "Firmer in action: from rates not far from a good place (Dec 6) to voting for 25bp (Dec 17).",
+   "last": "2026-12-17",
+   "ev": "MPC minutes, December",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-12-06"
+   "asof": "2026-12-18"
   },
   "BoE|Greene": {
    "votes": {
@@ -1370,17 +1314,12 @@
    "stance": "hawk",
    "next": {
     "call": "+25",
-    "how": "implied",
-    "note": "Nov 24: further tightening appropriate unless data or the war turn around; BoE a little behind the curve. December not named.",
-    "quote": "appropriate to tighten policy further",
-    "qsrc": "Reuters via Investing.com, Nov 24"
+    "how": "vote",
+    "note": "Dec 17: voted for 25bp to 4.25%, in the minority. February not named."
    },
    "following": {
-    "call": "hike",
-    "how": "implied",
-    "note": "Nov 24: UK needs faster rate hikes and the BoE is behind the curve; February not named.",
-    "quote": "a little bit behind the curve now",
-    "qsrc": "Reuters via Investing.com, Nov 24"
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "",
@@ -1388,12 +1327,12 @@
     "note": "No total given; tightening further unless a miraculous turnaround in the data or the war."
    },
    "view": "Sees the BoE as behind the curve, with disinflation stalled and wage growth stuck near 3.5%; wants faster tightening.",
-   "shift": "More hawkish: from proactive tightening (Nov 11) to behind the curve and faster hikes needed (Nov 24).",
-   "last": "2026-11-24",
-   "ev": "Roundtable, Signum (London)",
+   "shift": "Consistent: from behind the curve (Nov 24) to a vote for 25bp (Dec 17).",
+   "last": "2026-12-17",
+   "ev": "MPC minutes, December",
    "basis": "reports",
-   "conf": "high",
-   "asof": "2026-12-02"
+   "conf": "medium",
+   "asof": "2026-12-18"
   },
   "BoE|Lombardelli": {
    "votes": {
@@ -1403,30 +1342,25 @@
    "stance": "lean hawk",
    "next": {
     "call": "+25",
-    "note": "Nov 25 (TSC): greater risk of second-round effects and services disinflation may have stalled; earlier said a near-term hike likely and did not rule out December.",
-    "how": "implied",
-    "quote": "interest rates are likely to rise further",
-    "qsrc": "headline (Bloomberg), Nov 10"
+    "how": "vote",
+    "note": "Dec 17: voted for 25bp to 4.25%, in the minority. February not named."
    },
    "following": {
-    "call": "open",
-    "note": "Later rates conditional on the economy and energy.",
-    "how": "said",
-    "quote": "does not rule out December rate hike",
-    "qsrc": "interview, The Guardian, Nov 10"
+    "call": "",
+    "note": ""
    },
    "path": {
     "total": "",
     "by": "",
     "note": ""
    },
-   "view": "Sees a rising risk of second-round inflation and an economy stronger than expected, though lower oil points to a lower inflation peak.",
-   "shift": "",
-   "last": "2026-11-25",
-   "ev": "Treasury Committee hearing",
+   "view": "Sees a risk of second-round inflation and voted to hike in December, with the dissenters judging policy not restrictive enough.",
+   "shift": "Firmer: from not ruling out December (Nov 10) to voting for a hike (Dec 17).",
+   "last": "2026-12-17",
+   "ev": "MPC minutes, December",
    "basis": "reports",
-   "conf": "high",
-   "asof": "2026-11-25"
+   "conf": "medium",
+   "asof": "2026-12-18"
   },
   "BoE|Breeden": {
    "votes": {
@@ -1436,10 +1370,8 @@
    "stance": "centre",
    "next": {
     "call": "open",
-    "how": "said",
-    "note": "Dec 1: the case for a further Bank Rate rise is in play but not assured; not behind the curve; inflation news softer than the November forecast.",
-    "quote": "case for a further increase in Bank Rate is in play",
-    "qsrc": "headline/summary (investingLive), Dec 1"
+    "how": "vote",
+    "note": "Dec 17: voted to hold and explicitly left a February increase open."
    },
    "following": {
     "call": "",
@@ -1450,13 +1382,13 @@
     "by": "",
     "note": "Further tightening more likely the longer the energy shock lasts; would act early if repeated inflation misses threaten expectations."
    },
-   "view": "Keeps a further hike on the table but not assured: downside inflation news and no second-round effects yet, against an energy shock that could build pipeline pressure.",
-   "shift": "Slightly more open to a hike: from policy restrictive enough for now (Nov 5 minutes) to a hike in play but not assured (Dec 1).",
-   "last": "2026-12-01",
-   "ev": "Speech, Society of Professional Economists Annual Conference",
+   "view": "Keeps a further hike on the table, including in February, but did not see enough to move in December.",
+   "shift": "Little changed from a hike in play but not assured (Dec 1); voted to hold on Dec 17.",
+   "last": "2026-12-17",
+   "ev": "MPC minutes, December",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-12-01"
+   "asof": "2026-12-18"
   },
   "BoE|Ramsden": {
    "votes": {
@@ -1465,26 +1397,28 @@
    },
    "stance": "centre",
    "next": {
-    "call": "open",
-    "note": "No commitment to further hikes; less confident disinflation will continue and sees second-round risks rising (Nov minutes).",
-    "how": "vote"
+    "call": "hold or +25",
+    "how": "said",
+    "note": "Dec 17: voted to hold, but thinks at least one more increase is probable, possibly as soon as February.",
+    "quote": "at least one more increase in Bank Rate will be required",
+    "qsrc": "December minutes, as reported by ActionForex, Dec 17"
    },
    "following": {
     "call": "",
     "note": ""
    },
    "path": {
-    "total": "",
+    "total": "+25bp at least",
     "by": "",
-    "note": ""
+    "note": "Dec 17: at least one more increase probable; no end date given."
    },
-   "view": "",
-   "shift": "Has moved from his dovish record toward tightening.",
-   "last": "2026-11-05",
-   "ev": "MPC minutes",
-   "basis": "verbatim",
-   "conf": "medium",
-   "asof": "2026-11-18"
+   "view": "Expects at least one more increase, with February possible, but was willing to wait in December.",
+   "shift": "More explicit: from no commitment to further hikes (Nov 5) to at least one more being probable (Dec 17), though he voted to hold.",
+   "last": "2026-12-17",
+   "ev": "MPC minutes, December",
+   "basis": "reports",
+   "conf": "high",
+   "asof": "2026-12-18"
   },
   "BoE|Dhingra": {
    "votes": {
@@ -1494,8 +1428,8 @@
    "stance": "lean dove",
    "next": {
     "call": "hold",
-    "note": "Nov 25 (TSC): disinflation on track; questioned keeping rates high, implying no further hike.",
-    "how": "implied"
+    "how": "vote",
+    "note": "Dec 17: voted to hold. Nov 25: saw disinflation on track; February not addressed in the reports seen."
    },
    "following": {
     "call": "",
@@ -1508,11 +1442,11 @@
    },
    "view": "Sees disinflation on track and questions the case for keeping rates high.",
    "shift": "More dovish: from open (Nov 5 minutes) to questioning high rates (Nov 25).",
-   "last": "2026-11-25",
-   "ev": "Treasury Committee hearing",
+   "last": "2026-12-17",
+   "ev": "MPC minutes, December",
    "basis": "reports",
    "conf": "low",
-   "asof": "2026-11-25"
+   "asof": "2026-12-18"
   },
   "BoE|Taylor": {
    "votes": {
@@ -1522,27 +1456,25 @@
    "stance": "dove",
    "next": {
     "call": "open",
-    "note": "Called November a 'one-for-now' insurance hike, not the start of a cycle; next move could be up, down or sideways.",
     "how": "vote",
-    "quote": "one-for-now",
-    "qsrc": "November MPC minutes"
+    "note": "Dec 17: voted to hold; repeated that November's hike was insurance, not the start of a cycle."
    },
    "following": {
     "call": "",
-    "note": "Depends on energy and the 2027 pay round."
+    "note": ""
    },
    "path": {
     "total": "",
     "by": "",
     "note": ""
    },
-   "view": "",
+   "view": "Sees November's hike as a one-off insurance move rather than the start of a tightening cycle.",
    "shift": "",
-   "last": "2026-11-05",
-   "ev": "MPC minutes",
-   "basis": "verbatim",
+   "last": "2026-12-17",
+   "ev": "MPC minutes, December",
+   "basis": "reports",
    "conf": "medium",
-   "asof": "2026-11-18"
+   "asof": "2026-12-18"
   },
   "BoC|Macklem": {
    "votes": {
