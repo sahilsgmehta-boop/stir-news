@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-18T07:40:28Z",
+"bank": "ECB",
+"speaker": "Moulin",
+"hl": "ECB’s Moulin: Rate of 2.75% remains very moderate compared with expected 2027 inflation",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd3dFeGZMU1FMRWFPLWtRX3AwQTVYNVdWVWhWR0NSUjZMaWdGNEQ1eW5FblkyMVhUR252NjNjS3RpLW1qbGppeV80Q0h1SWdZcmFIQWtYTjFCRGFWMEpzdnduWDNReVFDVG5MYndOM0lmZjVVbWJUNk11MEE5VE15Qi1meUsxb0xhbm5CNWpacHhfb1NGa2RBY0VzTWlvTXkwWHp5UEZxMTlrVW9taDJNcVhiR0FKLW0wSWh1MnI0NXROU3Bi?oc=5",
+"src": "FXStreet",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "488a407810a7",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-18T07:19:11Z",
 "bank": "ECB",
 "speaker": "Moulin",
@@ -10,7 +31,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"Reuters"
+"Reuters",
+"Bloomberg"
 ],
 "desc": "",
 "id": "9c583dc11cf1",
@@ -32,7 +54,9 @@
 "src": "Bloomberg.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Bloomberg"
+],
 "desc": "",
 "id": "bc09bca594f8",
 "score": null,

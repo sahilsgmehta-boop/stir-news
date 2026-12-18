@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T07:37:00Z",
+ "built": "2026-12-18T07:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,7 +57,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 53,
+   "kept": 52,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -90,8 +90,8 @@
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "The Fed's \"family fight,\" in two speeches",
+    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "Wall Street's biggest blind spot for 2027? Jefferies' Chris Wood warns investors against fighting the Fed"
    ]
   },
@@ -100,30 +100,42 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 14,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Lagarde comments at ECB press conference",
+    "ECB Hikes Rates as BoE Remains Firm",
+    "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
+    "Lagarde comments at ECB press conference",
+    "Lagarde comments at ECB press conference",
+    "Lagarde comments at ECB press conference",
+    "Statements from the property sector on the ECB\u2019s interest rate decision",
+    "Lagarde comments at ECB press conference",
+    "VIEW ECB raises rates for third time this year",
+    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
-   "kept": 3,
-   "added": 0,
+   "fetched": 26,
+   "kept": 5,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "EU leaders appoint De Cos as next ECB head",
+    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
     "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
     "EU leaders appoint De Cos as next ECB head",
-    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
     "Breaking: ECB hikes interest rates for third time in six months",
     "EU appoints De Cos as next ECB president",
-    "Spanish banking veteran de Cos appointed new head of European Central Bank",
     "EU Council appoints Spain's Pablo Hern\u00e1ndez de Cos President of ECB",
+    "PREVIEW: ECB set to raise interest rate again",
     "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President"
    ]
   },
@@ -327,7 +339,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 12,
    "added": 0,
    "error": ""
   }
