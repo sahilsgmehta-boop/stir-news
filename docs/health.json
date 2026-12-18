@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T23:22:01Z",
+ "built": "2026-12-18T23:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,7 +61,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 57,
-   "added": 1,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
@@ -94,8 +94,8 @@
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "The Fed's \"family fight,\" in two speeches",
-    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns"
+    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019"
    ]
   },
   {
@@ -104,7 +104,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 26,
+   "kept": 25,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -161,7 +161,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 30,
    "kept": 3,
    "added": 0,
    "error": "",
