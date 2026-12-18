@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T07:22:00Z",
+ "built": "2026-12-18T07:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -79,7 +79,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 59,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -100,43 +100,31 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 14,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lagarde comments at ECB press conference",
-    "ECB Hikes Rates as BoE Remains Firm",
-    "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
-    "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference",
-    "Statements from the property sector on the ECB\u2019s interest rate decision",
-    "Lagarde comments at ECB press conference",
-    "VIEW ECB raises rates for third time this year",
-    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 25,
    "kept": 3,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
-    "Markus Brunnermeier elected chief economist of the European Central Bank",
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "EU leaders appoint De Cos as next ECB head",
     "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
     "EU leaders appoint De Cos as next ECB head",
-    "EU Council appoints Spain's Pablo Hern\u00e1ndez de Cos President of ECB",
     "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
-    "European Council appoints Hern\u00e1ndez de Cos as head of European Central Bank",
     "Breaking: ECB hikes interest rates for third time in six months",
-    "PREVIEW: ECB set to raise interest rate again"
+    "EU appoints De Cos as next ECB president",
+    "Spanish banking veteran de Cos appointed new head of European Central Bank",
+    "EU Council appoints Spain's Pablo Hern\u00e1ndez de Cos President of ECB",
+    "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President"
    ]
   },
   {
