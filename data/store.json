@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-18T17:20:17Z",
+"bank": "Fed",
+"speaker": "Cook",
+"hl": "White House panel to give Trump findings on Fed's Lisa Cook, reigniting fight to oust her",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeF9zSkNFREJjRWE3MklSbG11VlQteDlrMm5qX0xsRHI4enF3Wmd3TnJtaU1tZWtlZUpaVEhmS1lqalVqbTUtMW1CcmxMbjlqXzdFLWo5enlKaWV0eElIdWJpQWRTX0o0TUp5SW9NYlNVZG1fWEdPQnQ4bF92M0N4a2ZjQWwtMl9ad3ZMeVBxQm9XNV9JUUR6T040X0h6TmNLTWpJRFBPVThkYkJkVjNyN0hteUJHNksyZHJn?oc=5",
+"src": "Washington Times",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "45efdcab68d2",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-18T16:41:00Z",
 "bank": "Fed",
 "speaker": "Williams",
@@ -88,6 +109,30 @@
 "drop": ""
 },
 {
+"t": "2026-12-18T15:47:21Z",
+"bank": "Fed",
+"speaker": "Cook",
+"hl": "Report on Fed's Lisa Cook will be ready for Trump soon, NEC's Hassett says",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUjJYbEtKT1N1NGxqSWFaVzl1VjFLZjllVnhZMmQxUHBITjB5bmZPZHEwWkZmUGJFVUZNdzhYWWlPeExiaGJmV0ZJcm9aZl9jSG9NZVN5MTNtWlhqWmptYVF6YzI2MDFyZzJXMGREblhvUUFpaHNLYldCTmgxQlMyeTJfeEthSXZpTi00Rm8xMlc3S0JCRkxOZFprVUhJZXdMVXJWVkdHR1c0cGhPU2c?oc=5",
+"src": "Seeking Alpha",
+"tier": "comment",
+"tone": "",
+"also": [
+"Yahoo News Singapore",
+"The Independent"
+],
+"desc": "",
+"id": "0dceafeb6bf4",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-18T15:32:51Z",
 "bank": "Fed",
 "speaker": "Williams",
@@ -96,7 +141,9 @@
 "src": "Barchart.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Nasdaq"
+],
 "desc": "",
 "id": "814b07f1489d",
 "score": null,
@@ -256,7 +303,8 @@
 "The Edge Malaysia",
 "Yahoo Finance UK",
 "Yahoo Finance",
-"Investing.com"
+"Investing.com",
+"Forex Factory"
 ],
 "desc": "",
 "id": "fbc13d4d6995",
@@ -369,7 +417,8 @@
 "Free Malaysia Today",
 "Tacoma News Tribune",
 "Yahoo News Singapore",
-"Forth.News"
+"Forth.News",
+"San Luis Obispo Tribune"
 ],
 "desc": "",
 "id": "68fc13856d57",
@@ -606,7 +655,8 @@
 "Investing.com UK",
 "Investing.com Australia",
 "Investing.com Canada",
-"Investing.com India"
+"Investing.com India",
+"Investing.com Nigeria"
 ],
 "desc": "",
 "id": "dd1e6653e637",

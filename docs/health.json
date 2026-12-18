@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T17:22:00Z",
+ "built": "2026-12-18T17:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,17 +61,17 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 55,
-   "added": 1,
+   "kept": 56,
+   "added": 2,
    "error": "",
    "near_misses": [
     "The Fed's warnings about AI inflation are getting louder",
     "The Fed's payment system faces new AI hacking fears",
-    "The Fed\u2019s Dot Plot Muddles the Message on Inflation",
     "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
+    "The Fed\u2019s Dot Plot Muddles the Message on Inflation",
     "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
     "Trump to decide Lisa Cook\u2019s fate after Fed governor skips White House hearing",
+    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
     "Brookfield Corporation: The Fed\u2019s Crushed Sentiment Even As AUM Blossoms (NYSE:BN)",
     "Is the Atlanta Fed's GDPNow Sliding to a 1.47% Quarterly Low Because Housing Is Weakening?"
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 55,
+   "kept": 57,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -95,8 +95,8 @@
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "The Fed's \"family fight,\" in two speeches",
-    "Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019"
+    "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
+    "Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh"
    ]
   },
   {
@@ -115,8 +115,8 @@
     "ECB Hikes Rates as BoE Remains Firm",
     "Lagarde comments at ECB press conference",
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
-    "ECB's Kazimir says more policy tightening may be needed",
     "Lagarde comments at ECB press conference",
+    "ECB's Kazimir says more policy tightening may be needed",
     "Lagarde comments at ECB press conference",
     "European Central Bank Raises Rates To 2.75%"
    ]
@@ -126,13 +126,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
-   "kept": 18,
+   "fetched": 25,
+   "kept": 19,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB policymakers put further rate hike on the table",
     "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
+    "ECB policymakers put further rate hike on the table",
     "EU leaders appoint De Cos as next ECB head"
    ]
   },
@@ -151,10 +152,10 @@
     "Bank of England's 5-4 hold 'a meaningful surprise' as inflation forecast is scaled back dramatically",
     "ECB Hikes Rates as BoE Remains Firm",
     "Bank of England holds rates at 4%, signals possible February hike",
-    "In surprise decision, Bank of England opts to keep interest rates on hold",
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
-    "QUOTES-Bank of England policymakers set out views after December rates decision",
+    "In surprise decision, Bank of England opts to keep interest rates on hold",
     "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019",
+    "Bank of England policymakers set out views after December rates decision",
     "Bank of England wrong-foots investors by holding rates but could move in February"
    ]
   },
@@ -163,7 +164,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 30,
    "kept": 1,
    "added": 0,
    "error": "",
