@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T04:52:00Z",
+ "built": "2026-12-18T05:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,22 +56,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 52,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
-    "The Fed's Rate Hike Cuts Both Ways for Credit Unions",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "The Fed\u2019s Rate Hike and a 10% Credit Card Cap, Explained",
-    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
-    "The Fed's \"family fight,\" in two speeches",
-    "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening",
-    "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -79,7 +67,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 61,
+   "kept": 60,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -101,7 +89,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 13,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -111,10 +99,10 @@
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "Statements from the property sector on the ECB\u2019s interest rate decision",
-    "ECB press conference sends hawkish signals",
-    "Lagarde speech: Headline inflation to remain somewhat above target in 2028",
     "Lagarde comments at ECB press conference",
-    "VIEW ECB raises rates for third time this year"
+    "VIEW ECB raises rates for third time this year",
+    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
+    "ECB Officials Weigh Further Tightening on Sticky Inflation"
    ]
   },
   {
@@ -134,9 +122,9 @@
     "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
     "EU Council appoints Spain's Pablo Hern\u00e1ndez de Cos President of ECB",
     "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
-    "European Council appoints Hern\u00e1ndez de Cos as head of European Central Bank",
     "Breaking: ECB hikes interest rates for third time in six months",
-    "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President"
+    "European Council appoints Hern\u00e1ndez de Cos as head of European Central Bank",
+    "Spanish banking veteran de Cos appointed new head of European Central Bank"
    ]
   },
   {
