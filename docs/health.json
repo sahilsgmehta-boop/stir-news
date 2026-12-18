@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T03:07:01Z",
+ "built": "2026-12-18T03:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,7 +7,7 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 15,
+   "kept": 13,
    "added": 0,
    "error": ""
   },
@@ -18,7 +18,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 2,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": []
   },
@@ -56,32 +56,32 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 51,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
+    "The Fed's Rate Hike Cuts Both Ways for Credit Unions",
+    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "Fed officials united on inflation fight, but keeping rate view cards close",
+    "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "The Fed\u2019s Rate Hike and a 10% Credit Card Cap, Explained",
+    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
+    "The Fed's \"family fight,\" in two speeches",
+    "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening",
+    "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn"
+   ]
   },
   {
    "id": "gn_fed2",
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 63,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "AI-enabled attacks top of mind for the Fed: Bowman",
-    "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "Top Federal Reserve official warns of threat to financial stability from AI boom",
-    "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Fed Officials Signal More Rate Hikes in 2027",
-    "The Fed's \"family fight,\" in two speeches",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
@@ -99,10 +99,10 @@
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "Statements from the property sector on the ECB\u2019s interest rate decision",
+    "Lagarde speech: Headline inflation to remain somewhat above target in 2028",
     "Lagarde comments at ECB press conference",
     "VIEW ECB raises rates for third time this year",
-    "ECB Officials Weigh Further Tightening on Sticky Inflation",
-    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB"
+    "ECB Officials Weigh Further Tightening on Sticky Inflation"
    ]
   },
   {
@@ -110,7 +110,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 27,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -141,12 +141,12 @@
     "Bank of England wrong-foots investors by holding rates but could move in February",
     "ECB Hikes Rates as BoE Remains Firm",
     "RECAP: How the Bank of England reached its latest decision",
+    "Bank of England holds rates at 4%, signals possible February hike",
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
     "News | Bank of England holds interest rates at 4%",
     "QUOTES-Bank of England policymakers set out views after December rates decision",
-    "In surprise decision, Bank of England opts to keep interest rates on hold",
-    "Bank of England holds rates steady at 4%",
-    "Bank of England leaves interest rates on hold at 4%"
+    "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote",
+    "In surprise decision, Bank of England opts to keep interest rates on hold"
    ]
   },
   {
@@ -154,7 +154,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 35,
    "kept": 5,
    "added": 0,
    "error": "",
