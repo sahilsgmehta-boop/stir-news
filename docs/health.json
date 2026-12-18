@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T02:07:01Z",
+ "built": "2026-12-18T02:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,7 +7,7 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 16,
+   "kept": 15,
    "added": 0,
    "error": ""
   },
@@ -57,7 +57,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 50,
+   "kept": 51,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -69,8 +69,8 @@
     "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
     "The Fed\u2019s Rate Hike and a 10% Credit Card Cap, Explained",
     "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening",
-    "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn",
-    "The Fed's \"family fight,\" in two speeches"
+    "The Fed's \"family fight,\" in two speeches",
+    "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn"
    ]
   },
   {
@@ -91,8 +91,8 @@
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
     "Fed Officials Signal More Rate Hikes in 2027",
-    "Trump says he is disappointed so far with Warsh as Fed chairman",
-    "The Fed's \"family fight,\" in two speeches"
+    "The Fed's \"family fight,\" in two speeches",
+    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns"
    ]
   },
   {
@@ -111,10 +111,10 @@
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
-    "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President",
     "Statements from the property sector on the ECB\u2019s interest rate decision",
     "ECB hikes interest rates again and brings deposit rate to 2.75%",
-    "Lagarde comments at ECB press conference"
+    "Lagarde speech: Headline inflation to remain somewhat above target in 2028",
+    "VIEW ECB raises rates for third time this year"
    ]
   },
   {
@@ -122,44 +122,20 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
-    "EU leaders appoint De Cos as next ECB head",
-    "EU leaders appoint De Cos as next ECB head",
-    "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
-    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
-    "Breaking: ECB hikes interest rates for third time in six months",
-    "New ECB President: Fiscal Hawk, Monetary Dove",
-    "Spanish banking veteran de Cos appointed new head of European Central Bank",
-    "EU appoints De Cos as next ECB president",
-    "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 2,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "What the BoE\u2019s Hawkish Hold Means for You",
-    "Bank of England wrong-foots investors by holding rates but could move in February",
-    "ECB Hikes Rates as BoE Remains Firm",
-    "RECAP: How the Bank of England reached its latest decision",
-    "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
-    "News | Bank of England holds interest rates at 4%",
-    "QUOTES-Bank of England policymakers set out views after December rates decision",
-    "In surprise decision, Bank of England opts to keep interest rates on hold",
-    "Bank of England holds rates steady at 4%",
-    "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
