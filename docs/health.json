@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T15:52:01Z",
+ "built": "2026-12-18T16:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,7 +61,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
+   "kept": 56,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -82,32 +82,32 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 58,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "Top Federal Reserve official warns of threat to financial stability from AI boom",
-    "AI-enabled attacks top of mind for the Fed: Bowman",
-    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-    "The Fed's \"family fight,\" in two speeches",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "Goolsbee: Rate Path Depends on Inflation",
-    "New York Federal Reserve president forecasts more rate hikes in 2027",
-    "Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh",
-    "Chicago Fed president warns AI spending is fueling persistent inflation"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 24,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB's Kazimir says more policy tightening may be needed",
+    "Pablo Hernandez de Cos Appointed ECB President By Council",
+    "Exclusive-ECB policymakers sparred over higher inflation projections, sources say",
+    "ECB Hikes Rates as BoE Remains Firm",
+    "Lagarde comments at ECB press conference",
+    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
+    "Lagarde comments at ECB press conference",
+    "European Central Bank Raises Rates To 2.75%",
+    "Lagarde comments at ECB press conference",
+    "European Central Bank's inflation, growth risks collide amid recession fears on path for 2027"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -151,7 +151,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 30,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -202,7 +202,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 15,
-   "kept": 12,
+   "kept": 11,
    "added": 0,
    "error": ""
   },
