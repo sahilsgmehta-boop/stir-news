@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-18T10:00:00Z",
+"bank": "BoE",
+"speaker": "Mann",
+"hl": "Five reasons for 50 − speech by Catherine L. Mann",
+"url": "https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann",
+"src": "Bank of England speeches",
+"tier": "official",
+"tone": "",
+"also": [],
+"desc": "Given at the National Institute of Economic and Social Research Christmas Reception: Reflections on 2026, Perspectives on 2027",
+"id": "453c2804ddf5",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-18T09:27:19Z",
 "bank": "ECB",
 "speaker": "Kocher",
@@ -10,7 +31,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"Investing.com UK"
+"Investing.com UK",
+"Investing.com Australia"
 ],
 "desc": "",
 "id": "dd1e6653e637",
@@ -35335,27 +35357,6 @@
 "ev": "",
 "basis": "",
 "drop": "not a remark"
-},
-{
-"t": "2026-11-03T10:00:00Z",
-"bank": "ECB",
-"speaker": "SEPA",
-"hl": "SEPA: Europe’s unsung hero",
-"url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261103~b8d18d23bf.en.html",
-"src": "ECB blog",
-"tier": "official",
-"tone": "",
-"also": [],
-"desc": "",
-"id": "6571ed76da30",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
 }
 ]
 }
