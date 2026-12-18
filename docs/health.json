@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T09:07:00Z",
+ "built": "2026-12-18T09:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,22 +56,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 53,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
-    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
-    "The Fed's Rate Hike Cuts Both Ways for Credit Unions",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "The Fed\u2019s Rate Hike and a 10% Credit Card Cap, Explained",
-    "The Fed's \"family fight,\" in two speeches",
-    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
-    "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -79,7 +67,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 61,
+   "kept": 62,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -91,8 +79,8 @@
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
     "The Fed's \"family fight,\" in two speeches",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "Wall Street's biggest blind spot for 2027? Jefferies' Chris Wood warns investors against fighting the Fed",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019"
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
+    "Wall Street's biggest blind spot for 2027? Jefferies' Chris Wood warns investors against fighting the Fed"
    ]
   },
   {
@@ -101,7 +89,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 18,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -122,7 +110,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 27,
+   "fetched": 26,
    "kept": 9,
    "added": 0,
    "error": "",
@@ -132,11 +120,11 @@
     "EU leaders appoint De Cos as next ECB head",
     "De Cos Steps Down as BIS Chief Ahead of His Switch to Lead ECB",
     "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
-    "EU leaders appoint De Cos as next ECB head",
+    "Pablo Hern\u00e1ndez de Cos Appointed ECB President; BIS Names Andr\u00e9a M Maechler Acting GM",
     "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
     "EU appoints De Cos as next ECB president",
-    "PREVIEW: ECB set to raise interest rate again",
-    "Breaking: ECB hikes interest rates for third time in six months"
+    "Breaking: ECB hikes interest rates for third time in six months",
+    "PREVIEW: ECB set to raise interest rate again"
    ]
   },
   {
@@ -153,9 +141,9 @@
     "Bank of England wrong-foots investors by holding rates but could move in February",
     "RECAP: How the Bank of England reached its latest decision",
     "ECB Hikes Rates as BoE Remains Firm",
+    "Bank of England holds rates at 4%, signals possible February hike",
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
     "News | Bank of England holds interest rates at 4%",
-    "Bank of England holds rates at 4%, signals possible February hike",
     "In surprise decision, Bank of England opts to keep interest rates on hold",
     "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote",
     "QUOTES-Bank of England policymakers set out views after December rates decision"
