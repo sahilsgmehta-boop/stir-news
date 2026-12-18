@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T10:52:01Z",
+ "built": "2026-12-18T11:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -20,7 +20,9 @@
    "kept": 1,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say"
+   ]
   },
   {
    "id": "cnbc",
@@ -56,32 +58,32 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 53,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
-    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
-    "The Fed's Rate Hike Cuts Both Ways for Credit Unions",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "The Fed\u2019s Rate Hike and a 10% Credit Card Cap, Explained",
-    "The Fed's \"family fight,\" in two speeches",
-    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
-    "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 62,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "AI-enabled attacks top of mind for the Fed: Bowman",
+    "Top Federal Reserve official warns of threat to financial stability from AI boom",
+    "Fed officials united on inflation fight, but keeping rate view cards close",
+    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+    "Chicago Fed president warns AI spending is fueling persistent inflation",
+    "Goolsbee: Rate Path Depends on Inflation",
+    "The Fed's \"family fight,\" in two speeches",
+    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
+    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids"
+   ]
   },
   {
    "id": "gn_ecb",
@@ -89,20 +91,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 19,
+   "kept": 18,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB's Kazimir says more policy tightening may be needed",
+    "Exclusive-ECB policymakers sparred over higher inflation projections, sources say",
     "ECB Hikes Rates as BoE Remains Firm",
     "ECB's Kazimir says more policy tightening may be needed",
     "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
-    "Exclusive-ECB policymakers sparred over higher inflation projections, sources say",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference"
+    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB"
    ]
   },
   {
@@ -115,8 +117,10 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "ECB officials warn of mounting inflation risks",
+    "ECB policymakers put further rate hike on the table",
     "De Cos Steps Down as BIS Chief Ahead of His Switch to Lead ECB",
+    "ECB policymakers put further rate hike on the table",
+    "ECB officials warn of mounting inflation risks",
     "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
     "Breaking: ECB hikes interest rates for third time in six months",
     "EU leaders appoint De Cos as next ECB head",
@@ -130,20 +134,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 4,
-   "added": 0,
+   "kept": 5,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Bank of England\u2019s Next Move Hangs on Whether Inflation Hits Home",
+    "Bank of England wrong-foots investors by holding rates but could move in February",
     "Bank of England's 5-4 hold 'a meaningful surprise' as inflation forecast is scaled back dramatically",
     "RECAP: How the Bank of England reached its latest decision",
     "ECB Hikes Rates as BoE Remains Firm",
     "Bank of England holds rates at 4%, signals possible February hike",
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
-    "News | Bank of England holds interest rates at 4%",
     "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote",
-    "What the BoE\u2019s Hawkish Hold Means for You",
-    "Bank of England wrong-foots investors by holding rates but could move in February"
+    "News | Bank of England holds interest rates at 4%",
+    "What the BoE\u2019s Hawkish Hold Means for You"
    ]
   },
   {

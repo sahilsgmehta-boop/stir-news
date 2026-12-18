@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-18T10:51:42Z",
+"bank": "BoE",
+"speaker": "Mann",
+"hl": "Mann Calls for Bank of England to Pursue \"Activist Strategy\" Against Inflation",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT0ZmLThuRWtwZC1BNWt0SUk4aENVUUVBOEJ4YzZHY3I5MEJRdVo2WHRWd2l3d3NOWk5pQTM5eFk3WUNzN0hpOGlSdWtlRW1WSndHSlJERFJVcjlvZjdZamZQQTc2RFh4bGk1X000dWZRLXpxRk5qWV93LVRfc0tLbHJld0Y1c3hLdGo2bjBkcmpsQzZRSzhNVEhmQVlna0htMndqQ3U5RVc1c2JpUWNLczVsdFJTUQ?oc=5",
+"src": "Pound Sterling Live",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "4f1c728d4215",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-18T10:12:55Z",
 "bank": "BoE",
 "speaker": "Mann",
@@ -12,7 +33,8 @@
 "also": [
 "London South East",
 "Reuters",
-"Zawya"
+"Zawya",
+"AOL.com"
 ],
 "desc": "",
 "id": "cd9185119114",
@@ -35332,34 +35354,6 @@
 ],
 "rr": "Takes a return to negative rates further off the table and modestly supports pricing of an eventual SNB hike from 0%; CHF gains from the CPI beat later pared. Only news paraphrases were available.",
 "ev": "",
-"basis": "reports",
-"drop": ""
-},
-{
-"t": "2026-11-03T11:00:54Z",
-"bank": "BoC",
-"speaker": "",
-"hl": "Opening Statement before the House of Commons Standing Committee on Finance",
-"url": "https://www.bankofcanada.ca/2026/11/opening-statement-house-commons-standing-committee-finance-2026-11-03/",
-"src": "Bank of Canada speeches",
-"tier": "official",
-"tone": "hawk",
-"also": [],
-"desc": "",
-"id": "e6adf1ad94e2",
-"score": 3,
-"read": "Macklem told MPs inflation outlook has worsened and further hikes may be needed, proceeding carefully.",
-"sum": "Macklem told the Commons finance committee the inflation outlook has deteriorated and the policy rate may need to rise further, though the Bank will proceed carefully.",
-"pts": [
-"There could be a need to raise the policy rate further; decisions will be taken one meeting at a time.",
-"The October hike aimed to stop elevated energy prices becoming generalized inflation.",
-"CPI is seen rising to about 3.5% by year-end and staying at or above 3% for much of 2027.",
-"Cost pass-through by businesses is expected to increase over the next year.",
-"Growth outlook improved modestly, but growth likely slows in Q4 as new US tariffs weigh.",
-"Fiscal and monetary policy are not at odds, he told MPs."
-],
-"rr": "Restates the October tightening bias with a sharper inflation profile, keeping a December 9 hike live and supporting pricing of further tightening into 2027; 'carefully' and meeting-by-meeting language argue against a fast pace. Only news paraphrases were available.",
-"ev": "Testimony, House of Commons Standing Committee on Finance",
 "basis": "reports",
 "drop": ""
 }
