@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T12:44:41Z",
+ "built": "2026-12-18T12:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 52,
+   "kept": 53,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -68,10 +68,10 @@
     "The Fed\u2019s Dot Plot Muddles the Message on Inflation",
     "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
     "The Fed's Rate Hike Cuts Both Ways for Credit Unions",
+    "Brookfield Corporation: The Fed\u2019s Crushed Sentiment Even As AUM Blossoms (NYSE:BN)",
     "The Fed's warnings about AI inflation are getting louder",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
     "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Brookfield Corporation: The Fed\u2019s Crushed Sentiment Even As AUM Blossoms (NYSE:BN)",
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "The Fed's \"family fight,\" in two speeches"
    ]
@@ -81,22 +81,10 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 59,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "AI-enabled attacks top of mind for the Fed: Bowman",
-    "Top Federal Reserve official warns of threat to financial stability from AI boom",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-    "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "The Fed's \"family fight,\" in two speeches",
-    "Goolsbee: Rate Path Depends on Inflation",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "New York Federal Reserve president forecasts more rate hikes in 2027",
-    "Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
@@ -105,7 +93,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 20,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "ECB's Kazimir says more policy tightening may be needed",
@@ -162,12 +150,11 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 27,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
     "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
     "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead",
@@ -180,13 +167,10 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Swiss Government Lifts Inflation Forecast After SNB Warning"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
