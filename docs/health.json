@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T02:52:00Z",
+ "built": "2026-12-18T03:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -18,7 +18,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 2,
-   "added": 0,
+   "added": 1,
    "error": "",
    "near_misses": []
   },
@@ -56,22 +56,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 51,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
-    "The Fed's Rate Hike Cuts Both Ways for Credit Unions",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
-    "The Fed\u2019s Rate Hike and a 10% Credit Card Cap, Explained",
-    "The Fed's \"family fight,\" in two speeches",
-    "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening",
-    "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -79,7 +67,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 61,
+   "kept": 63,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -122,11 +110,12 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 26,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Markus Brunnermeier elected chief economist of the European Central Bank",
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "EU leaders appoint De Cos as next ECB head",
     "EU leaders appoint De Cos as next ECB head",
@@ -135,8 +124,7 @@
     "Breaking: ECB hikes interest rates for third time in six months",
     "European Council appoints Hern\u00e1ndez de Cos as head of European Central Bank",
     "New ECB President: Fiscal Hawk, Monetary Dove",
-    "Spanish banking veteran de Cos appointed new head of European Central Bank",
-    "EU appoints De Cos as next ECB president"
+    "Spanish banking veteran de Cos appointed new head of European Central Bank"
    ]
   },
   {
@@ -156,9 +144,9 @@
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
     "News | Bank of England holds interest rates at 4%",
     "QUOTES-Bank of England policymakers set out views after December rates decision",
-    "Bank of England holds rates at 4%, signals possible February hike",
     "In surprise decision, Bank of England opts to keep interest rates on hold",
-    "Bank of England holds rates steady at 4%"
+    "Bank of England holds rates steady at 4%",
+    "Bank of England leaves interest rates on hold at 4%"
    ]
   },
   {
@@ -167,7 +155,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 36,
-   "kept": 4,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
