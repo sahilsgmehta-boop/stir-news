@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T18:52:00Z",
+ "built": "2026-12-18T19:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 55,
+   "kept": 56,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -96,7 +96,7 @@
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "The Fed's \"family fight,\" in two speeches",
-    "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019"
+    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns"
    ]
   },
   {
@@ -105,8 +105,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 25,
-   "added": 0,
+   "kept": 26,
+   "added": 1,
    "error": "",
    "near_misses": [
     "ECB's Kazimir says more policy tightening may be needed",
@@ -126,10 +126,15 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 25,
+   "kept": 20,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "ECB policymakers put further rate hike on the table",
+    "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
+    "EU leaders appoint De Cos as next ECB head"
+   ]
   },
   {
    "id": "gn_boe",
@@ -147,10 +152,10 @@
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
     "In surprise decision, Bank of England opts to keep interest rates on hold",
     "QUOTES-Bank of England policymakers set out views after December rates decision",
-    "ECB Hikes Rates as BoE Remains Firm",
     "Bank of England holds rates at 4%, signals possible February hike",
     "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019",
-    "Bank of England wrong-foots investors by holding rates but could move in February"
+    "Bank of England wrong-foots investors by holding rates but could move in February",
+    "UK Gilts Get Little Relief From Surprise BOE Rate Hold"
    ]
   },
   {
@@ -158,7 +163,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 28,
    "kept": 1,
    "added": 0,
    "error": "",
