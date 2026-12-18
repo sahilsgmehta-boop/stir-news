@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-18T15:28:37Z",
+"bank": "Fed",
+"speaker": "Williams",
+"hl": "Fed’s Williams Says Markets Are Not Signaling Recession Risks, Expects AI Investment To Be ‘Very Strong’ In 2027",
+"url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPd215c2traElPR1VqOFpJbE1CNW5JdmRXOHlWbXQyMFhZeWxHU1phWkNCMUxGWXNtUEtXa1FnM21WTkdXcGYxRTI2dkM5Q0x2eEdhclRrZDE4NDJrS0w5RHBQcWNBVFFlOGl2ZFk2RWdIWjB1SDB5SzV1UTJ0TmdKRHRXSkxnazNmTXdySFBTcHg3a09ySDhIYk5VY0x2T0NnUURVYTZvM0xaTUZxdUFoRTQzQXRZaUQtd0RkdC1RQWJyckZQYktpWXZQZTU3SUF3eDFHRGZ5RkpWajJrU3FBTWNiLV9tWHdXU0JrQWhxQkhOUFdJWjJsM0hmRUxVbUtk?oc=5",
+"src": "Stocktwits",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "aa45d4e267ca",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-18T15:20:31Z",
 "bank": "Fed",
 "speaker": "Williams",
@@ -9,7 +30,9 @@
 "src": "StreetInsider",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"The Lufkin Daily News"
+],
 "desc": "",
 "id": "21b407ca19ac",
 "score": null,
@@ -87,6 +110,27 @@
 "drop": ""
 },
 {
+"t": "2026-12-18T14:12:03Z",
+"bank": "Fed",
+"speaker": "Williams",
+"hl": "The AI boom could come with a rate-hike bill, Fed’s Williams warns",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpcjZyMXFzamhvQUlNbVllZC1hVXRfYXRDV1I0WUpnWDRTNmlUbkpNLXBDOUNsel9VaklSSlBfRVpRUTVaWGJmaWtoVGpMUHJLV1E?oc=5",
+"src": "Digg",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "5815303d2265",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-18T14:09:56Z",
 "bank": "Fed",
 "speaker": "Williams",
@@ -97,7 +141,8 @@
 "tone": "",
 "also": [
 "CNBC",
-"The Edge Malaysia"
+"The Edge Malaysia",
+"Yahoo Finance UK"
 ],
 "desc": "",
 "id": "fbc13d4d6995",
@@ -228,7 +273,9 @@
 "src": "Forex Factory",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Newsquawk"
+],
 "desc": "",
 "id": "2475065890c0",
 "score": null,
@@ -276,6 +323,27 @@
 ],
 "desc": "",
 "id": "ad4ac8af7ce0",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-18T11:49:59Z",
+"bank": "ECB",
+"speaker": "Zigman",
+"hl": "ECB's Zigman says energy prices must fall faster to avoid a rate hike in 2027",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ21zS2xrWFFBb19lM19MaXRhSHhHR1JydGNTTFMxY0ZLUTFBWHBJMUhMSi1hZkY3VG5wTk9QMHJlZlQyNTVyajJmOU5NUDY3MXl1TkE2UW1CamI1ODNDTy1Kb2JQUkhxYXBDTVktRlVBNVZPbjNlOW9KbERCZkVLYmdJZ19rcEdvUlJfQk41NzN4NlRodXJ0ZExSV2xXcnZTV1RzU2tsallUM3VfZnRISEJB?oc=5",
+"src": "Newsquawk",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "9b559ec19ad3",
 "score": null,
 "read": "",
 "sum": "",
@@ -417,7 +485,9 @@
 "tone": "neutral",
 "also": [
 "Investing.com UK",
-"Investing.com Australia"
+"Investing.com Australia",
+"Investing.com Canada",
+"Investing.com India"
 ],
 "desc": "",
 "id": "dd1e6653e637",
