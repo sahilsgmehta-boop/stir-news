@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T13:07:00Z",
+ "built": "2026-12-18T13:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,22 +60,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 53,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
-    "The Fed\u2019s Dot Plot Muddles the Message on Inflation",
-    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
-    "The Fed's Rate Hike Cuts Both Ways for Credit Unions",
-    "Brookfield Corporation: The Fed\u2019s Crushed Sentiment Even As AUM Blossoms (NYSE:BN)",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "The Fed's \"family fight,\" in two speeches",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "The Fed\u2019s Rate Hike and a 10% Credit Card Cap, Explained"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -83,7 +71,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
+   "kept": 59,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -116,8 +104,8 @@
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
-    "European Central Bank Raises Rates To 2.75%",
     "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
+    "European Central Bank Raises Rates To 2.75%",
     "European Central Bank's inflation, growth risks collide amid recession fears on path for 2027"
    ]
   },
@@ -126,15 +114,10 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
-   "kept": 14,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
-    "ECB policymakers put further rate hike on the table",
-    "EU leaders appoint De Cos as next ECB head"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
@@ -142,18 +125,18 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 5,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of England\u2019s Next Move Hangs on Whether Inflation Hits Home",
     "Bank of England wrong-foots investors by holding rates but could move in February",
+    "Why UBS still favours the pound after BoE\u2019s surprise decision",
     "Bank of England's 5-4 hold 'a meaningful surprise' as inflation forecast is scaled back dramatically",
     "RECAP: How the Bank of England reached its latest decision",
     "ECB Hikes Rates as BoE Remains Firm",
     "Bank of England holds rates at 4%, signals possible February hike",
     "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote",
-    "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
     "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019",
     "Bank of England policymakers set out views after December rates decision"
    ]
@@ -168,7 +151,6 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says",
     "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
     "Business Matters: Bank of Canada Governor encourages Canadians to keep cash on hand in case of cyber attack",
     "Bank of Canada Drops Climate From Its Mandate as Peers Move Ahead",
@@ -181,11 +163,12 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 2,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Continuity at the top of the SNB, change on the Bank Council",
     "Swiss Government Lifts Inflation Forecast After SNB Warning"
    ]
   },
@@ -334,7 +317,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 12,
    "added": 0,
    "error": ""
   }
