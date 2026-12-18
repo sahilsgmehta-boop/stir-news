@@ -29,12 +29,12 @@
 "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT0ZmLThuRWtwZC1BNWt0SUk4aENVUUVBOEJ4YzZHY3I5MEJRdVo2WHRWd2l3d3NOWk5pQTM5eFk3WUNzN0hpOGlSdWtlRW1WSndHSlJERFJVcjlvZjdZamZQQTc2RFh4bGk1X000dWZRLXpxRk5qWV93LVRfc0tLbHJld0Y1c3hLdGo2bjBkcmpsQzZRSzhNVEhmQVlna0htMndqQ3U5RVc1c2JpUWNLczVsdFJTUQ?oc=5",
 "src": "Pound Sterling Live",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "4f1c728d4215",
-"score": null,
-"read": "",
+"score": 5,
+"read": "Calls for an active, early approach to tightening against inflation risks.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -50,7 +50,7 @@
 "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYWc4bUIzN2otV0plTUdNQ2tvVlFyTkYxN2o3cXRWVHhtYmw3Zjl1S0JZWmk2UkZPSzhTM2F4UHpnMkl6Q0d4RHFIU2FaRlItZ01zN1EzQkdBNDNFWnVfamNYUlRFNExyZjNqN0xpRGp1MWxMekMwRC1oenJBclE0Tlh4aEMxUThpNV85SWprZDFzWm9wOUZDaDc4V2dzU1lrNlFsdTNrckx1M2xQdnl2anNXTy1zM2VGTGNFZU1KV0pHZEFLUlE?oc=5",
 "src": "marketscreener.com",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "London South East",
 "Reuters",
@@ -61,13 +61,20 @@
 ],
 "desc": "",
 "id": "cd9185119114",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 5,
+"read": "Wants larger, earlier hikes and restates her 50bp preference, though her December vote was already known.",
+"sum": "Mann made the case for front-loaded hikes, saying she voted for 25bp in December to complete the overall 50bp rise in Bank Rate she has wanted since November.",
+"pts": [
+"After November's 25bp hike, a second 25bp step in December was the next best way to reach her preferred 50bp.",
+"Inflation is above her estimated 3% to 3.5% threshold at which people start paying attention to it.",
+"Her other reasons: lingering past shocks plus new ones, high inflation risk premia, credibility, and the clearer signal a larger move sends.",
+"Households may try to recover lost real wages in 2027 pay talks, and wage growth needed to slow further.",
+"The labour market is looser than in 2022 but not especially loose by historical standards.",
+"She did not name February or give a peak for Bank Rate."
+],
+"rr": "Confirms a firm vote for at least the 25bp that the MPC held back in December, so it supports February hike pricing. The impact is limited because she was already in the minority; the decision rests with Bailey, Breeden and Ramsden.",
+"ev": "Speech, NIESR Christmas Reception, London",
+"basis": "verbatim",
 "drop": ""
 },
 {
@@ -78,12 +85,12 @@
 "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc19pQ2JLZFlIbVBhYU1sQ2NwQ3p2Tjd1SDhHdWx4TGlnVmZ2QkVnTGVMVmcyZTlralQ3V3RXM00tOXdhUzFNcDhOR2owY3VwOTdfQXFpM29mdlgxV1RVY094a0YwSXpkZXRHa29tWXFJZlp1NVlUZkVlcGh0UjJWWEowWThpTW16VDc2TFoxZDdqRVdfUTJONFV2VVBqZVZ6RDVwMlVBMjRwRVVDTVcyb3VrY0lZbnBLeVRQenJBaVY5dnpYZkY2dU5R?oc=5",
 "src": "marketscreener.com",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "bcd76f081f23",
-"score": null,
-"read": "",
+"score": -1,
+"read": "Frames the hike as insurance, not the start of a longer sequence.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -120,20 +127,24 @@
 "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYU44QTVyR2VRWUtlSTJrM2VkOElFalNLdXJBZDlDZWZ1RmVvbnk0SzdmMVh5ckVUQzRIbTR1aFg1TGU2TWJmcHZ0VElEdnRyYTB4eGhtWm93ZmJPazRuS3ZZb19sUVV3clRqZzRiSzNuN1NhekRhS010eEpudXVGeVRvMWh0M2lpSGhzT2ZHdHBrZXE4TElxY2hOa1pMQldI?oc=5",
 "src": "Investing.com",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
 "Investing.com UK",
 "Investing.com Australia"
 ],
 "desc": "",
 "id": "dd1e6653e637",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
+"score": 2,
+"read": "A further hike is possible in 2027, but he sets no path.",
+"sum": "Kocher said another ECB hike is possible in 2027 and that Thursday's move leaves the bank able to act in coming months if necessary, with no predetermined path.",
+"pts": [
+"A further rate hike in 2027 is possible.",
+"Thursday's hike leaves the ECB able to act in the coming months if needed.",
+"There is no predetermined path for rates."
+],
+"rr": "Keeps a fourth hike alive without favouring February or March. Softer than his pre-meeting line that a further hike was necessary, so it does not add to pricing. Only news paraphrases were available.",
 "ev": "",
-"basis": "",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -155,7 +166,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-18T07:40:28Z",
@@ -165,14 +176,14 @@
 "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd3dFeGZMU1FMRWFPLWtRX3AwQTVYNVdWVWhWR0NSUjZMaWdGNEQ1eW5FblkyMVhUR252NjNjS3RpLW1qbGppeV80Q0h1SWdZcmFIQWtYTjFCRGFWMEpzdnduWDNReVFDVG5MYndOM0lmZjVVbWJUNk11MEE5VE15Qi1meUsxb0xhbm5CNWpacHhfb1NGa2RBY0VzTWlvTXkwWHp5UEZxMTlrVW9taDJNcVhiR0FKLW0wSWh1MnI0NXROU3Bi?oc=5",
 "src": "FXStreet",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "www.tmgm.com"
 ],
 "desc": "",
 "id": "488a407810a7",
-"score": null,
-"read": "",
+"score": 3,
+"read": "Sees the 2.75% rate as low against expected 2027 inflation.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -188,19 +199,22 @@
 "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFd5SHdja0R2ZTRDcGNFSDJnMXpMUlVkbUJYaUxCVWdRVlFLWC1qQkVIdUdNSnVDQTVIc0NGcmtxVXpTOElDWUVFWUtWd0FwSEotZjlKTjZ4a09hbHZ4Nkhua0EyX1hLNVREaEtLVjFXSzNZVG5yQW5BY095dFlSazk5V2R5MWFoeTJjRnc5QdIBlAFBVV95cUxOVExSV1A0U1VDU095UnZfOGFwYlNSRnZYeDRUeC1GNnlla3JHM1Q2aDJfT0pZZU40d3l5aUdkVmhhaEkxeC1Sa25wU3BuLWNKUXlsV2Y3cFRIVGx1MFpKS0V2bWdJdmxCYVFuTnVJMTd2SG1KNFowLW1QdEdlVURGNzZobHhqc3hTUFhBU1hBYjNPb09V?oc=5",
 "src": "Forex Factory",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
 "Newsquawk"
 ],
 "desc": "",
 "id": "f49b31ffbe51",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
+"score": 0,
+"read": "Declines to give any view on 2027 hikes.",
+"sum": "Rehn said there is too much uncertainty to comment on hikes next year, and described Thursday's increase as a precaution against second-round effects.",
+"pts": [
+"It is too uncertain to comment on rate hikes in 2027.",
+"The December hike was a precautionary move against second-round effects."
+],
+"rr": "No steer for February or March. Calling the hike precautionary frames it as insurance rather than one step in a sequence, which leans slightly against pricing a quick follow-up. Only news paraphrases were available.",
 "ev": "",
-"basis": "",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -211,12 +225,12 @@
 "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkhMcFhQQ3p2bi1pdGxvVTRveGwzRzdVSmliek5sLTJwRzlBb2RpajNDX2VWXzdHUGpZWHBUbTBOSWNaTklxbnEtRlR6Slg2ZUtlQzFhYWVNRlBDVVVqcVBEN3V3VmF5YXRtZE9tZ003aVNiTElONmltckFWQ282N255YTZGMm90OFFLZ0RGZ0xuMU5I0gGaAUFVX3lxTE1saHRUNVFZMHJldkVENnZ0eEo5NmNYUnJ2d051aktycEU4WGZGdmFoWjk3RXU0NzNJWkZYVW1wOW9FaW00OUhwSklxWm1pZUphREJYYlg3VkxwY0dVa0plZV9yZGxmQy1ESFJhYVc4OENXeWNxZm1JcDBCdTBUX3RfQW1SUnpJNGk5Mkx5dm12Ti1wd2lGRWRCVFE?oc=5",
 "src": "Forex Factory",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "c61e99a344d8",
-"score": null,
-"read": "",
+"score": 3,
+"read": "Plays down the growth cost of hikes, removing one argument against more.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -232,7 +246,7 @@
 "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXZFRzh5bWxRZGdqd3YzRmt2SXVaMXNka2VfYk5sRVBsa1BJSjRrZm1Bd3FPb1NUTmxId3hBQ1hvT1ZyZXVQbmRhMnpiZ1pRZjZadGdDR05GYTRpYUFRQUVZUnVWYWpyV0dKU3ZRSEM3NDFvM19vSm9QWnRkTDM5NkVqcEViMXExMGFNQVNYZE1iaEd0XzRHQ3RzbGNJcTFLMThlYW1NZDFyTkRwRkxBVVh3?oc=5",
 "src": "StreetInsider",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "Reuters",
 "Bloomberg",
@@ -241,13 +255,17 @@
 ],
 "desc": "",
 "id": "9c583dc11cf1",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
+"score": 3,
+"read": "Calling rates still very moderate after the hike suggests room to go higher.",
+"sum": "Moulin said ECB rates remain very moderate after Thursday's hike, given where inflation is expected to be in 2027, and are unlikely to choke French growth.",
+"pts": [
+"A 2.75% deposit rate is still very moderate compared with expected 2027 inflation.",
+"The rate hikes are unlikely to stifle French economic growth.",
+"The headlines give no view on the next meetings."
+],
+"rr": "Suggests he does not see policy as restrictive, with real rates near or below zero on the ECB's 2027 inflation forecast. That leaves room for another hike, but he did not call for one. Only news paraphrases were available.",
 "ev": "",
-"basis": "",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -258,20 +276,24 @@
 "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZnRGUTVMZHFuYXpvTkpLN1JWVjBpc1F0ZkMyNWdSU29icTBtelhsS0pMbFNhYWNEd0hiR0RtU3R0V0tCZmJZbnhvT29uMGozT3lSRk1iQVFiWHNybm95b0xVdnR0REdHYzdtLWF3MVZEYXBSdHBDdlZ5NUQ0X1BSR0hSLVJkUURfVVV4eFVuc1ZCZkx0WUVMblRfV2hWa1NYR1Z3cWx6MDU3YXRac3Mxa2VUWnljcWc4Mm9aS3RNNTdfbHBPSXltNG9FYw?oc=5",
 "src": "Bloomberg.com",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "Bloomberg",
 "Forex Factory"
 ],
 "desc": "",
 "id": "bc09bca594f8",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
+"score": 4,
+"read": "Sees a more worrying outlook as inflation worsens, which points to more tightening.",
+"sum": "Kaasik said the outlook has become more worrying as inflation worsens, a day after the ECB raised its deposit rate to 2.75%.",
+"pts": [
+"The inflation picture has worsened.",
+"He finds the overall outlook more worrying than before.",
+"The headlines give no view on February or March."
+],
+"rr": "Leans towards another hike in 2027, in line with his November call for more than one increase, but gives no timing. Supports keeping a further move priced. Only news paraphrases were available.",
 "ev": "",
-"basis": "",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -293,7 +315,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-18T02:04:42Z",
@@ -324,17 +346,20 @@
 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNExkdGtZTGU2ZkJxOVFaamc0c0w4Qk5HYm95V3dQRjNKR2xtOVhaTVRXV09GWklhT296NVgxVUh4bEdaRlJxREJBeUN5NVRISnBNYWJsMFdvelktYk1Gcl9Xbi1QTXo4Vlpyemp3anJnUXdLME9leWdiWEpMYmRPYlVwM2k2eWExY09SZ3F4eVNvd9IBlwFBVV95cUxQZEJEWnJXNHlnTzlFQUlEOE9RcHBHQjUxVVkzbFRTNTQ4TDFWaUVuZU9OaDdsME54Yko3NzRFcGdncE5DMWNQeG90NHZrSGVBSXF0dGdsQS1aRjFTTW5BN1I1LVFPQkhrWXNSNk94X3JNYWY0S0pmaVFDdHRKdGNHOVlZbFgwbGpYOUZiT1NvLUg5elJjNXBz?oc=5",
 "src": "Forex Factory",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "7cb5c6a25f62",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
+"score": 4,
+"read": "Inflation falling far more slowly than expected supports further tightening.",
+"sum": "Simkus said euro area inflation is falling far more slowly than the ECB had expected.",
+"pts": [
+"Disinflation is running well behind expectations.",
+"The headline gives no view on the timing or size of further moves."
+],
+"rr": "Keeps further 2027 tightening in play: in November he said more would be needed if inflation persisted. He gave no timing, so it supports pricing of another hike rather than February specifically. Only news paraphrases were available.",
 "ev": "",
-"basis": "",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -380,7 +405,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-17T20:28:56Z",
@@ -412,7 +437,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-17T18:54:00Z",
@@ -487,12 +512,12 @@
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTnFZSUk3UnJLTGx1YndnaWJjczZZaEVyNkdpRUN6aUtVbDhCZXZJRXlUNmswQkFfMXlWdDEtOVk4VVR4Q1E2WXMtZ0NTYlFsVEw3Mks3d24ycjVpOXZ2Q01KUkU3M3VBVEQyUXhLcFVuQmdhRlduYzdzTHVBb3Z1cUphRDVKRWR4U1R6cHlmcTMyTDdiaUkwRU9QNGZiSUZaZGlpcA?oc=5",
 "src": "Reuters",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "c62d522ad170",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Squeezed margins could mean more cost pass-through or weaker hiring; no clear rate signal.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -577,17 +602,20 @@
 "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT29uS1U4S1pETWdjWFF4M3FBWWM4YVFBYTRrZFd5MldEMUk5MXhiSnVZX0pDSFNjdkx2bm1RS2s3UGxlUUduUEpkLWx5bXNsdllMeVJxdmlRVS1qQjBsUzM0Yjl3YjdBd1FrU281M3JxZlVObGV0NlFkaUVfbUNrS29PZUkzQ0RJNUt2Q19VTmVKMjJFMnl2QVJB?oc=5",
 "src": "City AM",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "3eec58488b2e",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 0,
+"read": "About cyberattacks, with nothing on rates.",
+"sum": "Bailey warned that not all cyberattacks can be prevented and, after the surprise rate hold, said UK businesses still face a squeeze on margins.",
+"pts": [
+"Not every cyberattack can be prevented, he told the City.",
+"UK businesses are still facing a squeeze on their margins."
+],
+"rr": "No new rate signal in the headlines. Squeezed margins cut both ways: firms may try to pass on costs, or may hold back on hiring and pay. February stays live after the 5-4 hold. Only news paraphrases were available.",
+"ev": "Remarks after the December MPC decision",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -609,7 +637,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-17T14:45:00Z",
@@ -1120,7 +1148,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-17T12:46:14Z",
@@ -1277,7 +1305,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-17T10:44:06Z",
@@ -1342,7 +1370,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-17T05:31:37Z",
@@ -1384,7 +1412,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-17T01:17:11Z",
@@ -1431,7 +1459,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-17T00:02:20Z",
@@ -1592,12 +1620,12 @@
 "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmJSc3ZkU1liNzF4YzV3NmNnYmg3QW1OOXFLQlRyQTZPdFdUaFBlc1d0Rmp6WjFqS1RucV92aVlqa25yYkdfa2RQTThXVDlONlZ4TllybHVwam4zTXN0bEYxbDFTNXhsTkZRQ1hsRzJMU1hydWpyWXhkdjI1YzhnWjB6ck9JWDhUN3IzSTVXUTFxZXFIQmxOeEZZV3dacFJNRFJoUnl1T2VrZVFURDBQZA?oc=5",
 "src": "Startup Fortune",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "5a40e063ea06",
-"score": null,
-"read": "",
+"score": 0,
+"read": "About data centre financing and financial stability, not rates.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -1634,12 +1662,12 @@
 "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPelpYQnRYSXhQOFdlZnRjREhmWm5kZ01Jc1ROSXQzN1pfbUw3dUxsNU1Yc3kzbDU4dm1RdTlHS2xzV0FwelJfbW01emo2WjNoYldRSF9PTUdieno2cC10Mk9sZTVpbXc0eVY2ZWdSWDNYLVFzaFh3Q3dDYXJmSmtEQlpvOFEtRm1BYjY1bWFNVkdMQktIMVJaeDIwVEp0OEx1N1dWYnNoa01HWm10VWhqLVBkelhLOU5UWi1VYkF2SW9mdjRXTlA1SUM3LU54UlUzcEVOQnNqR05EczVCUTZtMG1IVmxoeFF6REptaG53cHI1VjdYWDlJemJsQXnSAYICQVVfeXFMT2RSSlRYVHNnUDBrX3pjTEstaWI2VWt0T1o0clc2WTFFRGlOS19xbEdkRXlCck9HNy1fZkFLTEZickdtRWZCTV9OZk9TTzR1LVNESU4taUpXX3pZd0ZiVWpKcTl2T0p6X0FUTEtXa3ZDU05qdW9EMHVsdy15OGdaZHMya1U4YXpsQWNoeTVYREpLTTI0aXZXWTRFNE1WbDR1ajNLUl9UVGo2c29EaGRaTUI1Rk9PWm1Ec2JPdGV4X2hTQmhva09qemNPUXU1TktGZmFjMnNmTHkzNWhQZl9Fbk9OLTdHSUtQU3ROUmRMNlBDUTdwSTl2REJROXU0dkJhRjl3?oc=5",
 "src": "The Economic Times",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "37fb7691af86",
-"score": null,
-"read": "",
+"score": 1,
+"read": "Flags inflation risks but pairs them with AI-linked financial risks.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -1666,7 +1694,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-16T16:59:16Z",
@@ -1676,14 +1704,14 @@
 "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbndlV1Zkd0lvaE9DUFpOQnYyMHFpekJfRVZ4czVyZkZKanEzaWVQSDMzMWlYcFlBcDRLZ3JlOUtHMXBvODQzQm1mOEFZV2xTYnZLUFBFNV9QaVdTd0FlT3I1OFdUeW5KVmVlSVBYaDlIUGhUUHV4SC1CSDktRnhBenZSSnpyem1id2dVRmc0ekswYkpLOFRILXBMVQ?oc=5",
 "src": "MLQ.ai",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
 "Latin Times"
 ],
 "desc": "",
 "id": "9379c1155fd7",
-"score": null,
-"read": "",
+"score": 1,
+"read": "Says progress on inflation has stalled, alongside AI financing risks.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -1710,7 +1738,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-16T15:59:45Z",
@@ -1720,12 +1748,12 @@
 "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzlXYmoxbGo4dG41NmJRUEtvME1EeC1CaUttR0xrYzJsZXFNbVZLMXFzdXh5Qzd4dEhmZmtmakF1LUw4aHdnMDZaSzFXY0V2LS1NZVc5d1lsME5MNEtvRjc4alRndk9SNjVfZnlMZERVcDFKZUkwR2FOVDRLYVhyUDFXS1o5eWd6ejhINzdGZlloWTBrR0VIZnlOMjBZWms5MnlF?oc=5",
 "src": "CEO Economy",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "ad7636552232",
-"score": null,
-"read": "",
+"score": 1,
+"read": "Will not commit to 2027 cuts; the rest is about data centre financing.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -1762,14 +1790,14 @@
 "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOYjAwSnZoRDJVcnlfd0VrcXBlNzNVLTZ6LTU2Q0RkT09vckNjYU9zU2g0RlRmMXhkMVB3V04yU3ZFQ3dkR3hSSThSaHNJdjRFemlsVkVQbE5KNzIzZ2hYMVJYTlpyX2tQSTVPV2ZoYU5MQ3lpVzZmdTUzZDQ2Sm5RYWhzczhqeUNxRzMxazI1UnY5TWFHYnNHVi1pTGI1Z3Q4c3VfNUtXZzg3ZExVNEZxMC1pOUFFUkJDWl9tSWE4NVpValFUbExuVUZXV2xYeTRZbUFfenhWV1hkUk92TWl5YTNrUkhpZlVsUFlkM3JFU0NrbHo1UVcxaXpBOU41X2xuTS1JOEd1OGg0NktWQU1PeUx4SFhESGlMNHc1MkVuRXlkckhYSmdTWGhR?oc=5",
 "src": "Stocktwits",
 "tier": "comment",
-"tone": "",
+"tone": "dove",
 "also": [
 "Yahoo Finance"
 ],
 "desc": "",
 "id": "066d17a125eb",
-"score": null,
-"read": "",
+"score": -3,
+"read": "Wants to see the effect of 50bp of tightening first, which argues for patience.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -1796,7 +1824,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-16T15:12:05Z",
@@ -1806,12 +1834,12 @@
 "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWZYOTl3VUMzZHVKa0IzbFRxbTZIMDZlWmxyaHdrSnpUWXYtXzA4N1ozWHFnWU0zbnNzc1RrLWFoeVowUEdGR0ZLbGlraGhuVHFZUTlycVVFNWlpZWE5NTd1dTRTMlVKdWl0TjZvUWdxOTVDX2NPaFoxY25CQmY2c0hoXy04ZVFXSFVVSmk1dkVyM2k1Z2dFQWFwMFZzN3BjSUpQRWl1a1N3YUdNM1lyejNzZXQ?oc=5",
 "src": "CNBC",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "2e9e2f1c415f",
-"score": null,
-"read": "",
+"score": -1,
+"read": "Ties higher core inflation to energy, which suggests it could fade.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -1848,14 +1876,14 @@
 "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFpSaDkwUURLZE1hQWRTclRobm8tVUxiYVdlazRoODFsNHZObk1WZUlrODE1TEh4QVdmMzlEQnhZOFNXc0FwZkQ4VjBkam82N2c1Vk5TQmFIeHppc2pvTURnc013UDdwdG1UODFjZzliUzBfdzVTRFNPQTFmUlRhcHpoYncyR09ZWTY4bmJlWGFSMTVxY1ZrbTViNzYwdTc2alVsaEVOWFl6YUlFd3c?oc=5",
 "src": "CNBC",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [
 "Awaz The Voice"
 ],
 "desc": "",
 "id": "c1beb1b15547",
-"score": null,
-"read": "",
+"score": 0,
+"read": "About financial stability risks from AI building, not rates.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -1913,12 +1941,12 @@
 "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQlFuWmxKTVFVZ3pURnAxZVNxMUNNLTc2dkItcHFiZXNIVWhueGc0VnYxRTE3N1hSRVBSZW9OYnlCV2FrUXZnaXhXaEd4ZThKeWRNUW4zd2NHUzQ3SC1iWGFBU3BUTFRQWi1hSFQ4TEFLb1JpT01GajdnZWs2cDRTVlBSdzJNT0ttNDNNS0hzd2tDcDJO?oc=5",
 "src": "Breakingthenews.net",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "d6e3032adf56",
-"score": null,
-"read": "",
+"score": -2,
+"read": "AI adoption could lower inflation over time, a mild argument against more hikes.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -1976,12 +2004,12 @@
 "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU2NITFZ4cV9ILV93SjZ5TUN2aGJITlhjTHhYV2pRTXlnMTB2V2VVdkRUOVV3WWduSC1XUmtiTGpoNEQwMEhscUZ3dWVvMWxNaVk3TW9XQVpfSGhyeE1lLWd5NHVISzFfaFRSVktUNUVIeGludG0xclo4TnBpUEZOMGhKejNuWUdfRWdxN0dmUzZFTlJac2tCOGJ0Y2w0MFV2Z1ZxY1B5cXZRSFVoWHhSV0hrQUt6bVdHUnc?oc=5",
 "src": "Seeking Alpha",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "dc1a1548891e",
-"score": null,
-"read": "",
+"score": 0,
+"read": "Will watch energy prices and AI investment; no lean on rates.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -2029,7 +2057,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-16T14:06:10Z",
@@ -2087,7 +2115,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-16T14:02:53Z",
@@ -2158,7 +2186,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-16T11:00:00Z",
@@ -2182,7 +2210,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-16T10:25:22Z",
@@ -2203,7 +2231,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-16T10:00:00Z",
@@ -2364,12 +2392,12 @@
 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY29UMm1vZi1oWUhvd29ZSldLU1Rma0xHU2NMc3FndHlpc01ILXJnaS1mRnladjNjS1Q4NjhaSTdSQVV4RWszaFlCYlVhZVc5SWk2dlRtbGVBcTJGZFNrM1o3VGM4UWhaTTJFNWctTTkyRDFYdUlKdjJWNnV0OHhNNHpEZ1JwcGxpR0dBdlRjNzI?oc=5",
 "src": "Global News",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "75a127df3726",
-"score": null,
-"read": "",
+"score": 0,
+"read": "About AI and financial stability, with no rate signal.",
 "sum": "",
 "pts": [],
 "rr": "",
