@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T07:52:01Z",
+ "built": "2026-12-18T08:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,22 +56,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 52,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
-    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
-    "The Fed's Rate Hike Cuts Both Ways for Credit Unions",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "The Fed\u2019s Rate Hike and a 10% Credit Card Cap, Explained",
-    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
-    "The Fed's \"family fight,\" in two speeches",
-    "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -87,8 +75,8 @@
     "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
     "Fed officials united on inflation fight, but keeping rate view cards close",
-    "Chicago Fed president warns AI spending is fueling persistent inflation",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+    "Chicago Fed president warns AI spending is fueling persistent inflation",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
     "The Fed's \"family fight,\" in two speeches",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
@@ -101,8 +89,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 14,
-   "added": 0,
+   "kept": 15,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Lagarde comments at ECB press conference",
@@ -111,10 +99,10 @@
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
-    "Statements from the property sector on the ECB\u2019s interest rate decision",
     "Lagarde comments at ECB press conference",
     "VIEW ECB raises rates for third time this year",
-    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB"
+    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
+    "Statements from the property sector on the ECB\u2019s interest rate decision"
    ]
   },
   {
@@ -122,9 +110,9 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
-   "kept": 5,
-   "added": 1,
+   "fetched": 27,
+   "kept": 7,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
@@ -134,8 +122,8 @@
     "EU leaders appoint De Cos as next ECB head",
     "Breaking: ECB hikes interest rates for third time in six months",
     "EU appoints De Cos as next ECB president",
-    "EU Council appoints Spain's Pablo Hern\u00e1ndez de Cos President of ECB",
     "PREVIEW: ECB set to raise interest rate again",
+    "EU Council appoints Spain's Pablo Hern\u00e1ndez de Cos President of ECB",
     "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President"
    ]
   },
