@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T01:52:00Z",
+ "built": "2026-12-18T02:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,7 +17,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 4,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": []
@@ -57,7 +57,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 51,
+   "kept": 50,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -90,9 +90,9 @@
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh",
     "Fed Officials Signal More Rate Hikes in 2027",
-    "Trump says he is disappointed so far with Warsh as Fed chairman"
+    "Trump says he is disappointed so far with Warsh as Fed chairman",
+    "The Fed's \"family fight,\" in two speeches"
    ]
   },
   {
@@ -110,11 +110,11 @@
     "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
+    "Lagarde comments at ECB press conference",
     "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President",
     "Statements from the property sector on the ECB\u2019s interest rate decision",
     "ECB hikes interest rates again and brings deposit rate to 2.75%",
-    "VIEW ECB raises rates for third time this year",
-    "ECB Officials Weigh Further Tightening on Sticky Inflation"
+    "Lagarde comments at ECB press conference"
    ]
   },
   {
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 25,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -166,7 +166,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 36,
    "kept": 4,
    "added": 0,
    "error": "",
