@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T09:37:00Z",
+ "built": "2026-12-18T09:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,8 +57,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 51,
-   "added": 0,
+   "kept": 53,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
@@ -78,22 +78,10 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 61,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "AI-enabled attacks top of mind for the Fed: Bowman",
-    "Top Federal Reserve official warns of threat to financial stability from AI boom",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-    "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "The Fed's \"family fight,\" in two speeches",
-    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "Wall Street's biggest blind spot for 2027? Jefferies' Chris Wood warns investors against fighting the Fed",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
@@ -101,20 +89,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 17,
+   "kept": 18,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde comments at ECB press conference",
     "ECB Hikes Rates as BoE Remains Firm",
+    "Exclusive-ECB policymakers sparred over higher inflation projections, sources say",
     "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "VIEW ECB raises rates for third time this year",
-    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
-    "Statements from the property sector on the ECB\u2019s interest rate decision"
+    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB"
    ]
   },
   {
@@ -122,17 +110,16 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
-   "kept": 12,
-   "added": 1,
+   "fetched": 25,
+   "kept": 11,
+   "added": 0,
    "error": "",
    "near_misses": [
-    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "ECB officials warn of mounting inflation risks",
     "De Cos Steps Down as BIS Chief Ahead of His Switch to Lead ECB",
-    "EU leaders appoint De Cos as next ECB head",
     "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
     "Breaking: ECB hikes interest rates for third time in six months",
+    "EU leaders appoint De Cos as next ECB head",
     "PREVIEW: ECB set to raise interest rate again",
     "EU leaders appoint De Cos as next ECB head",
     "EU confirms Hern\u00e1ndez de Cos as ECB president from February 8"
@@ -143,17 +130,29 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 2,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of England\u2019s Next Move Hangs on Whether Inflation Hits Home",
+    "Bank of England wrong-foots investors by holding rates but could move in February",
+    "RECAP: How the Bank of England reached its latest decision",
+    "ECB Hikes Rates as BoE Remains Firm",
+    "Bank of England's 5-4 hold 'a meaningful surprise' as inflation forecast is scaled back dramatically",
+    "Bank of England holds rates at 4%, signals possible February hike",
+    "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
+    "News | Bank of England holds interest rates at 4%",
+    "In surprise decision, Bank of England opts to keep interest rates on hold",
+    "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 30,
    "kept": 2,
    "added": 0,
    "error": "",
