@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T08:52:00Z",
+ "built": "2026-12-18T09:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -101,8 +101,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 17,
-   "added": 1,
+   "kept": 18,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde comments at ECB press conference",
@@ -122,8 +122,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
-   "kept": 8,
+   "fetched": 27,
+   "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -135,8 +135,8 @@
     "EU leaders appoint De Cos as next ECB head",
     "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
     "EU appoints De Cos as next ECB president",
-    "EU Council appoints Spain's Pablo Hern\u00e1ndez de Cos President of ECB",
-    "PREVIEW: ECB set to raise interest rate again"
+    "PREVIEW: ECB set to raise interest rate again",
+    "Breaking: ECB hikes interest rates for third time in six months"
    ]
   },
   {
@@ -153,12 +153,12 @@
     "Bank of England wrong-foots investors by holding rates but could move in February",
     "RECAP: How the Bank of England reached its latest decision",
     "ECB Hikes Rates as BoE Remains Firm",
-    "Bank of England holds rates at 4%, signals possible February hike",
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
     "News | Bank of England holds interest rates at 4%",
+    "Bank of England holds rates at 4%, signals possible February hike",
+    "In surprise decision, Bank of England opts to keep interest rates on hold",
     "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote",
-    "QUOTES-Bank of England policymakers set out views after December rates decision",
-    "Burnham needs the BoE to help Britons through a tough winter"
+    "QUOTES-Bank of England policymakers set out views after December rates decision"
    ]
   },
   {
@@ -166,8 +166,8 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
-   "kept": 3,
+   "fetched": 29,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -259,7 +259,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 15,
-   "kept": 6,
+   "kept": 5,
    "added": 0,
    "error": ""
   },
