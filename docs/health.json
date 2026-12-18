@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T06:07:00Z",
+ "built": "2026-12-18T06:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -79,7 +79,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 59,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -100,44 +100,20 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 12,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lagarde comments at ECB press conference",
-    "ECB Hikes Rates as BoE Remains Firm",
-    "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
-    "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference",
-    "Statements from the property sector on the ECB\u2019s interest rate decision",
-    "Lagarde comments at ECB press conference",
-    "VIEW ECB raises rates for third time this year",
-    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
-    "ECB Officials Weigh Further Tightening on Sticky Inflation"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Markus Brunnermeier elected chief economist of the European Central Bank",
-    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
-    "EU leaders appoint De Cos as next ECB head",
-    "EU leaders appoint De Cos as next ECB head",
-    "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
-    "EU Council appoints Spain's Pablo Hern\u00e1ndez de Cos President of ECB",
-    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
-    "European Council appoints Hern\u00e1ndez de Cos as head of European Central Bank",
-    "Breaking: ECB hikes interest rates for third time in six months",
-    "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
@@ -152,11 +128,11 @@
     "What the BoE\u2019s Hawkish Hold Means for You",
     "Bank of England wrong-foots investors by holding rates but could move in February",
     "RECAP: How the Bank of England reached its latest decision",
+    "In surprise decision, Bank of England opts to keep interest rates on hold",
     "ECB Hikes Rates as BoE Remains Firm",
     "Bank of England holds rates at 4%, signals possible February hike",
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
     "News | Bank of England holds interest rates at 4%",
-    "In surprise decision, Bank of England opts to keep interest rates on hold",
     "QUOTES-Bank of England policymakers set out views after December rates decision",
     "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote"
    ]
