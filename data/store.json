@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-18T19:32:49Z",
+"bank": "Fed",
+"speaker": "Cook",
+"hl": "Trump to get recommendation on whether to remove Fed's Lisa Cook",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wdTdzckhCZF9LYlZEdHN5Y2N2ZXIxV09PTGZqM0M3RGF4QWZNQ2NSUHR4WWxjc1I5WXdVWXJQQ09lU216c2RCWVdBTUV0cy05d09VQkQyeXFlRmRvc1RhTGkzSHAzcXp5WHFEMk8wS1lOcTg?oc=5",
+"src": "HousingWire",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "ce556f21280c",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-18T18:57:00Z",
 "bank": "Fed",
 "speaker": "Williams",
@@ -754,7 +775,9 @@
 "src": "Yahoo Finance",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"The Globe and Mail"
+],
 "desc": "",
 "id": "7af2b8234c54",
 "score": null,
