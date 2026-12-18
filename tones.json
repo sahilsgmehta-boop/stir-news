@@ -16982,6 +16982,334 @@
    "why": "Blog commentary on the digital euro naming Lagarde",
    "at": "2026-12-18T11:55:43Z",
    "by": "claude"
+  },
+  "d4cede4be3c6": {
+   "drop": "not a remark",
+   "why": "Atlanta Fed GDPNow model update, not a policymaker speaking",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "ec9450f60e59": {
+   "drop": "not a remark",
+   "why": "News of the ECB succession, not Lagarde speaking",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "58492844aa56": {
+   "drop": "not a remark",
+   "why": "News of the ECB succession, not Lagarde speaking",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "0f0c5f69ebef": {
+   "drop": "not a remark",
+   "why": "Preview of the Dec 17 BoE decision",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "4682cde7371d": {
+   "drop": "not a remark",
+   "why": "Preview of the Dec 17 ECB decision",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "be2004a85aab": {
+   "drop": "not a remark",
+   "why": "Preview of the BoE and ECB decisions",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "714c47c21cde": {
+   "drop": "not a remark",
+   "why": "Euro area CPI data story, not a policymaker speaking",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "f293cc2ce25f": {
+   "drop": "not a remark",
+   "why": "Preview of the Dec 17 BoE decision",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "6adf7973a3f0": {
+   "drop": "not a remark",
+   "why": "Philadelphia Fed survey data, not a policymaker speaking",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "3c350b3d0ff6": {
+   "drop": "not a remark",
+   "why": "MarketWatch commentary on the ECB and BoE decisions",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "e2d8706bdc06": {
+   "drop": "not a remark",
+   "why": "European stock market wrap",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "c551ea582fc1": {
+   "drop": "not a remark",
+   "why": "UBS rate and yield forecast, not a policymaker",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "334c9f239e6b": {
+   "drop": "not a remark",
+   "why": "investingLive analysis of the ECB forecasts",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "68fc13856d57": {
+   "drop": "not a remark",
+   "why": "White House report on Cook, not her remarks",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "0dceafeb6bf4": {
+   "drop": "not a remark",
+   "why": "White House report on Cook, not her remarks",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "6d4669445db0": {
+   "drop": "not a remark",
+   "why": "Hassett comments about Cook, not her remarks",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "45efdcab68d2": {
+   "drop": "not a remark",
+   "why": "White House panel on Cook, not her remarks",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "814b07f1489d": {
+   "drop": "not a remark",
+   "why": "Dollar market wrap naming Williams",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "63fa879f654e": {
+   "drop": "recap",
+   "why": "Explainer on Hammack remarks of Dec 17",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "ab9fa9187ad1": {
+   "drop": "recap",
+   "why": "Warsh dot plot remarks of Dec 9, retold Dec 18 by Briefs Finance",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "540550a29eee": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Expects several more hikes in 2027, at or above the two in the median dot.",
+   "sum": "Hammack expects several more rate increases in 2027 because inflation has been too high for nearly six years and is unlikely to reach 2% next year.",
+   "pts": [
+    "She expects several more hikes in 2027.",
+    "Inflation has been too high for nearly six years.",
+    "She does not expect inflation to get back to 2% next year.",
+    "She expects strong growth to continue."
+   ],
+   "rr": "Supports pricing of at least the two 2027 hikes in the median dot, with risk of a third. No meeting was named, and she loses her vote in January. Only news paraphrases were available.",
+   "ev": "Remarks to News 5 Cleveland",
+   "basis": "reports",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "37cbf58b9a36": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Limited pass-through to underlying inflation and moderate wages are offset by rising production costs.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "895ef1c89e94": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Would back a hike only if inflation expectations rise, so support is conditional.",
+   "sum": "Makhlouf said he would back another ECB rate hike if inflation expectations rise.",
+   "pts": [
+    "His support for another hike depends on inflation expectations moving higher.",
+    "The headline names no meeting and no size."
+   ],
+   "rr": "Keeps a further 2027 hike possible but conditional, so it adds little to February pricing. Inflation expectations data become the trigger to watch. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "9b559ec19ad3": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Treats a 2027 hike as likely unless energy prices fall faster.",
+   "sum": "Žigman said energy prices must fall faster if the ECB is to avoid another rate hike in 2027.",
+   "pts": [
+    "Energy prices are not falling fast enough to rule out a 2027 hike.",
+    "A faster fall in energy prices could remove the need for it.",
+    "The headline names no meeting and no size."
+   ],
+   "rr": "Supports pricing of a fourth hike in 2027 and leaves the front end sensitive to oil and gas. A sharp energy decline would weaken the case. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "ad4ac8af7ce0": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Says more tightening may be needed to reach 2%, a day after the third hike.",
+   "sum": "Wunsch said the ECB may need to tighten more to bring inflation back to its 2% target.",
+   "pts": [
+    "The 2.75% deposit rate may not be enough to get inflation to 2%.",
+    "The headline gives no size or timing for a further move."
+   ],
+   "rr": "Supports pricing of another hike in 2027 and pushes back on the idea that 2.75% is the peak. No signal on February against March. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "fe62033662e3": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "About her own plans after the ECB; nothing on rates.",
+   "sum": "Lagarde said she has no plans to return to politics after the ECB, but would never say never.",
+   "pts": [
+    "She has no current plan to go back into politics.",
+    "She does not rule it out for good."
+   ],
+   "rr": "No implication for rates. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "39c2384ccd9b": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "About the new euro banknotes; nothing on rates.",
+   "lead": "fe62033662e3",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "2475065890c0": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Sees a persistent demand shock behind inflation, which calls for higher rates.",
+   "sum": "Williams said AI-driven demand is adding persistently to inflation and that interest rates will likely have to move higher.",
+   "pts": [
+    "Demand is now playing a bigger part in inflation, and he sees that demand shock as persistent.",
+    "His current outlook implies higher rates.",
+    "AI spending is a main source of the extra demand and could push borrowing costs up.",
+    "He expects AI investment to be very strong in 2027.",
+    "He says markets are not signalling recession risk."
+   ],
+   "rr": "Supports the hikes priced for 2027 and is firmer than his Dec 15 speech on the cause: demand shocks are harder to look through than supply ones. No steer on January was reported. Only news paraphrases were available.",
+   "ev": "Interview, CNBC",
+   "basis": "reports",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "8bce1e8d57fb": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Says his current outlook implies more hikes.",
+   "lead": "2475065890c0",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "fbc13d4d6995": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Says rates likely have to move higher, a clear tightening signal from a permanent voter.",
+   "lead": "2475065890c0",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "5815303d2265": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Warns the AI boom could require higher rates.",
+   "lead": "2475065890c0",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "90065b60450c": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Links stronger demand directly to higher rates.",
+   "lead": "2475065890c0",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "e666191fbc72": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Sees AI demand requiring higher rates, at odds with White House calls for cuts.",
+   "lead": "2475065890c0",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "1290d3d871f9": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Says his current outlook implies higher rates.",
+   "lead": "2475065890c0",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "21b407ca19ac": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Says demand-driven inflation calls for tighter policy.",
+   "lead": "2475065890c0",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "aa45d4e267ca": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "No recession signal and strong 2027 AI investment; mildly supportive of higher rates.",
+   "lead": "2475065890c0",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "3978e571d77c": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "AI spending could push borrowing costs higher.",
+   "lead": "2475065890c0",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "a497e117f119": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "AI is boosting prices and putting upward pressure on rates.",
+   "lead": "2475065890c0",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "02f3a052e119": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Ready to hike further if necessary; a tightening bias, but conditional.",
+   "lead": "dd1e6653e637",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
+  },
+  "b14cc5b558f6": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "No inflation spiral seen, but stays vigilant; balanced on rates.",
+   "lead": "9c583dc11cf1",
+   "at": "2026-12-18T20:50:23Z",
+   "by": "claude"
   }
  }
 }

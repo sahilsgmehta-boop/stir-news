@@ -285,7 +285,7 @@
    "stance": "centre",
    "next": {
     "call": "open",
-    "note": "Dec 15: gave no steer on January; data, not the meeting calendar, will decide when hikes come. On Nov 23 he would not rule out back-to-back hikes.",
+    "note": "Dec 18: expects higher rates but no January steer was reported; on Dec 15 he declined forward guidance and said data will decide timing.",
     "how": "said",
     "quote": "This Is Not The Time For Forward Guidance On Rates",
     "qsrc": "headline (Forex Factory), Dec 15"
@@ -297,15 +297,15 @@
    "path": {
     "total": "some further tightening",
     "by": "end-2027",
-    "note": "Dec 15: further tightening likely appropriate in 2027, size not given. Sees inflation about 2.5% in 2027, 2.25% in 2028 and 2% only in 2029, a year later than he projected in November."
+    "note": "Dec 18: rates likely have to move higher, size not given. Dec 15: further tightening likely appropriate in 2027, size not given. Sees inflation about 2.5% in 2027, 2.25% in 2028 and 2% only in 2029, a year later than he projected in November."
    },
-   "view": "Inflation is much too high, with upside risks, and some further tightening is likely needed in 2027; timing depends on the data. Voted for the Dec 9 25bp hike (12-0) and said the data clearly supported it.",
-   "shift": "Firmer on direction, looser on timing: from not ruling out back-to-back hikes (Nov 23) to expecting further tightening in 2027 with no guidance on when (Dec 15).",
-   "last": "2026-12-15",
-   "ev": "Speech, GIC College of Central Bankers Symposium, New York",
-   "basis": "verbatim",
+   "view": "Inflation is much too high and increasingly driven by a persistent, AI-related demand shock, so rates likely have to move higher; timing depends on the data. Voted for the Dec 9 25bp hike (12-0).",
+   "shift": "Firmer on the reason: from further tightening likely in 2027 (Dec 15) to a persistent demand shock that implies higher rates (Dec 18); still no guidance on when.",
+   "last": "2026-12-18",
+   "ev": "Interview, CNBC",
+   "basis": "reports",
    "conf": "high",
-   "asof": "2026-12-16"
+   "asof": "2026-12-18"
   },
   "Fed|Hammack": {
    "votes": {
@@ -864,7 +864,7 @@
     "by": "",
     "note": ""
    },
-   "view": "Says 2.75% is still very moderate compared with expected 2027 inflation, and that hikes are unlikely to stifle French growth.",
+   "view": "Says 2.75% is still very moderate compared with expected 2027 inflation, and that hikes are unlikely to stifle French growth. Does not see an inflation spiral, but says the ECB must stay vigilant.",
    "shift": "More hawkish: from a December hike being probably necessary (Dec 6) to rates still being very moderate after it (Dec 18).",
    "last": "2026-12-18",
    "ev": "Remarks (reported by Reuters)",
@@ -962,8 +962,11 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "",
-    "note": ""
+    "call": "hold or +25",
+    "how": "implied",
+    "note": "Dec 18: would back a hike if inflation expectations rise; no meeting named.",
+    "quote": "I back hike if inflation expectations rise",
+    "qsrc": "headline (Breakingthenews.net), Dec 18"
    },
    "following": {
     "call": "",
@@ -974,13 +977,13 @@
     "by": "",
     "note": ""
    },
-   "view": "",
+   "view": "Would support another hike if inflation expectations rise; his backing is conditional.",
    "shift": "",
-   "last": "2026-11-11",
-   "ev": "Remarks",
+   "last": "2026-12-18",
+   "ev": "Remarks (reported by Breakingthenews.net)",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-11-18"
+   "asof": "2026-12-18"
   },
   "ECB|Kocher": {
    "votes": {
@@ -1001,12 +1004,12 @@
    "path": {
     "total": "",
     "by": "",
-    "note": "Dec 18: a further hike in 2027 is possible; size and timing not given."
+    "note": "Dec 18: sees room for another rate move at some point in 2027, and will hike further if necessary; size and timing not given."
    },
    "view": "Sees another hike in 2027 as possible, and says the December move leaves the ECB able to act if needed.",
    "shift": "Less firm: from calling a further hike necessary (Dec 2) to one being possible in 2027, after the Dec 17 hike (Dec 18).",
    "last": "2026-12-18",
-   "ev": "Remarks (reported by Investing.com and Newsquawk)",
+   "ev": "Press conference (reported by Reuters)",
    "basis": "reports",
    "conf": "high",
    "asof": "2026-12-18"
@@ -1017,8 +1020,11 @@
    },
    "stance": "lean hawk",
    "next": {
-    "call": "",
-    "note": ""
+    "call": "hold or +25",
+    "how": "implied",
+    "note": "Dec 18: a 2027 hike is avoided only if energy prices fall faster; no meeting named.",
+    "quote": "energy prices must fall faster to avoid a rate hike in 2027",
+    "qsrc": "headline (Newsquawk), Dec 18"
    },
    "following": {
     "call": "",
@@ -1027,15 +1033,15 @@
    "path": {
     "total": "",
     "by": "",
-    "note": ""
+    "note": "Dec 18: sees a further hike in 2027 unless energy prices fall faster; size not given."
    },
-   "view": "",
+   "view": "Sees another hike in 2027 unless energy prices fall faster than they are now.",
    "shift": "",
-   "last": "2026-11-05",
-   "ev": "Interview, Bloomberg",
+   "last": "2026-12-18",
+   "ev": "Remarks (reported by Newsquawk)",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-11-18"
+   "asof": "2026-12-18"
   },
   "ECB|Stournaras": {
    "votes": {
@@ -1163,15 +1169,15 @@
    "path": {
     "total": "",
     "by": "",
-    "note": ""
+    "note": "Dec 18: more tightening may be needed to reach 2%; size and timing not given."
    },
-   "view": "",
+   "view": "Says more tightening may be needed to bring inflation back to 2%, even after the December hike to 2.75%.",
    "shift": "",
-   "last": "",
-   "ev": "",
-   "basis": "",
-   "conf": "low",
-   "asof": "2026-11-18"
+   "last": "2026-12-18",
+   "ev": "Remarks (reported by Bloomberg)",
+   "basis": "reports",
+   "conf": "medium",
+   "asof": "2026-12-18"
   },
   "ECB|Dolenc": {
    "votes": {
