@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T00:37:00Z",
+ "built": "2026-12-18T00:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,20 +56,44 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 50,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "The Fed's Rate Hike Cuts Both Ways for Credit Unions",
+    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
+    "The Fed\u2019s Rate Hike and a 10% Credit Card Cap, Explained",
+    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "Fed officials united on inflation fight, but keeping rate view cards close",
+    "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening",
+    "A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn",
+    "The Fed\u2019s Real Target May Not Be Inflation",
+    "The Fed's \"family fight,\" in two speeches"
+   ]
   },
   {
    "id": "gn_fed2",
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 61,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "AI-enabled attacks top of mind for the Fed: Bowman",
+    "Fed officials united on inflation fight, but keeping rate view cards close",
+    "Top Federal Reserve official warns of threat to financial stability from AI boom",
+    "Chicago Fed president warns AI spending is fueling persistent inflation",
+    "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh",
+    "Fed Officials Signal More Rate Hikes in 2027",
+    "Goolsbee: AI Is Fueling Dangerous Inflation",
+    "Trump says he is disappointed so far with Warsh as Fed chairman"
+   ]
   },
   {
    "id": "gn_ecb",
@@ -90,7 +114,7 @@
     "Lagarde speech: Headline inflation to remain somewhat above target in 2028",
     "VIEW ECB raises rates for third time this year",
     "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
-    "Lagarde speech: Exchange rate one of factors adding to inflation pressures"
+    "ECB Officials Weigh Further Tightening on Sticky Inflation"
    ]
   },
   {
@@ -98,22 +122,10 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
-    "EU leaders appoint De Cos as next ECB head",
-    "EU leaders appoint De Cos as next ECB head",
-    "Princeton economist Markus Brunnermeier appointed next ECB chief economist",
-    "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
-    "Breaking: ECB hikes interest rates for third time in six months",
-    "New ECB President: Fiscal Hawk, Monetary Dove",
-    "Spanish banking veteran de Cos appointed new head of European Central Bank",
-    "EU appoints De Cos as next ECB president",
-    "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
@@ -134,7 +146,7 @@
     "In surprise decision, Bank of England opts to keep interest rates on hold",
     "Bank of England holds rates steady at 4%",
     "Bank of England wrong-foots investors by holding rates but could move in February",
-    "Bank of England\u2019s Next Move Hangs on Whether Inflation Hits Home"
+    "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019"
    ]
   },
   {
@@ -142,7 +154,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 36,
    "kept": 4,
    "added": 0,
    "error": "",
