@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-18T15:32:51Z",
+"bank": "Fed",
+"speaker": "Williams",
+"hl": "Dollar Firms on Hawkish Fed President Williams",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDFlSEpEZlp3NE01b2tZZllJeWxlMWZyYmtsbEI3ZEFIMU5BNlhhMnpPRzNLOWxXZHd6VUZDc2xBWWt6akNpVV9qWmdPMngzeUFWdllMNkFiUzY2OHd3c0cxbmRfekZlWE85RjdtRzFORFY1RGxCN1hXWEZnUG5MRWk3Y3FrVS1pT3hkN1JRNjRGaXE2?oc=5",
+"src": "Barchart.com",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "814b07f1489d",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-18T15:28:37Z",
 "bank": "Fed",
 "speaker": "Williams",
@@ -31,7 +52,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"The Lufkin Daily News"
+"The Lufkin Daily News",
+"Reuters"
 ],
 "desc": "",
 "id": "21b407ca19ac",
@@ -53,7 +75,9 @@
 "src": "FXStreet",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"www.tmgm.com"
+],
 "desc": "",
 "id": "1290d3d871f9",
 "score": null,
@@ -142,7 +166,8 @@
 "also": [
 "CNBC",
 "The Edge Malaysia",
-"Yahoo Finance UK"
+"Yahoo Finance UK",
+"Yahoo Finance"
 ],
 "desc": "",
 "id": "fbc13d4d6995",
@@ -251,7 +276,8 @@
 "also": [
 "Reuters",
 "Investing.com",
-"The Independent"
+"The Independent",
+"Free Malaysia Today"
 ],
 "desc": "",
 "id": "68fc13856d57",
@@ -319,7 +345,8 @@
 "tone": "",
 "also": [
 "The Edge Singapore",
-"The Edge Malaysia"
+"The Edge Malaysia",
+"Forex Factory"
 ],
 "desc": "",
 "id": "ad4ac8af7ce0",
@@ -35718,31 +35745,6 @@
 "ev": "",
 "basis": "",
 "drop": ""
-},
-{
-"t": "2026-11-03T15:48:00Z",
-"bank": "Fed",
-"speaker": "Warsh",
-"hl": "Fed Chair Kevin Warsh's New Plan Could Change How Often US Borrowers See Interest Rate Relief",
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQUJ0RUV6QzBUVksxNDFkQzhob3RZd0FYWlVRcUhBMkl5VmJsRVpaZWREOEQ4YzM1N1ZPc19HNHlBWkdUTkhnSWFXVExrQjhncmtqNTJ4dHJmcktHVFRmbUg3S2VDNFFCalZZUTdMSkpHZEcxeEFZM19WSGpNNTNNdA?oc=5",
-"src": "International Business Times UK",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "bb779925f625",
-"score": 0,
-"read": "Feature on Warsh's plan for fewer rate-setting meetings; no new rate signal.",
-"sum": "Feature on Warsh's plan to cut how often the FOMC votes on rates, arguing it could change how often borrowers see rate relief.",
-"pts": [
-"Covers Warsh's plan to keep eight FOMC meetings a year but make some strategy sessions without a rate vote.",
-"Frames fewer decision meetings as meaning less frequent chances for rate changes.",
-"No new remarks from Warsh on inflation or the rate path."
-],
-"rr": "No change to December Fed pricing; fewer decision meetings from 2027 concentrate repricing risk around each one. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
-"drop": "recap"
 }
 ]
 }
