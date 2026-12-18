@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T08:07:00Z",
+ "built": "2026-12-18T08:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,10 +56,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 53,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Asian Stocks Mixed as Investors Weigh Fed\u2019s Next Move",
+    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
+    "The Fed's Rate Hike Cuts Both Ways for Credit Unions",
+    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "Fed officials united on inflation fight, but keeping rate view cards close",
+    "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "The Fed\u2019s Rate Hike and a 10% Credit Card Cap, Explained",
+    "The Fed's \"family fight,\" in two speeches",
+    "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
+    "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -90,7 +102,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 15,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde comments at ECB press conference",
@@ -99,10 +111,10 @@
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
     "Lagarde comments at ECB press conference",
+    "Statements from the property sector on the ECB\u2019s interest rate decision",
     "Lagarde comments at ECB press conference",
     "VIEW ECB raises rates for third time this year",
-    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB",
-    "Statements from the property sector on the ECB\u2019s interest rate decision"
+    "De Cos Gets EU Leaders\u2019 Green Light to Succeed Lagarde at ECB"
    ]
   },
   {
@@ -110,11 +122,12 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 27,
+   "fetched": 28,
    "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
+    "ECB officials warn of mounting inflation risks",
     "Pablo Hern\u00e1ndez de Cos appointed President of the European Central Bank",
     "EU leaders appoint De Cos as next ECB head",
     "EU leaders appoint Pablo Hernandez de Cos as next European Central Bank president",
@@ -123,8 +136,7 @@
     "Breaking: ECB hikes interest rates for third time in six months",
     "EU appoints De Cos as next ECB president",
     "PREVIEW: ECB set to raise interest rate again",
-    "EU Council appoints Spain's Pablo Hern\u00e1ndez de Cos President of ECB",
-    "European Council appoints Pablo Hern\u00e1ndez de Cos as next ECB President"
+    "EU Council appoints Spain's Pablo Hern\u00e1ndez de Cos President of ECB"
    ]
   },
   {
@@ -145,8 +157,8 @@
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
     "News | Bank of England holds interest rates at 4%",
     "In surprise decision, Bank of England opts to keep interest rates on hold",
-    "QUOTES-Bank of England policymakers set out views after December rates decision",
-    "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote"
+    "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote",
+    "QUOTES-Bank of England policymakers set out views after December rates decision"
    ]
   },
   {
@@ -154,8 +166,8 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
-   "kept": 4,
+   "fetched": 30,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
