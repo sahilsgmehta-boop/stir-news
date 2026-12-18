@@ -74,7 +74,8 @@
 "tone": "",
 "also": [
 "The Lufkin Daily News",
-"Reuters"
+"Reuters",
+"IndexBox"
 ],
 "desc": "",
 "id": "21b407ca19ac",
@@ -188,7 +189,8 @@
 "CNBC",
 "The Edge Malaysia",
 "Yahoo Finance UK",
-"Yahoo Finance"
+"Yahoo Finance",
+"Investing.com"
 ],
 "desc": "",
 "id": "fbc13d4d6995",
@@ -834,7 +836,10 @@
 "StreetInsider",
 "AAstocks",
 "Kitco",
-"Yahoo"
+"Yahoo",
+"Belleville News-Democrat",
+"Charlotte Observer",
+"Myrtle Beach Sun News"
 ],
 "desc": "",
 "id": "dcf0e957faec",
@@ -35718,50 +35723,6 @@
 "id": "de823f9946ac",
 "score": 0,
 "read": "Says fiscal and monetary policy are not in conflict; no new rate signal.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-03T16:20:04Z",
-"bank": "BoC",
-"speaker": "Macklem",
-"hl": "BoC’s Macklem signals more rate hikes as Oil fuels inflation risks",
-"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONHlDMmYxVVkwOXh3a09GRFRCS3RPT2xvWmw3dFNDWkV0bm5IU1NsamgtTUJOcURUTFI3RTEzMGIxMUlCRURick9fWWlab09mZThEV0diSXVJbUtGakdVcE0taFUyR2Z3OVItRnlaUklwMUx0Rmd2QmR1a3BQUTF4UTZlQTh0THlQLWJYT1g4YVBtUmxORTYzQVl5R1ozMy11X1pUUlJYWnpTcm56?oc=5",
-"src": "FXStreet",
-"tier": "comment",
-"tone": "hawk",
-"also": [],
-"desc": "",
-"id": "a10927eb515e",
-"score": 3,
-"read": "Report frames testimony as signalling more hikes on oil-driven inflation risks.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-03T16:08:34Z",
-"bank": "BoC",
-"speaker": "Macklem",
-"hl": "BOC's Macklem: There could be a need to raise the policy rate further",
-"url": "https://investinglive.com/central-banks/boc-s-macklem-there-could-be-a-need-to-raise-the-policy-rate-further/",
-"src": "investingLive central banks",
-"tier": "comment",
-"tone": "hawk",
-"also": [
-"investingLive"
-],
-"desc": "From Bank of Canada Governor Tiff Macklem: There could be a need to raise the policy rate further Will proceed carefully given uncertainties Decisions will be taken one meeting at a time Outlook for inflation has deteriorated Hike needed to reduce risk elevated energy prices become generalized inflation Less scope for monetary accommodation Cost pass-through expected to increase over the next year Growth outlook has improved modestly despite US trade actions Growth likely to slow in Q4 as new US tariffs weigh CPI seen rising to about 3.5% by year-end Inflation to stay at or above 3% through mu",
-"id": "ebdb549e1ceb",
-"score": 3,
-"read": "Says a further hike could be needed as the inflation outlook has deteriorated; careful, meeting by meeting.",
 "sum": "",
 "pts": [],
 "rr": "",
