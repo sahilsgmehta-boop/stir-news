@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-18T14:26:15Z",
+"bank": "Fed",
+"speaker": "Williams",
+"hl": "NY Fed's John Williams says stronger demand means higher rates",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BbnZtN0hvYVpjemM4Z2lDdFNxaDN3SjBxMllqS2RLNGppWFFoY0gxU3V3aW9TQ1ZfNGR4MldfcHFXYndYMFN5OENXWmhhc0VxamZOR3Z2a0l5a2JuRkRvMDh2QnI1TTV3TVdNeg?oc=5",
+"src": "Quartz",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "90065b60450c",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-18T14:09:56Z",
 "bank": "Fed",
 "speaker": "Williams",
@@ -12,6 +33,27 @@
 "also": [],
 "desc": "",
 "id": "fbc13d4d6995",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-18T14:08:47Z",
+"bank": "ECB",
+"speaker": "Lagarde",
+"hl": "Cash is back? ECB President Lagarde hopes youth will love new euro notes",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ySF9RSUlZaGNmVHBVMk5jR3NhY1R2ZXR1VzNqc0FoSnNRZzdJTWx2TWQwby12ejlPSmF1cTJVZ1hGM0NNaHh5akVHMnBNU1BBM1BBcldmdW5LQi1GUDBRZGRSVEdBX3l5YW9FRWFQWXNvRUdxUE5kdWNpbkY?oc=5",
+"src": "Xinhua",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "39c2384ccd9b",
 "score": null,
 "read": "",
 "sum": "",
@@ -74,7 +116,8 @@
 "tone": "",
 "also": [
 "Reuters",
-"Investing.com"
+"Investing.com",
+"The Independent"
 ],
 "desc": "",
 "id": "68fc13856d57",
@@ -138,7 +181,9 @@
 "src": "Bloomberg",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"The Edge Singapore"
+],
 "desc": "",
 "id": "ad4ac8af7ce0",
 "score": null,
