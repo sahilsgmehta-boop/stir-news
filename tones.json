@@ -17531,6 +17531,55 @@
    "basis": "verbatim",
    "at": "2026-12-19T11:55:09Z",
    "by": "claude"
+  },
+  "7213abcc2790": {
+   "drop": "recap",
+   "why": "Williams remarks of Nov 17, recirculated by Digg Dec 19",
+   "at": "2026-12-19T15:54:33Z",
+   "by": "claude"
+  },
+  "f9037011d4b8": {
+   "drop": "recap",
+   "why": "Hammack LinkedIn post of Dec 17, reported Dec 19 by an explainer site",
+   "at": "2026-12-19T15:54:33Z",
+   "by": "claude"
+  },
+  "ea33680a7a0a": {
+   "drop": "not a remark",
+   "why": "Market commentary on Warsh and Fed pricing",
+   "at": "2026-12-19T15:54:33Z",
+   "by": "claude"
+  },
+  "80c5ec7f53f1": {
+   "drop": "not a remark",
+   "why": "Cook's lawyer on a White House hearing, not Cook speaking",
+   "at": "2026-12-19T15:54:33Z",
+   "by": "claude"
+  },
+  "bdc115f3f2b2": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Easier financial conditions mildly support further hikes; watching the euro's effect on inflation gives no rate steer.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-19T15:54:33Z",
+   "by": "claude"
+  },
+  "69c4640e8d55": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Non-rate Governing Council decisions; no signal for the rate path.",
+   "sum": "The ECB's December list of non-rate decisions covers collateral rules, the digital euro, payments and supervision, with nothing on interest rates, the balance sheet or minimum reserves.",
+   "pts": [
+    "Collateral eligibility will no longer be linked to firms' compliance with EU sustainability reporting rules.",
+    "The Bank of Greece's revised in-house credit assessment system was accepted for collateral use from 1 January 2027.",
+    "The Council approved a paper with proposals to simplify the macroprudential framework.",
+    "A digital euro pilot is due to start in the second half of 2027."
+   ],
+   "rr": "No implication for pricing of the next ECB meetings or the curve. The collateral changes are technical.",
+   "ev": "Governing Council non-rate decisions, 18 December 2026",
+   "basis": "verbatim",
+   "at": "2026-12-19T15:54:33Z",
+   "by": "claude"
   }
  }
 }
