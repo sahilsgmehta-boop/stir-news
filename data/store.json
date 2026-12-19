@@ -239,7 +239,8 @@
 "Columbus Ledger-Enquirer",
 "Kansas City Star",
 "MLQ.ai",
-"CNBC"
+"CNBC",
+"Gulf Times"
 ],
 "desc": "",
 "id": "d941b982617a",
@@ -863,7 +864,8 @@
 "Investing.com",
 "Forex Factory",
 "PrimeXBT",
-"StreetInsider"
+"StreetInsider",
+"Hindustan Times"
 ],
 "desc": "",
 "id": "fbc13d4d6995",
@@ -36112,31 +36114,6 @@
 "ev": "",
 "basis": "",
 "drop": "not a remark"
-},
-{
-"t": "2026-11-04T23:13:36Z",
-"bank": "SNB",
-"speaker": "",
-"hl": "SNB watches for second-round Swiss inflation effects as December rate hike bets build",
-"url": "https://investinglive.com/central-banks/snb-watches-for-second-round-swiss-inflation-effects-as-december-rate-hike-bets-build/",
-"src": "investingLive central banks",
-"tier": "comment",
-"tone": "hawk",
-"also": [],
-"desc": "The comments are likely to firm pricing for a December hike, which would mark a turn from the lowest policy rate among major central banks and could lend support to the Swiss franc. With fuel and heating costs driving the jump, the oil price is now a direct input to Swiss rate expectations, tying SNB policy more closely to developments in the Middle East. A franc-supportive shift would also reduce one of the main channels through which the SNB has historically leaned against imported inflation. Traders will watch wage and rent data for the second-round effects Schlegel flagged as the trigger f",
-"id": "403917b742bf",
-"score": 3,
-"read": "SNB flags second-round inflation effects as the trigger; firms December hike pricing.",
-"sum": "The SNB is watching for second-round effects from the energy-driven jump in Swiss inflation, a signal that firms bets on a December rate hike.",
-"pts": [
-"Fuel and heating costs are driving the rise in Swiss inflation.",
-"Schlegel flagged second-round effects, notably in wages and rents, as the trigger for action.",
-"The oil price has become a direct input to Swiss rate expectations."
-],
-"rr": "Firms pricing for a December hike from the 0% policy rate and is mildly franc-supportive; wage and rent data become the key swing for that move. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
-"drop": ""
 }
 ]
 }
