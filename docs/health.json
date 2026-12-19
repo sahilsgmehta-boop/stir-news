@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T19:52:01Z",
+ "built": "2026-12-19T20:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,15 +60,15 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 68,
+   "kept": 67,
    "added": 2,
    "error": "",
    "near_misses": [
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
+    "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
     "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
     "The Fed's warnings about AI inflation are getting louder",
     "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
-    "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
     "November PCE Preview: The Fed\u2019s Inflation Gauge Gets Its Next Test",
     "The Fed's payment system faces new AI hacking fears",
     "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
@@ -139,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 57,
+   "fetched": 58,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -161,7 +161,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 32,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -170,6 +170,7 @@
     "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
     "What would it take for the Bank of Canada to cut rates again?",
     "When will the Bank of Canada return to cutting interest rates? An economic study outlines the features of the next phase",
+    "Economic Resilience, Prospective Federal Reserve Easing Seen Supporting Gains in Canadian Dollar, Scotiabank Says",
     "Bank of Canada Governor Says \u201cKeep Some Cash on Hand\u201d In Case of Outages",
     "Macklem Advises Canadians to Keep Payment Options Ready for Disruptions"
    ]
