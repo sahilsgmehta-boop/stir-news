@@ -32,7 +32,9 @@
 "src": "HuffPost",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Reuters"
+],
 "desc": "",
 "id": "d941b982617a",
 "score": null,
@@ -620,7 +622,8 @@
 "Yahoo Finance",
 "Investing.com",
 "Forex Factory",
-"PrimeXBT"
+"PrimeXBT",
+"StreetInsider"
 ],
 "desc": "",
 "id": "fbc13d4d6995",
@@ -778,6 +781,27 @@
 "drop": ""
 },
 {
+"t": "2026-12-18T13:27:32Z",
+"bank": "ECB",
+"speaker": "Lagarde",
+"hl": "ECB President Lagarde says eurozone fiscal policy may tighten in 2027",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvbF9mdTdWVGlNUkViTlM0Si1iR2RzdUNTUnFqRXpwT3NUSzhZa2VIdmt4UWcwVFNzbXdKOVNTdDNQbk1zUklYRTdBV1BMcXdWNHZOZUhvT3NBVnNkdWMycy1WTkhRcTZDX0VMLXJXWkl5N3duSjF2Y2JxVEs?oc=5",
+"src": "Xinhua",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "239a2f30d0fc",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-18T12:29:23Z",
 "bank": "ECB",
 "speaker": "Lagarde",
@@ -865,7 +889,9 @@
 "src": "Breakingthenews.net",
 "tier": "comment",
 "tone": "neutral",
-"also": [],
+"also": [
+"Newsquawk"
+],
 "desc": "",
 "id": "895ef1c89e94",
 "score": 2,
