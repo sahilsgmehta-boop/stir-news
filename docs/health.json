@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T17:37:00Z",
+ "built": "2026-12-19T17:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,16 +60,16 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 67,
+   "kept": 69,
    "added": 2,
    "error": "",
    "near_misses": [
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
-    "November PCE Preview: The Fed\u2019s Inflation Gauge Gets Its Next Test",
     "The Fed's warnings about AI inflation are getting louder",
     "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
     "The Fed's payment system faces new AI hacking fears",
+    "November PCE Preview: The Fed\u2019s Inflation Gauge Gets Its Next Test",
     "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
     "The Fed\u2019s Dot Plot Muddles the Message on Inflation",
     "Fed holds interest rates steady as inflation hits 3-year high",
@@ -82,7 +82,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
+   "kept": 56,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -91,8 +91,8 @@
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
-    "No Fed Rescue In 2027? Chris Wood Flags A Big Wall Street Trap",
     "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+    "No Fed Rescue In 2027? Chris Wood Flags A Big Wall Street Trap",
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019"
@@ -103,8 +103,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 23,
+   "fetched": 98,
+   "kept": 25,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -125,7 +125,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 25,
    "kept": 20,
    "added": 0,
    "error": "",
@@ -139,13 +139,12 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
+   "fetched": 66,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of England\u2019s Next Move Hangs on Whether Inflation Hits Home",
-    "RECAP: How the Bank of England reached its latest decision",
     "In surprise decision, Bank of England opts to keep interest rates on hold",
     "ECB Hikes Rates as BoE Remains Firm",
     "Bank of England's 5-4 hold 'a meaningful surprise' as inflation forecast is scaled back dramatically",
@@ -153,7 +152,8 @@
     "Burnham needs the BoE to help Britons through a tough winter",
     "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
     "Bank of England surprises financial markets by holding rates steady",
-    "Bank of England held rates at 4% despite slowdown signs"
+    "Bank of England held rates at 4% despite slowdown signs",
+    "Bank of England's Soft Bias on Show says Citi"
    ]
   },
   {
@@ -161,7 +161,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 27,
    "kept": 7,
    "added": 0,
    "error": "",
