@@ -21,7 +21,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-19T10:49:13Z",
@@ -42,7 +42,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-19T08:22:12Z",
@@ -65,7 +65,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-19T07:42:00Z",
@@ -75,17 +75,23 @@
 "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaEVPeVMyenp4Vk5HREZuYkNybEsyQk5Zdks0SmZCS1BBcGVMS1BPUnZCOVB1NW1lZnMwdFNod2o0UGJ2YW5uZG83enR3c3ozZFFaMUFMRkdnb0tMZXJXOTk3dElTUm93NGFkQ3BMSS1ITkxfNW5HaEcwWkhvVTY5ckxabHctWEtQbzNzV2pIVWpsRUw3QU1UeDRB0gGfAUFVX3lxTFA0aHRvZHZWcFlpemVwLW1Bd1FHSW5BM0R2Ymk4RVhZY0o4b3BKbnc0bzI5TEtIV1FFRFJoZEs5cE1id05tNm1HLW9BYVVIaEhrTkdHU2daRlp2UzFsa1FiQ1Q4RW1MNVh6RVFjdnFad2swU3NzVkhCMkFaTnByUzBMUjhmOE5MYVppTVlJdzVPWF9UTnBWeGUzMEJ3b0Fsaw?oc=5",
 "src": "Forex Factory",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "1b70102d30d4",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 3,
+"read": "Leans towards hiking again in 2027 if inflation expectations keep rising, but sees two-sided risks.",
+"sum": "Makhlouf would lean towards raising rates again during 2027 if inflation expectations keep rising, but sees two-sided risks and is not committing to a path.",
+"pts": [
+"He backed the December 25bp hike to 2.75% to stop price pressures becoming entrenched.",
+"Euro area inflation, at 3.7% in November, is still too high.",
+"The longer the energy shock lasts and its indirect effects grow, the likelier further hikes in 2027 become.",
+"Weak growth argues for caution, so he sees medium-term risks as two-sided.",
+"The case for more hikes depends on the data, with no commitment to a path."
+],
+"rr": "Supports pricing of a further ECB hike in 2027 but does not point to February. The condition on inflation expectations and the weak-growth caveat limit the case for pricing a longer series of hikes.",
+"ev": "Blog post, Central Bank of Ireland (Dec 18)",
+"basis": "verbatim",
 "drop": ""
 },
 {
@@ -100,6 +106,27 @@
 "also": [],
 "desc": "",
 "id": "e4576c0955fc",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": "not a remark"
+},
+{
+"t": "2026-12-19T06:54:58Z",
+"bank": "Fed",
+"speaker": "Cook",
+"hl": "Fed's Cook fears White House hearing into fraud allegations 'an ambush': lawyer",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JWXY2cEF4cUZKaVV1X0tyc2d5b0h6TWxpdHZ6VmpNeEdIVjBiVlRscVFMQ09mWFBwcFhfVlhpUkREczZzVjhlV3pjbw?oc=5",
+"src": "AFP.com",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "80c5ec7f53f1",
 "score": null,
 "read": "",
 "sum": "",
@@ -167,7 +194,8 @@
 "The Lufkin Daily News",
 "Columbus Ledger-Enquirer",
 "Kansas City Star",
-"MLQ.ai"
+"MLQ.ai",
+"CNBC"
 ],
 "desc": "",
 "id": "d941b982617a",
@@ -36078,27 +36106,6 @@
 "ev": "",
 "basis": "",
 "drop": ""
-},
-{
-"t": "2026-11-04T12:00:01Z",
-"bank": "ECB",
-"speaker": "Eight-Year",
-"hl": "Lagarde’s Early Exit Tests ECB’s Eight-Year Terms",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWDROWFlreUdVWEF3bEg4emtvU2dvSjZueHRXSE1CUC1EcTRwVE9YT2duZE5aaUFrWV9Jc3JXb0tjVTBNdEZDR1N5WFpkNmRtaXpJeHRWcXY0OFdvdTM1MGJNM0xLNG9PczlPaDJHNWpXVi1iVmRRR2E2UDBmRFpyMnVPT1ZZZjY1RlBUNEVGdmlFc0lmRzRnVTQ4S1g5c2dzTkIwQjN3?oc=5",
-"src": "Bloomberg.com",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "1cf8897861ff",
-"score": 0,
-"read": "Not a policy remark.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": "not a remark"
 }
 ]
 }
