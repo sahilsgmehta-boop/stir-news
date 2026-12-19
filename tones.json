@@ -17489,6 +17489,48 @@
    "why": "Trump's comments about trying again to fire Cook",
    "at": "2026-12-19T06:55:04Z",
    "by": "claude"
+  },
+  "e4576c0955fc": {
+   "drop": "not a remark",
+   "why": "Story about Trump's attack on Cook, not her words",
+   "at": "2026-12-19T11:55:09Z",
+   "by": "claude"
+  },
+  "12a86469b699": {
+   "drop": "not a remark",
+   "why": "Story about Trump wanting Cook out, not her words",
+   "at": "2026-12-19T11:55:09Z",
+   "by": "claude"
+  },
+  "d3d47f5bd218": {
+   "drop": "not a remark",
+   "why": "Newspaper editorial about Warsh",
+   "at": "2026-12-19T11:55:09Z",
+   "by": "claude"
+  },
+  "3a3458b8bfee": {
+   "drop": "recap",
+   "why": "Cash and payment-outage remarks already reported Dec 15-18; lone aggregator item Dec 19",
+   "at": "2026-12-19T11:55:09Z",
+   "by": "claude"
+  },
+  "1b70102d30d4": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Leans towards hiking again in 2027 if inflation expectations keep rising, but sees two-sided risks.",
+   "sum": "Makhlouf would lean towards raising rates again during 2027 if inflation expectations keep rising, but sees two-sided risks and is not committing to a path.",
+   "pts": [
+    "He backed the December 25bp hike to 2.75% to stop price pressures becoming entrenched.",
+    "Euro area inflation, at 3.7% in November, is still too high.",
+    "The longer the energy shock lasts and its indirect effects grow, the likelier further hikes in 2027 become.",
+    "Weak growth argues for caution, so he sees medium-term risks as two-sided.",
+    "The case for more hikes depends on the data, with no commitment to a path."
+   ],
+   "rr": "Supports pricing of a further ECB hike in 2027 but does not point to February. The condition on inflation expectations and the weak-growth caveat limit the case for pricing a longer series of hikes.",
+   "ev": "Blog post, Central Bank of Ireland (Dec 18)",
+   "basis": "verbatim",
+   "at": "2026-12-19T11:55:09Z",
+   "by": "claude"
   }
  }
 }

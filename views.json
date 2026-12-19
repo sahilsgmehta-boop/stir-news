@@ -964,9 +964,9 @@
    "next": {
     "call": "hold or +25",
     "how": "implied",
-    "note": "Dec 18: would back a hike if inflation expectations rise; no meeting named.",
-    "quote": "I back hike if inflation expectations rise",
-    "qsrc": "headline (Breakingthenews.net), Dec 18"
+    "note": "Dec 18: leans towards another hike during 2027 if inflation expectations keep rising; February not named.",
+    "quote": "I would lean towards increasing again during 2027",
+    "qsrc": "Central Bank of Ireland blog, Dec 18"
    },
    "following": {
     "call": "",
@@ -977,13 +977,13 @@
     "by": "",
     "note": ""
    },
-   "view": "Would support another hike if inflation expectations rise; his backing is conditional.",
+   "view": "Leans towards another hike in 2027 if inflation expectations keep rising and the energy shock persists. Sees two-sided risks, with weak growth arguing for caution, and is not committing to a path.",
    "shift": "",
    "last": "2026-12-18",
-   "ev": "Remarks (reported by Breakingthenews.net)",
-   "basis": "reports",
+   "ev": "Blog post, Central Bank of Ireland",
+   "basis": "verbatim",
    "conf": "medium",
-   "asof": "2026-12-18"
+   "asof": "2026-12-19"
   },
   "ECB|Kocher": {
    "votes": {
