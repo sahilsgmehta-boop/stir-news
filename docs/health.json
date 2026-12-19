@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T07:52:00Z",
+ "built": "2026-12-19T08:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -103,36 +103,20 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 27,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lagarde comments at ECB press conference",
-    "The European Council Appoints Pablo Hern\u00e1ndez de Cos President of the ECB",
-    "Incoming ECB president Hern\u00e1ndez de Cos resigns from current post",
-    "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
-    "ECB's Kazimir says more policy tightening may be needed",
-    "Lagarde comments at ECB press conference",
-    "ECB Hikes Rates as BoE Remains Firm",
-    "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference",
-    "Exclusive-ECB policymakers sparred over higher inflation projections, sources say"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
-   "kept": 20,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "ECB policymakers put further rate hike on the table",
-    "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
@@ -161,16 +145,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
-   "kept": 4,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "What would it take for the Bank of Canada to cut rates again?",
-    "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
-    "Bank of England holds interest rates at 4% as energy prices ease",
-    "Bank of Canada Governor Says \u201cKeep Some Cash on Hand\u201d In Case of Outages"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
