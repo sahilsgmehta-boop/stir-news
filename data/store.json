@@ -9,7 +9,9 @@
 "src": "Daily Camera",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"TheDailyNewsOnline.com"
+],
 "desc": "",
 "id": "d3d47f5bd218",
 "score": null,
@@ -164,7 +166,8 @@
 "Reuters",
 "The Lufkin Daily News",
 "Columbus Ledger-Enquirer",
-"Kansas City Star"
+"Kansas City Star",
+"MLQ.ai"
 ],
 "desc": "",
 "id": "d941b982617a",
@@ -36116,31 +36119,6 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-04T11:07:28Z",
-"bank": "BoC",
-"speaker": "Macklem",
-"hl": "Macklem Says Carney’s Fiscal Plans Are Not Currently Complicating Inflation Fight",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93TkJtdnVoZXI5WUdpcVZVWDFrbnB4WVV1bF9adDM4ek5ZWDQ0eHB5cXJhTDR6SEV4UzA1QVVIOGNxZnpiWnhpVld2X3F6b1V1OUpXdWFtcUVFYk0?oc=5",
-"src": "www.tokenpost.com",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "cc11042c62f0",
-"score": -1,
-"read": "Says Carney's fiscal plans aren't currently complicating the inflation fight; no new rate signal.",
-"sum": "Macklem said the Carney government's fiscal plans are not currently complicating the Bank of Canada's fight against inflation.",
-"pts": [
-"Fiscal plans are not currently making the inflation fight harder, per the headline.",
-"Echoes his Nov 3 testimony that fiscal and monetary policy are not at odds.",
-"No new guidance on the policy rate beyond the hiking bias set out to MPs on Nov 3."
-],
-"rr": "Removes fiscal stimulus as an extra hawkish driver, but leaves the Nov 3 bias toward a further hike intact; little change to BoC pricing. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
 "drop": ""
 }
 ]
