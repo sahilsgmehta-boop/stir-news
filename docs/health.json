@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T08:37:01Z",
+ "built": "2026-12-19T08:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,10 +59,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 62,
+   "added": 3,
+   "error": "",
+   "near_misses": [
+    "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
+    "The Fed's payment system faces new AI hacking fears",
+    "The Fed's warnings about AI inflation are getting louder",
+    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
+    "The Fed\u2019s Dot Plot Muddles the Message on Inflation",
+    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
+    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+    "Trump to decide Lisa Cook\u2019s fate after Fed governor skips White House hearing",
+    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -70,7 +82,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 56,
+   "kept": 57,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -98,8 +110,8 @@
    "near_misses": [
     "Lagarde comments at ECB press conference",
     "The European Council Appoints Pablo Hern\u00e1ndez de Cos President of the ECB",
-    "Incoming ECB president Hern\u00e1ndez de Cos resigns from current post",
     "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
+    "Incoming ECB president Hern\u00e1ndez de Cos resigns from current post",
     "Lagarde comments at ECB press conference",
     "ECB's Kazimir says more policy tightening may be needed",
     "ECB Hikes Rates as BoE Remains Firm",
@@ -113,8 +125,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
-   "kept": 19,
+   "fetched": 24,
+   "kept": 20,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -151,13 +163,14 @@
    "ok": true,
    "fetched": 29,
    "kept": 5,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
     "What would it take for the Bank of Canada to cut rates again?",
     "Bank of England holds interest rates at 4% as energy prices ease",
-    "Bank of Canada Governor Says \u201cKeep Some Cash on Hand\u201d In Case of Outages"
+    "Bank of Canada Governor Says \u201cKeep Some Cash on Hand\u201d In Case of Outages",
+    "Macklem Advises Canadians to Keep Payment Options Ready for Disruptions"
    ]
   },
   {
