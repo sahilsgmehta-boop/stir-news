@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T14:07:00Z",
+ "built": "2026-12-19T14:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,7 +61,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 68,
-   "added": 3,
+   "added": 4,
    "error": "",
    "near_misses": [
     "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
@@ -92,8 +92,8 @@
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
-    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
     "No Fed Rescue In 2027? Chris Wood Flags A Big Wall Street Trap",
+    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019"
    ]
@@ -104,20 +104,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 27,
+   "kept": 25,
    "added": 0,
    "error": "",
    "near_misses": [
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference",
     "ECB Hikes Rates as BoE Remains Firm",
     "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
+    "Lagarde comments at ECB press conference",
+    "Lagarde comments at ECB press conference",
     "The European Council Appoints Pablo Hern\u00e1ndez de Cos President of the ECB",
     "ECB's Kazimir says more policy tightening may be needed",
     "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference"
+    "Incoming ECB president Hern\u00e1ndez de Cos resigns from current post"
    ]
   },
   {
@@ -125,7 +125,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 26,
    "kept": 20,
    "added": 0,
    "error": "",
@@ -139,22 +139,10 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 6,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of England\u2019s Next Move Hangs on Whether Inflation Hits Home",
-    "RECAP: How the Bank of England reached its latest decision",
-    "Bank of England likely to raise interest rates despite steadier inflation",
-    "ECB Hikes Rates as BoE Remains Firm",
-    "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019",
-    "Bank of England wrong-foots investors by holding rates but could move in February",
-    "Bank of England's 5-4 hold 'a meaningful surprise' as inflation forecast is scaled back dramatically",
-    "Bank of England wrong-foots investors by holding rates but could move in February",
-    "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote",
-    "Burnham needs the BoE to help Britons through a tough winter"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
