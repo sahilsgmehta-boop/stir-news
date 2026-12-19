@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T19:37:00Z",
+ "built": "2026-12-19T19:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,15 +60,15 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 67,
+   "kept": 68,
    "added": 2,
    "error": "",
    "near_misses": [
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
     "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
     "The Fed's warnings about AI inflation are getting louder",
     "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
+    "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
     "November PCE Preview: The Fed\u2019s Inflation Gauge Gets Its Next Test",
     "The Fed's payment system faces new AI hacking fears",
     "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
@@ -91,9 +91,9 @@
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
     "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
-    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
+    "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns",
     "No Fed Rescue In 2027? Chris Wood Flags A Big Wall Street Trap",
     "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids"
    ]
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 96,
+   "fetched": 94,
    "kept": 25,
    "added": 0,
    "error": "",
@@ -139,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 58,
+   "fetched": 57,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -161,7 +161,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 31,
    "kept": 6,
    "added": 0,
    "error": "",
