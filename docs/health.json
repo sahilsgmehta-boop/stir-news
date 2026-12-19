@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T14:22:01Z",
+ "built": "2026-12-19T14:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,7 +61,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 68,
-   "added": 4,
+   "added": 3,
    "error": "",
    "near_misses": [
     "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
@@ -71,9 +71,9 @@
     "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
     "The Fed\u2019s Dot Plot Muddles the Message on Inflation",
     "The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Fed officials united on inflation fight, but keeping rate view cards close",
-    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?"
+    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+    "Trump to decide Lisa Cook\u2019s fate after Fed governor skips White House hearing"
    ]
   },
   {
@@ -104,20 +104,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 25,
+   "kept": 21,
    "added": 0,
    "error": "",
    "near_misses": [
     "Will the ECB Raise Interest Rates Again in 2027?",
-    "Lagarde comments at ECB press conference",
+    "ECB's Kazimir says more policy tightening may be needed",
     "ECB Hikes Rates as BoE Remains Firm",
     "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
-    "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference",
     "The European Council Appoints Pablo Hern\u00e1ndez de Cos President of the ECB",
-    "ECB's Kazimir says more policy tightening may be needed",
     "Lagarde comments at ECB press conference",
-    "Incoming ECB president Hern\u00e1ndez de Cos resigns from current post"
+    "Incoming ECB president Hern\u00e1ndez de Cos resigns from current post",
+    "Exclusive-ECB policymakers sparred over higher inflation projections, sources say",
+    "Pablo Hern\u00e1ndez de Cos named next ECB president as inflation and banking reform come into focus",
+    "ECB Hikes for Third Time as Iran War\u2019s Inflation Boost Lingers"
    ]
   },
   {
@@ -139,17 +139,29 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 6,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of England\u2019s Next Move Hangs on Whether Inflation Hits Home",
+    "RECAP: How the Bank of England reached its latest decision",
+    "Bank of England likely to raise interest rates despite steadier inflation",
+    "ECB Hikes Rates as BoE Remains Firm",
+    "Bank of England Holds Rates, Says February Hike Is \u2018Possible\u2019",
+    "Bank of England's 5-4 hold 'a meaningful surprise' as inflation forecast is scaled back dramatically",
+    "Bank of England wrong-foots investors by holding rates but could move in February",
+    "Burnham needs the BoE to help Britons through a tough winter",
+    "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote",
+    "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too."
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 30,
    "kept": 7,
    "added": 0,
    "error": "",
