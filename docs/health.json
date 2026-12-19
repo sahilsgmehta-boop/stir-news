@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T06:52:00Z",
+ "built": "2026-12-19T07:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,22 +59,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 60,
-   "added": 3,
-   "error": "",
-   "near_misses": [
-    "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
-    "The Fed's payment system faces new AI hacking fears",
-    "The Fed's warnings about AI inflation are getting louder",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "The Fed\u2019s Dot Plot Muddles the Message on Inflation",
-    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
-    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
-    "Trump to decide Lisa Cook\u2019s fate after Fed governor skips White House hearing"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -82,14 +70,14 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 56,
+   "kept": 57,
    "added": 0,
    "error": "",
    "near_misses": [
     "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
+    "Fed officials united on inflation fight, but keeping rate view cards close",
     "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
     "AI-enabled attacks top of mind for the Fed: Bowman",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
@@ -104,7 +92,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 25,
+   "kept": 27,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -114,8 +102,8 @@
     "Lagarde defends ECB hike, warns of 'cloud of uncertainty'",
     "ECB's Kazimir says more policy tightening may be needed",
     "Lagarde comments at ECB press conference",
-    "Lagarde comments at ECB press conference",
     "ECB Hikes Rates as BoE Remains Firm",
+    "Lagarde comments at ECB press conference",
     "EU leaders confirm Pablo Hern\u00e1ndez de Cos as next ECB president",
     "Exclusive-ECB policymakers sparred over higher inflation projections, sources say"
    ]
