@@ -17310,6 +17310,185 @@
    "lead": "9c583dc11cf1",
    "at": "2026-12-18T20:50:23Z",
    "by": "claude"
+  },
+  "435fea7d641c": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Presents the hike as insurance against energy pass-through; no steer on further moves.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "470fcf7d4429": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Easier financial conditions offset some earlier tightening, a mild argument for keeping another hike open.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "c8aa8a8102a4": {
+   "tone": "dove",
+   "score": -3,
+   "read": "Calling policy borderline restrictive after the hike suggests less need for many more.",
+   "lead": "0e2da7c80598",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "239a2f30d0fc": {
+   "tone": "neutral",
+   "score": -1,
+   "read": "Tighter fiscal policy in 2027 would weigh on demand; a mild argument against more hikes.",
+   "lead": "fe62033662e3",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "f24acbaa030e": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "AI could lift both inflation and interest rates; repeats his CNBC message.",
+   "lead": "2475065890c0",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "525aded61d19": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Signals higher rates as AI spending fuels inflation; repeats his CNBC message.",
+   "lead": "2475065890c0",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "439bfc467882": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Says rates need to go 'somewhat higher', which points to more hikes but a modest amount.",
+   "lead": "2475065890c0",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "b5841f52c1a6": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "AI spending may raise rates; repeats his CNBC message.",
+   "lead": "2475065890c0",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "453c2804ddf5": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Makes the case for larger, earlier hikes, though her December vote was already known.",
+   "lead": "cd9185119114",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "9f1bd03f87df": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Formal letters required by the CPI overshoot, published with the decision; the letter text was not read.",
+   "lead": "9c5d63b510e6",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "5762a2cb2a4a": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "About payment outages and cyber risk; nothing on rates.",
+   "sum": "Macklem warned that payment systems could go down for days and told Canadians to be prepared, including by keeping some cash on hand.",
+   "pts": [
+    "Payment systems could be out for several days, so people should prepare.",
+    "He urged Canadians to keep cash on hand for a multi-day outage.",
+    "He sees a growing threat from cyberattacks."
+   ],
+   "rr": "No implication for the January meeting or the curve: the remarks were about payments and cyber risk. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "33f8548f8be9": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Advice to hold cash for payment outages; nothing on rates.",
+   "lead": "5762a2cb2a4a",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "688f664751b8": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Cyberattack warning; nothing on rates.",
+   "lead": "5762a2cb2a4a",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "92426dad69cd": {
+   "tone": "neutral",
+   "score": -2,
+   "read": "Defends the hold because the case for back-to-back hikes was not made, but keeps a hike possible.",
+   "sum": "Bailey called the hold a very close decision, said evidence since November did not justify back-to-back hikes, and would not rule out another rise.",
+   "pts": [
+    "Most of the committee, in his view, did not see a case for a back-to-back hike.",
+    "Energy prices have eased but remain well above their levels before the Gulf conflict.",
+    "Wider pass-through from energy has not appeared yet, though he said it is still early days.",
+    "Inflation is now seen peaking around 4%, not 5%; the peak comes later because of how household energy is priced.",
+    "He is watching strong services inflation; activity is resilient but not yet adding demand pressure on inflation.",
+    "Companies tell him they are cutting costs and absorbing the margin squeeze from energy."
+   ],
+   "rr": "Keeps a February hike possible without endorsing it: he named no meeting and gave no path. The lower inflation peak and limited pass-through argue against pricing a fast sequence; services inflation is the main risk the other way.",
+   "ev": "Pooled broadcast interview after the December MPC decision",
+   "basis": "verbatim",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "1d9ed064b561": {
+   "drop": "recap",
+   "why": "Reuters interview transcript first published Aug 3, recirculated Dec 18",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "5371dd1376e4": {
+   "drop": "recap",
+   "why": "Speech of Dec 15, republished by the BIS Dec 17; already labelled",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "f67428a2de26": {
+   "drop": "not a remark",
+   "why": "Story about whether Williams faces retirement at 65",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "ef348f0cac12": {
+   "drop": "not a remark",
+   "why": "BMO analyst forecast for the Fed and Treasury yields",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "ce556f21280c": {
+   "drop": "not a remark",
+   "why": "Story on a recommendation to Trump about removing Cook",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "457a4a2910b5": {
+   "drop": "not a remark",
+   "why": "Trump's comments about firing Cook",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "d941b982617a": {
+   "drop": "not a remark",
+   "why": "Trump's comments and the inquiry into Cook",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
+  },
+  "75f96e94d31d": {
+   "drop": "not a remark",
+   "why": "Trump's comments about trying again to fire Cook",
+   "at": "2026-12-19T06:55:04Z",
+   "by": "claude"
   }
  }
 }

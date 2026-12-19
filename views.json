@@ -295,9 +295,9 @@
     "note": ""
    },
    "path": {
-    "total": "some further tightening",
+    "total": "somewhat higher rates",
     "by": "end-2027",
-    "note": "Dec 18: rates likely have to move higher, size not given. Dec 15: further tightening likely appropriate in 2027, size not given. Sees inflation about 2.5% in 2027, 2.25% in 2028 and 2% only in 2029, a year later than he projected in November."
+    "note": "Dec 18: rates need to go somewhat higher, size not given. Dec 15: further tightening likely appropriate in 2027, size not given. Sees inflation about 2.5% in 2027, 2.25% in 2028 and 2% only in 2029, a year later than he projected in November."
    },
    "view": "Inflation is much too high and increasingly driven by a persistent, AI-related demand shock, so rates likely have to move higher; timing depends on the data. Voted for the Dec 9 25bp hike (12-0).",
    "shift": "Firmer on the reason: from further tightening likely in 2027 (Dec 15) to a persistent demand shock that implies higher rates (Dec 18); still no guidance on when.",
@@ -305,7 +305,7 @@
    "ev": "Interview, CNBC",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-12-18"
+   "asof": "2026-12-19"
   },
   "Fed|Hammack": {
    "votes": {
@@ -644,13 +644,13 @@
     "by": "",
     "note": ""
    },
-   "view": "Sees inflation rising in coming months and somewhat above target in 2028, but favours a measured approach given high uncertainty; calls the neutral rate elusive.",
+   "view": "Sees inflation rising in coming months and somewhat above target in 2028, but favours a measured approach given high uncertainty; says the Dec 17 hike makes policy borderline restrictive and calls the neutral rate elusive.",
    "shift": "",
    "last": "2026-12-17",
    "ev": "ECB press conference",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-12-18"
+   "asof": "2026-12-19"
   },
   "ECB|Vujcic": {
    "votes": {
@@ -1243,7 +1243,7 @@
    "next": {
     "call": "hold or +25",
     "how": "vote",
-    "note": "Dec 17: voted to hold; still sees a case for another hike, but recent inflation news was a little to the downside."
+    "note": "Dec 17: voted to hold in what he called a very close decision; no case for back-to-back hikes, but a rise cannot be ruled out. February not named."
    },
    "following": {
     "call": "",
@@ -1254,13 +1254,13 @@
     "by": "",
     "note": "Dec 17: a further hike could be warranted, then a more conditional approach."
    },
-   "view": "Still sees a case for a further hike, but the evidence since November fell short of a second straight move; sticky services inflation and firm activity worry him.",
+   "view": "Still sees a possible case for a further hike, but evidence since November did not justify a second straight move. Energy pass-through has not appeared yet; strong services inflation is what he is watching.",
    "shift": "Softer in practice: from hikes needed if energy stays high (Nov 25) to a vote to hold (Dec 17), with a further hike still possible.",
    "last": "2026-12-17",
-   "ev": "MPC minutes, December",
-   "basis": "reports",
+   "ev": "Pooled broadcast interview after the MPC decision",
+   "basis": "verbatim",
    "conf": "medium",
-   "asof": "2026-12-18"
+   "asof": "2026-12-19"
   },
   "BoE|Mann": {
    "votes": {
