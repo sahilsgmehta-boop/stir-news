@@ -21,7 +21,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-19T11:03:15Z",
@@ -157,7 +157,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-19T05:13:27Z",
@@ -178,7 +178,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-19T01:29:49Z",
@@ -294,7 +294,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-18T21:34:00Z",
@@ -900,17 +900,22 @@
 "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
 "src": "ECB press, speeches, interviews",
 "tier": "official",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "69c4640e8d55",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 0,
+"read": "Non-rate Governing Council decisions; no signal for the rate path.",
+"sum": "The ECB's December list of non-rate decisions covers collateral rules, the digital euro, payments and supervision, with nothing on interest rates, the balance sheet or minimum reserves.",
+"pts": [
+"Collateral eligibility will no longer be linked to firms' compliance with EU sustainability reporting rules.",
+"The Bank of Greece's revised in-house credit assessment system was accepted for collateral use from 1 January 2027.",
+"The Council approved a paper with proposals to simplify the macroprudential framework.",
+"A digital euro pilot is due to start in the second half of 2027."
+],
+"rr": "No implication for pricing of the next ECB meetings or the curve. The collateral changes are technical.",
+"ev": "Governing Council non-rate decisions, 18 December 2026",
+"basis": "verbatim",
 "drop": ""
 },
 {
@@ -1544,12 +1549,12 @@
 "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM2JMSmVXT3dOOFhHT24zaDFLeU9uT0dRNm1EVXBSMVE1MTljX296RFlrRzVoYmlMWEZpdnVkSEczekk3WWY4c1JLQUd2ZkRwc1h3Tm92cTl2b182OEhIYV9GRzRxdy1HcS03SEEwdUxscWgzM0lNakpBXzdhVl9tek5IN0RFN2dlZkRIRjYzNFVfRVUweF9Ea1NJal9GemRESW9OVDZBa1dmbmVtd1E5RDFPRlBBRnRnZDdSaU9MMzYwcTd0YVI2UHRlWW15WmVlR0gw?oc=5",
 "src": "VT Markets",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "bdc115f3f2b2",
-"score": null,
-"read": "",
+"score": 1,
+"read": "Easier financial conditions mildly support further hikes; watching the euro's effect on inflation gives no rate steer.",
 "sum": "",
 "pts": [],
 "rr": "",
