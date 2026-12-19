@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T21:37:00Z",
+ "built": "2026-12-19T21:40:35Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 61,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -103,11 +103,12 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 91,
-   "kept": 24,
+   "fetched": 93,
+   "kept": 23,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "ECB's Kazimir says more policy tightening may be needed",
     "ECB Hikes Rates as BoE Remains Firm",
@@ -116,8 +117,7 @@
     "Exclusive-ECB policymakers sparred over higher inflation projections, sources say",
     "Pablo Hern\u00e1ndez de Cos named next ECB president as inflation and banking reform come into focus",
     "ECB\u2019s Kazimir: More policy action may be required",
-    "Decision On Separation Of ECB\u2019s Monetary Policy And Supervisory Functions Published In OJ",
-    "Statements from the property sector on the ECB\u2019s interest rate decision"
+    "Decision On Separation Of ECB\u2019s Monetary Policy And Supervisory Functions Published In OJ"
    ]
   },
   {
@@ -139,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 54,
+   "fetched": 53,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -153,7 +153,7 @@
     "Bank of England held rates at 4% despite slowdown signs",
     "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
     "Bank of England's Soft Bias on Show says Citi",
-    "Bank of England likely to raise interest rates despite steadier inflation"
+    "ALEX BRUMMER: So much for ten-year plans... the Bank of England is proving notoriously short-termist"
    ]
   },
   {
