@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T09:37:00Z",
+ "built": "2026-12-19T09:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
+   "kept": 62,
    "added": 3,
    "error": "",
    "near_misses": [
@@ -82,7 +82,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
+   "kept": 56,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -125,8 +125,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
-   "kept": 21,
+   "fetched": 24,
+   "kept": 20,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -161,7 +161,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 30,
    "kept": 5,
    "added": 0,
    "error": "",
