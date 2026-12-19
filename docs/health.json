@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T02:52:00Z",
+ "built": "2026-12-19T03:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,22 +59,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 60,
-   "added": 2,
-   "error": "",
-   "near_misses": [
-    "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
-    "The Fed's payment system faces new AI hacking fears",
-    "The Fed's warnings about AI inflation are getting louder",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "The Fed\u2019s Dot Plot Muddles the Message on Inflation",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "Trump to decide Lisa Cook\u2019s fate after Fed governor skips White House hearing",
-    "Fed's preferred gauge of inflation climbs ahead of possible rate hike"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -93,8 +81,8 @@
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-    "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
     "Chicago Fed president warns AI spending is fueling persistent inflation",
+    "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
     "US economy faces \u2018a new kind of fragility\u2019 as cyber risks grow, Fed official warns"
    ]
   },
@@ -104,15 +92,15 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 24,
+   "kept": 25,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB's Kazimir says more policy tightening may be needed",
     "The European Council Appoints Pablo Hern\u00e1ndez de Cos President of the ECB",
     "Exclusive-ECB policymakers sparred over higher inflation projections, sources say",
-    "Lagarde defends ECB rate hike but warns of 'cloud of uncertainty'",
     "Lagarde comments at ECB press conference",
+    "Lagarde defends ECB rate hike but warns of 'cloud of uncertainty'",
     "Lagarde comments at ECB press conference",
     "ECB Hikes Rates as BoE Remains Firm",
     "Lagarde comments at ECB press conference",
@@ -125,8 +113,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
-   "kept": 19,
+   "fetched": 24,
+   "kept": 20,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -145,8 +133,8 @@
    "error": "",
    "near_misses": [
     "Bank of England\u2019s Next Move Hangs on Whether Inflation Hits Home",
-    "Why UBS still favours the pound after BoE\u2019s surprise decision",
     "Why the Bank of England\u2019s shock \u2018on hold\u2019 decision makes a lot of sense",
+    "Why UBS still favours the pound after BoE\u2019s surprise decision",
     "QUOTES-Bank of England policymakers set out views after December rates decision",
     "In surprise decision, Bank of England opts to keep interest rates on hold",
     "News | Bank of England holds interest rates at 4%",
@@ -162,7 +150,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 28,
-   "kept": 4,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
