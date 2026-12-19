@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-19T11:03:15Z",
+"bank": "Fed",
+"speaker": "Warsh",
+"hl": "Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster (Editorial)",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTGV3Q1BuajU5aU50QUxCZVBqeFRUWmpwM3YteHVTaHY5VVpSSV9ZMjgzaUs0R1l1Mk5BcnBTZTZUVGJEUkVSZHp5WHZQYVFzTk1oY19Gem9WUHlFMGhOSjFiQ1VFMEdocTZSUXpkemVlRkNYUVJLRVJ6MGtCQ1JPaWluRUtjOFBlREJENEg0SmFPcXZmZnFrdFBzSzUzZw?oc=5",
+"src": "Daily Camera",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "d3d47f5bd218",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-19T10:49:13Z",
 "bank": "Fed",
 "speaker": "Cook",
@@ -142,7 +163,8 @@
 "also": [
 "Reuters",
 "The Lufkin Daily News",
-"Columbus Ledger-Enquirer"
+"Columbus Ledger-Enquirer",
+"Kansas City Star"
 ],
 "desc": "",
 "id": "d941b982617a",
@@ -36118,81 +36140,6 @@
 ],
 "rr": "Removes fiscal stimulus as an extra hawkish driver, but leaves the Nov 3 bias toward a further hike intact; little change to BoC pricing. Only news paraphrases were available.",
 "ev": "",
-"basis": "reports",
-"drop": ""
-},
-{
-"t": "2026-11-04T11:01:34Z",
-"bank": "ECB",
-"speaker": "Lagarde",
-"hl": "ECB's Lagarde urges climate resilience drive after scorching summer",
-"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0tvR2hHNjQ3ZU03M1Ewd0o0WmRxdW9ILWFCZVJpendTempKTjVPZC0zUmgyd3htWDJfQUpWQVRUdW0tQjNuRVhydlZDelJXV19EWjd1aTRlQ29QSlV5THVwdmI2MEJsX3NDVmxSVk9haXl2Njhlc0xzcTBtaXUtNk02ZmdOWWw1eTVvd21fQXJlVF9tbTZzZzJTcGRydGJkYXc3bDQwQS1SWkkxT21R?oc=5",
-"src": "Euronext Markets: Real-time Stock Market Data | live",
-"tier": "comment",
-"tone": "neutral",
-"also": [
-"AOL.co.uk",
-"Reuters",
-"1470 & 100.3 WMBD"
-],
-"desc": "",
-"id": "a9609eb36bc9",
-"score": 0,
-"read": "Reports on Lagarde's climate-resilience blog; no rate signal.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-04T11:00:00Z",
-"bank": "ECB",
-"speaker": "Lagarde",
-"hl": "ECB’s Lagarde Says Hot Summer Should be a Warning for Europe",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXZISzlKczh4cUROY0txSWtiRzNDYTFfcTFWRnd4LVAtOXduQTBBazJTNUFEaldXM28tSXF0X2dWOEVLRTUzMWRRMDh4aVBtVE9KQllkblNIbDN3UDI2Zm1EUWlTa21ZdWFycGtuX1kxc2R4Nmc3dkZ6Z0N1ZERiUHE0a01HVWtjc2NaYUE1Zy1GRVg4SWNiQlFLeHFXZjlzYlJ0MndhOFVxaXdGWE9mSw?oc=5",
-"src": "Bloomberg.com",
-"tier": "comment",
-"tone": "neutral",
-"also": [
-"Zprávy Kurzy.cz",
-"Briefs Finance",
-"Business Post"
-],
-"desc": "",
-"id": "6c66bb8214d2",
-"score": 0,
-"read": "Reports on Lagarde's climate-resilience blog; no rate signal.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-04T11:00:00Z",
-"bank": "ECB",
-"speaker": "Lagarde",
-"hl": "Christine Lagarde: A warning from Europe's hot summer",
-"url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261104~78299c3eaf.en.html",
-"src": "ECB blog",
-"tier": "official",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "d1f7019e768d",
-"score": 0,
-"read": "Climate-resilience blog after the hot summer; no steer on rates.",
-"sum": "Lagarde used an ECB blog to argue Europe's scorching summer should be a warning, urging a drive to build climate resilience.",
-"pts": [
-"Framed the hot summer as a warning for Europe.",
-"Urged a push to strengthen Europe's resilience to climate shocks.",
-"No comment on the December decision or the path of rates was reported."
-],
-"rr": "No bearing on pricing of the December hike or later meetings; a structural climate message from an outgoing president. Only news paraphrases were available.",
-"ev": "ECB blog",
 "basis": "reports",
 "drop": ""
 }
