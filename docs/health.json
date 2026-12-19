@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T08:22:00Z",
+ "built": "2026-12-19T08:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,22 +59,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 63,
-   "added": 3,
-   "error": "",
-   "near_misses": [
-    "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "The Fed's payment system faces new AI hacking fears",
-    "The Fed's warnings about AI inflation are getting louder",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "The Fed\u2019s Dot Plot Muddles the Message on Inflation",
-    "Unexpected Outcomes, Five Years After the Fed\u2019s \"Trillion-Dollar Helicopter\" Cash Drop",
-    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
-    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-    "Trump to decide Lisa Cook\u2019s fate after Fed governor skips White House hearing"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -82,7 +70,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
+   "kept": 56,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -125,8 +113,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
-   "kept": 20,
+   "fetched": 23,
+   "kept": 19,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -161,9 +149,9 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
-   "kept": 4,
-   "added": 0,
+   "fetched": 29,
+   "kept": 5,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
