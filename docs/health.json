@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T12:52:01Z",
+ "built": "2026-12-20T13:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
+   "kept": 58,
    "added": 3,
    "error": "",
    "near_misses": [
@@ -103,8 +103,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
-   "kept": 7,
+   "fetched": 47,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -125,12 +125,13 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
-   "kept": 7,
+   "fetched": 30,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
+    "Will the ECB Raise Interest Rates Again in 2027?",
     "The European Council Appoints Pablo Hern\u00e1ndez de Cos President of the ECB",
     "Euro eyes eighth straight weekly loss as hawkish Fed contrasts with cautious ECB",
     "ECB rates are still 'very moderate' after hikes, says official | Gulf Times",
@@ -138,8 +139,7 @@
     "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
     "Euro keeps its gain from the ECB rate rise for a single day",
     "Euro on course for eighth consecutive weekly decline as Fed\u2019s hawkish stance diverges from ECB\u2019s caution",
-    "Why did the euro\u2019s gains from the ECB rate rise last just a single day?",
-    "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25"
+    "Bank of Japan joins ECB in raising rates as BoE stands pat"
    ]
   },
   {
@@ -148,7 +148,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 53,
-   "kept": 2,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -157,11 +157,11 @@
     "Bank of England defies market predictions and holds interest rates | The Independent - newspaper",
     "British Pound recovers its entire BoE drop after a surprise 5-4 vote to hold",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2790) 1.2970 Upside Target on BoE 5-4 Hold and UK Retail Sales Beat",
+    "Bank of England surprises with a hold as ECB signals rate hikes may be over",
     "Bank of England raises interest rates to 4% with hints of more to come",
     "\u2018Close decision\u2019 for BoE as interest rates remain unchanged",
     "Bank of England Holds Interest Rates at 4% as Trump Expresses Disappointment With Fed Chair Kevin Warsh",
-    "Bank of England Holds Rate at 4%; ING Sees One More Hike - News and Statistics",
-    "Pound Moved Twice as Far as Usual on Bank of England Decision Days"
+    "Bank of England Holds Rate at 4%; ING Sees One More Hike - News and Statistics"
    ]
   },
   {
@@ -177,8 +177,8 @@
     "Bank of Canada governor warns payment systems could go down for days amid rising cyber threats",
     "Bank of Canada governor advises keeping cash due to AI cyberattacks \u2014 Fortune",
     "Tiff Macklem\u2019s payment system outage warning puts Canadians on alert over AI cyberattacks",
-    "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
     "What would it take for the Bank of Canada to cut rates again?",
+    "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
     "When will the Bank of Canada return to cutting interest rates? An economic study outlines the features of the next phase",
     "Bank of Canada Governor Urges Cash as Cyber Outages Threaten Payments",
     "Macklem payment system outage warning: why Canadians are being told to keep cash at home",
@@ -191,13 +191,11 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": [
-    "Continuity at the top of the SNB, change on the Bank Council"
-   ]
+   "near_misses": []
   },
   {
    "id": "ft_cb",
@@ -325,7 +323,7 @@
    "ok": true,
    "fetched": 10,
    "kept": 7,
-   "added": 5,
+   "added": 6,
    "error": ""
   },
   {
