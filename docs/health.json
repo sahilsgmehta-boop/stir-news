@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T18:22:00Z",
+ "built": "2026-12-20T18:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,12 +58,13 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 71,
-   "kept": 42,
+   "fetched": 72,
+   "kept": 41,
    "added": 4,
    "error": "",
    "near_misses": [
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
+    "Vanguard challenges Fed\u2019s approach to fighting inflation",
     "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
@@ -71,8 +72,7 @@
     "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
     "Will the Fed raise interest rates this year? Divided economists weigh in",
     "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
-    "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
-    "Fed Chair says US economy sees uneven recovery"
+    "November PCE Preview: The Fed\u2019s Inflation Gauge Gets Its Next Test"
    ]
   },
   {
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 46,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -146,21 +146,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 43,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
+    "Nigel Farage accused Bank of England of turning its back on crypto",
     "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
     "Bank of England surprises with a hold as ECB signals rate hikes may be over",
     "Bank of England defies market predictions and holds interest rates | The Independent - newspaper",
     "Pound Drops as BOE Rate Hopes Fade",
     "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?",
     "HAMISH MCRAE: Why I fear our politicians and the Bank of England have lost control of inflation",
-    "Bank of England Holds Rate at 4%; ING Sees One More Hike - News and Statistics",
-    "The Bank of England held its key rate at 4.0% i...",
-    "Three Central Banks Raise Rates as Bank of England Holds at 4%"
+    "Three Central Banks Raise Rates as Bank of England Holds at 4%",
+    "Bank of England warns of growing financial risks"
    ]
   },
   {
