@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T16:07:00Z",
+ "built": "2026-12-20T16:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,8 +58,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 90,
-   "kept": 54,
+   "fetched": 85,
+   "kept": 51,
    "added": 4,
    "error": "",
    "near_misses": [
@@ -80,17 +80,29 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 52,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Top Federal Reserve official warns of threat to financial stability from AI boom",
+    "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
+    "Chicago Fed president warns AI spending is fueling persistent inflation",
+    "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
+    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+    "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
+    "Fed officials united on inflation fight, but keeping rate view cards close",
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
+    "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
+    "Most of the Fed speak this week pointed to higher rates, says Steve Liesman"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 47,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -101,10 +113,10 @@
     "Hern\u00e1ndez de Cos to Take Over ECB Amid Economic Tensions Over Inflation, Debt and Global Crisis",
     "Decision On Separation Of ECB\u2019s Monetary Policy And Supervisory Functions Published In OJ",
     "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
-    "How Much Does the ECB's Third 2026 Hike to 2.75% Matter Given a 3.1% Inflation Outlook for 2027?",
     "ECB\u2019s Demarco: No Scenario Examined Saw Inflation Returning to Target in Timely Manner Without Rate Hike",
     "ECB set to close tumultuous year with third rate hike",
-    "Incoming ECB chief stresses need for sound fiscal policies"
+    "Incoming ECB chief stresses need for sound fiscal policies",
+    "Birds on beautiful bills: ECB reveals new euro look"
    ]
   },
   {
@@ -299,7 +311,7 @@
    "ok": true,
    "fetched": 10,
    "kept": 5,
-   "added": 3,
+   "added": 4,
    "error": ""
   },
   {

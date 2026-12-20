@@ -33,7 +33,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"TheDailyNewsOnline.com"
+"TheDailyNewsOnline.com",
+"Reporter-Herald"
 ],
 "desc": "",
 "id": "d3d47f5bd218",
@@ -170,7 +171,8 @@
 "tone": "hawk",
 "also": [
 "Investing.com",
-"www.tmgm.com"
+"www.tmgm.com",
+"StreetInsider"
 ],
 "desc": "",
 "id": "f60d26e1874c",
@@ -35146,33 +35148,6 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-05T16:10:00Z",
-"bank": "ECB",
-"speaker": "Lagarde",
-"hl": "ECB's Lagarde: Situation difficult amid energy shock",
-"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXBFVXNNbEI0aHlvclRlS2ZQVThQaHE3cm13bEZMVVdvNjYtZGZDcWVDRWtqbVRUUXNQQldVQldxM29Cak1IRklUajBlZ0xyWm45cFVrM1pqSmxucmhvd1NzWk0zZDZJVUZ4eVJWdWg3UlljSjE1SDhyX3RsREM3TGRqdlUxTlBuQzNoc3pCclp6Z3cyRjdkdm5tV3pudw?oc=5",
-"src": "Breakingthenews.net",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "b2a38cdd663b",
-"score": 2,
-"read": "Calls the energy-shock situation difficult; descriptive, no fresh steer on December.",
-"sum": "Lagarde said the ECB will know in December whether to raise rates and is watching indicators, while warning energy-driven inflation risks persist.",
-"pts": [
-"Said the ECB is looking at indicators to judge whether a December hike is needed.",
-"Said \"in December we'll know whether to raise rates\".",
-"Called the situation difficult amid the energy shock.",
-"Warned inflation risks persist as energy and AI trends diverge.",
-"Said assessing the medium-term effect of tariffs will take time."
-],
-"rr": "Keeps a December hike live without pre-committing, broadly in line with the heavy pricing for a move; no signal on the path beyond December. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
 "drop": ""
 }
 ]
