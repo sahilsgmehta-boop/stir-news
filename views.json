@@ -993,7 +993,7 @@
    "next": {
     "call": "open",
     "how": "said",
-    "note": "Dec 18: the ECB can act in the coming months if necessary; no set path.",
+    "note": "Dec 18: no set path; the ECB can act in the coming months if necessary. He did not name February.",
     "quote": "there is no predetermined path",
     "qsrc": "headline (Newsquawk), Dec 18"
    },
@@ -1003,16 +1003,16 @@
    },
    "path": {
     "total": "",
-    "by": "",
-    "note": "Dec 18: sees room for another rate move at some point in 2027, and will hike further if necessary; size and timing not given."
+    "by": "2027",
+    "note": "Dec 18: if the ECB's forecasts hold, another hike will probably be needed at some point in 2027; size and meeting not given."
    },
-   "view": "Sees another hike in 2027 as possible, and says the December move leaves the ECB able to act if needed.",
-   "shift": "Less firm: from calling a further hike necessary (Dec 2) to one being possible in 2027, after the Dec 17 hike (Dec 18).",
+   "view": "Thinks another hike will probably be needed in 2027 if the forecasts hold, depending on energy prices and how far they spread. Sees some second-round effects, but not widespread.",
+   "shift": "Less firm: from calling a further hike necessary (Dec 2) to one probably needed in 2027 if forecasts hold, after the Dec 17 hike (Dec 18).",
    "last": "2026-12-18",
    "ev": "Press conference (reported by Reuters)",
    "basis": "reports",
    "conf": "high",
-   "asof": "2026-12-18"
+   "asof": "2026-12-20"
   },
   "ECB|Zigman": {
    "votes": {
