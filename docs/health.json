@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T14:37:00Z",
+ "built": "2026-12-20T14:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,20 +60,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 59,
+   "kept": 60,
    "added": 4,
    "error": "",
    "near_misses": [
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
+    "NY Fed president says rates likely must rise higher to keep economy balanced",
     "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
     "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
     "The Fed's payment system faces new AI hacking fears",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
-    "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
-    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-    "Trump to decide Lisa Cook\u2019s fate after Fed governor skips White House hearing"
+    "Will the Fed raise interest rates this year? Divided economists weigh in",
+    "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security"
    ]
   },
   {
@@ -81,10 +81,22 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 100,
+   "kept": 54,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Top Federal Reserve official warns of threat to financial stability from AI boom",
+    "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
+    "Chicago Fed president warns AI spending is fueling persistent inflation",
+    "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
+    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+    "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
+    "Fed officials united on inflation fight, but keeping rate view cards close",
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
+    "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
+    "Most of the Fed speak this week pointed to higher rates, says Steve Liesman"
+   ]
   },
   {
    "id": "gn_ecb",
@@ -113,8 +125,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
-   "kept": 4,
+   "fetched": 24,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -135,13 +147,13 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
+   "fetched": 54,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
-    "Wall Street brokerages shift BoE rate hike bets to February",
+    "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
     "Banks Warn Pound Faces Tough 2027 After BOE Hold",
     "Bank of England defies market predictions and holds interest rates | The Independent - newspaper",
     "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?",
