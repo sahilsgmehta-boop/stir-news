@@ -1194,7 +1194,8 @@
 "Lexington Herald Leader",
 "The Daily News | Texas' Oldest Newspaper",
 "Investing.com India",
-"Investing.com South Africa"
+"Investing.com South Africa",
+"Investing.com Nigeria"
 ],
 "desc": "",
 "id": "cd9185119114",
@@ -35694,53 +35695,6 @@
 ],
 "rr": "Ties the next hike to the war rather than pre-setting it; supports some pricing of a further move but argues higher yields should not be read as hike pricing. Only news paraphrases were available.",
 "ev": "Remarks after the November MPC decision",
-"basis": "reports",
-"drop": ""
-},
-{
-"t": "2026-11-05T12:00:24Z",
-"bank": "BoE",
-"speaker": "",
-"hl": "Bank of England raises the Bank Rate to 4.00% as expected in a 9-0 vote",
-"url": "https://investinglive.com/central-banks/bank-of-england-raises-the-bank-rate-to-4-00-as-expected-in-a-9-0-vote/",
-"src": "investingLive central banks",
-"tier": "comment",
-"tone": "hawk",
-"also": [],
-"desc": "Bank Rate at 4.00% as widely expected Prior was 3.75% Vote split 9-0 vs 7-2 expected One member voted to increase Bank Rate by 0.5 percentage points, to 4.25% UK CPI inflation increased to 3.5% in September. It is now expected to rise to around 5% by the middle of next year While the direct effects of higher energy prices are clear, and will continue to feed into firm and household energy bills, there remains limited evidence of knock-on effects on other prices and wages Activity data in recent months have generally been stronger than expected, adding to the case for modestly tighter monetary ",
-"id": "e9376bba4baa",
-"score": 5,
-"read": "9-0 hike to 4% with a 50bp dissent beats the expected 7-2 split; hawkish.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-05T12:00:00Z",
-"bank": "BoE",
-"speaker": "",
-"hl": "Bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
-"url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
-"src": "Bank of England news",
-"tier": "official",
-"tone": "hawk",
-"also": [],
-"desc": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
-"id": "26d3012260db",
-"score": 5,
-"read": "Unanimous hike to 4% with one vote for 50bp, more hawkish than the expected 7-2 split.",
-"sum": "The MPC raised Bank Rate 25bp to 4% in a 9-0 vote, with one member backing 50bp, and sees CPI rising to around 5% by the middle of next year.",
-"pts": [
-"Bank Rate raised to 4.00% from 3.75%.",
-"Vote was 9-0 against an expected 7-2; one member voted for 0.5pp to 4.25%.",
-"CPI rose to 3.5% in September and is expected to reach around 5% by mid-next year.",
-"Said direct effects of higher energy prices will keep feeding into household and firm energy bills."
-],
-"rr": "More hawkish than expected given the unanimous vote and a 50bp dissent; supports pricing of a further hike if the energy shock persists. Only news paraphrases were available.",
-"ev": "MPC decision and minutes",
 "basis": "reports",
 "drop": ""
 }
