@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T14:11:02Z",
+ "built": "2026-12-20T14:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,7 +61,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 59,
-   "added": 3,
+   "added": 4,
    "error": "",
    "near_misses": [
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
@@ -81,29 +81,17 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 54,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Top Federal Reserve official warns of threat to financial stability from AI boom",
-    "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
-    "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
-    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-    "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
-    "Most of the Fed speak this week pointed to higher rates, says Steve Liesman"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 49,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -147,22 +135,10 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 54,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
-    "Wall Street brokerages shift BoE rate hike bets to February",
-    "Banks Warn Pound Faces Tough 2027 After BOE Hold",
-    "Bank of England defies market predictions and holds interest rates | The Independent - newspaper",
-    "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?",
-    "Bank of England surprises with a hold as ECB signals rate hikes may be over",
-    "GBP/USD Price Forecast \u2014 GBPUSD (1.2790) 1.2970 Upside Target on BoE 5-4 Hold and UK Retail Sales Beat",
-    "Bank of England raises interest rates to 4% with hints of more to come",
-    "\u2018Close decision\u2019 for BoE as interest rates remain unchanged",
-    "Bank of England Holds Interest Rates at 4% as Trump Expresses Disappointment With Fed Chair Kevin Warsh"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
