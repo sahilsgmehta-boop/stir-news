@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T06:22:01Z",
+ "built": "2026-12-20T06:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,20 +60,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 59,
    "added": 3,
    "error": "",
    "near_misses": [
     "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
+    "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
     "The Fed's warnings about AI inflation are getting louder",
     "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
     "The Fed's payment system faces new AI hacking fears",
     "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
     "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "November PCE Preview: The Fed\u2019s Inflation Gauge Gets Its Next Test",
-    "The Fed\u2019s Dot Plot Muddles the Message on Inflation"
+    "November PCE Preview: The Fed\u2019s Inflation Gauge Gets Its Next Test"
    ]
   },
   {
@@ -95,7 +95,7 @@
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
     "Fed officials united on inflation fight, but keeping rate view cards close",
-    "Top Fed official sees more tightening in 2027"
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
    ]
   },
   {
@@ -103,8 +103,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 78,
-   "kept": 21,
+   "fetched": 74,
+   "kept": 19,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -139,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 37,
    "kept": 4,
    "added": 0,
    "error": "",
