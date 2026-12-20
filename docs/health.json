@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T22:37:01Z",
+ "built": "2026-12-20T22:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,14 +56,14 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 57,
-   "kept": 30,
+   "fetched": 56,
+   "kept": 29,
    "added": 4,
    "error": "",
    "near_misses": [
     "US: Fed Chair Press Conference",
-    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "Vanguard challenges Fed\u2019s approach to fighting inflation",
+    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 48,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 13,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -134,7 +134,6 @@
     "Why the ECB Is Raising Interest Rates",
     "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
     "Bank of Japan joins ECB in raising rates as BoE stands pat",
-    "Euro gives up ECB rate rise gains after just one day",
     "Goldman Sachs Raises US Recession Odds to 20% as Fed and AI Risks Grow"
    ]
   },
@@ -143,8 +142,8 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 1,
+   "fetched": 43,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -166,7 +165,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 26,
-   "kept": 4,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
