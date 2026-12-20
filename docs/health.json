@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T12:22:01Z",
+ "built": "2026-12-20T12:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
+   "kept": 57,
    "added": 3,
    "error": "",
    "near_misses": [
@@ -82,20 +82,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 55,
+   "kept": 53,
    "added": 0,
    "error": "",
    "near_misses": [
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
     "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
     "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
     "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
+    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+    "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019"
+    "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
+    "Fed officials united on inflation fight, but keeping rate view cards close"
    ]
   },
   {
@@ -103,8 +103,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
-   "kept": 10,
+   "fetched": 46,
+   "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -113,11 +113,11 @@
     "Exclusive-ECB policymakers sparred over higher inflation projections, sources say",
     "The European Council Appoints Pablo Hern\u00e1ndez de Cos President of the ECB",
     "ECB Raises Key Interest Rate",
-    "European Central Bank Raises Rates To 2.75%",
-    "Cristian Mungiu and Christine Lagarde Honoured at the 2026 Aspen Leadership Awards Gala",
     "Hern\u00e1ndez de Cos to Take Over ECB Amid Economic Tensions Over Inflation, Debt and Global Crisis",
     "Decision On Separation Of ECB\u2019s Monetary Policy And Supervisory Functions Published In OJ",
-    "ECB\u2019s Demarco: No Scenario Examined Saw Inflation Returning to Target in Timely Manner Without Rate Hike"
+    "ECB\u2019s Demarco: No Scenario Examined Saw Inflation Returning to Target in Timely Manner Without Rate Hike",
+    "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
+    "How Much Does the ECB's Third 2026 Hike to 2.75% Matter Given a 3.1% Inflation Outlook for 2027?"
    ]
   },
   {
@@ -125,21 +125,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
-   "kept": 8,
+   "fetched": 34,
+   "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "The European Council Appoints Pablo Hern\u00e1ndez de Cos President of the ECB",
-    "ECB projections indicate soft landing for inflation, says Wunsch",
     "Euro eyes eighth straight weekly loss as hawkish Fed contrasts with cautious ECB",
     "ECB rates are still 'very moderate' after hikes, says official | Gulf Times",
     "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
-    "European Council Appoints Hern\u00e1ndez de Cos to Lead ECB",
     "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
     "Euro keeps its gain from the ECB rate rise for a single day",
-    "Euro on course for eighth consecutive weekly decline as Fed\u2019s hawkish stance diverges from ECB\u2019s caution"
+    "Euro on course for eighth consecutive weekly decline as Fed\u2019s hawkish stance diverges from ECB\u2019s caution",
+    "Why did the euro\u2019s gains from the ECB rate rise last just a single day?",
+    "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25"
    ]
   },
   {
@@ -152,7 +152,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Wall Street brokerages shift BoE rate hike bets to February",
+    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "Banks Warn Pound Faces Tough 2027 After BOE Hold",
     "Bank of England defies market predictions and holds interest rates | The Independent - newspaper",
     "British Pound recovers its entire BoE drop after a surprise 5-4 vote to hold",
@@ -161,7 +161,7 @@
     "\u2018Close decision\u2019 for BoE as interest rates remain unchanged",
     "Bank of England Holds Interest Rates at 4% as Trump Expresses Disappointment With Fed Chair Kevin Warsh",
     "Bank of England Holds Rate at 4%; ING Sees One More Hike - News and Statistics",
-    "Citi expects two Bank of England rate rises"
+    "Pound Moved Twice as Far as Usual on Bank of England Decision Days"
    ]
   },
   {
@@ -169,7 +169,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -177,8 +177,8 @@
     "Bank of Canada governor warns payment systems could go down for days amid rising cyber threats",
     "Bank of Canada governor advises keeping cash due to AI cyberattacks \u2014 Fortune",
     "Tiff Macklem\u2019s payment system outage warning puts Canadians on alert over AI cyberattacks",
-    "What would it take for the Bank of Canada to cut rates again?",
     "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
+    "What would it take for the Bank of Canada to cut rates again?",
     "When will the Bank of Canada return to cutting interest rates? An economic study outlines the features of the next phase",
     "Bank of Canada Governor Urges Cash as Cyber Outages Threaten Payments",
     "Macklem payment system outage warning: why Canadians are being told to keep cash at home",
