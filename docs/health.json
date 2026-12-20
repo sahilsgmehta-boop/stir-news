@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T09:37:00Z",
+ "built": "2026-12-20T09:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
+   "kept": 56,
    "added": 3,
    "error": "",
    "near_misses": [
@@ -72,8 +72,8 @@
     "The Fed's payment system faces new AI hacking fears",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "The Fed\u2019s Dot Plot Muddles the Message on Inflation",
-    "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
-    "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year"
+    "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
+    "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security"
    ]
   },
   {
@@ -103,8 +103,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 60,
-   "kept": 14,
+   "fetched": 58,
+   "kept": 15,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -125,7 +125,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -152,8 +152,6 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "In surprise decision, Bank of England opts to keep interest rates on hold",
-    "Bank of England held rates at 4% despite slowdown signs",
     "ALEX BRUMMER: So much for ten-year plans... the Bank of England is proving notoriously short-termist",
     "Bank of England's Soft Bias on Show says Citi",
     "Capitalise Warns UK SMEs: Bank of England Rate Hold Masks Ongoing Margin Squeeze",
@@ -161,7 +159,9 @@
     "\u2018Close decision\u2019 for BoE as interest rates remain unchanged",
     "Bank of England Holds Interest Rates at 4% as Trump Expresses Disappointment With Fed Chair Kevin Warsh",
     "Bank of England Holds Rate at 4%; ING Sees One More Hike - News and Statistics",
-    "Bank of England policymaker explains five reasons for backing 50bps rate rise"
+    "Bank of England policymaker explains five reasons for backing 50bps rate rise",
+    "Pound Moved Twice as Far as Usual on Bank of England Decision Days",
+    "Three Central Banks Raise Rates as Bank of England Holds at 4%"
    ]
   },
   {
@@ -169,7 +169,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 6,
    "added": 0,
    "error": "",
