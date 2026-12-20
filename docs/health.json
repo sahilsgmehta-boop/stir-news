@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T15:07:01Z",
+ "built": "2026-12-20T15:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,8 +60,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
-   "added": 5,
+   "kept": 59,
+   "added": 4,
    "error": "",
    "near_misses": [
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
@@ -82,7 +82,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 53,
+   "kept": 54,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 48,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -169,7 +169,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -178,7 +178,6 @@
     "Bank of Canada governor advises keeping cash due to AI cyberattacks \u2014 Fortune",
     "Tiff Macklem\u2019s payment system outage warning puts Canadians on alert over AI cyberattacks",
     "What would it take for the Bank of Canada to cut rates again?",
-    "Why the Bank of Canada changed its preferred measures of core inflation and what it means for Canadians",
     "When will the Bank of Canada return to cutting interest rates? An economic study outlines the features of the next phase",
     "Bank of Canada Governor Urges Cash as Cyber Outages Threaten Payments",
     "Macklem payment system outage warning: why Canadians are being told to keep cash at home",
