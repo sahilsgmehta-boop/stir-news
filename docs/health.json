@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T21:07:01Z",
+ "built": "2026-12-20T21:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 64,
-   "kept": 35,
+   "kept": 36,
    "added": 4,
    "error": "",
    "near_misses": [
@@ -93,8 +93,8 @@
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
-    "Most of the Fed speak this week pointed to higher rates, says Steve Liesman",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Most of the Fed speak this week pointed to higher rates, says Steve Liesman"
    ]
   },
   {
@@ -102,13 +102,12 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 47,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
-    "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Hern\u00e1ndez de Cos to Take Over ECB Amid Economic Tensions Over Inflation, Debt and Global Crisis",
     "Decision On Separation Of ECB\u2019s Monetary Policy And Supervisory Functions Published In OJ",
@@ -116,6 +115,7 @@
     "ECB\u2019s Demarco: No Scenario Examined Saw Inflation Returning to Target in Timely Manner Without Rate Hike",
     "ECB lifts deposit rate to 2.75%, says outlook uncertain",
     "ECB set to close tumultuous year with third rate hike",
+    "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
     "Incoming ECB chief stresses need for sound fiscal policies"
    ]
   },
@@ -130,8 +130,8 @@
    "error": "",
    "near_misses": [
     "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
-    "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "Will the ECB Raise Interest Rates Again in 2027?",
+    "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
     "Why the ECB Is Raising Interest Rates",
     "Euro keeps its gain from the ECB rate rise for a single day",
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 43,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -168,15 +168,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
-   "kept": 6,
+   "fetched": 30,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of Canada governor warns payment systems could go down for days amid rising cyber threats",
     "Bank of Canada governor advises keeping cash due to AI cyberattacks \u2014 Fortune",
     "Tiff Macklem\u2019s payment system outage warning puts Canadians on alert over AI cyberattacks",
-    "What would it take for the Bank of Canada to cut rates again?",
     "When will the Bank of Canada return to cutting interest rates? An economic study outlines the features of the next phase",
     "Bank of Canada Governor Urges Cash as Cyber Outages Threaten Payments",
     "Macklem payment system outage warning: why Canadians are being told to keep cash at home",
