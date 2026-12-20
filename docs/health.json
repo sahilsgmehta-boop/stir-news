@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T11:07:00Z",
+ "built": "2026-12-20T11:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,11 +60,10 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
+   "kept": 56,
    "added": 3,
    "error": "",
    "near_misses": [
-    "The Fed\u2019s New Headache: Cooling a Boom Without Triggering a Bust",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
     "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
@@ -73,7 +72,8 @@
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
     "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
-    "Fed holds interest rates steady as inflation hits 3-year high"
+    "Fed holds interest rates steady as inflation hits 3-year high",
+    "November PCE Preview: The Fed\u2019s Inflation Gauge Gets Its Next Test"
    ]
   },
   {
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 49,
    "kept": 13,
    "added": 0,
    "error": "",
@@ -125,21 +125,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 44,
    "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "ECB policymakers put further rate hike on the table",
+    "Euro keeps its gain from the ECB rate rise for a single day",
     "ECB rates are still 'very moderate' after hikes, says official | Gulf Times",
-    "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
     "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
+    "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
+    "Euro set for eighth consecutive weekly loss as Fed\u2019s hawkish stance contrasts with ECB caution",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "The European Council Appoints Pablo Hern\u00e1ndez de Cos President of the ECB",
-    "Euro eyes eighth straight weekly loss as hawkish Fed contrasts with cautious ECB",
-    "Euro keeps its gain from the ECB rate rise for a single day",
-    "European Council Appoints Hern\u00e1ndez de Cos to Lead ECB"
+    "Euro eyes eighth straight weekly loss as hawkish Fed contrasts with cautious ECB"
    ]
   },
   {
@@ -147,21 +147,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 2,
+   "fetched": 50,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
-    "ALEX BRUMMER: So much for ten-year plans... the Bank of England is proving notoriously short-termist",
+    "Wall Street brokerages shift BoE rate hike bets to February",
+    "Banks Warn Pound Faces Tough 2027 After BOE Hold",
     "British Pound recovers its entire BoE drop after a surprise 5-4 vote to hold",
     "Capitalise Warns UK SMEs: Bank of England Rate Hold Masks Ongoing Margin Squeeze",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2790) 1.2970 Upside Target on BoE 5-4 Hold and UK Retail Sales Beat",
     "Bank of England raises interest rates to 4% with hints of more to come",
+    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "\u2018Close decision\u2019 for BoE as interest rates remain unchanged",
     "Bank of England Holds Interest Rates at 4% as Trump Expresses Disappointment With Fed Chair Kevin Warsh",
-    "Bank of England Holds Rate at 4%; ING Sees One More Hike - News and Statistics",
-    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
-    "Citi expects two Bank of England rate rises"
+    "Bank of England Holds Rate at 4%; ING Sees One More Hike - News and Statistics"
    ]
   },
   {
@@ -169,7 +169,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 38,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -183,7 +183,7 @@
     "When will the Bank of Canada return to cutting interest rates? An economic study outlines the features of the next phase",
     "Bank of Canada Governor Urges Cash as Cyber Outages Threaten Payments",
     "Macklem payment system outage warning: why Canadians are being told to keep cash at home",
-    "Macklem Advises Canadians to Keep Payment Options Ready for Disruptions"
+    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand for Potential Cyber Outages"
    ]
   },
   {
