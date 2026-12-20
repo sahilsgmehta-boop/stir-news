@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T14:22:00Z",
+ "built": "2026-12-20T14:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -91,7 +91,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 48,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -99,13 +99,13 @@
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Exclusive-ECB policymakers sparred over higher inflation projections, sources say",
-    "The European Council Appoints Pablo Hern\u00e1ndez de Cos President of the ECB",
-    "Birds on beautiful bills: ECB reveals new euro look",
-    "Hern\u00e1ndez de Cos to Take Over ECB Amid Economic Tensions Over Inflation, Debt and Global Crisis",
     "Decision On Separation Of ECB\u2019s Monetary Policy And Supervisory Functions Published In OJ",
-    "ECB set to close tumultuous year with third rate hike",
+    "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
+    "How Much Does the ECB's Third 2026 Hike to 2.75% Matter Given a 3.1% Inflation Outlook for 2027?",
     "ECB\u2019s Demarco: No Scenario Examined Saw Inflation Returning to Target in Timely Manner Without Rate Hike",
-    "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition"
+    "Euro on course for eighth consecutive weekly decline as Fed\u2019s hawkish stance diverges from ECB\u2019s caution",
+    "ECB set to close tumultuous year with third rate hike",
+    "Incoming ECB chief stresses need for sound fiscal policies"
    ]
   },
   {
@@ -113,21 +113,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 25,
    "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "Will the ECB Raise Interest Rates Again in 2027?",
-    "The European Council Appoints Pablo Hern\u00e1ndez de Cos President of the ECB",
     "Euro eyes eighth straight weekly loss as hawkish Fed contrasts with cautious ECB",
     "ECB rates are still 'very moderate' after hikes, says official | Gulf Times",
     "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
     "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
     "Euro keeps its gain from the ECB rate rise for a single day",
     "Euro on course for eighth consecutive weekly decline as Fed\u2019s hawkish stance diverges from ECB\u2019s caution",
-    "Bank of Japan joins ECB in raising rates as BoE stands pat"
+    "Bank of Japan joins ECB in raising rates as BoE stands pat",
+    "Goldman Sachs Raises US Recession Odds to 20% as Fed and AI Risks Grow"
    ]
   },
   {
@@ -135,17 +135,29 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 53,
+   "kept": 1,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
+    "Wall Street brokerages shift BoE rate hike bets to February",
+    "Banks Warn Pound Faces Tough 2027 After BOE Hold",
+    "Bank of England defies market predictions and holds interest rates | The Independent - newspaper",
+    "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?",
+    "Bank of England surprises with a hold as ECB signals rate hikes may be over",
+    "GBP/USD Price Forecast \u2014 GBPUSD (1.2790) 1.2970 Upside Target on BoE 5-4 Hold and UK Retail Sales Beat",
+    "Bank of England raises interest rates to 4% with hints of more to come",
+    "\u2018Close decision\u2019 for BoE as interest rates remain unchanged",
+    "Bank of England Holds Interest Rates at 4% as Trump Expresses Disappointment With Fed Chair Kevin Warsh"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "kept": 6,
    "added": 0,
    "error": "",
