@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T21:52:00Z",
+ "built": "2026-12-20T22:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -20,9 +20,7 @@
    "kept": 1,
    "added": 0,
    "error": "",
-   "near_misses": [
-    "investingLive European news wrap: BoJ Ueda disappoints hawks, ECB policymakers keep 2027 hike on the table"
-   ]
+   "near_misses": []
   },
   {
    "id": "cnbc",
@@ -59,10 +57,11 @@
    "kind": "news",
    "ok": true,
    "fetched": 60,
-   "kept": 32,
+   "kept": 31,
    "added": 4,
    "error": "",
    "near_misses": [
+    "US: Fed Chair Press Conference",
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "Vanguard challenges Fed\u2019s approach to fighting inflation",
     "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
@@ -71,8 +70,7 @@
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
     "Will the Fed raise interest rates this year? Divided economists weigh in",
     "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
-    "November PCE Preview: The Fed\u2019s Inflation Gauge Gets Its Next Test",
-    "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year"
+    "November PCE Preview: The Fed\u2019s Inflation Gauge Gets Its Next Test"
    ]
   },
   {
@@ -146,7 +144,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 45,
    "kept": 1,
    "added": 0,
    "error": "",
