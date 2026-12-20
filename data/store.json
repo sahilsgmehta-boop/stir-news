@@ -167,15 +167,15 @@
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd2hPaVE4SHo1Vm5UMXJ0WDE3amlKMmd4OE9GVk9ZSFoyT09IRmUzemkzZVFUUzlzVU9xR0puYVFuTEh1b1BzVGpDTUVReVRsVWhRUUpkbGFPaURJNW9RNWo3NFpRdEVleUNkQ080UEtVWHQ4SkEtNkNJQjFDZlVEaGNSaThUbTN0YUR4VkROSjJPZjJ2cmhKNjhDTzI5LXNwMUJtbTA1RHNCN0RSdWNtMUtiWdIBswFBVV95cUxNd2hPaVE4SHo1Vm5UMXJ0WDE3amlKMmd4OE9GVk9ZSFoyT09IRmUzemkzZVFUUzlzVU9xR0puYVFuTEh1b1BzVGpDTUVReVRsVWhRUUpkbGFPaURJNW9RNWo3NFpRdEVleUNkQ080UEtVWHQ4SkEtNkNJQjFDZlVEaGNSaThUbTN0YUR4VkROSjJPZjJ2cmhKNjhDTzI5LXNwMUJtbTA1RHNCN0RSdWNtMUtiWQ?oc=5",
 "src": "Social News XYZ",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [
 "Investing.com",
 "www.tmgm.com"
 ],
 "desc": "",
 "id": "f60d26e1874c",
-"score": null,
-"read": "",
+"score": 4,
+"read": "Says the AI boom is pushing prices up and points to higher rates; repeats his CNBC message.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -223,7 +223,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-19T01:29:49Z",
@@ -321,7 +321,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-18T22:23:17Z",
@@ -614,7 +614,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-18T17:20:17Z",
@@ -35237,76 +35237,6 @@
 "id": "eae9aa5cc0ae",
 "score": 4,
 "read": "Calls a second hike more likely than not if the war continues; firms conditional guidance.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-05T15:49:22Z",
-"bank": "ECB",
-"speaker": "Lagarde",
-"hl": "ECB's President Lagarde: Still necessary to apply tools to avoid inflation running away",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0lLV2Z5SFg2VjZQQ2RPRGFkMjlkTEViSk1JUVpqZDdqaVQ4SENnRUhuQmIzYVU4QzE5RTRMMi1sOU0ya3lxc2R1Q19jYXNFdUcyQzJfc3ZyUWpYNC1WWkJQUFVYekZSc05BeTBlczUtN1hyOEdmRk5meGNZM2F1Q1ZIbFROcnlCNEZRT2thM3ZPRGtmYjF2UVBJUdIBoAFBVV95cUxPU3pJV1l2VmliME03T1YyX2I5akNPY0JOZDhCekF6U2o4YXhYVVZaTmc1czZoNUY0Q2RfYldMNmdnY05UbXpGajllZ0FDTWd4M1pFRHBENkVSRC02Wk4zOVJFRTlQZHZ1S2dFME92dHpWamhlSTc2UWRGa3ZseU5BYnVpd0ppOHJiMlRFZVJhNGFaa0tUWEJMMW9tNkh5Y2hR?oc=5",
-"src": "Forex Factory",
-"tier": "comment",
-"tone": "hawk",
-"also": [],
-"desc": "",
-"id": "2e3bf72cb62d",
-"score": 3,
-"read": "Lagarde says tools still needed to stop inflation running away; keeps December hike live.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-05T15:48:02Z",
-"bank": "Fed",
-"speaker": "Barkin",
-"hl": "Fed’s Barkin backs gradual rate hikes as inflation stays too high",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ2hPR2RHTkxORzZ4c3FOM3dweVdsTnc4S1NTN29NZXlQVXZxNjN0OTlsMS1nRjdWd2I1NFpFN1l0TFBqYXgwMlJYWHE4YmJXc0RSeFVNNGswTmhHS1I1azBDazhJQ0I0YXZyQVVXX3NRY1FqWUlMYm9ISUJzNzlST0s4ODJVbVZmd2szVTdUQTdwT1FvX2prdGN4dEZlQndrZDFmcVlpX0haZ28?oc=5",
-"src": "FXStreet",
-"tier": "comment",
-"tone": "hawk",
-"also": [
-"GuruFocus",
-"The Economic Times"
-],
-"desc": "",
-"id": "561b7e19fc9f",
-"score": 4,
-"read": "Backs gradual hikes as inflation stays too high.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-05T15:40:37Z",
-"bank": "Fed",
-"speaker": "Barkin",
-"hl": "Richmond Fed's Thomas Barkin said more rate hikes are coming",
-"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TQXEyYmd1eWNNSU4wYWUydUlNaWZwVzNyX21ZOEcybVUyXzltRHdsOTFzYURfN242UGN5MjFQNTNuQ1hvTXlPd1VvV1FtQWMxWU1NY3VMaUp5YXU3cm9ZMkFBcWVsOU5ITFhqZmJWTVdUbUJ1SGlzYg?oc=5",
-"src": "Quartz",
-"tier": "comment",
-"tone": "hawk",
-"also": [
-"Pluang",
-"Briefs Finance",
-"www.tokenpost.com"
-],
-"desc": "",
-"id": "c125026b916e",
-"score": 4,
-"read": "Reported as saying more rate hikes are coming.",
 "sum": "",
 "pts": [],
 "rr": "",
