@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T22:07:00Z",
+ "built": "2026-12-20T22:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,12 +56,11 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 60,
+   "fetched": 59,
    "kept": 31,
    "added": 4,
    "error": "",
    "near_misses": [
-    "US: Fed Chair Press Conference",
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "Vanguard challenges Fed\u2019s approach to fighting inflation",
     "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
@@ -70,7 +69,8 @@
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
     "Will the Fed raise interest rates this year? Divided economists weigh in",
     "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
-    "November PCE Preview: The Fed\u2019s Inflation Gauge Gets Its Next Test"
+    "November PCE Preview: The Fed\u2019s Inflation Gauge Gets Its Next Test",
+    "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year"
    ]
   },
   {
@@ -79,7 +79,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 53,
+   "kept": 54,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 48,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -110,11 +110,11 @@
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Hern\u00e1ndez de Cos to Take Over ECB Amid Economic Tensions Over Inflation, Debt and Global Crisis",
     "Decision On Separation Of ECB\u2019s Monetary Policy And Supervisory Functions Published In OJ",
+    "Why the ECB Is Raising Interest Rates",
     "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
-    "ECB lifts deposit rate to 2.75%, says outlook uncertain",
     "ECB set to close tumultuous year with third rate hike",
     "Incoming ECB chief stresses need for sound fiscal policies",
-    "ECB: further monetary tightening subject to certain conditions"
+    "EUR/USD forecast: weak PMIs undermine euro | ECB Preview"
    ]
   },
   {
@@ -132,11 +132,11 @@
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
     "Why the ECB Is Raising Interest Rates",
-    "Euro keeps its gain from the ECB rate rise for a single day",
     "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
     "Bank of Japan joins ECB in raising rates as BoE stands pat",
     "Why did the euro\u2019s gains from the ECB rate rise last just a single day?",
-    "Goldman Sachs Raises US Recession Odds to 20% as Fed and AI Risks Grow"
+    "Goldman Sachs Raises US Recession Odds to 20% as Fed and AI Risks Grow",
+    "Euro gives up ECB rate rise gains after just one day"
    ]
   },
   {
@@ -166,7 +166,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 28,
    "kept": 4,
    "added": 0,
    "error": "",
