@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T17:07:00Z",
+ "built": "2026-12-20T17:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,21 +58,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 79,
-   "kept": 49,
+   "fetched": 76,
+   "kept": 48,
    "added": 4,
    "error": "",
    "near_misses": [
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
-    "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
     "NY Fed president says rates likely must rise higher to keep economy balanced",
+    "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
     "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
     "Opinion | The Fed\u2019s Inflation Target Will Hurt Our Kids",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "Will the Fed raise interest rates this year? Divided economists weigh in",
     "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
     "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
-    "Trump renews effort to remove US Fed governor Lisa Cook"
+    "Trump renews effort to remove US Fed governor Lisa Cook",
+    "Fed Chair says US economy sees uneven recovery"
    ]
   },
   {
@@ -103,7 +103,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 49,
-   "kept": 3,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -112,11 +112,11 @@
     "Hern\u00e1ndez de Cos to Take Over ECB Amid Economic Tensions Over Inflation, Debt and Global Crisis",
     "Decision On Separation Of ECB\u2019s Monetary Policy And Supervisory Functions Published In OJ",
     "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
+    "ECB rates are still 'very moderate' after hikes, says official | Gulf Times",
     "ECB\u2019s Demarco: No Scenario Examined Saw Inflation Returning to Target in Timely Manner Without Rate Hike",
-    "ECB set to close tumultuous year with third rate hike",
-    "Incoming ECB chief stresses need for sound fiscal policies",
-    "Birds on beautiful bills: ECB reveals new euro look",
-    "ECB raises interest rate at last 2026 meeting"
+    "ECB lifts deposit rate to 2.75%, says outlook uncertain",
+    "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
+    "ECB set to close tumultuous year with third rate hike"
    ]
   },
   {
@@ -124,21 +124,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
-   "kept": 4,
+   "fetched": 20,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "Will the ECB Raise Interest Rates Again in 2027?",
+    "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
     "Euro keeps its gain from the ECB rate rise for a single day",
     "ECB rates are still 'very moderate' after hikes, says official | Gulf Times",
-    "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
     "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
     "Bank of Japan joins ECB in raising rates as BoE stands pat",
     "Why did the euro\u2019s gains from the ECB rate rise last just a single day?",
-    "Goldman Sachs Raises US Recession Odds to 20% as Fed and AI Risks Grow",
-    "Euro gives up ECB rate rise gains after just one day"
+    "Goldman Sachs Raises US Recession Odds to 20% as Fed and AI Risks Grow"
    ]
   },
   {
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
+   "fetched": 49,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -154,13 +154,13 @@
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
     "Banks Warn Pound Faces Tough 2027 After BOE Hold",
-    "Will the Bank of England raise UK interest rates again in 2026?",
-    "Bank of England defies market predictions and holds interest rates | The Independent - newspaper",
     "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?",
+    "Bank of England defies market predictions and holds interest rates | The Independent - newspaper",
     "Bank of England surprises with a hold as ECB signals rate hikes may be over",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2790) 1.2970 Upside Target on BoE 5-4 Hold and UK Retail Sales Beat",
     "Pound Drops as BOE Rate Hopes Fade",
-    "\u2018Close decision\u2019 for BoE as interest rates remain unchanged"
+    "\u2018Close decision\u2019 for BoE as interest rates remain unchanged",
+    "Bank of England Holds Interest Rates at 4% as Trump Expresses Disappointment With Fed Chair Kevin Warsh"
    ]
   },
   {
@@ -168,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 37,
    "kept": 5,
    "added": 0,
    "error": "",
