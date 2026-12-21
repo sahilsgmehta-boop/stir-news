@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T18:07:00Z",
+ "built": "2026-12-21T18:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 38,
    "kept": 9,
    "added": 0,
    "error": "",
@@ -81,8 +81,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
-   "added": 0,
+   "kept": 66,
+   "added": 4,
    "error": "",
    "near_misses": [
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
@@ -92,9 +92,9 @@
     "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts."
+    "AI-powered cyberattacks threaten the financial system, Fed chief says",
+    "Word of the year: Fed edition"
    ]
   },
   {
@@ -102,8 +102,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
-   "kept": 5,
+   "fetched": 37,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -166,14 +166,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 25,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of Canada governor warns payment systems could go down for days amid rising cyber threats",
     "Bank of Canada governor advises keeping cash due to AI cyberattacks \u2014 Fortune",
-    "When will the Bank of Canada return to cutting interest rates? An economic study outlines the features of the next phase",
     "Bank of Canada Governor Urges Cash as Cyber Outages Threaten Payments",
     "Macklem payment system outage warning: why Canadians are being told to keep cash at home",
     "Bank of Canada Governor Urges Canadians to Keep Cash on Hand for Potential Cyber Outages"
