@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T09:07:00Z",
+ "built": "2026-12-21T09:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,8 +60,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 51,
-   "kept": 18,
-   "added": 3,
+   "kept": 17,
+   "added": 2,
    "error": "",
    "near_misses": [
     "US: Fed Chair Press Conference",
@@ -81,29 +81,17 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 54,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Top Federal Reserve official warns of threat to financial stability from AI boom",
-    "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-    "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
-    "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 43,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -114,8 +102,8 @@
     "Will the ECB Raise Interest Rates Again in 2027?",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Hern\u00e1ndez de Cos to Take Over ECB Amid Economic Tensions Over Inflation, Debt and Global Crisis",
-    "ECB set to close tumultuous year with third rate hike",
     "Incoming ECB chief stresses need for sound fiscal policies",
+    "ECB set to close tumultuous year with third rate hike",
     "Euro gains as US Dollar struggles despite hawkish Fed outlook",
     "EUR/USD forecast: weak PMIs undermine euro | ECB Preview"
    ]
@@ -125,7 +113,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 13,
+   "fetched": 12,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -149,6 +137,8 @@
    "added": 0,
    "error": "",
    "near_misses": [
+    "What the Bank of England rate hold means for buy-to-let landlords",
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "Nigel Farage accused Bank of England of turning its back on crypto",
     "Nigel Farage accused Bank of England of 'turning your backs on crypto before donations from billionaires', meeting notes claim",
@@ -156,9 +146,7 @@
     "Bank of England surprises with a hold as ECB signals rate hikes may be over",
     "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "FTSE 100 Watch: Explore Financial Stocks as the Bank of England Holds Bank Rate Steady",
-    "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?",
-    "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-    "HAMISH MCRAE: Why I fear our politicians and the Bank of England have lost control of inflation"
+    "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?"
    ]
   },
   {
@@ -166,11 +154,12 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 21,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Bank of Canada governor Tiff Macklem's advice to keep cash on hand has a hidden cost \u2014 here's how to avoid it",
     "Bank of Canada governor warns payment systems could go down for days amid rising cyber threats",
     "Bank of Canada governor advises keeping cash due to AI cyberattacks \u2014 Fortune",
     "Tiff Macklem\u2019s payment system outage warning puts Canadians on alert over AI cyberattacks",
@@ -188,8 +177,7 @@
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": []
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
@@ -277,7 +265,7 @@
    "ok": true,
    "fetched": 15,
    "kept": 13,
-   "added": 7,
+   "added": 6,
    "error": ""
   },
   {
