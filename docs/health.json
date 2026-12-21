@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T16:37:00Z",
+ "built": "2026-12-21T16:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,10 +59,11 @@
    "kind": "news",
    "ok": true,
    "fetched": 43,
-   "kept": 13,
+   "kept": 11,
    "added": 0,
    "error": "",
    "near_misses": [
+    "How is the Fed\u2019s shift to less forward guidance impacting markets?",
     "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
     "The Fed's January Hike Is Priced. Its Cost Is Not",
@@ -71,8 +72,7 @@
     "The Fed's favorite inflation number comes out two days before Christmas. What a 3.3% reading would mean fo",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "A Fed Official Estimates Core PCE Inflation Rose to 3.4% in November",
-    "Inflation cools, but Fed\u2019s rate hikes on track",
-    "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high"
+    "Inflation cools, but Fed\u2019s rate hikes on track"
    ]
   },
   {
@@ -87,14 +87,14 @@
    "near_misses": [
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
     "Fate of Fed\u2019s rate-projection chart uncertain as Warsh retools public communications By Reuters",
+    "Chicago Fed president warns AI spending is fueling persistent inflation",
     "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
     "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Chicago Fed president warns AI spending is fueling persistent inflation",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "AI-powered cyberattacks threaten the financial system, Fed chief says"
+    "Trump 'disappointed' in his handpicked Fed chairman Kevin Warsh"
    ]
   },
   {
@@ -113,9 +113,9 @@
     "ECB's Pereira: Inflation increased more than expected",
     "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained",
     "Will the ECB Raise Interest Rates Again in 2027?",
-    "ECB set to close tumultuous year with third rate hike",
-    "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
     "Incoming ECB chief stresses need for sound fiscal policies",
+    "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
+    "ECB set to close tumultuous year with third rate hike",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears"
    ]
   },
@@ -166,7 +166,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 23,
    "kept": 0,
    "added": 0,
    "error": "",
