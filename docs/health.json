@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T19:22:00Z",
+ "built": "2026-12-21T19:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "kept": 9,
    "added": 0,
    "error": "",
@@ -69,8 +69,8 @@
     "Warsh hints at changing the Fed\u2019s dot plot as officials weigh its value",
     "US: Fed Chair Press Conference",
     "The Fed's favorite inflation number comes out two days before Christmas. What a 3.3% reading would mean fo",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "A Fed Official Estimates Core PCE Inflation Rose to 3.4% in November"
+    "The Fed\u2019s Latest Family Finance Survey Found 13.5% of Families Didn\u2019t Even Apply for Credit Because They Expected a No",
+    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate"
    ]
   },
   {
@@ -78,17 +78,29 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 58,
+   "added": 1,
+   "error": "",
+   "near_misses": [
+    "Top Federal Reserve official warns of threat to financial stability from AI boom",
+    "Fate of Fed\u2019s rate-projection chart uncertain as Warsh retools public communications By Reuters",
+    "Chicago Fed president warns AI spending is fueling persistent inflation",
+    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+    "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
+    "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "AI-powered cyberattacks threaten the financial system, Fed chief says",
+    "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts."
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 36,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -98,11 +110,11 @@
     "Euro falls for ninth straight week despite 'mildly hawkish' Lagarde",
     "ECB's Pereira: Inflation increased more than expected",
     "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained",
-    "Will the ECB Raise Interest Rates Again in 2027?",
     "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
     "ECB set to close tumultuous year with third rate hike",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
-    "ECB urges people to keep emergency cash at home as cyberattacks double"
+    "ECB urges people to keep emergency cash at home as cyberattacks double",
+    "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers"
    ]
   },
   {
@@ -110,13 +122,12 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 19,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
-    "Will the ECB Raise Interest Rates Again in 2027?",
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Why the ECB Is Raising Interest Rates",
@@ -130,7 +141,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 45,
    "kept": 0,
    "added": 0,
    "error": "",
