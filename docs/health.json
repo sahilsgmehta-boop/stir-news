@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T08:07:01Z",
+ "built": "2026-12-21T08:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 52,
+   "fetched": 51,
    "kept": 16,
    "added": 3,
    "error": "",
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -126,12 +126,13 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 9,
+   "fetched": 10,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
@@ -166,20 +167,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada governor warns payment systems could go down for days amid rising cyber threats",
-    "Bank of Canada governor advises keeping cash due to AI cyberattacks \u2014 Fortune",
-    "Tiff Macklem\u2019s payment system outage warning puts Canadians on alert over AI cyberattacks",
-    "When will the Bank of Canada return to cutting interest rates? An economic study outlines the features of the next phase",
-    "Bank of Canada Governor Urges Cash as Cyber Outages Threaten Payments",
-    "Macklem payment system outage warning: why Canadians are being told to keep cash at home",
-    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand for Potential Cyber Outages",
-    "Macklem Advises Canadians to Keep Payment Options Ready for Disruptions"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
