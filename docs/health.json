@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T13:52:00Z",
+ "built": "2026-12-21T14:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 12,
    "added": 0,
    "error": "",
@@ -66,13 +66,13 @@
     "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
     "Warsh hints at changing the Fed\u2019s dot plot as officials weigh its value",
+    "US: Fed Chair Press Conference",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
+    "The Fed's favorite inflation number comes out two days before Christmas. What a 3.3% reading would mean fo",
     "Inflation cools, but Fed\u2019s rate hikes on track",
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
     "Vanguard challenges Fed\u2019s approach to fighting inflation",
-    "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
-    "Wall Street in wait-and-watch mode ahead of the Fed's most important trigger; Details here",
-    "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year"
+    "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch"
    ]
   },
   {
@@ -102,8 +102,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
-   "kept": 5,
+   "fetched": 43,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -124,17 +124,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
+    "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "Why the ECB Is Raising Interest Rates",
-    "Goldman Sachs Raises US Recession Odds to 20% as Fed and AI Risks Grow",
-    "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises"
+    "Goldman Sachs Raises US Recession Odds to 20% as Fed and AI Risks Grow"
    ]
   },
   {
@@ -142,7 +142,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 45,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -152,11 +152,11 @@
     "What the Bank of England rate hold means for buy-to-let landlords",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "The humble greasy spoon serves up a warning to the Bank of England",
+    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "Nigel Farage accused Bank of England of 'turning your backs on crypto before donations from billionaires', meeting notes claim",
     "Coventry business leaders react as Bank of England holds interest rates at 4%",
-    "Nigel Farage accused Bank of England of turning its back on crypto",
-    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
-    "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?"
+    "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?",
+    "Nigel Farage accused Bank of England of turning its back on crypto"
    ]
   },
   {
@@ -334,7 +334,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T13:53:52Z",
+ "built": "2026-12-21T14:08:28Z",
  "corra": {
   "2026-03-30": 2.27,
   "2026-03-31": 2.27,
@@ -181,7 +181,8 @@
   "2026-12-14": 2.75,
   "2026-12-15": 2.75,
   "2026-12-16": 2.75,
-  "2026-12-17": 2.75
+  "2026-12-17": 2.75,
+  "2026-12-18": 2.75
  },
  "effr": {
   "2026-03-30": 3.64,
@@ -366,7 +367,8 @@
   "2026-12-14": 4.14,
   "2026-12-15": 4.14,
   "2026-12-16": 4.14,
-  "2026-12-17": 4.14
+  "2026-12-17": 4.14,
+  "2026-12-18": 4.14
  },
  "estr": {
   "2026-03-30": 1.932,
@@ -1119,9 +1121,9 @@
   "2026-12-17": 3.9875
  },
  "status": {
-  "corra": "ok, 134 fixings, latest 2026-12-17",
-  "effr": "ok, 135 fixings, latest 2026-12-17",
-  "estr": "FAILED (The read operation timed out), kept 187 stored",
+  "corra": "ok, 135 fixings, latest 2026-12-18",
+  "effr": "ok, 136 fixings, latest 2026-12-18",
+  "estr": "ok, 141 fixings, latest 2026-12-18",
   "saron": "ok, 141 fixings, latest 2026-12-18 via snb:snbgwdzid (2dp; SIX failed: hsrron.csv: no rows [<!doctype html><html lang=\"en\"><head><meta http-equiv=\"Content-Security-Policy\" content=\" default-src 'self'; script-src 'self' https://code.jquery.com https://cdn.cookielaw.org https://www.google.com]; h_saron.csv: no rows [<!doctype html><html lang=\"en\"><head><meta http-equiv=\"Content-Security-Policy\" content=\" default-src 'self'; script-src 'self' https://code.jquery.com https://cdn.cookielaw.org https://www.google.com]; saron.csv: no rows [<!doctype html><html lang=\"en\"><head><meta http-equiv=\"Content-Security-Policy\" content=\" default-src 'self'; script-src 'self' https://code.jquery.com https://cdn.cookielaw.org https://www.google.com]; links seen: )",
   "sofr": "ok, 135 fixings, latest 2026-12-18",
   "sonia": "ok, 139 fixings, latest 2026-12-17"
