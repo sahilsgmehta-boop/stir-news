@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T13:07:00Z",
+ "built": "2026-12-21T13:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,9 +58,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 46,
    "kept": 13,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans",
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 41,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -113,9 +113,9 @@
     "ECB's Pereira: Inflation increased more than expected",
     "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained",
     "Will the ECB Raise Interest Rates Again in 2027?",
-    "Incoming ECB chief stresses need for sound fiscal policies",
     "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
     "ECB set to close tumultuous year with third rate hike",
+    "Incoming ECB chief stresses need for sound fiscal policies",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears"
    ]
   },
@@ -124,17 +124,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 18,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
-    "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "Why the ECB Is Raising Interest Rates",
-    "Goldman Sachs Raises US Recession Odds to 20% as Fed and AI Risks Grow"
+    "Goldman Sachs Raises US Recession Odds to 20% as Fed and AI Risks Grow",
+    "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises"
    ]
   },
   {
@@ -152,10 +152,10 @@
     "What the Bank of England rate hold means for buy-to-let landlords",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "The humble greasy spoon serves up a warning to the Bank of England",
+    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "Nigel Farage accused Bank of England of 'turning your backs on crypto before donations from billionaires', meeting notes claim",
     "Coventry business leaders react as Bank of England holds interest rates at 4%",
     "Nigel Farage accused Bank of England of turning its back on crypto",
-    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?"
    ]
   },
@@ -164,20 +164,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada governor Tiff Macklem's advice to keep cash on hand has a hidden cost \u2014 here's how to avoid it",
-    "Bank of Canada governor warns payment systems could go down for days amid rising cyber threats",
-    "Bank of Canada governor advises keeping cash due to AI cyberattacks \u2014 Fortune",
-    "Tiff Macklem\u2019s payment system outage warning puts Canadians on alert over AI cyberattacks",
-    "When will the Bank of Canada return to cutting interest rates? An economic study outlines the features of the next phase",
-    "Bank of Canada Governor Urges Cash as Cyber Outages Threaten Payments",
-    "Macklem payment system outage warning: why Canadians are being told to keep cash at home",
-    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand for Potential Cyber Outages"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
@@ -187,8 +177,7 @@
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": []
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
