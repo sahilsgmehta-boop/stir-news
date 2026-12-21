@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T00:52:00Z",
+ "built": "2026-12-21T01:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,11 +60,10 @@
    "kind": "news",
    "ok": true,
    "fetched": 51,
-   "kept": 23,
+   "kept": 24,
    "added": 3,
    "error": "",
    "near_misses": [
-    "US: Fed Chair Press Conference",
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Vanguard challenges Fed\u2019s approach to fighting inflation",
@@ -73,7 +72,8 @@
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
-    "Will the Fed raise interest rates this year? Divided economists weigh in"
+    "Will the Fed raise interest rates this year? Divided economists weigh in",
+    "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year"
    ]
   },
   {
@@ -82,20 +82,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 54,
-   "added": 0,
+   "kept": 62,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
     "Chicago Fed president warns AI spending is fueling persistent inflation",
     "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
     "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
+    "Fed officials united on inflation fight, but keeping rate view cards close",
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "Fed officials united on inflation fight, but keeping rate view cards close",
-    "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Top Fed official sees more tightening in 2027"
+    "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
    ]
   },
   {
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 46,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -167,10 +167,20 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 21,
+   "kept": 3,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of Canada governor warns payment systems could go down for days amid rising cyber threats",
+    "Bank of Canada governor advises keeping cash due to AI cyberattacks \u2014 Fortune",
+    "Tiff Macklem\u2019s payment system outage warning puts Canadians on alert over AI cyberattacks",
+    "When will the Bank of Canada return to cutting interest rates? An economic study outlines the features of the next phase",
+    "Bank of Canada Governor Urges Cash as Cyber Outages Threaten Payments",
+    "Macklem payment system outage warning: why Canadians are being told to keep cash at home",
+    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand for Potential Cyber Outages",
+    "Macklem Advises Canadians to Keep Payment Options Ready for Disruptions"
+   ]
   },
   {
    "id": "gn_snb",
