@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T22:52:00Z",
+ "built": "2026-12-21T23:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -8,7 +8,7 @@
    "ok": true,
    "fetched": 25,
    "kept": 4,
-   "added": 0,
+   "added": 1,
    "error": ""
   },
   {
@@ -20,7 +20,10 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "Gold forecast to average $4,500 by late 2027 as ING bets on a Fed turn",
+    "Fed has room for two rate hikes in 2027, Goldman Sachs Asset Management says"
+   ]
   },
   {
    "id": "cnbc",
@@ -56,7 +59,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 43,
    "kept": 10,
    "added": 0,
    "error": "",
@@ -100,21 +103,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 38,
    "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Lagarde's next test of power",
+    "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Euro falls for ninth straight week despite 'mildly hawkish' Lagarde",
     "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "ECB's Pereira: Inflation increased more than expected",
-    "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
     "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained",
+    "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
     "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
-    "ECB Updates Bank Policy to Build Releasable Capital Buffers",
-    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears"
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
+    "ECB Updates Bank Policy to Build Releasable Capital Buffers"
    ]
   },
   {
@@ -140,7 +143,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 0,
    "added": 0,
    "error": "",
