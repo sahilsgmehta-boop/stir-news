@@ -19,7 +19,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-21T09:00:00Z",
@@ -61,7 +61,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-21T00:00:00Z",
@@ -145,7 +145,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-20T13:12:31Z",
@@ -34821,30 +34821,6 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-06T11:59:48Z",
-"bank": "ECB",
-"speaker": "Public-Interest",
-"hl": "Cipollone Links ECB's Public-Interest Role to Future of Money",
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GME5PZkVSU0R1MUw1Mlktem81MldfUGxuZ1JjakFNV204SmNCTkVwcjJTQWpBUEZraDZ4Wmo0OGs4RVlRYjZ3ajVyd01FR0xmQW15cndScDJuaFU?oc=5",
-"src": "www.tokenpost.com",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "99f5a4772f5d",
-"score": 0,
-"read": "Remarks on the ECB's role in the future of money; no rate signal.",
-"sum": "Cipollone tied the ECB's public-interest role to the future of money, a payments and digital-euro theme rather than a monetary policy steer.",
-"pts": [
-"Linked the ECB's public-interest mandate to the future of money and payments.",
-"No comments on inflation or the December decision were reported."
-],
-"rr": "No implication for ECB December hike pricing or the curve. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
 "drop": ""
 }
 ]
