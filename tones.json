@@ -17662,6 +17662,59 @@
    "why": "Lone TokenPost item with no date for the remarks; Warsh's last rate remarks found are the Dec 9 press conference",
    "at": "2026-12-21T11:54:30Z",
    "by": "claude"
+  },
+  "04e12cdd669f": {
+   "tone": "neutral",
+   "score": 1,
+   "read": "Chart deck restating the December projections; higher inflation path already published, no guidance on further moves.",
+   "sum": "Lane's slides set out the December projections behind the hike, with inflation staying above 2% until 2029, and give no guidance on what comes next.",
+   "pts": [
+    "Headline inflation is projected at 3.8% at end-2026, 2.4% at end-2027, 2.3% at end-2028 and 1.9% at end-2029.",
+    "The end-2027 inflation figure was revised up by 0.5 points from September.",
+    "Inflation excluding energy and food rises to 2.8% at end-2027 before easing to 2.4% in 2028.",
+    "Pay per employee grows 3.6% in 2027, then about 3%; unemployment drifts down to 5.9% by 2029.",
+    "Growth is modest, at 1.3% in 2026 and 2027 and 1.5% in 2028.",
+    "Milder, adverse and severe energy-price scenarios are shown next to the baseline."
+   ],
+   "rr": "Little new for pricing: the projections came out with the December 17 decision and the deck takes no position on February or March. Core inflation peaking in 2027 keeps a further hike possible; the return towards 2% argues against a long series.",
+   "ev": "Slides, Economics Winter Workshop, Central Bank of Ireland (Dublin)",
+   "basis": "verbatim",
+   "at": "2026-12-21T15:54:40Z",
+   "by": "claude"
+  },
+  "c32635e5cbf6": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "ECB blog on old-age finances; no apparent rate signal.",
+   "sum": "ECB blog on how to make the finances of old age add up; the title carries no message on monetary policy.",
+   "rr": "No apparent bearing on ECB meeting pricing. Only the headline was available.",
+   "ev": "ECB blog",
+   "basis": "reports",
+   "at": "2026-12-21T15:54:40Z",
+   "by": "claude"
+  },
+  "5d3a84cd5916": {
+   "tone": "neutral",
+   "score": -2,
+   "read": "Contained second-round effects ease the case for more hikes, but he still sees significant upside price risks.",
+   "sum": "Santos Pereira said higher energy prices pushed inflation up more than expected but second-round effects remain contained, while warning that significant risks persist.",
+   "pts": [
+    "Inflation overshot because of energy; he sees no significant second-round effects.",
+    "About 60% of intermediate goods in the euro area have inflation above 4%.",
+    "Shipping costs have risen sharply.",
+    "Northern European gas storage is historically low, so a cold spell could push prices higher."
+   ],
+   "rr": "Leans slightly against pricing a quick follow-up in February, since spillovers are the main argument for more hikes. The pipeline-price and gas warnings keep a 2027 hike possible. He was not reported as saying anything on rates. Only news paraphrases were available.",
+   "ev": "Remarks, Madrid",
+   "basis": "reports",
+   "at": "2026-12-21T15:54:40Z",
+   "by": "claude"
+  },
+  "d338532fc4f0": {
+   "drop": "not a remark",
+   "why": "Politics story on Trump wanting to fire Cook, not Cook speaking",
+   "at": "2026-12-21T15:54:40Z",
+   "by": "claude"
   }
  }
 }
