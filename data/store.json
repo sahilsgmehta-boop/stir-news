@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-21T12:32:21Z",
+"bank": "Fed",
+"speaker": "Cook",
+"hl": "Trump says he still wants to fire Fed's Lisa Cook, citing interest rates",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tVmF3SWdsWExnZ3hrSlVtZjVBWUNwMThSSVM0eXE0eXN6X3RDRFluXzNGMERxVlBGN2R0aTdzd2JycUgwVnNOeTVqeE1wcTZPTzQ2dVhNcjFCdlNjREVjTVF0LXFsOXFJZkgxMzBR?oc=5",
+"src": "Quartz",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "d338532fc4f0",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-21T12:21:00Z",
 "bank": "ECB",
 "speaker": "Santos Pereira",
@@ -10,7 +31,12 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"Investing.com"
+"Investing.com",
+"Reuters",
+"Yahoo Finance",
+"The Lufkin Daily News",
+"Euronext Markets: Real-time Stock Market Data | live",
+"PrimeXBT"
 ],
 "desc": "",
 "id": "5d3a84cd5916",
@@ -34765,82 +34791,6 @@
 "id": "429a7bcb2ca0",
 "score": -5,
 "read": "Pill says rates could be cut if growth stalls, pushing back on further BoE hike pricing.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-06T13:05:08Z",
-"bank": "BoE",
-"speaker": "Pill",
-"hl": "BoE's Pill: Bank rate to stay on hold or even fall if growth stalls next year",
-"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRWpaYmRuNl9kbmZlbmEzNVFDNjAwaUtLOUlxdEMwY1djUmJMSmczb0NMN2hBWVlGY3ZVVmVEc1JZOHBwRUwyU0Q0WmZ6MDZ4anhPdG9CczNLejNxVTk3LUpGNXY1ZHhOcENTLUFOVEY4Rm5GemlxNjFFUU5GcGVELWd3dw?oc=5",
-"src": "Mitrade",
-"tier": "comment",
-"tone": "dove",
-"also": [
-"www.tmgm.com"
-],
-"desc": "",
-"id": "6c916179faf1",
-"score": -5,
-"read": "Says Bank Rate could stay on hold or even fall next year if growth stalls.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-06T13:03:53Z",
-"bank": "BoE",
-"speaker": "Pill",
-"hl": "BoE's Pill: No repeat of 2022 hiking cycle as growth risks could keep rates on hold",
-"url": "https://investinglive.com/central-banks/boe-s-pill-no-repeat-of-2022-hiking-cycle-as-growth-risks-could-keep-rates-on-hold/",
-"src": "investingLive central banks",
-"tier": "comment",
-"tone": "dove",
-"also": [
-"investingLive"
-],
-"desc": "Limited evidence of second-round effects Decision to raise rates preemptive in nature Activity and employment adding to demand at the margin Pipeline pressure in system from energy prices We are not going to repeat 2022 rate hiking cycle Nothing baked in for interest rates next year, outlook becomes more uncertain from Spring It's possible that the bank rate would stay on hold or even fall if we saw stalling of growth next year Key determinant will be the margin squeeze on companies and how companies react We are putting weight on pay bargaining, costs, pricing Bank of England Chief Economist ",
-"id": "50ac4d3adff4",
-"score": -4,
-"read": "Hawkish chief economist rules out a 2022-style cycle and says rates could hold or fall.",
-"sum": "Pill said there will be no repeat of the 2022 hiking cycle, calling Thursday's hike preemptive and saying rates could hold or even fall if growth stalls.",
-"pts": [
-"Called the decision to raise rates preemptive, with limited evidence of second-round effects so far.",
-"Sees pipeline pressure from energy prices; activity and employment adding to demand at the margin.",
-"Said the MPC is not going to repeat the 2022 hiking cycle.",
-"Nothing baked in for rates next year; outlook more uncertain from spring.",
-"Bank Rate could stay on hold or even fall if growth stalls next year.",
-"Key determinant is the margin squeeze on firms; watching pay bargaining, costs and pricing."
-],
-"rr": "Leans against pricing of a further BoE hike after the move to 4%, and opens the door to 2027 cut pricing if growth weakens; supportive of a flatter, lower short-sterling strip. Only news paraphrases were available.",
-"ev": "Post-decision remarks",
-"basis": "reports",
-"drop": ""
-},
-{
-"t": "2026-11-06T13:00:37Z",
-"bank": "Fed",
-"speaker": "Williams",
-"hl": "New York Fed's Williams: Inflation Too High, Must Return to 2% Target - News and Statistics",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVU9HNVM3TVh1c1FCQ2JkcTN3LUt4WmQtbFF5cXRTRjNYc1dnQmU2UWtINklzc3lKNGVlbTlfbHo1R3NYczRlY2JlVnh0MkFVTWpvTjV4bHFlTEN5U09EQWZ2LV9iT3B6ZXlna0FxV2JQV0dCZjBTTF80ZWpfc2RNQ2VmQkJlVWdydVJVN2p5ajNJSzVPa2p3UVZ0RFVVRVdwZXc?oc=5",
-"src": "IndexBox",
-"tier": "comment",
-"tone": "neutral",
-"also": [
-"UA.NEWS"
-],
-"desc": "",
-"id": "aabe9592876b",
-"score": 1,
-"read": "Says inflation is too high and must return to 2%; rhetoric, not a hike signal.",
 "sum": "",
 "pts": [],
 "rr": "",
