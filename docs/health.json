@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T08:52:00Z",
+ "built": "2026-12-21T09:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -22,8 +22,7 @@
    "error": "",
    "near_misses": [
     "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide",
-    "UBS says buy the gold dip before Fed tightening peaks in early 2027",
-    "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested"
+    "UBS says buy the gold dip before Fed tightening peaks in early 2027"
    ]
   },
   {
@@ -60,21 +59,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
-   "kept": 16,
+   "fetched": 51,
+   "kept": 18,
    "added": 3,
    "error": "",
    "near_misses": [
+    "US: Fed Chair Press Conference",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Vanguard challenges Fed\u2019s approach to fighting inflation",
     "Inflation cools, but Fed\u2019s rate hikes on track",
     "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
-    "Wall Street in wait-and-watch mode ahead of the Fed's most important trigger; Details here",
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
+    "Wall Street in wait-and-watch mode ahead of the Fed's most important trigger; Details here",
     "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
     "He Downsized to Retire Mortgage Free and Chased the Fed\u2019s Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
-    "Silver Price Forecast: How is XAG/USD retaining gains near $43.00 despite the Fed\u2019s hawkish outlook?",
-    "Nigeria\u2019s Eurobond yields rise 30 basis points after Fed\u2019s December rate hike"
+    "Silver Price Forecast: How is XAG/USD retaining gains near $43.00 despite the Fed\u2019s hawkish outlook?"
    ]
   },
   {
@@ -104,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -113,12 +112,12 @@
     "Lagarde's next test of power",
     "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
     "Will the ECB Raise Interest Rates Again in 2027?",
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Hern\u00e1ndez de Cos to Take Over ECB Amid Economic Tensions Over Inflation, Debt and Global Crisis",
-    "Incoming ECB chief stresses need for sound fiscal policies",
     "ECB set to close tumultuous year with third rate hike",
+    "Incoming ECB chief stresses need for sound fiscal policies",
     "Euro gains as US Dollar struggles despite hawkish Fed outlook",
-    "EUR/USD forecast: weak PMIs undermine euro | ECB Preview",
-    "ECB Raises Interest Rates by 25 Basis Points Amid Rising Energy Pressures"
+    "EUR/USD forecast: weak PMIs undermine euro | ECB Preview"
    ]
   },
   {
@@ -126,12 +125,13 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 10,
+   "fetched": 13,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
@@ -144,7 +144,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -336,7 +336,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
