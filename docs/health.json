@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T09:22:01Z",
+ "built": "2026-12-21T09:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -81,10 +81,22 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 61,
+   "added": 4,
+   "error": "",
+   "near_misses": [
+    "Top Federal Reserve official warns of threat to financial stability from AI boom",
+    "Chicago Fed president warns AI spending is fueling persistent inflation",
+    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+    "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
+    "Fed officials united on inflation fight, but keeping rate view cards close",
+    "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
+   ]
   },
   {
    "id": "gn_ecb",
@@ -177,7 +189,8 @@
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": []
   },
   {
    "id": "ft_cb",
@@ -324,7 +337,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
