@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T04:52:00Z",
+ "built": "2026-12-21T05:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 52,
    "kept": 20,
    "added": 3,
    "error": "",
@@ -71,10 +71,10 @@
     "Vanguard challenges Fed\u2019s approach to fighting inflation",
     "Inflation cools, but Fed\u2019s rate hikes on track",
     "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
-    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
-    "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
     "Wall Street in wait-and-watch mode ahead of the Fed's most important trigger; Details here",
-    "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year"
+    "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
+    "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
+    "He Downsized to Retire Mortgage Free and Chased the Fed\u2019s Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security"
    ]
   },
   {
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 43,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -126,7 +126,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 11,
+   "fetched": 10,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -145,7 +145,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 40,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -173,8 +173,8 @@
    "error": "",
    "near_misses": [
     "Bank of Canada governor warns payment systems could go down for days amid rising cyber threats",
-    "Bank of Canada governor advises keeping cash due to AI cyberattacks \u2014 Fortune",
     "Tiff Macklem\u2019s payment system outage warning puts Canadians on alert over AI cyberattacks",
+    "Bank of Canada governor advises keeping cash due to AI cyberattacks \u2014 Fortune",
     "When will the Bank of Canada return to cutting interest rates? An economic study outlines the features of the next phase",
     "Bank of Canada Governor Urges Cash as Cyber Outages Threaten Payments",
     "Macklem payment system outage warning: why Canadians are being told to keep cash at home",
