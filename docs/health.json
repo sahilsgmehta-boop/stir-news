@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T11:22:01Z",
+ "built": "2026-12-21T11:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,17 +58,17 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 48,
    "kept": 14,
-   "added": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Inflation cools, but Fed\u2019s rate hikes on track",
     "Vanguard challenges Fed\u2019s approach to fighting inflation",
-    "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
+    "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
     "Wall Street in wait-and-watch mode ahead of the Fed's most important trigger; Details here",
     "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
     "He Downsized to Retire Mortgage Free and Chased the Fed\u2019s Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
@@ -82,7 +82,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 60,
-   "added": 4,
+   "added": 3,
    "error": "",
    "near_misses": [
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
@@ -102,21 +102,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 46,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Lagarde's next test of power",
+    "Euro falls for ninth straight week despite 'mildly hawkish' Lagarde",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
-    "ECB set to close tumultuous year with third rate hike",
-    "Incoming ECB chief stresses need for sound fiscal policies",
     "Hern\u00e1ndez de Cos to Take Over ECB Amid Economic Tensions Over Inflation, Debt and Global Crisis",
-    "Euro gains as US Dollar struggles despite hawkish Fed outlook",
-    "ECB Raises Interest Rates by 25 Basis Points Amid Rising Energy Pressures"
+    "Incoming ECB chief stresses need for sound fiscal policies",
+    "ECB set to close tumultuous year with third rate hike",
+    "Euro gains as US Dollar struggles despite hawkish Fed outlook"
    ]
   },
   {
@@ -134,7 +134,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -142,10 +142,10 @@
     "UK Markets Brief: The \u00a329 Billion Battle for Imperial Brands and the BOE\u2019s Surprise Move",
     "What the Bank of England rate hold means for buy-to-let landlords",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
-    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "Nigel Farage accused Bank of England of turning its back on crypto",
     "Nigel Farage accused Bank of England of 'turning your backs on crypto before donations from billionaires', meeting notes claim",
     "Coventry business leaders react as Bank of England holds interest rates at 4%",
+    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?",
     "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
     "Bank of England surprises with a hold as ECB signals rate hikes may be over"
@@ -156,7 +156,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 21,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -248,7 +248,7 @@
    "ok": true,
    "fetched": 15,
    "kept": 6,
-   "added": 0,
+   "added": 1,
    "error": ""
   },
   {
