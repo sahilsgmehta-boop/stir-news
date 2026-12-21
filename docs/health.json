@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T00:07:00Z",
+ "built": "2026-12-21T00:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,20 +59,20 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
-   "kept": 25,
-   "added": 4,
+   "fetched": 52,
+   "kept": 24,
+   "added": 3,
    "error": "",
    "near_misses": [
-    "US: Fed Chair Press Conference",
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Vanguard challenges Fed\u2019s approach to fighting inflation",
     "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
+    "Wall Street in wait-and-watch mode ahead of the Fed's most important trigger; Details here",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+    "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
     "Will the Fed raise interest rates this year? Divided economists weigh in",
-    "He Downsized to Retire Mortgage Free and Chased the Fed's Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
     "November PCE Preview: The Fed\u2019s Inflation Gauge Gets Its Next Test"
    ]
   },
@@ -95,7 +95,7 @@
     "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
-    "Most of the Fed speak this week pointed to higher rates, says Steve Liesman"
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
    ]
   },
   {
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 45,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -114,10 +114,10 @@
     "Hern\u00e1ndez de Cos to Take Over ECB Amid Economic Tensions Over Inflation, Debt and Global Crisis",
     "Decision On Separation Of ECB\u2019s Monetary Policy And Supervisory Functions Published In OJ",
     "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
-    "ECB set to close tumultuous year with third rate hike",
     "Incoming ECB chief stresses need for sound fiscal policies",
-    "EUR/USD forecast: weak PMIs undermine euro | ECB Preview",
-    "ECB: further monetary tightening subject to certain conditions"
+    "ECB set to close tumultuous year with third rate hike",
+    "ECB: further monetary tightening subject to certain conditions",
+    "European shares gain as investors digest ECB rate decision"
    ]
   },
   {
@@ -145,7 +145,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 43,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -167,7 +167,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 23,
    "kept": 3,
    "added": 0,
    "error": "",
