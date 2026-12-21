@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T05:52:00Z",
+ "built": "2026-12-21T06:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,10 +60,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 50,
+   "kept": 18,
+   "added": 3,
+   "error": "",
+   "near_misses": [
+    "US: Fed Chair Press Conference",
+    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
+    "Vanguard challenges Fed\u2019s approach to fighting inflation",
+    "Inflation cools, but Fed\u2019s rate hikes on track",
+    "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
+    "Wall Street in wait-and-watch mode ahead of the Fed's most important trigger; Details here",
+    "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
+    "He Downsized to Retire Mortgage Free and Chased the Fed\u2019s Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
+    "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
+    "NY Fed's Perli says reserve purchases not on pre-set course"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -105,8 +117,8 @@
     "Incoming ECB chief stresses need for sound fiscal policies",
     "ECB set to close tumultuous year with third rate hike",
     "Euro gains as US Dollar struggles despite hawkish Fed outlook",
-    "Why the ECB Is Raising Interest Rates",
-    "EUR/USD forecast: weak PMIs undermine euro | ECB Preview"
+    "EUR/USD forecast: weak PMIs undermine euro | ECB Preview",
+    "ECB: further monetary tightening subject to certain conditions"
    ]
   },
   {
@@ -133,7 +145,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 42,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -141,13 +153,13 @@
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "Nigel Farage accused Bank of England of turning its back on crypto",
     "Nigel Farage accused Bank of England of 'turning your backs on crypto before donations from billionaires', meeting notes claim",
+    "What does the Bank of England holding rates at 4% mean for Coventry businesses?",
     "Bank of England surprises with a hold as ECB signals rate hikes may be over",
     "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "FTSE 100 Watch: Explore Financial Stocks as the Bank of England Holds Bank Rate Steady",
-    "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
     "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?",
-    "HAMISH MCRAE: Why I fear our politicians and the Bank of England have lost control of inflation",
-    "Three Central Banks Raise Rates as Bank of England Holds at 4%"
+    "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+    "HAMISH MCRAE: Why I fear our politicians and the Bank of England have lost control of inflation"
    ]
   },
   {
