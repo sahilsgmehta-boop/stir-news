@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T04:07:01Z",
+ "built": "2026-12-21T04:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,21 +60,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 52,
+   "fetched": 51,
    "kept": 20,
    "added": 3,
    "error": "",
    "near_misses": [
+    "US: Fed Chair Press Conference",
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Vanguard challenges Fed\u2019s approach to fighting inflation",
     "Inflation cools, but Fed\u2019s rate hikes on track",
     "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
-    "Wall Street in wait-and-watch mode ahead of the Fed's most important trigger; Details here",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
-    "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
-    "He Downsized to Retire Mortgage Free and Chased the Fed\u2019s Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security"
+    "Wall Street in wait-and-watch mode ahead of the Fed's most important trigger; Details here",
+    "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year"
    ]
   },
   {
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 44,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "kept": 0,
    "added": 0,
    "error": "",
