@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T09:52:00Z",
+ "built": "2026-12-21T10:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -21,8 +21,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide",
-    "UBS says buy the gold dip before Fed tightening peaks in early 2027"
+    "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide"
    ]
   },
   {
@@ -59,18 +58,18 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
-   "kept": 14,
+   "fetched": 52,
+   "kept": 17,
    "added": 2,
    "error": "",
    "near_misses": [
     "US: Fed Chair Press Conference",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Vanguard challenges Fed\u2019s approach to fighting inflation",
-    "Inflation cools, but Fed\u2019s rate hikes on track",
     "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
-    "Wall Street in wait-and-watch mode ahead of the Fed's most important trigger; Details here",
+    "Inflation cools, but Fed\u2019s rate hikes on track",
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
+    "Wall Street in wait-and-watch mode ahead of the Fed's most important trigger; Details here",
     "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
     "He Downsized to Retire Mortgage Free and Chased the Fed\u2019s Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
     "Nigeria\u2019s Eurobond yields rise 30 basis points after Fed\u2019s December rate hike"
@@ -103,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 46,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -125,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 12,
+   "fetched": 11,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -134,7 +133,6 @@
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
-    "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
     "Why the ECB Is Raising Interest Rates",
     "Goldman Sachs Raises US Recession Odds to 20% as Fed and AI Risks Grow"
    ]
@@ -144,22 +142,10 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "What the Bank of England rate hold means for buy-to-let landlords",
-    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
-    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
-    "Nigel Farage accused Bank of England of turning its back on crypto",
-    "Nigel Farage accused Bank of England of 'turning your backs on crypto before donations from billionaires', meeting notes claim",
-    "What does the Bank of England holding rates at 4% mean for Coventry businesses?",
-    "Bank of England surprises with a hold as ECB signals rate hikes may be over",
-    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
-    "FTSE 100 Watch: Explore Financial Stocks as the Bank of England Holds Bank Rate Steady",
-    "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
@@ -337,7 +323,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
