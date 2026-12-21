@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T01:52:00Z",
+ "built": "2026-12-21T02:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,17 +59,17 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 56,
-   "kept": 23,
+   "fetched": 55,
+   "kept": 22,
    "added": 3,
    "error": "",
    "near_misses": [
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Vanguard challenges Fed\u2019s approach to fighting inflation",
+    "Inflation cools, but Fed\u2019s rate hikes on track",
     "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch",
     "Wall Street in wait-and-watch mode ahead of the Fed's most important trigger; Details here",
-    "Inflation cools, but Fed\u2019s rate hikes on track",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
     "Will the Fed raise interest rates this year? Divided economists weigh in",
@@ -82,7 +82,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 51,
+   "kept": 50,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 45,
    "kept": 1,
    "added": 0,
    "error": "",
