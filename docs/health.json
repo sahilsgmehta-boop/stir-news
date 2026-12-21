@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T07:37:00Z",
+ "built": "2026-12-21T07:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,12 +60,11 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 52,
-   "kept": 18,
+   "fetched": 51,
+   "kept": 17,
    "added": 3,
    "error": "",
    "near_misses": [
-    "US: Fed Chair Press Conference",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Vanguard challenges Fed\u2019s approach to fighting inflation",
     "Inflation cools, but Fed\u2019s rate hikes on track",
@@ -74,7 +73,8 @@
     "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
     "His $400,000 Annuity Still Pays 3%. After the Fed's Latest Hike, a Tax-Free Swap to 6% Will Add $12,000 a Year",
     "He Downsized to Retire Mortgage Free and Chased the Fed\u2019s Rate Hikes Into $500,000 of 5% CDs. The Interest He Lives On Ends His Tax-Free Social Security",
-    "Silver Price Forecast: How is XAG/USD retaining gains near $43.00 despite the Fed\u2019s hawkish outlook?"
+    "Silver Price Forecast: How is XAG/USD retaining gains near $43.00 despite the Fed\u2019s hawkish outlook?",
+    "Nigeria\u2019s Eurobond yields rise 30 basis points after Fed\u2019s December rate hike"
    ]
   },
   {
@@ -94,8 +94,8 @@
     "Fed officials united on inflation fight, but keeping rate view cards close",
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: \u2018Disappointed\u2019",
+    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
    ]
   },
@@ -104,21 +104,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 1,
+   "fetched": 41,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
     "Will the ECB Raise Interest Rates Again in 2027?",
-    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Hern\u00e1ndez de Cos to Take Over ECB Amid Economic Tensions Over Inflation, Debt and Global Crisis",
-    "ECB set to close tumultuous year with third rate hike",
     "Incoming ECB chief stresses need for sound fiscal policies",
+    "ECB set to close tumultuous year with third rate hike",
     "Euro gains as US Dollar struggles despite hawkish Fed outlook",
     "EUR/USD forecast: weak PMIs undermine euro | ECB Preview",
-    "ECB: further monetary tightening subject to certain conditions"
+    "ECB: further monetary tightening subject to certain conditions",
+    "Why the ECB Is Raising Interest Rates"
    ]
   },
   {
@@ -126,8 +126,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 11,
-   "kept": 1,
+   "fetched": 9,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -136,7 +136,6 @@
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
     "Why the ECB Is Raising Interest Rates",
-    "Bank of Japan joins ECB in raising rates as BoE stands pat",
     "Goldman Sachs Raises US Recession Odds to 20% as Fed and AI Risks Grow"
    ]
   },
@@ -167,7 +166,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 22,
    "kept": 1,
    "added": 0,
    "error": "",
