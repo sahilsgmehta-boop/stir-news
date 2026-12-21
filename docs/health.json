@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T15:52:00Z",
+ "built": "2026-12-21T16:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 45,
-   "kept": 12,
+   "kept": 13,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -80,22 +80,10 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 64,
-   "added": 4,
-   "error": "",
-   "near_misses": [
-    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-    "Top Federal Reserve official warns of threat to financial stability from AI boom",
-    "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-    "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
-    "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Fed\u2019s bank regulator says preventing AI cyberattacks is \u2018top of our focus\u2019",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Most of the Fed speak this week pointed to higher rates, says Steve Liesman"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
@@ -113,9 +101,9 @@
     "ECB's Pereira: Inflation increased more than expected",
     "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained",
     "Will the ECB Raise Interest Rates Again in 2027?",
+    "ECB set to close tumultuous year with third rate hike",
     "Incoming ECB chief stresses need for sound fiscal policies",
     "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
-    "ECB set to close tumultuous year with third rate hike",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears"
    ]
   },
