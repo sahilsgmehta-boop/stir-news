@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T20:07:00Z",
+ "built": "2026-12-21T20:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -183,7 +183,8 @@
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": []
   },
   {
    "id": "ft_cb",
