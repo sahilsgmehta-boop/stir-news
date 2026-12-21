@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T19:52:01Z",
+ "built": "2026-12-21T20:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 41,
    "kept": 9,
    "added": 0,
    "error": "",
@@ -65,12 +65,12 @@
     "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans",
     "The Fed's Latest Family Finance Survey Found 13.5% of Families Didn't Even Apply for Credit Because They Expected a No",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "The Fed's January Hike Is Priced. Its Cost Is Not",
     "Warsh hints at changing the Fed\u2019s dot plot as officials weigh its value",
     "US: Fed Chair Press Conference",
     "The Fed's favorite inflation number comes out two days before Christmas. What a 3.3% reading would mean fo",
-    "The Fed\u2019s Latest Family Finance Survey Found 13.5% of Families Didn\u2019t Even Apply for Credit Because They Expected a No",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate"
+    "Gold falls ahead of US inflation data as traders assess Fed's 2027 rate outlook"
    ]
   },
   {
@@ -79,8 +79,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
-   "added": 1,
+   "kept": 70,
+   "added": 9,
    "error": "",
    "near_misses": [
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
@@ -92,7 +92,7 @@
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "AI-powered cyberattacks threaten the financial system, Fed chief says",
-    "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts."
+    "Word of the year: Fed edition"
    ]
   },
   {
@@ -100,13 +100,13 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Lagarde's next test of power",
+    "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Euro falls for ninth straight week despite 'mildly hawkish' Lagarde",
     "ECB's Pereira: Inflation increased more than expected",
     "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained",
@@ -163,7 +163,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 24,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -183,8 +183,7 @@
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": []
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
