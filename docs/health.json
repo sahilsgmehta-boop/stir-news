@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T03:52:00Z",
+ "built": "2026-12-21T04:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,10 +17,11 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 1,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide",
     "UBS says buy the gold dip before Fed tightening peaks in early 2027",
     "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested"
    ]
@@ -125,14 +126,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 13,
+   "fetched": 12,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
-    "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "Will the ECB Raise Interest Rates Again in 2027?",
+    "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
     "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
     "Why the ECB Is Raising Interest Rates",
     "BIS Confirms De Cos\u2019s Move to ECB as Europe Prepares Leadership Transition",
@@ -145,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "kept": 0,
    "added": 0,
    "error": "",
