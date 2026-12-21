@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T15:37:00Z",
+ "built": "2026-12-21T15:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,21 +58,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
-   "kept": 11,
+   "fetched": 45,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+    "The Fed's January Hike Is Priced. Its Cost Is Not",
     "Warsh hints at changing the Fed\u2019s dot plot as officials weigh its value",
     "US: Fed Chair Press Conference",
     "The Fed's favorite inflation number comes out two days before Christmas. What a 3.3% reading would mean fo",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
+    "A Fed Official Estimates Core PCE Inflation Rose to 3.4% in November",
     "Inflation cools, but Fed\u2019s rate hikes on track",
-    "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high",
-    "Vanguard challenges Fed\u2019s approach to fighting inflation",
-    "Wall Street Week Ahead: Santa\u2019s Rally Meets the Fed\u2019s Inflation Grinch"
+    "US Q3 GDP revised strongly upward, Fed's inflation gauge hits three-year high"
    ]
   },
   {
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -129,7 +129,6 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
     "Will the ECB Raise Interest Rates Again in 2027?",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
@@ -144,7 +143,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 45,
    "kept": 0,
    "added": 0,
    "error": "",
