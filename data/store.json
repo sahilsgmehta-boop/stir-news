@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-22T18:18:14Z",
+"bank": "Fed",
+"speaker": "Williams",
+"hl": "New York Fed’s Williams Says AI Demand May Require Higher Rates",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JalB4OWpOOFFreGVaVjNobHM2TzhsMnBXVGhmRmN3YTBWYWN6ZThoX29BVlh2bUZjZDdaZEhFNkpMcTA4b2RET2hSUExwcGZEYWFsbnVFQWF5Szg?oc=5",
+"src": "www.tokenpost.com",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "b5c93428b8a7",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-22T17:15:09Z",
 "bank": "Fed",
 "speaker": "Warsh",
@@ -74,7 +95,9 @@
 "src": "24/7 Wall St.",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Yahoo Finance"
+],
 "desc": "",
 "id": "10b82544e1eb",
 "score": null,
@@ -137,7 +160,9 @@
 "src": "Breakingthenews.net",
 "tier": "comment",
 "tone": "hawk",
-"also": [],
+"also": [
+"Briefs Finance"
+],
 "desc": "",
 "id": "48920d131a15",
 "score": 4,
