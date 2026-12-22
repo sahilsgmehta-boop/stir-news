@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T03:07:00Z",
+ "built": "2026-12-22T03:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,7 +61,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 39,
-   "kept": 9,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -113,12 +113,12 @@
     "Higher prices, dearer loans: ECB raises key rate to 2.75 per cent",
     "Lagarde's next test of power",
     "Euro falls for ninth straight week despite 'mildly hawkish' Lagarde",
-    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "ECB's Pereira: Inflation increased more than expected",
     "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained",
     "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
     "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
-    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears"
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
+    "ECB Updates Bank Policy to Build Releasable Capital Buffers"
    ]
   },
   {
@@ -144,7 +144,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
+   "fetched": 42,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -158,7 +158,7 @@
     "What does the Bank of England holding rates at 4% mean for Coventry businesses?",
     "Nigel Farage accused Bank of England of turning its back on crypto",
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
-    "GBP/USD Price Forecast \u2014 GBPUSD (1.2787) 1.2925 Upside Target on 5-4 BoE Split and 83% February Hike Odds"
+    "FX outlook: what BoE, ECB and BoJ hikes mean for the US dollar forecast?"
    ]
   },
   {
@@ -166,15 +166,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada governor warns payment systems could go down for days amid rising cyber threats",
-    "Macklem payment system outage warning: why Canadians are being told to keep cash at home",
-    "Bank of Canada Governor Urges Canadians to Keep Cash on Hand for Potential Cyber Outages"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
