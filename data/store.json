@@ -30,7 +30,9 @@
 "src": "AOL.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"AOL.co.uk"
+],
 "desc": "",
 "id": "eb666a4ca552",
 "score": null,
@@ -34277,54 +34279,6 @@
 "ev": "",
 "basis": "",
 "drop": ""
-},
-{
-"t": "2026-11-07T16:51:20Z",
-"bank": "ECB",
-"speaker": "Lagarde",
-"hl": "Lagarde: inflation will remain high over the coming quarters",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV1FHaWkwSTJMSkZjTk9RUldzS0FweHRSNUY0ZVdaX0l5OHpkR3pGRnhxemMzZnNrejFwdFdEdnZHM0d1OXU4ZVRNdzFPZEN1ajQxT3Z6alFsWVhYaFFFVUxKakdPNVd4c3g5NTlZRG1MNUVVR1FFSWNPUzlhYXVobFF6eXBXWnNCY0FJbDk1VjI4eXpOT2lpUHpuZU42T3hPVDNN?oc=5",
-"src": "Il Sole 24 ORE",
-"tier": "comment",
-"tone": "hawk",
-"also": [
-"Sada Elbalad English"
-],
-"desc": "",
-"id": "860fc2429b71",
-"score": 3,
-"read": "Says inflation will remain high over the coming quarters; upside-risk emphasis.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-07T16:48:46Z",
-"bank": "Fed",
-"speaker": "Warsh",
-"hl": "Fed Chair Warsh says interest rates now affect tech investment",
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQai0tSWVXREZpWWtBTXRPWWx4cmJNS0dTUEtWSjZBRExjWWxkNDlXd2h6Qmk2aENBYUdnNFljT2dZM09adGg0d0pMV3VWQ3VVTldQN0RSdHZyMnlnSnJRaGh6VXc4MWNZcl9uUGplbXVkQ2FIWGxZMlFVOTYxMkR6S3BzcEpzNXhXaEJnN1FoeVgyVlNCNUdwNlExbk5DQ3J4Tk1vWWpxTXh1TUpIWkN5dUZxT2ZmbllpRzVYZl9B?oc=5",
-"src": "scanx.trade",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "d6d2b4f94840",
-"score": 0,
-"read": "Notes rates now affect tech investment; descriptive, no steer on the next move.",
-"sum": "Warsh said he had doubted rates would affect AI and tech investment but now sees higher rates having an effect there.",
-"pts": [
-"Was sceptical that interest rates would affect AI investment.",
-"Now sees rates having an effect and says they matter for new technology.",
-"No comment reported on the next policy move."
-],
-"rr": "Neutral for December pricing; suggests the Fed sees tightening reaching tech capex, without signalling more or less of it. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
-"drop": "recap"
 }
 ]
 }
