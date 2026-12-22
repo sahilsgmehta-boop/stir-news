@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T09:52:00Z",
+ "built": "2026-12-22T10:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,10 +58,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 38,
+   "kept": 9,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+    "How is the Fed\u2019s shift to less forward guidance impacting markets?",
+    "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans",
+    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
+    "The Fed's Latest Family Finance Survey Found 13.5% of Families Didn't Even Apply for Credit Because They Expected a No",
+    "US: Fed Chair Press Conference",
+    "The Fed's January Hike Is Priced. Its Cost Is Not",
+    "Warsh hints at changing the Fed\u2019s dot plot as officials weigh its value",
+    "The Fed's favorite inflation number comes out two days before Christmas. What a 3.3% reading would mean fo",
+    "Gold falls ahead of US inflation data as traders assess Fed's 2027 rate outlook"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -69,8 +81,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 70,
-   "added": 9,
+   "kept": 71,
+   "added": 10,
    "error": "",
    "near_misses": [
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
@@ -316,7 +328,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
