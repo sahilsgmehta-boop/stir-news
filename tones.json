@@ -17781,6 +17781,24 @@
    "why": "Remarks of Dec 14 (CNBC), reported Dec 22 by aggregator",
    "at": "2026-12-22T15:49:16Z",
    "by": "claude"
+  },
+  "264623364885": {
+   "drop": "not a remark",
+   "why": "Richmond Fed survey data, not a policymaker's remarks",
+   "at": "2026-12-22T20:49:10Z",
+   "by": "claude"
+  },
+  "1c00b7fd3889": {
+   "drop": "not a remark",
+   "why": "Political story about Trump's view of Warsh, not Warsh's own words",
+   "at": "2026-12-22T20:49:10Z",
+   "by": "claude"
+  },
+  "b5c93428b8a7": {
+   "drop": "recap",
+   "why": "Remarks of Dec 18 (CNBC), reported Dec 22 by tokenpost",
+   "at": "2026-12-22T20:49:10Z",
+   "by": "claude"
   }
  }
 }
