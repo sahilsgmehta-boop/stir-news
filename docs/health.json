@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T22:52:00Z",
+ "built": "2026-12-22T23:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -20,7 +20,9 @@
    "kept": 1,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "Bank of England could still raise rates in February, Goldman Sachs Asset Management says"
+   ]
   },
   {
    "id": "cnbc",
@@ -79,8 +81,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 68,
-   "added": 10,
+   "kept": 69,
+   "added": 11,
    "error": "",
    "near_misses": [
     "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
@@ -122,21 +124,21 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 34,
    "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
+    "ECB Interest Rate Forecast 2027: Banks See 2.50 to 3.00 Percent",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "ECB clears Lagarde for WEF role",
     "ECB's Pereira: Inflation increased more than expected",
-    "Lagarde to assume role of WEF Chair",
-    "ECB Interest Rate Forecast 2027: Banks See 2.50 to 3.00 Percent"
+    "Lagarde to assume role of WEF Chair"
    ]
   },
   {
@@ -166,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 0,
    "added": 0,
    "error": "",
