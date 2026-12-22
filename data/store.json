@@ -1,6 +1,48 @@
 {
 "items": [
 {
+"t": "2026-12-22T12:02:00Z",
+"bank": "Fed",
+"speaker": "Dot",
+"hl": "Kevin Warsh May Kill the Fed’s Dot Plot. It Was Badly Wrong in 6 of 14 Years",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYWMyZGdDVjhmWXI2bmI4U2x1LXNpSFVKYmZvU2c0RWo1TmVSeDkteFFNb1JHdGQzdmFpZGQxRF8zOGtEdFV5V2d2SjlLS01FanZhWmI0VUExS3FJVzZzOFFEcGRHS2NuZ3cwbmY5UHBWVmdkSTl1M2VaSkY0SDVTREhYSURQcm5XbVRsYmJnV0JPMk5VQzMzN0FVS2hfRklFZnM2bFNPY3ZMYkpoa2ZQek9jNmpON3hLNXc?oc=5",
+"src": "24/7 Wall St.",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "10b82544e1eb",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-22T09:10:00Z",
+"bank": "BoE",
+"speaker": "",
+"hl": "Bank of England statement: Persia International Bank Plc",
+"url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+"src": "Bank of England news",
+"tier": "official",
+"tone": "",
+"also": [],
+"desc": "Statement from the Bank of England",
+"id": "c978cb5cbb85",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-22T06:36:00Z",
 "bank": "ECB",
 "speaker": "Kazaks",
@@ -393,7 +435,8 @@
 "tier": "comment",
 "tone": "",
 "also": [
-"24/7 Wall St."
+"24/7 Wall St.",
+"Yahoo Finance"
 ],
 "desc": "",
 "id": "f9037011d4b8",
