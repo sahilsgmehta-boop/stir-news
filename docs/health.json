@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T19:37:00Z",
+ "built": "2026-12-22T19:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -78,29 +78,41 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 69,
+   "added": 11,
+   "error": "",
+   "near_misses": [
+    "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
+    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+    "Fed raises rates again under Warsh after cuts, war and inflation",
+    "Top Federal Reserve official warns of threat to financial stability from AI boom",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Chicago Fed president warns AI spending is fueling persistent inflation",
+    "Fed raises rates, sees more to come in '27"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 38,
    "kept": 8,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "ECB clears Lagarde for WEF role",
-    "ECB clears Lagarde for WEF role",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "ECB clears Lagarde for WEF role",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Lagarde's next test of power",
-    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "Euro falls for ninth straight week despite 'mildly hawkish' Lagarde",
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
     "ECB's Pereira: Inflation increased more than expected"
    ]
@@ -117,13 +129,13 @@
    "near_misses": [
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
+    "ECB Interest Rate Forecast 2027: Banks See 2.50 to 3.00 Percent",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "ECB clears Lagarde for WEF role",
     "ECB's Pereira: Inflation increased more than expected",
-    "ECB Interest Rate Forecast 2027: Banks See 2.50 to 3.00 Percent",
     "ECB proposes single bank capital buffer"
    ]
   },
@@ -132,7 +144,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
+   "fetched": 42,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -154,7 +166,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 35,
    "kept": 0,
    "added": 0,
    "error": "",
