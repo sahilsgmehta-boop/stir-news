@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T17:07:01Z",
+ "built": "2026-12-22T17:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,9 +58,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
-   "kept": 9,
-   "added": 0,
+   "fetched": 41,
+   "kept": 11,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 69,
+   "kept": 70,
    "added": 10,
    "error": "",
    "near_misses": [
@@ -93,8 +93,8 @@
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "Word of the year: Fed edition",
-    "Trump criticizes Fed rate hike, says Warsh won't challenge board"
+    "Fed raises rates, sees more to come in '27",
+    "Word of the year: Fed edition"
    ]
   },
   {
@@ -102,21 +102,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 35,
    "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "ECB clears Lagarde for WEF role",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "ECB clears Lagarde for WEF role",
     "ECB clears Lagarde for WEF role",
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
     "Lagarde's next test of power",
-    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "Euro falls for ninth straight week despite 'mildly hawkish' Lagarde",
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
-    "ECB's Pereira: Inflation increased more than expected"
+    "ECB's Pereira: Inflation increased more than expected",
+    "\u2018Life-changing money for half the time\u2019: Multan Sultans owner questions ECB's IPL-PSL policy | Cricket"
    ]
   },
   {
@@ -124,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 31,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -132,11 +132,11 @@
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
     "ECB Interest Rate Forecast 2027: Banks See 2.50 to 3.00 Percent",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Why the ECB Is Raising Interest Rates",
     "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
     "ECB clears Lagarde for WEF role",
     "ECB's Pereira: Inflation increased more than expected"
    ]
@@ -172,7 +172,9 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "Canada, New Zealand and now the ECB: Why governments suddenly want you to keep emergency cash. Why cyber t"
+   ]
   },
   {
    "id": "gn_snb",
@@ -182,7 +184,8 @@
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": []
   },
   {
    "id": "ft_cb",
