@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T06:22:01Z",
+ "built": "2026-12-22T06:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 40,
    "kept": 9,
    "added": 0,
    "error": "",
@@ -69,12 +69,12 @@
     "How is the Fed\u2019s shift to less forward guidance impacting markets?",
     "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
+    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
     "The Fed's Latest Family Finance Survey Found 13.5% of Families Didn't Even Apply for Credit Because They Expected a No",
     "The Fed\u2019s Latest Family Finance Survey Found 13.5% of Families Didn\u2019t Even Apply for Credit Because They Expected a No",
     "US: Fed Chair Press Conference",
     "The Fed's January Hike Is Priced. Its Cost Is Not",
-    "Warsh hints at changing the Fed\u2019s dot plot as officials weigh its value",
-    "The Fed's favorite inflation number comes out two days before Christmas. What a 3.3% reading would mean fo"
+    "Warsh hints at changing the Fed\u2019s dot plot as officials weigh its value"
    ]
   },
   {
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 72,
+   "kept": 71,
    "added": 10,
    "error": "",
    "near_misses": [
@@ -94,9 +94,9 @@
     "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts.",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Fate of Fed\u2019s rate-projection chart uncertain as Warsh retools public communications By Reuters",
     "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "Word of the year: Fed edition",
-    "Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He\u2019s Already Having Second Thoughts."
+    "Word of the year: Fed edition"
    ]
   },
   {
@@ -105,8 +105,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 36,
-   "kept": 4,
-   "added": 0,
+   "kept": 5,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Outgoing ECB chief Lagarde named World Economic Forum chief",
@@ -117,8 +117,8 @@
     "ECB's Pereira: Inflation increased more than expected",
     "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained",
     "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
-    "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
-    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears"
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
+    "ECB Updates Bank Policy to Build Releasable Capital Buffers"
    ]
   },
   {
@@ -126,25 +126,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
-    "Week Ahead: China LPR; RBA, BoJ, BoC and Riksbank Minutes; BOJ Governor Speech; Tokyo and U.S. Inflation Reports; U.K. and U.S. GDP",
-    "Brzeski Sees No More ECB Rate Hikes in 2027 as Oil Shock Ebbs, Job Insecurity Rises",
-    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
-    "ECB's Pereira: Inflation increased more than expected",
-    "Why the ECB Is Raising Interest Rates"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 45,
    "kept": 0,
    "added": 0,
    "error": "",
