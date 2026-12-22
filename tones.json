@@ -17721,6 +17721,40 @@
    "why": "Trump comments on firing Cook; not her own remarks",
    "at": "2026-12-21T20:49:02Z",
    "by": "claude"
+  },
+  "85a25f0ec4d7": {
+   "tone": "hawk",
+   "score": 4,
+   "read": "Post-hike, Kazaks keeps further tightening on the table, supporting priced 2027 hikes.",
+   "sum": "Kazaks says some further ECB rate increase may still be needed after December's hike to 2.75%.",
+   "pts": [
+    "Some additional rate increase may still be needed going forward.",
+    "Comes days after the ECB's third 2026 hike, to a 2.75% deposit rate.",
+    "No timing or size given for the next move."
+   ],
+   "rr": "Leans against the idea that December was the last hike; supports pricing of a further 25bp in H1 2027, with February or March both live. Only news paraphrases were available.",
+   "ev": "Remarks (Bloomberg, Newsquawk)",
+   "basis": "reports",
+   "at": "2026-12-22T12:25:00Z",
+   "by": "claude"
+  },
+  "c62190c138e3": {
+   "drop": "not a remark",
+   "why": "Story about a panel weighing Cook's removal, not her own remarks.",
+   "at": "2026-12-22T12:25:00Z",
+   "by": "claude"
+  },
+  "78b2db562a6e": {
+   "drop": "not a remark",
+   "why": "Goldman Sachs Asset Management view on the ECB, not a policymaker.",
+   "at": "2026-12-22T12:25:00Z",
+   "by": "claude"
+  },
+  "3af6904cc286": {
+   "drop": "not a remark",
+   "why": "Goldman Sachs Asset Management view on the Fed, not a policymaker.",
+   "at": "2026-12-22T12:25:00Z",
+   "by": "claude"
   }
  }
 }

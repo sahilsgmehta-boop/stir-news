@@ -904,28 +904,28 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "open",
-    "note": "Judgements on further hikes are getting 'more nuanced' (Nov 10).",
-    "how": "said",
-    "quote": "rate-hike judgments getting 'more nuanced'",
-    "qsrc": "headline (Bloomberg), Nov 10"
+    "call": "hold or +25",
+    "how": "implied",
+    "note": "Said some further rate increase may still be needed (Dec 22); no meeting named.",
+    "quote": "Some Rate Increase May Be Still Be Needed",
+    "qsrc": "headline (Bloomberg), Dec 22"
    },
    "following": {
     "call": "",
     "note": ""
    },
    "path": {
-    "total": "",
+    "total": "some further hike",
     "by": "",
-    "note": ""
+    "note": "Said after the Dec 17 hike that some increase may still be needed (Dec 22)."
    },
-   "view": "Policy must stop energy inflation spilling into wider prices.",
-   "shift": "",
-   "last": "2026-11-24",
-   "ev": "Remarks (reported by Breakingthenews)",
+   "view": "Policy must keep energy inflation from spreading; after December's hike, he still sees room for some more tightening.",
+   "shift": "Slightly firmer: from 'more nuanced' judgements (Nov 10) to more hiking possibly needed after the Dec 17 hike (Dec 22).",
+   "last": "2026-12-22",
+   "ev": "Remarks (Bloomberg, Newsquawk)",
    "basis": "reports",
-   "conf": "high",
-   "asof": "2026-11-24"
+   "conf": "medium",
+   "asof": "2026-12-22"
   },
   "ECB|Simkus": {
    "votes": {
