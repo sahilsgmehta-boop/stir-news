@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T17:52:00Z",
+ "built": "2026-12-22T18:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,22 +58,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
-   "kept": 11,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-    "How is the Fed\u2019s shift to less forward guidance impacting markets?",
-    "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
-    "The Fed\u2019s 2027 Forecast Points to Two More Hikes - Here\u2019s What It Means for Savers",
-    "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans",
-    "The Fed's Latest Family Finance Survey Found 13.5% of Families Didn't Even Apply for Credit Because They Expected a No",
-    "Warsh hints at changing the Fed\u2019s dot plot as officials weigh its value",
-    "The Fed's January Hike Is Priced. Its Cost Is Not"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -82,7 +70,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 69,
-   "added": 10,
+   "added": 11,
    "error": "",
    "near_misses": [
     "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
@@ -93,8 +81,8 @@
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "Word of the year: Fed edition",
-    "Trump criticizes Fed rate hike, says Warsh won't challenge board"
+    "Fed raises rates, sees more to come in '27",
+    "Word of the year: Fed edition"
    ]
   },
   {
@@ -159,8 +147,8 @@
     "Nigel Farage accused Bank of England of 'turning your backs on crypto before donations from billionaires', meeting notes claim",
     "What does the Bank of England holding rates at 4% mean for Coventry businesses?",
     "Nigel Farage accused Bank of England of turning its back on crypto",
-    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
-    "GBP/USD Price Forecast \u2014 GBPUSD (1.2787) 1.2925 Upside Target on 5-4 BoE Split and 83% February Hike Odds"
+    "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP",
+    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold"
    ]
   },
   {
@@ -168,7 +156,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "kept": 0,
    "added": 0,
    "error": "",
