@@ -1,17 +1,17 @@
 {
 "items": [
 {
-"t": "2026-12-22T06:18:00Z",
+"t": "2026-12-22T06:36:00Z",
 "bank": "ECB",
 "speaker": "Kazaks",
-"hl": "ECB’s Kazaks Says Some Rate Increase May Be Still Be Needed",
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQelRqdlZEdVFMU3g0Rm5WbWZzckhZQ1NfZ2NOaUkxa0k1ZVlnZkdhUy1Yc0J3LXlOQktYWWt2WHFtdHJWMlFrU0dEb3ltcHZ0cFJaaTgwTEJfbktJeG1PMk8xUktsOUFIRjFqTzlQTnBlS1Z2aWVXbWhoXzdMYWppbk43MzRjUmlVOEJxQUF0WUhMWXdIMWxuQnI2cXk1SzZlNDh1T0J0STQ?oc=5",
-"src": "Bloomberg.com",
+"hl": "ECB's Kazaks says rate hikes may be necessary",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOVY3bHhQeHVmSFBhMGJRdGlMOFBycDlpOGNIVWtrczA5WjY3R19vUDBCbV9xc1owNHh3dzZvXzlPenludU1IMU9POTVTcXFsVnphTTRTZ2ZValhPQW5uNkUwdC1fSkdRa0FyaExkSDNNR3gtZGlZdWdYWm5vZ18wb1BILXJXUjBWSU9oeWtCNDBMdmNr?oc=5",
+"src": "Breakingthenews.net",
 "tier": "comment",
 "tone": "",
 "also": [],
 "desc": "",
-"id": "85a25f0ec4d7",
+"id": "48920d131a15",
 "score": null,
 "read": "",
 "sum": "",
@@ -19,6 +19,31 @@
 "rr": "",
 "ev": "",
 "basis": "",
+"drop": ""
+},
+{
+"t": "2026-12-22T06:18:00Z",
+"bank": "ECB",
+"speaker": "Kazaks",
+"hl": "ECB’s Kazaks Says Some Rate Increase May Be Still Be Needed",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQelRqdlZEdVFMU3g0Rm5WbWZzckhZQ1NfZ2NOaUkxa0k1ZVlnZkdhUy1Yc0J3LXlOQktYWWt2WHFtdHJWMlFrU0dEb3ltcHZ0cFJaaTgwTEJfbktJeG1PMk8xUktsOUFIRjFqTzlQTnBlS1Z2aWVXbWhoXzdMYWppbk43MzRjUmlVOEJxQUF0WUhMWXdIMWxuQnI2cXk1SzZlNDh1T0J0STQ?oc=5",
+"src": "Bloomberg.com",
+"tier": "comment",
+"tone": "hawk",
+"also": [],
+"desc": "",
+"id": "85a25f0ec4d7",
+"score": 4,
+"read": "Post-hike, Kazaks keeps further tightening on the table, supporting priced 2027 hikes.",
+"sum": "Kazaks says some further ECB rate increase may still be needed after December's hike to 2.75%.",
+"pts": [
+"Some additional rate increase may still be needed going forward.",
+"Comes days after the ECB's third 2026 hike, to a 2.75% deposit rate.",
+"No timing or size given for the next move."
+],
+"rr": "Leans against the idea that December was the last hike; supports pricing of a further 25bp in H1 2027, with February or March both live. Only news paraphrases were available.",
+"ev": "Remarks (Bloomberg, Newsquawk)",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -40,7 +65,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-22T01:48:07Z",
@@ -61,7 +86,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-21T22:22:01Z",
@@ -82,7 +107,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-21T18:49:18Z",
