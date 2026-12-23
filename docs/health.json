@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T04:22:00Z",
+ "built": "2026-12-23T04:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -125,22 +125,10 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
-   "kept": 7,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
-    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
-    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
-    "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
-    "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "Amid rising cyberattacks, ECB urges public to keep cash",
-    "ECB clears Lagarde for WEF role",
-    "ECB clears Lagarde for WEF role"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
