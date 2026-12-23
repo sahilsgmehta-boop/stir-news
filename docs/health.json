@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T08:37:00Z",
+ "built": "2026-12-23T08:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,21 +58,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
-   "kept": 12,
+   "fetched": 54,
+   "kept": 14,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "How is the Fed\u2019s shift to less forward guidance impacting markets?",
-    "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
     "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
-    "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
     "Is the Fed\u2019s 2% inflation target still realistic?",
+    "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
     "S&P 500 futures fall 0.42% as Fed\u2019s preferred inflation gauge looms",
+    "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
-    "Fed raises rates again under Warsh after cuts, war and inflation"
+    "Fed vice chair says rate hike pause unlikely"
    ]
   },
   {
@@ -102,42 +102,30 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
-   "kept": 9,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "ECB clears Lagarde for WEF role",
-    "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "ECB clears Lagarde for WEF role",
-    "Lagarde to assume role of WEF Chair",
-    "Euro falls for ninth straight week despite 'mildly hawkish' Lagarde",
-    "ECB's Pereira: Inflation increased more than expected",
-    "International Business: Green signal to Lagarde\u2019s role at WEF",
-    "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained",
-    "Lagarde gets ECB's approval to join WEF and attend Davos"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Simkus does not think this is the end of ECB rate hikes",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
-    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
     "ECB policymakers warn of inflation spike if Iran war lasts",
+    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
     "ECB Interest Rate Forecast 2027: Banks See 2.50 to 3.00 Percent",
     "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Amid rising cyberattacks, ECB urges public to keep cash",
-    "ECB clears Lagarde for WEF role",
     "ECB clears Lagarde for WEF role"
    ]
   },
