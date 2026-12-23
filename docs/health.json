@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T07:37:00Z",
+ "built": "2026-12-23T07:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,8 +58,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
-   "kept": 11,
+   "fetched": 49,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -70,9 +70,9 @@
     "Is the Fed\u2019s 2% inflation target still realistic?",
     "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
     "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
-    "Fed vice chair says rate hike pause unlikely",
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
-    "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans"
+    "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans",
+    "What the Fed\u2019s Balance Sheet Is, and How to Read It"
    ]
   },
   {
@@ -80,10 +80,22 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 69,
+   "added": 10,
+   "error": "",
+   "near_misses": [
+    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+    "Fed raises rates again under Warsh after cuts, war and inflation",
+    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
+    "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
+    "Top Federal Reserve official warns of threat to financial stability from AI boom",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Fed raises rates, sees more to come in '27"
+   ]
   },
   {
    "id": "gn_ecb",
@@ -112,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 7,
    "added": 0,
    "error": "",
@@ -134,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 42,
    "kept": 0,
    "added": 0,
    "error": "",
