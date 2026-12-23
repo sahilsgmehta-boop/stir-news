@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T16:37:00Z",
+ "built": "2026-12-23T16:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,8 +56,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 69,
-   "kept": 9,
+   "fetched": 72,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -65,12 +65,12 @@
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Fed\u2019s preferred inflation metric held steady in November",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken",
     "Fed\u2019s favored inflation gauge showed prices rose 3.8% last month from a year earlier, above the central bank\u2019s 2% target",
     "The Fed's Preferred Inflation Gauge Climbed More Than Expected Last Month, Cementing Rate Hike Forecasts",
-    "Fed's favored inflation gauge remained elevated in November",
     "US Fed\u2019s preferred inflation gauge holds at 3.8% in November, above expectations",
-    "Goldman\u2019s David Mericle Finds a Memory Problem in the Fed\u2019s Inflation Numbers"
+    "Fed's favored inflation gauge remained elevated in November"
    ]
   },
   {
@@ -79,8 +79,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 68,
-   "added": 12,
+   "kept": 69,
+   "added": 10,
    "error": "",
    "near_misses": [
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
@@ -101,8 +101,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 47,
-   "kept": 7,
-   "added": 0,
+   "kept": 8,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Lagarde gets ECB's approval to join WEF and attend Davos",
@@ -114,7 +114,7 @@
     "International Business: Green signal to Lagarde\u2019s role at WEF",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
-    "\u2018Life-changing money for half the time\u2019: Multan Sultans owner questions ECB's IPL-PSL policy | Cricket"
+    "Brydon Carse avoids England ban for breaching ECB conduct regulations after bowler was involved in nightclub incident"
    ]
   },
   {
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 35,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -144,7 +144,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -152,13 +152,13 @@
     "When agents swarm: the BoE\u2019s Jon Hall on the next frontier of financial stability",
     "Bank of England to raise rates in February and then pause in a central scenario",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
-    "GBP/USD - Must Mind The Gap As Four BoE Policymakers Exit In 2027",
-    "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
-    "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP",
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
+    "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2787) 1.2925 Upside Target on 5-4 BoE Split and 83% February Hike Odds",
     "One More Hike, Then A Cut: Pantheon's New Year BoE Outlook For UK Rates",
-    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data"
+    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data",
+    "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP",
+    "Bank of England\u2019s December rate decision raises questions about sterling in 2027"
    ]
   },
   {
@@ -166,13 +166,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 42,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "BMO note sees Bank of Canada raising rates again in April",
     "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
+    "Economists Say October GDP Advance Unlikely to Spur Bank of Canada Rate Hike",
     "Canada, New Zealand and now the ECB: Why governments suddenly want you to keep emergency cash. Why cyber t"
    ]
   },
