@@ -19,7 +19,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-22T22:25:03Z",
@@ -40,7 +40,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-22T20:55:00Z",
@@ -50,17 +50,21 @@
 "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOal9IeXVhNE1PZl9SaTV5Rzl2LWNmUS03TjY5V3R0cDU2RkhMeWRqeFdfMW9kdWZNMk1NWTJjTlRDN29ia0FQUnRzVk9sbkZZeDdNd3JWTGxiWHR6eW9oZWVLZng0Z2VwQWZMZGptMmh0Um9lanJ3dDhuY2NEMmV4V2thVnpTV3JZMTEzTnZsbnF3MFhs0gGaAUFVX3lxTFBvU2VWMEJIUjYtb19UZHF2X21QbTJ3VnFMY0VOYjVDLU5rb1ctY2haODdUQ2ZrbFh0ZWhkYnJjYndIUk5uVVpzMS1LQ0VRTXFXdlVZc0hLMGRscnVqRUVzSGxlWXM2T3NiOU9MZ0plQ1NxOUlDenI3TUdqM3ZFVHRPZFlvTGlBLVNtWnpBRkg4cUE4VW1rWHU0Vnc?oc=5",
 "src": "Forex Factory",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "0f24eb4335d3",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 4,
+"read": "Says a further hike after December is very possible, keeping February hike pricing supported.",
+"sum": "Kazaks said it is very possible that a further ECB rate hike will be necessary after December's move to 2.75%.",
+"pts": [
+"Called a further rate hike 'very possible' and likely necessary.",
+"Repeats his message earlier on Dec 22 that some more tightening may be needed.",
+"Named no meeting and no size for the next move."
+],
+"rr": "Leans against any idea that December was the last hike and supports some pricing of a further 25bp in early 2027, without committing to February. Only news paraphrases were available.",
+"ev": "Remarks (Forex Factory)",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -485,7 +489,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-21T00:00:00Z",
