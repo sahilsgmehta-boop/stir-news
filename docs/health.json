@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T05:22:01Z",
+ "built": "2026-12-23T05:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,8 +58,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
-   "kept": 11,
+   "fetched": 49,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -102,10 +102,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 41,
+   "kept": 9,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "ECB clears Lagarde for WEF role",
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "Lagarde to assume role of WEF Chair",
+    "ECB clears Lagarde for WEF role",
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
+    "Euro falls for ninth straight week despite 'mildly hawkish' Lagarde",
+    "ECB's Pereira: Inflation increased more than expected",
+    "International Business: Green signal to Lagarde\u2019s role at WEF",
+    "Lagarde gets ECB's approval to join WEF and attend Davos"
+   ]
   },
   {
    "id": "gn_ecb2",
