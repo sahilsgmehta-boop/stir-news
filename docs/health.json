@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T09:37:00Z",
+ "built": "2026-12-23T09:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,8 +57,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 54,
-   "kept": 13,
+   "fetched": 51,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -66,12 +66,12 @@
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "How is the Fed\u2019s shift to less forward guidance impacting markets?",
     "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
-    "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
     "Is the Fed\u2019s 2% inflation target still realistic?",
+    "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
     "S&P 500 futures fall 0.42% as Fed\u2019s preferred inflation gauge looms",
     "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
-    "Fed vice chair says rate hike pause unlikely",
-    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts"
+    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
+    "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans"
    ]
   },
   {
@@ -80,7 +80,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 66,
+   "kept": 68,
    "added": 10,
    "error": "",
    "near_misses": [
@@ -101,9 +101,9 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
-   "kept": 10,
-   "added": 0,
+   "fetched": 43,
+   "kept": 11,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Lagarde gets ECB's approval to join WEF and attend Davos",
@@ -123,17 +123,29 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 39,
+   "kept": 10,
+   "added": 1,
+   "error": "",
+   "near_misses": [
+    "Simkus does not think this is the end of ECB rate hikes",
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "Amid rising cyberattacks, ECB urges public to keep cash",
+    "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
+    "ECB clears Lagarde for WEF role",
+    "ECB clears Lagarde for WEF role",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
+    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -321,7 +333,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
