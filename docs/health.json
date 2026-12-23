@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T19:22:01Z",
+ "built": "2026-12-23T19:26:30Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,7 +7,7 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 4,
+   "kept": 3,
    "added": 0,
    "error": ""
   },
@@ -58,9 +58,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 82,
-   "kept": 11,
-   "added": 0,
+   "fetched": 86,
+   "kept": 12,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
@@ -69,9 +69,9 @@
     "The Fed\u2019s Anniversary: Should We Celebrate?",
     "Fed\u2019s preferred inflation metric held steady in November",
     "Fed's favored inflation gauge remained elevated in November",
-    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken",
+    "Atlanta Fed\u2019s GDPNow Model Signals Weak Fourth-Quarter Growth. Why It\u2019s Too Early to Worry.",
     "News | US core inflation hits record, complicating Fed's goals",
+    "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target"
    ]
   },
@@ -80,17 +80,29 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 59,
+   "added": 1,
+   "error": "",
+   "near_misses": [
+    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
+    "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Top Federal Reserve official warns of threat to financial stability from AI boom",
+    "Word of the year: Fed edition",
+    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
+    "Fed raises rates again under Warsh after cuts, war and inflation"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 49,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -104,7 +116,7 @@
     "International Business: Green signal to Lagarde\u2019s role at WEF",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
-    "ECB Updates Bank Policy to Build Releasable Capital Buffers"
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears"
    ]
   },
   {
@@ -112,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 37,
    "kept": 9,
    "added": 0,
    "error": "",
@@ -122,11 +134,11 @@
     "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
     "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
+    "ECB Interest Rate Forecast 2027: Banks See 2.50 to 3.00 Percent",
     "Amid rising cyberattacks, ECB urges public to keep cash",
-    "ECB clears Lagarde for WEF role",
-    "ECB clears Lagarde for WEF role",
     "BoC: Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026",
-    "Lagarde to assume role of WEF Chair"
+    "ECB clears Lagarde for WEF role",
+    "ECB clears Lagarde for WEF role"
    ]
   },
   {
@@ -134,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -145,10 +157,10 @@
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2746) 1.2950 Upside Target on 5-4 BoE Split and 3.4% Core PCE",
     "GBP/USD - Must Mind The Gap As Four BoE Policymakers Exit In 2027",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP",
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
-    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data",
-    "Bank of England\u2019s December rate decision raises questions about sterling in 2027"
+    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data"
    ]
   },
   {
@@ -156,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 37,
    "kept": 0,
    "added": 0,
    "error": "",
