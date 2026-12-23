@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T12:52:00Z",
+ "built": "2026-12-23T13:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -47,7 +47,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 10,
-   "kept": 1,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": []
@@ -57,14 +57,14 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 50,
    "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Goldman\u2019s David Mericle Finds a Memory Problem in the Fed\u2019s Inflation Numbers",
+    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "How is the Fed\u2019s shift to less forward guidance impacting markets?",
     "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
     "Stock futures fall as release of Fed\u2019s preferred inflation gauge looms",
@@ -87,13 +87,13 @@
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
     "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
-    "Fed raises rates again under Warsh after cuts, war and inflation",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Fed raises rates again under Warsh after cuts, war and inflation",
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Fed raises rates, sees more to come in '27",
-    "Word of the year: Fed edition"
+    "Word of the year: Fed edition",
+    "Chicago Fed president warns AI spending is fueling persistent inflation"
    ]
   },
   {
@@ -101,8 +101,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
-   "kept": 9,
+   "fetched": 48,
+   "kept": 8,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -123,7 +123,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 36,
    "kept": 9,
    "added": 0,
    "error": "",
@@ -132,12 +132,12 @@
     "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
     "ECB Interest Rate Forecast 2027: Banks See 2.50 to 3.00 Percent",
     "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "Amid rising cyberattacks, ECB urges public to keep cash"
+    "Amid rising cyberattacks, ECB urges public to keep cash",
+    "ECB clears Lagarde for WEF role"
    ]
   },
   {
@@ -156,10 +156,10 @@
     "GBP/USD - Must Mind The Gap As Four BoE Policymakers Exit In 2027",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
-    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2787) 1.2925 Upside Target on 5-4 BoE Split and 83% February Hike Odds",
     "One More Hike, Then A Cut: Pantheon's New Year BoE Outlook For UK Rates",
-    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data"
+    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data",
+    "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP"
    ]
   },
   {
@@ -167,7 +167,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 35,
    "kept": 0,
    "added": 0,
    "error": "",
