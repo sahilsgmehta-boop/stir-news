@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T16:22:01Z",
+ "built": "2026-12-23T16:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,21 +56,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
+   "fetched": 69,
    "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
     "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Fed\u2019s preferred inflation metric held steady in November",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken",
-    "Fed's preferred gauge shows core inflation hit 3-year high in November",
     "Fed\u2019s favored inflation gauge showed prices rose 3.8% last month from a year earlier, above the central bank\u2019s 2% target",
     "The Fed's Preferred Inflation Gauge Climbed More Than Expected Last Month, Cementing Rate Hike Forecasts",
-    "US Fed\u2019s preferred inflation gauge holds at 3.8% in November, above expectations"
+    "Fed's favored inflation gauge remained elevated in November",
+    "US Fed\u2019s preferred inflation gauge holds at 3.8% in November, above expectations",
+    "Goldman\u2019s David Mericle Finds a Memory Problem in the Fed\u2019s Inflation Numbers"
    ]
   },
   {
@@ -80,7 +80,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 68,
-   "added": 9,
+   "added": 12,
    "error": "",
    "near_misses": [
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
@@ -88,8 +88,8 @@
     "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Fed raises rates again under Warsh after cuts, war and inflation",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Fed raises rates again under Warsh after cuts, war and inflation",
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
     "Word of the year: Fed edition",
     "Chicago Fed president warns AI spending is fueling persistent inflation"
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 47,
    "kept": 7,
    "added": 0,
    "error": "",
@@ -144,7 +144,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -152,13 +152,13 @@
     "When agents swarm: the BoE\u2019s Jon Hall on the next frontier of financial stability",
     "Bank of England to raise rates in February and then pause in a central scenario",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
-    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
+    "GBP/USD - Must Mind The Gap As Four BoE Policymakers Exit In 2027",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
+    "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP",
+    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2787) 1.2925 Upside Target on 5-4 BoE Split and 83% February Hike Odds",
     "One More Hike, Then A Cut: Pantheon's New Year BoE Outlook For UK Rates",
-    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data",
-    "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP",
-    "Bank of England\u2019s December rate decision raises questions about sterling in 2027"
+    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data"
    ]
   },
   {
@@ -166,7 +166,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 43,
    "kept": 0,
    "added": 0,
    "error": "",
