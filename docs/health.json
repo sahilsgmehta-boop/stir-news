@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T18:52:01Z",
+ "built": "2026-12-23T19:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -7,8 +7,8 @@
    "kind": "curated",
    "ok": true,
    "fetched": 25,
-   "kept": 3,
-   "added": 0,
+   "kept": 4,
+   "added": 1,
    "error": ""
   },
   {
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 80,
+   "fetched": 82,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 48,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -166,14 +166,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
+   "fetched": 40,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada",
     "BMO note sees Bank of Canada raising rates again in April",
     "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
+    "'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada",
     "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
     "Economy rebounds in October but Q4 is tracking below Bank of Canada\u2019s forecast",
     "Economists Say October GDP Advance Unlikely to Spur Bank of Canada Rate Hike",
