@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T11:07:00Z",
+ "built": "2026-12-23T11:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,8 +57,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
-   "kept": 10,
+   "fetched": 49,
+   "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -80,8 +80,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 68,
-   "added": 10,
+   "kept": 67,
+   "added": 11,
    "error": "",
    "near_misses": [
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
@@ -92,8 +92,8 @@
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Fed raises rates, sees more to come in '27",
-    "Word of the year: Fed edition"
+    "Word of the year: Fed edition",
+    "Chicago Fed president warns AI spending is fueling persistent inflation"
    ]
   },
   {
@@ -101,7 +101,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 39,
    "kept": 11,
    "added": 0,
    "error": "",
@@ -145,7 +145,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -154,12 +154,12 @@
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
-    "UK Markets Brief: The \u00a329 Billion Battle for Imperial Brands and the BOE\u2019s Surprise Move",
     "UK Banks Offer Higher Rates Than BOE for First Time Since 2020",
     "Bank of England's Carney stresses importance of Brexit deal",
     "The humble greasy spoon serves up a warning to the Bank of England",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2787) 1.2925 Upside Target on 5-4 BoE Split and 83% February Hike Odds",
-    "One More Hike, Then A Cut: Pantheon's New Year BoE Outlook For UK Rates"
+    "One More Hike, Then A Cut: Pantheon's New Year BoE Outlook For UK Rates",
+    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data"
    ]
   },
   {
@@ -167,7 +167,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 37,
    "kept": 0,
    "added": 0,
    "error": "",
