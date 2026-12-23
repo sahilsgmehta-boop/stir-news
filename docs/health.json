@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T06:22:00Z",
+ "built": "2026-12-23T06:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,22 +58,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
-   "kept": 10,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "How is the Fed\u2019s shift to less forward guidance impacting markets?",
-    "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
-    "Is the Fed\u2019s 2% inflation target still realistic?",
-    "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
-    "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
-    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
-    "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans",
-    "Fed raises rates again under Warsh after cuts, war and inflation"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -134,10 +122,10 @@
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
+    "ECB Interest Rate Forecast 2027: Banks See 2.50 to 3.00 Percent",
     "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Amid rising cyberattacks, ECB urges public to keep cash",
-    "ECB clears Lagarde for WEF role",
     "ECB clears Lagarde for WEF role"
    ]
   },
@@ -146,7 +134,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 45,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -168,14 +156,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
-    "Canada, New Zealand and now the ECB: Why governments suddenly want you to keep emergency cash. Why cyber t"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
