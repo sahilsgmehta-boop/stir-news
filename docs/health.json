@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T16:52:00Z",
+ "built": "2026-12-23T17:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,19 +56,19 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
-   "kept": 10,
+   "fetched": 75,
+   "kept": 11,
    "added": 0,
    "error": "",
    "near_misses": [
     "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Fed\u2019s preferred inflation metric held steady in November",
+    "News | US core inflation hits record, complicating Fed's goals",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "The Fed's Preferred Inflation Gauge Was Higher Than Expected. Odds of a Rate Hike Climbed.",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken",
     "Fed\u2019s favored inflation gauge showed prices rose 3.8% last month from a year earlier, above the central bank\u2019s 2% target",
-    "The Fed's Preferred Inflation Gauge Climbed More Than Expected Last Month, Cementing Rate Hike Forecasts",
     "US Fed\u2019s preferred inflation gauge holds at 3.8% in November, above expectations",
     "Fed's favored inflation gauge remained elevated in November"
    ]
@@ -79,8 +79,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 69,
-   "added": 10,
+   "kept": 68,
+   "added": 9,
    "error": "",
    "near_misses": [
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
@@ -100,9 +100,9 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 48,
    "kept": 8,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde gets ECB's approval to join WEF and attend Davos",
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 36,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -135,8 +135,8 @@
     "Amid rising cyberattacks, ECB urges public to keep cash",
     "ECB clears Lagarde for WEF role",
     "ECB clears Lagarde for WEF role",
-    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
-    "ECB Interest Rate Forecast 2027: Banks See 2.50 to 3.00 Percent"
+    "Lagarde to assume role of WEF Chair",
+    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?"
    ]
   },
   {
@@ -155,10 +155,10 @@
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2787) 1.2925 Upside Target on 5-4 BoE Split and 83% February Hike Odds",
-    "One More Hike, Then A Cut: Pantheon's New Year BoE Outlook For UK Rates",
     "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data",
     "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP",
-    "Bank of England\u2019s December rate decision raises questions about sterling in 2027"
+    "Bank of England\u2019s December rate decision raises questions about sterling in 2027",
+    "Bank of England committee expects year-end repo rate rise and tighter funding in 2027"
    ]
   },
   {
@@ -166,7 +166,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 0,
    "added": 0,
    "error": "",
