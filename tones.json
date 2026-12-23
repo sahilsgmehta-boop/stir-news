@@ -17872,6 +17872,52 @@
    "why": "Market statistic from Goldman Sachs about Fed decision days, no policymaker remark",
    "at": "2026-12-23T17:25:00Z",
    "by": "claude"
+  },
+  "f70bd8122b3c": {
+   "drop": "not a remark",
+   "why": "Atlanta Fed GDPNow model estimate, not a policymaker's remarks",
+   "at": "2026-12-23T21:00:25Z",
+   "by": "claude"
+  },
+  "a65ce785ad87": {
+   "drop": "recap",
+   "why": "Reuters markets story of Sep 4, 2026 on Waller, resurfaced by DD News Dec 23",
+   "at": "2026-12-23T21:00:25Z",
+   "by": "claude"
+  },
+  "0e41e889a2e2": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Admits the ECB was late on inflation pressure; no rate guidance reported, but leans hawkish.",
+   "sum": "Schnabel said the ECB recognised inflation pressures too late, a self-critical look back that fits her hawkish line.",
+   "pts": [
+    "Said the ECB recognised inflationary pressures too late.",
+    "No comments on the next meetings or the size of further hikes were reported.",
+    "Remarks came on Dec 23, during the holiday lull."
+   ],
+   "rr": "Mildly supportive of the hikes still priced for 2027 and of a higher-for-longer ECB path; gives no steer on the next meeting. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-23T21:00:25Z",
+   "by": "claude"
+  },
+  "703c3c0a15ec": {
+   "tone": "hawk",
+   "score": 3,
+   "read": "Debate was only hike in December or January; slack largely gone and inflation risks cited.",
+   "sum": "The BoC summary of deliberations shows a clear consensus for the Dec 9 hike to 2.75%, with the only debate over moving in December or waiting for January.",
+   "pts": [
+    "Governing Council reached a clear consensus to raise the policy rate 25bp to 2.75%.",
+    "The main debate was whether to hike in December or wait until the January meeting.",
+    "The policy rate is now at the midpoint of the estimated neutral range.",
+    "Growth averaged 2.4% over the first three quarters of 2026, well above potential; Q3 GDP grew 2.2% with upward revisions.",
+    "Much of the excess capacity in the economy has been absorbed, raising inflation risks."
+   ],
+   "rr": "Confirms the hike was a matter of timing, not doubt, but with the rate mid-neutral it gives no clear signal for a January follow-up; keeps a modest hiking bias in 2027 pricing. Only news paraphrases were available.",
+   "ev": "Summary of deliberations, Dec 9 decision",
+   "basis": "reports",
+   "at": "2026-12-23T21:00:25Z",
+   "by": "claude"
   }
  }
 }
