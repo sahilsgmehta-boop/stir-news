@@ -19,7 +19,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-23T18:44:05Z",
@@ -29,17 +29,23 @@
 "url": "https://investinglive.com/central-banks/bank-of-canada-deliberations-less-economic-slack-and-inflation-risks-prompted-rate-hike-to-2-75/",
 "src": "investingLive central banks",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "The key takeaways from the Bank of Canada's December 9 monetary policy deliberations released today: Governing Council reached a clear consensus to raise the policy rate by 25 basis points to 2.75%. Discussions centered on raising rates in December or waiting until the January meeting. The current policy rate is now at the midpoint of the estimated neutral range. Canadian economic growth averaged 2.4% over the first three quarters of 2026, well above potential growth. Third-quarter Canadian GDP growth was 2.2%, with upward revisions to the first two quarters. Much of the excess capacity in the",
 "id": "703c3c0a15ec",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 3,
+"read": "Debate was only hike in December or January; slack largely gone and inflation risks cited.",
+"sum": "The BoC summary of deliberations shows a clear consensus for the Dec 9 hike to 2.75%, with the only debate over moving in December or waiting for January.",
+"pts": [
+"Governing Council reached a clear consensus to raise the policy rate 25bp to 2.75%.",
+"The main debate was whether to hike in December or wait until the January meeting.",
+"The policy rate is now at the midpoint of the estimated neutral range.",
+"Growth averaged 2.4% over the first three quarters of 2026, well above potential; Q3 GDP grew 2.2% with upward revisions.",
+"Much of the excess capacity in the economy has been absorbed, raising inflation risks."
+],
+"rr": "Confirms the hike was a matter of timing, not doubt, but with the rate mid-neutral it gives no clear signal for a January follow-up; keeps a modest hiking bias in 2027 pricing. Only news paraphrases were available.",
+"ev": "Summary of deliberations, Dec 9 decision",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -50,17 +56,21 @@
 "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaWhTTld0OWh6Mm5QR18tc1JkdmhMaWN5bFhXbjduOU1OZ1lib1IyYUNMc0JOMlE4azI1OTRNRzNvaXN3RndHSXBCZURSNzNCNkFPOE1GZExPMUlOeWwyc2JlUkVpaDExWFBTM2JBTzZ2VTR2cGVKOUtCQmlOS2twZmhRRXEzNk1IZWc0WHBiTk5jNjhzN2NpWl9OTzZtZw?oc=5",
 "src": "Breakingthenews.net",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "0e41e889a2e2",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
+"score": 3,
+"read": "Admits the ECB was late on inflation pressure; no rate guidance reported, but leans hawkish.",
+"sum": "Schnabel said the ECB recognised inflation pressures too late, a self-critical look back that fits her hawkish line.",
+"pts": [
+"Said the ECB recognised inflationary pressures too late.",
+"No comments on the next meetings or the size of further hikes were reported.",
+"Remarks came on Dec 23, during the holiday lull."
+],
+"rr": "Mildly supportive of the hikes still priced for 2027 and of a higher-for-longer ECB path; gives no steer on the next meeting. Only news paraphrases were available.",
 "ev": "",
-"basis": "",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -82,7 +92,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-23T09:59:00Z",
