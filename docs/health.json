@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T22:22:00Z",
+ "built": "2026-12-23T22:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,22 +58,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 75,
-   "kept": 9,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "The Fed\u2019s Anniversary: Should We Celebrate?",
-    "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "Fed\u2019s inflation gauge rises to three-year high, odds of rate hike grow",
-    "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
-    "Fed's favored inflation gauge remained elevated in November",
-    "Fed\u2019s preferred inflation metric held steady in November",
-    "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken",
-    "News | US core inflation hits record, complicating Fed's goals",
-    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -86,8 +74,8 @@
    "error": "",
    "near_misses": [
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
     "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
+    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
@@ -124,7 +112,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 35,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -146,7 +134,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 41,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -155,12 +143,12 @@
     "Bank of England to raise rates in February and then pause in a central scenario",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2746) 1.2950 Upside Target on 5-4 BoE Split and 3.4% Core PCE",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
-    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
-    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data",
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP",
-    "Bank of England\u2019s December rate decision raises questions about sterling in 2027",
-    "Bank of England committee expects year-end repo rate rise and tighter funding in 2027"
+    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
+    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data",
+    "Bank of England\u2019s December rate decision raises questions about sterling in 2027"
    ]
   },
   {
@@ -168,16 +156,16 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of Canada signals January hold in dovish deliberations",
-    "BMO note sees Bank of Canada raising rates again in April",
     "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
-    "'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada",
+    "BMO note sees Bank of Canada raising rates again in April",
     "\u2018Reinforces case for patience\u2019 \u2014 economists expect Bank of Canada to hold rates after subdued economic growth",
+    "'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada",
     "Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast",
     "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
     "Is AI behind lower hiring in Canada? Bank of Canada board debated it",
