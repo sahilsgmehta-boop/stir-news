@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T17:52:00Z",
+ "built": "2026-12-23T18:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,12 +56,13 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 78,
-   "kept": 11,
+   "fetched": 77,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
     "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+    "The Fed\u2019s Anniversary: Should We Celebrate?",
     "Fed\u2019s preferred inflation metric held steady in November",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "News | US core inflation hits record, complicating Fed's goals",
@@ -69,8 +70,7 @@
     "The Fed's Preferred Inflation Gauge Was Higher Than Expected. Odds of a Rate Hike Climbed.",
     "Fed's favored inflation gauge remained elevated in November",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "Fed\u2019s favored inflation gauge showed prices rose 3.8% last month from a year earlier, above the central bank\u2019s 2% target",
-    "US Fed\u2019s preferred inflation gauge holds at 3.8% in November, above expectations"
+    "Fed\u2019s favored inflation gauge showed prices rose 3.8% last month from a year earlier, above the central bank\u2019s 2% target"
    ]
   },
   {
@@ -79,8 +79,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 68,
-   "added": 9,
+   "kept": 56,
+   "added": 2,
    "error": "",
    "near_misses": [
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
@@ -110,11 +110,11 @@
     "ECB clears Lagarde for WEF role",
     "ECB clears Lagarde for WEF role",
     "Lagarde to assume role of WEF Chair",
+    "Brydon Carse Escapes Fine and Ban, Remains on England Tour Of South Africa After ECB Disciplinary Case",
     "International Business: Green signal to Lagarde\u2019s role at WEF",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
-    "ECB Updates Bank Policy to Build Releasable Capital Buffers",
-    "Brydon Carse avoids England ban for breaching ECB conduct regulations after bowler was involved in nightclub incident"
+    "ECB Updates Bank Policy to Build Releasable Capital Buffers"
    ]
   },
   {
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 36,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -152,8 +152,8 @@
     "When agents swarm: the BoE\u2019s Jon Hall on the next frontier of financial stability",
     "Bank of England to raise rates in February and then pause in a central scenario",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
+    "GBP/USD Price Forecast \u2014 GBPUSD (1.2746) 1.2950 Upside Target on 5-4 BoE Split and 3.4% Core PCE",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
-    "GBP/USD Price Forecast \u2014 GBPUSD (1.2787) 1.2925 Upside Target on 5-4 BoE Split and 83% February Hike Odds",
     "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP",
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data",
@@ -166,7 +166,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 41,
    "kept": 0,
    "added": 0,
    "error": "",
