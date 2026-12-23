@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T08:52:01Z",
+ "built": "2026-12-23T09:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -21,8 +21,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Gold could turn months before the Fed does: TD Securities' path to $5,000 in 2027",
-    "Bank of England could still raise rates in February, Goldman Sachs Asset Management says"
+    "Gold could turn months before the Fed does: TD Securities' path to $5,000 in 2027"
    ]
   },
   {
@@ -58,8 +57,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 54,
-   "kept": 14,
+   "fetched": 53,
+   "kept": 13,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -67,12 +66,12 @@
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "How is the Fed\u2019s shift to less forward guidance impacting markets?",
     "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
-    "Is the Fed\u2019s 2% inflation target still realistic?",
     "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
+    "Is the Fed\u2019s 2% inflation target still realistic?",
     "S&P 500 futures fall 0.42% as Fed\u2019s preferred inflation gauge looms",
     "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
-    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
-    "Fed vice chair says rate hike pause unlikely"
+    "Fed vice chair says rate hike pause unlikely",
+    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts"
    ]
   },
   {
@@ -102,10 +101,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 42,
+   "kept": 9,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "ECB clears Lagarde for WEF role",
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "ECB clears Lagarde for WEF role",
+    "Lagarde to assume role of WEF Chair",
+    "Euro falls for ninth straight week despite 'mildly hawkish' Lagarde",
+    "ECB's Pereira: Inflation increased more than expected",
+    "International Business: Green signal to Lagarde\u2019s role at WEF",
+    "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained",
+    "Lagarde gets ECB's approval to join WEF and attend Davos"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -134,7 +145,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 41,
    "kept": 0,
    "added": 0,
    "error": "",
