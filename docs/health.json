@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T09:22:01Z",
+ "built": "2026-12-23T09:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,7 +57,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
+   "fetched": 54,
    "kept": 13,
    "added": 0,
    "error": "",
@@ -80,7 +80,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 68,
+   "kept": 66,
    "added": 10,
    "error": "",
    "near_misses": [
@@ -101,39 +101,39 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 41,
+   "kept": 10,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "ECB clears Lagarde for WEF role",
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "ECB clears Lagarde for WEF role",
+    "Lagarde to assume role of WEF Chair",
+    "Euro falls for ninth straight week despite 'mildly hawkish' Lagarde",
+    "ECB's Pereira: Inflation increased more than expected",
+    "International Business: Green signal to Lagarde\u2019s role at WEF",
+    "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained",
+    "Lagarde gets ECB's approval to join WEF and attend Davos"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
-   "kept": 8,
-   "added": 1,
-   "error": "",
-   "near_misses": [
-    "Simkus does not think this is the end of ECB rate hikes",
-    "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
-    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
-    "ECB Interest Rate Forecast 2027: Banks See 2.50 to 3.00 Percent",
-    "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
-    "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "Amid rising cyberattacks, ECB urges public to keep cash",
-    "ECB clears Lagarde for WEF role"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 42,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -147,7 +147,7 @@
     "Bank of England's Carney stresses importance of Brexit deal",
     "The humble greasy spoon serves up a warning to the Bank of England",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2787) 1.2925 Upside Target on 5-4 BoE Split and 83% February Hike Odds",
-    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data"
+    "One More Hike, Then A Cut: Pantheon's New Year BoE Outlook For UK Rates"
    ]
   },
   {
