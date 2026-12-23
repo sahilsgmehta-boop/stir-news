@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T02:07:00Z",
+ "built": "2026-12-23T02:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 49,
    "kept": 10,
    "added": 0,
    "error": "",
@@ -72,8 +72,8 @@
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
     "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
     "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
-    "Fed raises rates again under Warsh after cuts, war and inflation",
-    "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans"
+    "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans",
+    "Fed raises rates again under Warsh after cuts, war and inflation"
    ]
   },
   {
@@ -132,14 +132,14 @@
    "near_misses": [
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
-    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
-    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
-    "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Amid rising cyberattacks, ECB urges public to keep cash",
+    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
+    "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
     "ECB clears Lagarde for WEF role",
-    "ECB clears Lagarde for WEF role"
+    "ECB clears Lagarde for WEF role",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears"
    ]
   },
   {
@@ -147,10 +147,22 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 43,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
+    "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
+    "UK Banks Offer Higher Rates Than BOE for First Time Since 2020",
+    "UK Markets Brief: The \u00a329 Billion Battle for Imperial Brands and the BOE\u2019s Surprise Move",
+    "What the Bank of England rate hold means for buy-to-let landlords",
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
+    "Bank of England's Carney stresses importance of Brexit deal",
+    "The humble greasy spoon serves up a warning to the Bank of England",
+    "What does the Bank of England holding rates at 4% mean for Coventry businesses?",
+    "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP"
+   ]
   },
   {
    "id": "gn_boc",
@@ -174,8 +186,7 @@
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": []
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
