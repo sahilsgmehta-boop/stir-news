@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T10:07:01Z",
+ "built": "2026-12-23T10:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -48,7 +48,7 @@
    "ok": true,
    "fetched": 10,
    "kept": 1,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": []
   },
@@ -58,7 +58,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 53,
-   "kept": 12,
+   "kept": 13,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -66,12 +66,12 @@
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "How is the Fed\u2019s shift to less forward guidance impacting markets?",
     "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
-    "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
     "Is the Fed\u2019s 2% inflation target still realistic?",
+    "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
     "S&P 500 futures fall 0.42% as Fed\u2019s preferred inflation gauge looms",
     "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
-    "Fed vice chair says rate hike pause unlikely"
+    "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans"
    ]
   },
   {
@@ -79,32 +79,32 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 68,
-   "added": 10,
-   "error": "",
-   "near_misses": [
-    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
-    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-    "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
-    "Fed raises rates again under Warsh after cuts, war and inflation",
-    "Top Federal Reserve official warns of threat to financial stability from AI boom",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Top Fed official warns of an \u2018inflationary mindset\u2019 as job candidates reject offers over pennies",
-    "Fed raises rates, sees more to come in '27"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 45,
+   "kept": 11,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "ECB clears Lagarde for WEF role",
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "ECB clears Lagarde for WEF role",
+    "Euro falls for ninth straight week despite 'mildly hawkish' Lagarde",
+    "Lagarde to assume role of WEF Chair",
+    "ECB's Pereira: Inflation increased more than expected",
+    "International Business: Green signal to Lagarde\u2019s role at WEF",
+    "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained",
+    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -133,7 +133,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 42,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -155,7 +155,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 0,
    "added": 0,
    "error": "",
