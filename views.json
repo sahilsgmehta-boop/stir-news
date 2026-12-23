@@ -906,9 +906,9 @@
    "next": {
     "call": "hold or +25",
     "how": "implied",
-    "note": "Said some further rate increase may still be needed (Dec 22); no meeting named.",
-    "quote": "Some Rate Increase May Be Still Be Needed",
-    "qsrc": "headline (Bloomberg), Dec 22"
+    "note": "Dec 22: said a further hike is very possible and may be needed; no meeting or size named.",
+    "quote": "\"Very Possible\" Further Rate Hike Will Be Necessary",
+    "qsrc": "headline (Forex Factory), Dec 22"
    },
    "following": {
     "call": "",
@@ -917,15 +917,15 @@
    "path": {
     "total": "some further hike",
     "by": "",
-    "note": "Said after the Dec 17 hike that some increase may still be needed (Dec 22)."
+    "note": "Dec 22: after the Dec 17 hike, said a further increase is very possible and may be needed; no size given."
    },
    "view": "Policy must keep energy inflation from spreading; after December's hike, he still sees room for some more tightening.",
    "shift": "Slightly firmer: from 'more nuanced' judgements (Nov 10) to more hiking possibly needed after the Dec 17 hike (Dec 22).",
    "last": "2026-12-22",
-   "ev": "Remarks (Bloomberg, Newsquawk)",
+   "ev": "Remarks (Bloomberg, Forex Factory)",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-12-22"
+   "asof": "2026-12-23"
   },
   "ECB|Simkus": {
    "votes": {
