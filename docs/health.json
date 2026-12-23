@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T07:52:01Z",
+ "built": "2026-12-23T08:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,8 +58,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
-   "kept": 10,
+   "fetched": 51,
+   "kept": 12,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -69,10 +69,10 @@
     "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
     "Is the Fed\u2019s 2% inflation target still realistic?",
     "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
+    "S&P 500 futures fall 0.42% as Fed\u2019s preferred inflation gauge looms",
     "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
-    "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans",
-    "What the Fed\u2019s Balance Sheet Is, and How to Read It"
+    "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans"
    ]
   },
   {
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 41,
    "kept": 9,
    "added": 0,
    "error": "",
@@ -124,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 36,
    "kept": 7,
    "added": 0,
    "error": "",
@@ -168,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 0,
    "added": 0,
    "error": "",
