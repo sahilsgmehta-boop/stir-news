@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-23T09:59:00Z",
+"bank": "Fed",
+"speaker": "",
+"hl": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
+"url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+"src": "MarketWatch",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
+"id": "807eefba0c4d",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-23T09:38:34Z",
 "bank": "ECB",
 "speaker": "Simkus",
@@ -9,7 +30,9 @@
 "src": "The Edge Malaysia",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Bloomberg"
+],
 "desc": "",
 "id": "e0c8f28ec9d8",
 "score": null,
@@ -34388,27 +34411,6 @@
 "ev": "Recap of FOMC press conference (28 Oct)",
 "basis": "reports",
 "drop": "recap"
-},
-{
-"t": "2026-11-08T09:52:59Z",
-"bank": "ECB",
-"speaker": "Cipollone",
-"hl": "ECB's Cipollone to deliver Rīga lecture / Article",
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORVEtV2lUQmZEaXdYVUhOcVU4MlJFSHN6eGdZU0g1UjdMejZoa2ZQdmdLeGVkMzBnTVBKbWZBNE9xaDFhSFNCVXBEeEpacUlZbUtxbGFfTEhqZVczOFJaSXZrM1ZORUJuMG5RTzZTSUhjaEc4aTVtRF9uY1plejlHNXVhYkpSSGlBVTlmMUVpNmVNWm9xMzhNTUZtOFBuZDQt?oc=5",
-"src": "LSM",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "8b3682384474",
-"score": 0,
-"read": "Not a policy remark.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": "not a remark"
 }
 ]
 }

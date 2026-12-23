@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T09:52:00Z",
+ "built": "2026-12-23T10:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -47,8 +47,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 10,
-   "kept": 0,
-   "added": 0,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": []
   },
@@ -57,7 +57,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 53,
    "kept": 12,
    "added": 0,
    "error": "",
@@ -66,12 +66,12 @@
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "How is the Fed\u2019s shift to less forward guidance impacting markets?",
     "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
-    "Is the Fed\u2019s 2% inflation target still realistic?",
     "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
+    "Is the Fed\u2019s 2% inflation target still realistic?",
     "S&P 500 futures fall 0.42% as Fed\u2019s preferred inflation gauge looms",
     "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
-    "Fed\u2019s Favorite Inflation Gauge to Cement Tightening Plans"
+    "Fed vice chair says rate hike pause unlikely"
    ]
   },
   {
@@ -86,8 +86,8 @@
    "near_misses": [
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-    "Fed raises rates again under Warsh after cuts, war and inflation",
     "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
+    "Fed raises rates again under Warsh after cuts, war and inflation",
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
@@ -101,22 +101,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
-   "kept": 11,
-   "added": 1,
-   "error": "",
-   "near_misses": [
-    "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "ECB clears Lagarde for WEF role",
-    "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "ECB clears Lagarde for WEF role",
-    "Lagarde to assume role of WEF Chair",
-    "Euro falls for ninth straight week despite 'mildly hawkish' Lagarde",
-    "ECB's Pereira: Inflation increased more than expected",
-    "International Business: Green signal to Lagarde\u2019s role at WEF",
-    "ECB's Pereira: Inflation Has Risen More Than Expected, Although Second-round Effects Remain Contained",
-    "Lagarde gets ECB's approval to join WEF and attend Davos"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -125,19 +113,19 @@
    "ok": true,
    "fetched": 39,
    "kept": 10,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Simkus does not think this is the end of ECB rate hikes",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
+    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
+    "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Amid rising cyberattacks, ECB urges public to keep cash",
-    "Raiffeisen Said to Get ECB Nod for \u20ac517 Million Addiko Deal",
     "ECB clears Lagarde for WEF role",
-    "ECB clears Lagarde for WEF role",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
-    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?"
+    "ECB clears Lagarde for WEF role"
    ]
   },
   {
@@ -145,7 +133,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 0,
    "added": 0,
    "error": "",
