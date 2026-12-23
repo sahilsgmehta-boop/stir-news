@@ -933,28 +933,28 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "hold",
-    "note": "Nov 23: no major pressure to move again quickly after December; Nov 24 more tightening in 2027 only if inflation persists.",
+    "call": "hike",
     "how": "implied",
-    "quote": "major pressure to act quickly again after December",
-    "qsrc": "interview with Reuters, Nov 23"
+    "note": "Dec 23: the ECB will probably have to raise rates further; no meeting or size named.",
+    "quote": "ECB will probably have to raise rates further",
+    "qsrc": "headline (The Edge/Bloomberg), Dec 23"
    },
    "following": {
     "call": "",
     "note": ""
    },
    "path": {
-    "total": "more possible in 2027",
-    "by": "2027",
-    "note": "Nov 24: further tightening next year needed if inflation persists. December's 25bp has been delivered."
+    "total": "more hikes likely",
+    "by": "",
+    "note": "Dec 23: further tightening probably needed after December's 25bp; no total given."
    },
-   "view": "Says inflation is falling far more slowly than expected (Dec 18); in November he kept further 2027 tightening on the table if pressures persisted, without urgency.",
-   "shift": "Firmer on inflation: from no rush after December (Nov 23) to inflation falling far more slowly than expected (Dec 18).",
-   "last": "2026-12-18",
-   "ev": "Remarks (reported by Forex Factory)",
+   "view": "Concerned that euro-area inflation is easing too slowly; says the ECB will probably have to raise rates again after the December hike to 2.75%.",
+   "shift": "More hawkish: from no rush after December (Nov 23) to further hikes probably needed (Dec 23).",
+   "last": "2026-12-23",
+   "ev": "Remarks (reported by Bloomberg)",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-12-18"
+   "asof": "2026-12-23"
   },
   "ECB|Makhlouf": {
    "votes": {

@@ -17833,6 +17833,45 @@
    "basis": "reports",
    "at": "2026-12-23T06:49:20Z",
    "by": "claude"
+  },
+  "cbb5003a4220": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Simkus is concerned at slow disinflation and says further ECB tightening remains possible.",
+   "sum": "Simkus says euro-area inflation is easing too slowly and the ECB will probably have to raise rates further after December's hike.",
+   "pts": [
+    "He is concerned about how slowly euro-area inflation is coming down.",
+    "He says further monetary tightening remains possible.",
+    "Per Bloomberg, the ECB will probably have to raise rates again.",
+    "No timing or size for the next move was reported."
+   ],
+   "rr": "Leans toward pricing another ECB hike in 2027 on top of December's move to 2.75%; supports keeping a February or March hike in play. Only news paraphrases were available.",
+   "ev": "Remarks (reported by Bloomberg)",
+   "basis": "reports",
+   "at": "2026-12-23T17:25:00Z",
+   "by": "claude"
+  },
+  "1ce88c00207d": {
+   "tone": "hawk",
+   "score": 5,
+   "read": "Keeps further ECB tightening on the table after the December hike.",
+   "lead": "cbb5003a4220",
+   "at": "2026-12-23T17:25:00Z",
+   "by": "claude"
+  },
+  "e0c8f28ec9d8": {
+   "tone": "hawk",
+   "score": 6,
+   "read": "Says the ECB will probably need to raise rates further, a firmer tightening signal.",
+   "lead": "cbb5003a4220",
+   "at": "2026-12-23T17:25:00Z",
+   "by": "claude"
+  },
+  "807eefba0c4d": {
+   "drop": "not a remark",
+   "why": "Market statistic from Goldman Sachs about Fed decision days, no policymaker remark",
+   "at": "2026-12-23T17:25:00Z",
+   "by": "claude"
   }
  }
 }
