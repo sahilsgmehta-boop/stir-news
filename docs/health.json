@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T12:07:00Z",
+ "built": "2026-12-23T12:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -57,22 +57,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
-   "kept": 9,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "How is the Fed\u2019s shift to less forward guidance impacting markets?",
-    "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
-    "Stock futures fall as release of Fed\u2019s preferred inflation gauge looms",
-    "The Fed's Dec. 9 rate hike changes what you pay and earn on money",
-    "Is the Fed\u2019s 2% inflation target still realistic?",
-    "S&P 500 futures fall 0.42% as Fed\u2019s preferred inflation gauge looms",
-    "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
-    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -88,8 +76,8 @@
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
     "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
     "Fed raises rates again under Warsh after cuts, war and inflation",
-    "Top Federal Reserve official warns of threat to financial stability from AI boom",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Top Federal Reserve official warns of threat to financial stability from AI boom",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Fed raises rates, sees more to come in '27",
@@ -102,7 +90,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 38,
-   "kept": 11,
+   "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -111,10 +99,10 @@
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "ECB clears Lagarde for WEF role",
     "Lagarde to assume role of WEF Chair",
-    "ECB's Pereira: Inflation increased more than expected",
     "International Business: Green signal to Lagarde\u2019s role at WEF",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
     "\u2018Life-changing money for half the time\u2019: Multan Sultans owner questions ECB's IPL-PSL policy | Cricket"
    ]
   },
@@ -123,14 +111,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
-   "kept": 10,
+   "fetched": 36,
+   "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
     "Simkus does not think this is the end of ECB rate hikes",
-    "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
     "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
@@ -145,21 +133,21 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 37,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "When agents swarm: the BoE\u2019s Jon Hall on the next frontier of financial stability",
     "Bank of England to raise rates in February and then pause in a central scenario",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
-    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
-    "UK Banks Offer Higher Rates Than BOE for First Time Since 2020",
-    "The humble greasy spoon serves up a warning to the Bank of England",
+    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2787) 1.2925 Upside Target on 5-4 BoE Split and 83% February Hike Odds",
     "One More Hike, Then A Cut: Pantheon's New Year BoE Outlook For UK Rates",
     "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data",
-    "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP"
+    "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP",
+    "Bank of England committee expects year-end repo rate rise and tighter funding in 2027"
    ]
   },
   {
@@ -167,7 +155,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 35,
    "kept": 0,
    "added": 0,
    "error": "",
