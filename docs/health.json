@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T11:37:01Z",
+ "built": "2026-12-24T11:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -64,13 +64,13 @@
     "Fed\u2019s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
     "Fed\u2019s inflation gauge rises to three-year high, odds of rate hike grow",
     "The Fed\u2019s Anniversary: Should We Celebrate?",
-    "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Fed\u2019s preferred inflation metric held steady in November",
     "Fed's preferred gauge shows core inflation hit 3-year high in November",
     "News | US core inflation hits record, complicating Fed's goals",
-    "Fed's preferred gauge of inflation climbs ahead of possible rate hike"
+    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
+    "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows"
    ]
   },
   {
@@ -78,10 +78,22 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 58,
+   "added": 2,
+   "error": "",
+   "near_misses": [
+    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+    "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
+    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Top Federal Reserve official warns of threat to financial stability from AI boom",
+    "Word of the year: Fed edition",
+    "Fed raises rates, sees more to come in '27",
+    "Fed raises rates again under Warsh after cuts, war and inflation"
+   ]
   },
   {
    "id": "gn_ecb",
@@ -110,12 +122,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 21,
    "kept": 15,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Simkus does not think this is the end of ECB rate hikes"
+    "Europe\u2019s Inflation Dilemma: ECB Signals Possible Pause as Energy Costs Threaten Growth",
+    "Simkus does not think this is the end of ECB rate hikes",
+    "ECB policymakers warn of inflation spike if Iran war lasts"
    ]
   },
   {
@@ -145,7 +159,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 35,
    "kept": 0,
    "added": 0,
    "error": "",
