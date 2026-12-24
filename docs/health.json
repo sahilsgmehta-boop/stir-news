@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T14:07:00Z",
+ "built": "2026-12-24T14:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 67,
+   "fetched": 70,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -66,11 +66,11 @@
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Fed\u2019s inflation gauge rises to three-year high, odds of rate hike grow",
     "The Fed\u2019s Anniversary: Should We Celebrate?",
+    "Atlanta Fed\u2019s Q4 GDP Tracker Falls to 0.78%, Its Lowest Since April 2025",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
     "Fed's preferred gauge shows core inflation hit 3-year high in November",
-    "News | US core inflation hits record, complicating Fed's goals",
-    "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows"
+    "News | US core inflation hits record, complicating Fed's goals"
    ]
   },
   {
@@ -100,13 +100,12 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
-   "kept": 17,
+   "fetched": 31,
+   "kept": 16,
    "added": 0,
    "error": "",
    "near_misses": [
     "Schnabel admits that the ECB prolonged the stimulus for too long after the pandemic",
-    "Lagarde resigns as IMF chief, starting race for her successor",
     "EUR/USD Price annual forecast: Euro risks parity in 2027 as Fed hikes outpace the ECB's",
     "ECB clears Lagarde for WEF role",
     "ECB policymakers warn of inflation spike if Iran war lasts",
@@ -172,7 +171,7 @@
     "'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada",
     "BMO note sees Bank of Canada raising rates again in April",
     "Bank of Canada signals January hold in dovish deliberations",
-    "Is AI behind lower hiring in Canada? Bank of Canada board debated it"
+    "Bank of Canada signals January hold in dovish deliberations"
    ]
   },
   {
