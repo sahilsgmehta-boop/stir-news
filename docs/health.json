@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T05:22:00Z",
+ "built": "2026-12-24T05:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,8 +58,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 69,
-   "kept": 8,
+   "fetched": 70,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -71,7 +71,7 @@
     "News | US core inflation hits record, complicating Fed's goals",
     "Fed's favored inflation gauge remained elevated in November",
     "Fed's preferred gauge shows core inflation hit 3-year high in November",
-    "Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026",
+    "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target"
    ]
   },
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 47,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -132,13 +132,13 @@
     "Simkus does not think this is the end of ECB rate hikes",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "ECB policymakers warn of inflation spike if Iran war lasts",
-    "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
-    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
-    "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
     "Amid rising cyberattacks, ECB urges public to keep cash",
-    "BoC: Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026",
+    "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
     "ECB clears Lagarde for WEF role",
-    "Lagarde to assume role of WEF Chair"
+    "BoC: Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026",
+    "Lagarde to assume role of WEF Chair",
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
+    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?"
    ]
   },
   {
@@ -156,11 +156,11 @@
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2746) 1.2950 Upside Target on 5-4 BoE Split and 3.4% Core PCE",
     "GBP/USD - Must Mind The Gap As Four BoE Policymakers Exit In 2027",
+    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
+    "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
-    "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP",
-    "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets",
-    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold"
+    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data"
    ]
   },
   {
@@ -174,9 +174,9 @@
    "error": "",
    "near_misses": [
     "Bank of Canada signals January hold in dovish deliberations",
-    "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
     "\u2018Clear consensus\u2019 for December rate hike despite falling gas prices: Bank of Canada",
     "BMO note sees Bank of Canada raising rates again in April",
+    "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
     "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
     "\u2018Reinforces case for patience\u2019 \u2014 economists expect Bank of Canada to hold rates after subdued economic growth",
     "Economy rebounds in October but Q4 is tracking below Bank of Canada\u2019s forecast",
