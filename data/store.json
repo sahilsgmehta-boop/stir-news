@@ -32,7 +32,9 @@
 "tone": "dove",
 "also": [
 "Reuters",
-"Investing.com"
+"Investing.com",
+"The Daily News | Texas' Oldest Newspaper",
+"Idaho Statesman"
 ],
 "desc": "",
 "id": "11b94c303c52",
@@ -131,7 +133,8 @@
 "StreetInsider",
 "Investing.com",
 "Global Banking & Finance Review",
-"tovima.com"
+"tovima.com",
+"Euronext Markets: Real-time Stock Market Data | live"
 ],
 "desc": "",
 "id": "4527642c773c",
@@ -34486,56 +34489,6 @@
 "ev": "",
 "basis": "",
 "drop": "not a remark"
-},
-{
-"t": "2026-11-09T15:30:40Z",
-"bank": "Fed",
-"speaker": "Goolsbee",
-"hl": "Fed's Goolsbee: Starting to see inflation kicking up in services",
-"url": "https://investinglive.com/central-banks/fed-s-goolsbee-starting-to-see-inflation-kicking-up-in-services/",
-"src": "investingLive central banks",
-"tier": "comment",
-"tone": "hawk",
-"also": [
-"investingLive"
-],
-"desc": "Data centers are looking like old-fashioned overheating Consumer spending has been main driver of growth Goolsbee has been tilting hawkish for awhile but the market is already there. The pricing of a December hike is 84%. This article was written by Adam Button at investinglive.com.",
-"id": "ae2989072acf",
-"score": 4,
-"read": "Sees services inflation kicking up and data-center demand overheating; backs December hike pricing.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-09T15:23:38Z",
-"bank": "Fed",
-"speaker": "Goolsbee",
-"hl": "Fed's Goolsbee: Employment and growth are actually pretty stable",
-"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGVyOEs2WTVONXY2czNSVXROUVp2NkM1SlZFbXFFdWRuVUtGQmp6WkZ6YmVBd0xDQ29lUnlRaWlMOVVXTWRlVFhmbkg3bGhxYW5BU3ZMUG1QOTYtMzRQM3pmek1YbTV4Tl9vdkNTbUF4Xzdyb05iZmY5ZlhHblFSX0ZodGhfNXl2dE5GNkhfdXFuaU9QR2o2WWZCYm16QdIBowFBVV95cUxNYmhQSkYwa3VTNlU3bTQybk1xR1daa2FmSjVFR3BlUFU2c240RmtJaUFFcTVYbGxwTjNrVHBPRmlCRXlvSDZSb0FQM0FyQlFMOW96NVM3NTlkR09oRUxnSFRGOWFKbDB3dE9MTTNmb09zTlFwY1drUDZnUHFGR1NMUlR3a3JSdk91VHh1VlhZX3dKT0hEYXNZMnQ0bFY1RGNacnpF?oc=5",
-"src": "Forex Factory",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "9b90e7d4dcb8",
-"score": 2,
-"read": "Says employment and growth are stable, leaving the focus on inflation.",
-"sum": "Goolsbee said services inflation is picking up beyond tariffs and AI data-center demand looks like old-fashioned overheating, urging the Fed to address its inflation failure.",
-"pts": [
-"Said employment and growth are actually pretty stable.",
-"Sees inflation starting to kick up in services, beyond tariff pressure.",
-"Described the AI data-center boom as old-fashioned demand overheating, akin to a demand shock.",
-"Said consumer spending has been the main driver of growth.",
-"Said officials must address the failure to get inflation back to target, per Bloomberg's headline."
-],
-"rr": "Backs the roughly 84% priced for a December hike and leans toward more tightening in 2027, but adds little since pricing is already there. Non-voter in 2026. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
-"drop": ""
 }
 ]
 }
