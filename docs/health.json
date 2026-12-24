@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T07:22:00Z",
+ "built": "2026-12-24T07:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 47,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -112,11 +112,11 @@
     "ECB clears Lagarde for WEF role",
     "ECB clears Lagarde for WEF role",
     "Lagarde to assume role of WEF Chair",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
     "EUR/USD Price Forecast \u2014 EURUSD (1.0674) 1.0827 Upside Target on 3.4% Core PCE and ECB's 2.75% Hike",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "International Business: Green signal to Lagarde\u2019s role at WEF",
-    "Brydon Carse Escapes Fine and Ban, Remains on England Tour Of South Africa After ECB Disciplinary Case",
-    "Simkus does not think this is the end of ECB rate hikes"
+    "Brydon Carse Escapes Fine and Ban, Remains on England Tour Of South Africa After ECB Disciplinary Case"
    ]
   },
   {
@@ -124,17 +124,29 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 36,
+   "kept": 7,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Simkus does not think this is the end of ECB rate hikes",
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
+    "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
+    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
+    "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
+    "Amid rising cyberattacks, ECB urges public to keep cash",
+    "BoC: Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026",
+    "ECB clears Lagarde for WEF role",
+    "ECB clears Lagarde for WEF role"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 46,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -156,7 +168,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 34,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -164,9 +176,9 @@
     "Bank of Canada signals January hold in dovish deliberations",
     "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
     "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
+    "\u2018Reinforces case for patience\u2019 \u2014 economists expect Bank of Canada to hold rates after subdued economic growth",
     "BMO note sees Bank of Canada raising rates again in April",
     "'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada",
-    "\u2018Reinforces case for patience\u2019 \u2014 economists expect Bank of Canada to hold rates after subdued economic growth",
     "Is AI behind lower hiring in Canada? Bank of Canada board debated it",
     "Economy rebounds in October but Q4 is tracking below Bank of Canada\u2019s forecast",
     "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show",
