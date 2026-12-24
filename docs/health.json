@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T15:52:00Z",
+ "built": "2026-12-24T16:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 70,
+   "fetched": 69,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -69,7 +69,7 @@
     "The Fed\u2019s Anniversary: Should We Celebrate?",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
-    "Fed's preferred gauge shows core inflation hit 3-year high in November",
+    "Fed\u2019s preferred inflation metric held steady in November",
     "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China"
    ]
   },
@@ -78,18 +78,30 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 72,
+   "added": 12,
+   "error": "",
+   "near_misses": [
+    "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
+    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
+    "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Word of the year: Fed edition",
+    "Trump says Fed is US\u2019s \u2018biggest problem\u2019, not China, demands lowest interest rates | Hindustan Times",
+    "Fed raises rates, sees more to come in '27"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
-   "kept": 18,
+   "fetched": 32,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -109,8 +121,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
-   "kept": 18,
+   "fetched": 20,
+   "kept": 17,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -123,10 +135,22 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 39,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "When agents swarm: the BoE\u2019s Jon Hall on the next frontier of financial stability",
+    "Bank of England to raise rates in February and then pause in a central scenario",
+    "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
+    "GBP/USD - Must Mind The Gap As Four BoE Policymakers Exit In 2027",
+    "GBP/USD Price Forecast \u2014 GBPUSD (1.2746) 1.2950 Upside Target on 5-4 BoE Split and 3.4% Core PCE",
+    "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
+    "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets",
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
+    "British Pound climbs above 1.2800 but Fed rate hike bets limit upside",
+    "Bank of England\u2019s December rate decision raises questions about sterling in 2027"
+   ]
   },
   {
    "id": "gn_boc",
