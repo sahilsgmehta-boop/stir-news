@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T05:37:00Z",
+ "built": "2026-12-24T05:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,8 +58,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 70,
-   "kept": 6,
+   "fetched": 66,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 46,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -132,13 +132,13 @@
     "Simkus does not think this is the end of ECB rate hikes",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "ECB policymakers warn of inflation spike if Iran war lasts",
-    "Amid rising cyberattacks, ECB urges public to keep cash",
     "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
+    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
+    "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
+    "Amid rising cyberattacks, ECB urges public to keep cash",
     "ECB clears Lagarde for WEF role",
     "BoC: Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026",
-    "Lagarde to assume role of WEF Chair",
-    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
-    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?"
+    "Lagarde to assume role of WEF Chair"
    ]
   },
   {
@@ -174,9 +174,9 @@
    "error": "",
    "near_misses": [
     "Bank of Canada signals January hold in dovish deliberations",
+    "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
     "\u2018Clear consensus\u2019 for December rate hike despite falling gas prices: Bank of Canada",
     "BMO note sees Bank of Canada raising rates again in April",
-    "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
     "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
     "\u2018Reinforces case for patience\u2019 \u2014 economists expect Bank of Canada to hold rates after subdued economic growth",
     "Economy rebounds in October but Q4 is tracking below Bank of Canada\u2019s forecast",
@@ -343,7 +343,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
