@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T17:22:00Z",
+ "built": "2026-12-24T17:25:51Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,20 +56,20 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 70,
-   "kept": 2,
+   "fetched": 73,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fed\u2019s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
     "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
-    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Atlanta Fed\u2019s Q4 GDP Tracker Falls to 0.78%, Its Lowest Since April 2025",
-    "Fed\u2019s inflation gauge rises to three-year high, odds of rate hike grow",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "Fed\u2019s inflation gauge rises to three-year high, odds of rate hike grow",
     "The Fed\u2019s Anniversary: Should We Celebrate?",
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
-    "Fed\u2019s preferred inflation metric held steady in November",
+    "Analysts say Kevin Warsh safe choice for US Fed chair",
     "Fed's preferred gauge shows core inflation hit 3-year high in November"
    ]
   },
@@ -100,20 +100,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
-   "kept": 17,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Schnabel admits that the ECB prolonged the stimulus for too long after the pandemic",
-    "EUR/USD Price annual forecast: Euro risks parity in 2027 as Fed hikes outpace the ECB's",
-    "Lagarde resigns as IMF chief, starting race for her successor",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
-    "International Business: Green signal to Lagarde\u2019s role at WEF",
-    "Brydon Carse Escapes Fine and Ban, Remains on England Tour Of South Africa After ECB Disciplinary Case",
-    "'Double standards': Multan Sultans owner targets ECB over IPL",
-    "Multan Sultans owner questions ECB's IPL bias as PSL offers 'life-changing money'"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -156,7 +146,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -164,8 +154,8 @@
     "Who will be the next Bank of Canada governor? These names are in the mix",
     "Who will be the next Bank of Canada governor? These names are in the mix",
     "Bank of Canada hiked to guard against lingering costs despite oil slide, summary shows",
-    "Are Canadian banks running out of cash? Some branches ran short, but the Bank of Canada says it has enough",
     "Bank of Canada says there\u2019s enough cash to go around as withdrawal demand jumps",
+    "Are Canadian banks running out of cash? Some branches ran short, but the Bank of Canada says it has enough",
     "Bank of Canada says there's enough cash to go around as withdrawal demand jumps",
     "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
     "BMO note sees Bank of Canada raising rates again in April",
