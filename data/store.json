@@ -9,7 +9,9 @@
 "src": "www.marketscreener.com",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"Reuters"
+],
 "desc": "",
 "id": "11b94c303c52",
 "score": null,
@@ -53,7 +55,10 @@
 "tone": "",
 "also": [
 "Reuters",
-"The Lufkin Daily News"
+"The Lufkin Daily News",
+"FXStreet",
+"www.tmgm.com",
+"PrimeXBT"
 ],
 "desc": "",
 "id": "4527642c773c",
