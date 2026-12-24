@@ -717,25 +717,29 @@
    },
    "stance": "hawk",
    "next": {
-    "call": "",
-    "note": ""
+    "call": "open",
+    "how": "implied",
+    "note": "Dec 24: next decision depends on year-end services prices and wage deals versus projections; no commitment.",
+    "quote": "That decision will be taken by the Governing Council",
+    "qsrc": "FAZ interview (ECB site), Dec 24"
    },
    "following": {
-    "call": "",
-    "note": ""
+    "call": "open",
+    "how": "implied",
+    "note": "Dec 24: March left open, same data test."
    },
    "path": {
     "total": "",
     "by": "",
     "note": ""
    },
-   "view": "Recent speeches on fiscal stress and non-banks: fiscal pressure must not hijack monetary policy.",
+   "view": "Backed the December hike with inflation near 4%; warns against looking through persistent supply shocks but makes further hikes data-dependent.",
    "shift": "",
-   "last": "2026-11-07",
-   "ev": "Speech, Frankfurt",
-   "basis": "reports",
-   "conf": "low",
-   "asof": "2026-11-18"
+   "last": "2026-12-24",
+   "ev": "Interview, Frankfurter Allgemeine Zeitung",
+   "basis": "verbatim",
+   "conf": "medium",
+   "asof": "2026-12-24"
   },
   "ECB|Cipollone": {
    "votes": {
@@ -1049,11 +1053,11 @@
    },
    "stance": "lean dove",
    "next": {
-    "call": "open",
+    "call": "hold",
     "how": "said",
-    "note": "Dec 3: high uncertainty leaves the 2027 rate path unclear.",
-    "quote": "2027 Path Unsure",
-    "qsrc": "headline (Bloomberg), Dec 3"
+    "note": "Dec 24: ECB likely to pause hikes at the Feb 4 meeting; no need for a more forceful response.",
+    "quote": "likely to pause rate hikes at next meeting",
+    "qsrc": "headline (MarketScreener/Reuters), Dec 24"
    },
    "following": {
     "call": "",
@@ -1064,13 +1068,13 @@
     "by": "",
     "note": ""
    },
-   "view": "Sees a 25bp December hike as highly likely but says high uncertainty leaves the 2027 path open.",
-   "shift": "More hawkish: from no call (Nov 24, cannot wait for full energy effects) to a 25bp December hike highly likely (Dec 2-3).",
-   "last": "2026-12-03",
-   "ev": "Interview, Bloomberg",
+   "view": "Wants a pause in February after the December hike, with smooth adjustment to protect growth and no more forceful response to inflation.",
+   "shift": "More dovish on the near term: from 2027 path open (Dec 3) to a February pause likely (Dec 24).",
+   "last": "2026-12-24",
+   "ev": "Interview, Reuters",
    "basis": "reports",
-   "conf": "high",
-   "asof": "2026-12-04"
+   "conf": "medium",
+   "asof": "2026-12-24"
   },
   "ECB|Kaasik": {
    "votes": {

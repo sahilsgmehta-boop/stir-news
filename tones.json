@@ -17924,6 +17924,74 @@
    "why": "Analyst/market commentary on bank forecasts, not a policymaker's remarks",
    "at": "2026-12-24T06:49:08Z",
    "by": "claude"
+  },
+  "a936c6afd891": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Stresses near-4% inflation and not looking through shocks, but commits to no further hike.",
+   "sum": "Schnabel says inflation near twice target justified December's hike, but the next move depends on services prices and wage deals, with no commitment.",
+   "pts": [
+    "Inflation is almost 4%, nearly double the 2% target, driven by the Middle East energy shock.",
+    "Supply shocks should not be looked through if they make inflation persistent.",
+    "Second-round wage effects are only initial signs and contained so far; wage deals key for the next decision.",
+    "December hike was based on the new projections; France played no role.",
+    "Future decisions rest on year-end services prices and wages versus projection assumptions.",
+    "Says keeping policy loose too long was a mistake; one woman on a 27-member Council is a disgrace."
+   ],
+   "rr": "Keeps both February and March live without pushing for a hike; consistent with a February pause and mid-2027 hike priced. Hawkish tilt only on the inflation diagnosis.",
+   "ev": "Interview, Frankfurter Allgemeine Zeitung",
+   "basis": "verbatim",
+   "at": "2026-12-24T11:55:21Z",
+   "by": "claude"
+  },
+  "155b5de89c12": {
+   "tone": "neutral",
+   "score": 2,
+   "read": "Calls past looseness a mistake but leaves the March decision open to data.",
+   "lead": "a936c6afd891",
+   "at": "2026-12-24T11:55:21Z",
+   "by": "claude"
+  },
+  "a0691b5edd9d": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Remarks on Governing Council gender balance; nothing on rates.",
+   "lead": "a936c6afd891",
+   "at": "2026-12-24T11:55:21Z",
+   "by": "claude"
+  },
+  "4527642c773c": {
+   "tone": "dove",
+   "score": -4,
+   "read": "Signals a February pause and argues against a more forceful response to inflation.",
+   "sum": "Stournaras says the ECB will likely pause hikes at its next meeting, seeing no need for a more forceful response to rising inflation.",
+   "pts": [
+    "ECB is likely to pause rate hikes at the February meeting.",
+    "No need for a more forceful policy response to rising inflation.",
+    "Adjustment should be smooth to avoid hurting the real economy.",
+    "Uncertainty remains high."
+   ],
+   "rr": "Supports the February pause priced and leans against bringing forward the mid-2027 hike markets expect. Only news paraphrases were available.",
+   "ev": "Interview, Reuters",
+   "basis": "reports",
+   "at": "2026-12-24T11:55:21Z",
+   "by": "claude"
+  },
+  "03bd0d606027": {
+   "tone": "dove",
+   "score": -4,
+   "read": "Flags a February pause and smooth adjustment; markets look to mid-year instead.",
+   "lead": "4527642c773c",
+   "at": "2026-12-24T11:55:21Z",
+   "by": "claude"
+  },
+  "11b94c303c52": {
+   "tone": "dove",
+   "score": -4,
+   "read": "Reuters interview where he signalled a pause at the next meeting.",
+   "lead": "4527642c773c",
+   "at": "2026-12-24T11:55:21Z",
+   "by": "claude"
   }
  }
 }
