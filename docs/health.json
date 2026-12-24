@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T18:37:00Z",
+ "built": "2026-12-24T18:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 72,
+   "fetched": 70,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -100,11 +100,12 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 31,
    "kept": 16,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President",
     "Schnabel admits that the ECB prolonged the stimulus for too long after the pandemic",
     "EUR/USD Price annual forecast: Euro risks parity in 2027 as Fed hikes outpace the ECB's",
     "Lagarde resigns as IMF chief, starting race for her successor",
@@ -134,7 +135,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 35,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -146,9 +147,9 @@
     "GBP/USD - Must Mind The Gap As Four BoE Policymakers Exit In 2027",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2746) 1.2950 Upside Target on 5-4 BoE Split and 3.4% Core PCE",
-    "British Pound climbs above 1.2800 but Fed rate hike bets limit upside",
     "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets",
-    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears"
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
+    "British Pound climbs above 1.2800 but Fed rate hike bets limit upside"
    ]
   },
   {
@@ -156,7 +157,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 36,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -164,13 +165,13 @@
     "Who will be the next Bank of Canada governor? These names are in the mix",
     "Who will be the next Bank of Canada governor? These names are in the mix",
     "Bank of Canada hiked to guard against lingering costs despite oil slide, summary shows",
-    "Bank of Canada says there's enough cash to go around as withdrawal demand jumps",
+    "Bank of Canada says there\u2019s enough cash to go around as demand jumps amid cyberattack warnings",
     "Are Canadian banks running out of cash? Some branches ran short, but the Bank of Canada says it has enough",
+    "Bank of Canada says there\u2019s enough cash to go around as withdrawal demand jumps",
     "Housing market under pressure from Bank of Canada rate hikes in 2027",
     "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
     "BMO note sees Bank of Canada raising rates again in April",
-    "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
-    "'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada"
+    "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say"
    ]
   },
   {
