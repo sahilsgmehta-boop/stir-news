@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T08:37:01Z",
+ "built": "2026-12-24T08:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 62,
+   "fetched": 61,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -68,8 +68,8 @@
     "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "Fed's preferred gauge shows core inflation hit 3-year high in November",
     "Fed\u2019s preferred inflation metric held steady in November",
+    "Fed's preferred gauge shows core inflation hit 3-year high in November",
     "News | US core inflation hits record, complicating Fed's goals",
     "Fed's favored inflation gauge remained elevated in November",
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike"
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 58,
    "added": 2,
    "error": "",
    "near_misses": [
@@ -90,11 +90,11 @@
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
     "Word of the year: Fed edition",
     "Fed raises rates, sees more to come in '27",
-    "Fed raises rates again under Warsh after cuts, war and inflation",
-    "Trump criticizes Fed rate hike, says Warsh won't challenge board"
+    "Fed raises rates again under Warsh after cuts, war and inflation"
    ]
   },
   {
@@ -103,20 +103,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 47,
-   "kept": 7,
-   "added": 1,
+   "kept": 6,
+   "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "Schnabel admits that the ECB prolonged the stimulus for too long after the pandemic",
     "EUR/USD Price annual forecast: Euro risks parity in 2027 as Fed hikes outpace the ECB's",
     "ECB clears Lagarde for WEF role",
     "ECB clears Lagarde for WEF role",
     "Lagarde to assume role of WEF Chair",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
     "International Business: Green signal to Lagarde\u2019s role at WEF",
-    "Brydon Carse Escapes Fine and Ban, Remains on England Tour Of South Africa After ECB Disciplinary Case"
+    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?"
    ]
   },
   {
@@ -125,20 +125,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 36,
-   "kept": 7,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
     "Simkus does not think this is the end of ECB rate hikes",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
     "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
     "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
     "Amid rising cyberattacks, ECB urges public to keep cash",
     "BoC: Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026",
     "ECB clears Lagarde for WEF role",
-    "ECB clears Lagarde for WEF role",
-    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears"
+    "ECB clears Lagarde for WEF role"
    ]
   },
   {
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -343,7 +343,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
