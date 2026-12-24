@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T12:22:00Z",
+ "built": "2026-12-24T12:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,22 +56,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 67,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Fed\u2019s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
-    "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
-    "Fed\u2019s inflation gauge rises to three-year high, odds of rate hike grow",
-    "The Fed\u2019s Anniversary: Should We Celebrate?",
-    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "Fed's preferred gauge shows core inflation hit 3-year high in November",
-    "Fed\u2019s preferred inflation metric held steady in November",
-    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
-    "News | US core inflation hits record, complicating Fed's goals"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -100,7 +88,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 35,
    "kept": 16,
    "added": 0,
    "error": "",
@@ -113,8 +101,8 @@
     "International Business: Green signal to Lagarde\u2019s role at WEF",
     "Lagarde gets ECB\u2019s approval to join WEF and attend Davos",
     "Brydon Carse Escapes Fine and Ban, Remains on England Tour Of South Africa After ECB Disciplinary Case",
-    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
-    "\u2018Life-changing money for half the time\u2019: Multan Sultans owner questions ECB's IPL-PSL policy | Cricket"
+    "\u2018Life-changing money for half the time\u2019: Multan Sultans owner questions ECB's IPL-PSL policy | Cricket",
+    "'Double standards': Multan Sultans owner targets ECB over IPL"
    ]
   },
   {
@@ -123,7 +111,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 19,
-   "kept": 15,
+   "kept": 16,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -145,8 +133,8 @@
     "Bank of England to raise rates in February and then pause in a central scenario",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
     "GBP/USD - Must Mind The Gap As Four BoE Policymakers Exit In 2027",
-    "GBP/USD Price Forecast \u2014 GBPUSD (1.2746) 1.2950 Upside Target on 5-4 BoE Split and 3.4% Core PCE",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
+    "GBP/USD Price Forecast \u2014 GBPUSD (1.2746) 1.2950 Upside Target on 5-4 BoE Split and 3.4% Core PCE",
     "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
     "Bank of England\u2019s December rate decision raises questions about sterling in 2027",
@@ -158,7 +146,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 31,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -168,8 +156,8 @@
     "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
     "'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada",
     "BMO note sees Bank of Canada raising rates again in April",
-    "Bank of Canada signals January hold in dovish deliberations",
     "Housing market under pressure from Bank of Canada rate hikes in 2027",
+    "Bank of Canada signals January hold in dovish deliberations",
     "Is AI behind lower hiring in Canada? Bank of Canada board debated it",
     "\u2018Reinforces case for patience\u2019 \u2014 economists expect Bank of Canada to hold rates after subdued economic growth",
     "Economy rebounds in October but Q4 is tracking below Bank of Canada\u2019s forecast"
