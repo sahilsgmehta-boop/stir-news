@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T05:52:01Z",
+ "built": "2026-12-24T06:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 66,
+   "fetched": 68,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -124,8 +124,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
-   "kept": 8,
+   "fetched": 38,
+   "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -138,7 +138,7 @@
     "Amid rising cyberattacks, ECB urges public to keep cash",
     "ECB clears Lagarde for WEF role",
     "BoC: Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026",
-    "Lagarde to assume role of WEF Chair"
+    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears"
    ]
   },
   {
@@ -146,7 +146,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 44,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -156,10 +156,10 @@
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2746) 1.2950 Upside Target on 5-4 BoE Split and 3.4% Core PCE",
     "GBP/USD - Must Mind The Gap As Four BoE Policymakers Exit In 2027",
-    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
-    "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
+    "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets",
+    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data"
    ]
   },
