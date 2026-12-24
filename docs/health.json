@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T10:22:00Z",
+ "built": "2026-12-24T10:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,11 +56,12 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 68,
+   "fetched": 67,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Fed\u2019s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
     "Fed\u2019s inflation gauge rises to three-year high, odds of rate hike grow",
     "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
     "The Fed\u2019s Anniversary: Should We Celebrate?",
@@ -69,7 +70,6 @@
     "Fed\u2019s preferred inflation metric held steady in November",
     "Fed's preferred gauge shows core inflation hit 3-year high in November",
     "News | US core inflation hits record, complicating Fed's goals",
-    "Fed's favored inflation gauge remained elevated in November",
     "Fed's preferred gauge of inflation climbs ahead of possible rate hike"
    ]
   },
@@ -100,14 +100,14 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
-   "kept": 13,
-   "added": 0,
+   "fetched": 39,
+   "kept": 14,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Schnabel admits that the ECB prolonged the stimulus for too long after the pandemic",
-    "ECB clears Lagarde for WEF role",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "ECB clears Lagarde for WEF role",
     "EUR/USD Price annual forecast: Euro risks parity in 2027 as Fed hikes outpace the ECB's",
     "ECB clears Lagarde for WEF role",
     "Lagarde to assume role of WEF Chair",
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 30,
    "kept": 13,
    "added": 0,
    "error": "",
@@ -140,7 +140,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 40,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -172,8 +172,8 @@
     "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
     "\u2018Reinforces case for patience\u2019 \u2014 economists expect Bank of Canada to hold rates after subdued economic growth",
     "'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada",
-    "BMO note sees Bank of Canada raising rates again in April",
     "Housing market under pressure from Bank of Canada rate hikes in 2027",
+    "BMO note sees Bank of Canada raising rates again in April",
     "Is AI behind lower hiring in Canada? Bank of Canada board debated it",
     "Economy rebounds in October but Q4 is tracking below Bank of Canada\u2019s forecast",
     "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show"
