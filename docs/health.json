@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T01:52:01Z",
+ "built": "2026-12-24T02:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 71,
+   "fetched": 70,
    "kept": 9,
    "added": 0,
    "error": "",
@@ -81,17 +81,29 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 60,
+   "added": 2,
+   "error": "",
+   "near_misses": [
+    "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+    "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
+    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Top Federal Reserve official warns of threat to financial stability from AI boom",
+    "Word of the year: Fed edition",
+    "Fed raises rates again under Warsh after cuts, war and inflation",
+    "Fed raises rates, sees more to come in '27"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 46,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -100,12 +112,12 @@
     "EUR/USD Price annual forecast: Euro risks parity in 2027 as Fed hikes outpace the ECB's",
     "ECB clears Lagarde for WEF role",
     "ECB clears Lagarde for WEF role",
+    "Lagarde to assume role of WEF Chair",
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "Brydon Carse Escapes Fine and Ban, Remains on England Tour Of South Africa After ECB Disciplinary Case",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "International Business: Green signal to Lagarde\u2019s role at WEF",
-    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
-    "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears"
+    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?"
    ]
   },
   {
