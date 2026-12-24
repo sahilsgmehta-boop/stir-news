@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T05:07:01Z",
+ "built": "2026-12-24T05:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,7 +17,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 1,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -58,8 +58,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 68,
-   "kept": 6,
+   "fetched": 69,
+   "kept": 8,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -71,7 +71,7 @@
     "News | US core inflation hits record, complicating Fed's goals",
     "Fed's favored inflation gauge remained elevated in November",
     "Fed's preferred gauge shows core inflation hit 3-year high in November",
-    "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken",
+    "Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target"
    ]
   },
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 46,
    "kept": 8,
    "added": 0,
    "error": "",
@@ -115,8 +115,8 @@
     "ECB policymakers warn of inflation spike if Iran war lasts",
     "EUR/USD Price Forecast \u2014 EURUSD (1.0674) 1.0827 Upside Target on 3.4% Core PCE and ECB's 2.75% Hike",
     "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "Brydon Carse Escapes Fine and Ban, Remains on England Tour Of South Africa After ECB Disciplinary Case",
-    "International Business: Green signal to Lagarde\u2019s role at WEF"
+    "International Business: Green signal to Lagarde\u2019s role at WEF",
+    "Brydon Carse Escapes Fine and Ban, Remains on England Tour Of South Africa After ECB Disciplinary Case"
    ]
   },
   {
@@ -124,17 +124,29 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 39,
+   "kept": 8,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Simkus does not think this is the end of ECB rate hikes",
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
+    "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
+    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
+    "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
+    "Amid rising cyberattacks, ECB urges public to keep cash",
+    "BoC: Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026",
+    "ECB clears Lagarde for WEF role",
+    "Lagarde to assume role of WEF Chair"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 42,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -144,11 +156,11 @@
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2746) 1.2950 Upside Target on 5-4 BoE Split and 3.4% Core PCE",
     "GBP/USD - Must Mind The Gap As Four BoE Policymakers Exit In 2027",
-    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
-    "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets",
     "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears",
-    "Forex Today: US Dollar holds firm on Fed rate hike bets, markets await US ADP Employment data"
+    "Pound Holds Ground as BoE Stays Steady, ECB Tightens; EUR/GBP Near 0.8370 Ahead of GDP",
+    "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets",
+    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold"
    ]
   },
   {
