@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T06:37:01Z",
+ "built": "2026-12-24T06:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,8 +58,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 68,
-   "kept": 7,
+   "fetched": 66,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -67,10 +67,10 @@
     "The Fed\u2019s Anniversary: Should We Celebrate?",
     "Fed\u2019s inflation gauge rises to three-year high, odds of rate hike grow",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "News | US core inflation hits record, complicating Fed's goals",
     "Fed's preferred gauge shows core inflation hit 3-year high in November",
-    "Fed's favored inflation gauge remained elevated in November",
     "Fed\u2019s preferred inflation metric held steady in November",
+    "News | US core inflation hits record, complicating Fed's goals",
+    "Fed's favored inflation gauge remained elevated in November",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Markets raise odds of another Fed rate hike as inflation and consumer confidence weaken"
    ]
@@ -176,8 +176,8 @@
     "Bank of Canada signals January hold in dovish deliberations",
     "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
     "\u2018Clear consensus\u2019 for December rate hike despite falling gas prices: Bank of Canada",
-    "BMO note sees Bank of Canada raising rates again in April",
     "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
+    "BMO note sees Bank of Canada raising rates again in April",
     "\u2018Reinforces case for patience\u2019 \u2014 economists expect Bank of Canada to hold rates after subdued economic growth",
     "Economy rebounds in October but Q4 is tracking below Bank of Canada\u2019s forecast",
     "Is AI behind lower hiring in Canada? Bank of Canada board debated it",
@@ -343,7 +343,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
