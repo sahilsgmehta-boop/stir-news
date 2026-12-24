@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T13:22:00Z",
+ "built": "2026-12-24T13:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,22 +56,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 66,
-   "kept": 2,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Fed\u2019s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
-    "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
-    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "Fed\u2019s inflation gauge rises to three-year high, odds of rate hike grow",
-    "The Fed\u2019s Anniversary: Should We Celebrate?",
-    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "Fed's preferred gauge shows core inflation hit 3-year high in November",
-    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
-    "News | US core inflation hits record, complicating Fed's goals",
-    "Fed\u2019s preferred inflation metric held steady in November"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -79,15 +67,15 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
-   "added": 2,
+   "kept": 71,
+   "added": 12,
    "error": "",
    "near_misses": [
-    "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
-    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
     "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
-    "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
+    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
+    "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Top Federal Reserve official warns of threat to financial stability from AI boom",
@@ -100,22 +88,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
-   "kept": 16,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Schnabel admits that the ECB prolonged the stimulus for too long after the pandemic",
-    "Lagarde resigns as IMF chief, starting race for her successor",
-    "EUR/USD Price annual forecast: Euro risks parity in 2027 as Fed hikes outpace the ECB's",
-    "ECB clears Lagarde for WEF role",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
-    "International Business: Green signal to Lagarde\u2019s role at WEF",
-    "Lagarde gets ECB\u2019s approval to join WEF and attend Davos",
-    "Brydon Carse Escapes Fine and Ban, Remains on England Tour Of South Africa After ECB Disciplinary Case",
-    "\u2018Life-changing money for half the time\u2019: Multan Sultans owner questions ECB's IPL-PSL policy | Cricket",
-    "'Double standards': Multan Sultans owner targets ECB over IPL"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -136,7 +112,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 38,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -158,21 +134,21 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 35,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Who will be the next Bank of Canada governor? These names are in the mix",
     "Who will be the next Bank of Canada governor? These names are in the mix",
+    "Are Canadian banks running out of cash? Some branches ran short, but the Bank of Canada says it has enough",
+    "Housing market under pressure from Bank of Canada rate hikes in 2027",
     "Bank of Canada Governor Advises Keeping Emergency Cash on Hand Amid AI Cyberattack and Outage Concerns",
     "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
     "'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada",
     "BMO note sees Bank of Canada raising rates again in April",
-    "Bank of Canada signals January hold in dovish deliberations",
     "Is AI behind lower hiring in Canada? Bank of Canada board debated it",
-    "\u2018Reinforces case for patience\u2019 \u2014 economists expect Bank of Canada to hold rates after subdued economic growth",
-    "Economy rebounds in October but Q4 is tracking below Bank of Canada\u2019s forecast"
+    "\u2018Reinforces case for patience\u2019 \u2014 economists expect Bank of Canada to hold rates after subdued economic growth"
    ]
   },
   {
