@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T09:22:00Z",
+ "built": "2026-12-24T09:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 63,
+   "fetched": 66,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -102,39 +102,39 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 48,
+   "kept": 7,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Schnabel admits that the ECB prolonged the stimulus for too long after the pandemic",
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "EUR/USD Price annual forecast: Euro risks parity in 2027 as Fed hikes outpace the ECB's",
+    "ECB clears Lagarde for WEF role",
+    "ECB clears Lagarde for WEF role",
+    "Lagarde to assume role of WEF Chair",
+    "ECB policymakers warn of inflation spike if Iran war lasts",
+    "EUR/USD Price Forecast \u2014 EURUSD (1.0674) 1.0827 Upside Target on 3.4% Core PCE and ECB's 2.75% Hike",
+    "Lagarde gets ECB's approval to join WEF and attend Davos",
+    "International Business: Green signal to Lagarde\u2019s role at WEF"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
-   "kept": 7,
-   "added": 1,
-   "error": "",
-   "near_misses": [
-    "Simkus does not think this is the end of ECB rate hikes",
-    "Lagarde gets ECB's approval to join WEF and attend Davos",
-    "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
-    "ECB policymakers warn of inflation spike if Iran war lasts",
-    "Why Was UK Third-Quarter Growth Trimmed to 0.6% as an ECB Policymaker Floats Further Rate Increases?",
-    "EUR/USD Price Forecast \u2014 EURUSD (1.0830) 1.0985 Upside Target on ECB Hike and RSI 25",
-    "Amid rising cyberattacks, ECB urges public to keep cash",
-    "BoC: Summary of Governing Council deliberations: Fixed announcement date of December 9, 2026",
-    "ECB clears Lagarde for WEF role",
-    "ECB clears Lagarde for WEF role"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 38,
    "kept": 0,
    "added": 0,
    "error": "",
