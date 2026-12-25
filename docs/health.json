@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T09:57:26Z",
+ "built": "2026-12-25T10:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 68,
+   "fetched": 69,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -79,16 +79,16 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 72,
-   "added": 14,
+   "kept": 60,
+   "added": 5,
    "error": "",
    "near_misses": [
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-    "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
+    "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
     "Trump rails against Fed in late night post before sharing pic with Hollywood icon",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
+    "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
     "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
@@ -118,10 +118,13 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 17,
+   "kept": 14,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Europe\u2019s Inflation Dilemma: ECB Signals Possible Pause as Energy Costs Threaten Growth"
+   ]
   },
   {
    "id": "gn_boe",
