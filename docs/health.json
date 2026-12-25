@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T15:52:00Z",
+ "built": "2026-12-25T16:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -150,22 +150,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "News of the day: Next Bank of Canada governor, stock market predictions, tackling holiday costs, data breaches and more",
-    "Who will be the next Bank of Canada governor? These names are in the mix",
-    "Who will be the next Bank of Canada governor? These names are in the mix",
-    "Bank of Canada hiked to guard against lingering costs despite oil slide, summary shows",
-    "Bank of Canada saw 'clear consensus' for December interest-rate hike despite falling gas prices",
-    "News of the day: Next Bank of Canada governor, stock market predictions, tackling holiday costs, data breaches and more",
-    "Are Canadian banks running out of cash? Some branches ran short, but the Bank of Canada says it has enough",
-    "Bank of Canada says there\u2019s enough cash to go around as demand jumps amid warnings of cyberattacks",
-    "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
-    "Housing market under pressure from Bank of Canada rate hikes in 2027"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
@@ -236,7 +224,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 77,
-   "added": 74,
+   "added": 75,
    "error": ""
   },
   {
