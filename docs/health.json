@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T16:07:01Z",
+ "built": "2026-12-25T16:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,8 +56,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
-   "kept": 3,
+   "fetched": 48,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -79,19 +79,19 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 59,
-   "added": 5,
+   "kept": 74,
+   "added": 16,
    "error": "",
    "near_misses": [
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
     "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
     "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Trump rails against Fed in late night post before sharing pic with Hollywood icon",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Trump rails against Fed in late night post before sharing pic with Hollywood icon",
     "Word of the year: Fed edition"
    ]
   },
@@ -100,15 +100,13 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 25,
    "kept": 16,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde gets ECB's approval to join WEF and attend Davos",
     "Schnabel admits that the ECB prolonged the stimulus for too long after the pandemic",
-    "Lagarde resigns as IMF chief, starting race for her successor",
-    "CNA938 Rewind - Who comes after Lagarde \u2013 and how different could the ECB become?",
     "Multan Sultans owner questions ECB's IPL bias as PSL offers 'life-changing money'"
    ]
   },
@@ -150,10 +148,22 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 31,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "News of the day: Next Bank of Canada governor, stock market predictions, tackling holiday costs, data breaches and more",
+    "Who will be the next Bank of Canada governor? These names are in the mix",
+    "Who will be the next Bank of Canada governor? These names are in the mix",
+    "Bank of Canada hiked to guard against lingering costs despite oil slide, summary shows",
+    "Bank of Canada saw 'clear consensus' for December interest-rate hike despite falling gas prices",
+    "News of the day: Next Bank of Canada governor, stock market predictions, tackling holiday costs, data breaches and more",
+    "Are Canadian banks running out of cash? Some branches ran short, but the Bank of Canada says it has enough",
+    "Bank of Canada says there\u2019s enough cash to go around as demand jumps amid warnings of cyberattacks",
+    "Bank of Canada Officials Opted for Rate Boost Over Hold, Minutes Say",
+    "Housing market under pressure from Bank of Canada rate hikes in 2027"
+   ]
   },
   {
    "id": "gn_snb",
