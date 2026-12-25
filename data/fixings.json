@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T06:23:40Z",
+ "built": "2026-12-25T12:23:44Z",
  "corra": {
   "2026-03-30": 2.27,
   "2026-03-31": 2.27,
@@ -1138,7 +1138,7 @@
  "status": {
   "corra": "ok, 136 fixings, latest 2026-12-23",
   "effr": "ok, 137 fixings, latest 2026-12-23",
-  "estr": "ok, 142 fixings, latest 2026-12-23",
+  "estr": "FAILED (The read operation timed out), kept 190 stored",
   "saron": "ok, 139 fixings, latest 2026-12-18 via snb:snbgwdzid (2dp; SIX failed: hsrron.csv: no rows [<!doctype html><html lang=\"en\"><head><meta http-equiv=\"Content-Security-Policy\" content=\" default-src 'self'; script-src 'self' https://code.jquery.com https://cdn.cookielaw.org https://www.google.com]; h_saron.csv: no rows [<!doctype html><html lang=\"en\"><head><meta http-equiv=\"Content-Security-Policy\" content=\" default-src 'self'; script-src 'self' https://code.jquery.com https://cdn.cookielaw.org https://www.google.com]; saron.csv: no rows [<!doctype html><html lang=\"en\"><head><meta http-equiv=\"Content-Security-Policy\" content=\" default-src 'self'; script-src 'self' https://code.jquery.com https://cdn.cookielaw.org https://www.google.com]; links seen: )",
   "sofr": "ok, 136 fixings, latest 2026-12-23",
   "sonia": "ok, 140 fixings, latest 2026-12-22"
