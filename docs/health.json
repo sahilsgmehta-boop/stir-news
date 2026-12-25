@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T06:07:00Z",
+ "built": "2026-12-25T06:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,10 +56,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 72,
+   "kept": 3,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Fed\u2019s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
+    "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
+    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "Falling Rates \u2013 Lock In CD Yields Before the Fed\u2019s First Cut, Then Refinance",
+    "Fed\u2019s inflation gauge rises to three-year high, odds of rate hike grow",
+    "The Fed\u2019s Anniversary: Should We Celebrate?",
+    "Atlanta Fed\u2019s Q4 GDP Tracker Falls to 0.78%, Its Lowest Since April 2025",
+    "Fed\u2019s preferred inflation metric held steady in November",
+    "Fed's preferred gauge shows core inflation hit 3-year high in November",
+    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -88,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 29,
    "kept": 16,
    "added": 0,
    "error": "",
@@ -126,7 +138,6 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "When agents swarm: the BoE\u2019s Jon Hall on the next frontier of financial stability",
     "How many Bank of England rate cuts in 2027?",
     "GBP/USD - Must Mind The Gap As Four BoE Policymakers Exit In 2027",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2746) 1.2950 Upside Target on 5-4 BoE Split and 3.4% Core PCE",
@@ -142,7 +153,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -156,7 +167,7 @@
     "Are Canadian banks running out of cash? Some branches ran short, but the Bank of Canada says it has enough",
     "News of the day: Next Bank of Canada governor, stock market predictions, tackling holiday costs, data breaches and more",
     "Bank of Canada says there\u2019s enough cash to go around as withdrawal demand jumps",
-    "Housing market under pressure from Bank of Canada rate hikes in 2027"
+    "BMO note sees Bank of Canada raising rates again in April"
    ]
   },
   {
