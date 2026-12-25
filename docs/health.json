@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T17:52:00Z",
+ "built": "2026-12-25T18:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,12 +56,13 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
-   "kept": 3,
+   "fetched": 45,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
     "Fed\u2019s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
+    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
     "Fed\u2019s inflation gauge rises to three-year high, odds of rate hike grow",
@@ -69,8 +70,7 @@
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "Atlanta Fed\u2019s Q4 GDP Tracker Falls to 0.78%, Its Lowest Since April 2025",
-    "Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026"
+    "Atlanta Fed\u2019s Q4 GDP Tracker Falls to 0.78%, Its Lowest Since April 2025"
    ]
   },
   {
@@ -140,7 +140,6 @@
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2819) 1.2950 Upside Target on 0.51% Rally and 83% BoE Hike Odds",
     "How many Bank of England rate cuts in 2027?",
     "British Pound climbs above 1.2800 but Fed rate hike bets limit upside",
-    "GBP/USD Price Forecast \u2014 GBPUSD (1.2746) 1.2950 Upside Target on 5-4 BoE Split and 3.4% Core PCE",
     "Bank of England Decision 4 February 2027: 1 Vote From 4.25%",
     "British Pound holds steady near 1.2750, elevated US inflation sustains Fed hike bets"
    ]
@@ -150,7 +149,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 27,
+   "fetched": 26,
    "kept": 0,
    "added": 0,
    "error": "",
