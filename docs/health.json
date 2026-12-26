@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T01:22:00Z",
+ "built": "2026-12-26T01:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,10 +56,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 35,
+   "kept": 2,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Fed\u2019s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
+    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
+    "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
+    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+    "Falling Rates \u2013 Lock In CD Yields Before the Fed\u2019s First Cut, Then Refinance",
+    "Atlanta Fed\u2019s Q4 GDP Tracker Falls to 0.78%, Its Lowest Since April 2025",
+    "Analysts say Kevin Warsh safe choice for US Fed chair",
+    "Fed\u2019s Inflation Problem Runs Deeper Than the Iran War",
+    "Fed\u2019s favored inflation measure shows prices climbed 3.8% last month, above central bank\u2019s target"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -88,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 25,
    "kept": 15,
    "added": 0,
    "error": "",
@@ -117,7 +129,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 19,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -126,7 +138,8 @@
     "Bank of England Court Approves Funding for Frontier AI Response",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2819) 1.2950 Upside Target on 0.51% Rally and 83% BoE Hike Odds",
     "British Pound climbs above 1.2800 but Fed rate hike bets limit upside",
-    "Bank of England Decision 4 February 2027: 1 Vote From 4.25%"
+    "Bank of England Decision 4 February 2027: 1 Vote From 4.25%",
+    "Anticipate the decisions of the Bank of Canada... Will it move to lower the interest rate again?"
    ]
   },
   {
