@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T17:22:01Z",
+ "built": "2026-12-26T17:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,22 +56,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Fed\u2019s favored inflation measure shows prices climbed 3.8% last month, above central bank\u2019s target",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "ANOTHER VIEWPOINT: Fed chair looking out for Main Street",
-    "Falling Rates \u2013 Lock In CD Yields Before the Fed\u2019s First Cut, Then Refinance",
-    "Trump and Federal Reserve set for confrontation in 2027",
-    "Brent gains with Fed's rate pause causing weaker dollar",
-    "The Fed\u2019s Great Reversal! Will Interest Rates Return to 5% in 2027?",
-    "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
-    "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-    "Fed gets another warning as inflation reaches a 3-year high"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -79,20 +67,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 74,
-   "added": 22,
+   "kept": 72,
+   "added": 20,
    "error": "",
    "near_misses": [
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
+    "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
     "Seven months in, economists grade Kevin Warsh's start as Fed chairman",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
     "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Word of the year: Fed edition",
-    "Trump rails against Fed in late night post before sharing pic with Hollywood icon"
+    "Word of the year: Fed edition"
    ]
   },
   {
@@ -100,29 +88,17 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
-   "kept": 4,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President",
-    "Lagarde Maxime vs Raczek Krzysztof - 2026 FIDE World Rapid Championships | Open",
-    "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
-    "What will happen to mortgages in 2027: how much your monthly payment can vary after the ECB\u2019s hike",
-    "ECB urges banks to quickly prepare for AI-assisted cyberattacks",
-    "ECB Rate Outlook 2027: Inflation and Hern\u00e1ndez de Cos",
-    "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League",
-    "Moeen Ali, Alex Hales face setback as ECB rejects appeals over Afghanistan Premier League",
-    "ECB Denies Moeen Ali, Alex Hales NOCs Amid APL Betting Links and Ownership Structure Concerns",
-    "\u2018That\u2019s wrong\u2019: Mark Butcher slams ECB for blocking Harry Brook\u2019s PSL move while allowing IPL participation"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 15,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -152,7 +128,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "kept": 1,
    "added": 0,
    "error": "",
