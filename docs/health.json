@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T09:07:00Z",
+ "built": "2026-12-26T09:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,8 +56,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
-   "kept": 3,
+   "fetched": 32,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -70,7 +70,7 @@
     "Atlanta Fed\u2019s Q4 GDP Tracker Falls to 0.78%, Its Lowest Since April 2025",
     "Analysts say Kevin Warsh safe choice for US Fed chair",
     "Fed\u2019s Inflation Problem Runs Deeper Than the Iran War",
-    "The Fed\u2019s Great Reversal! Will Interest Rates Return to 5% in 2027?"
+    "Brent gains with Fed's rate pause causing weaker dollar"
    ]
   },
   {
@@ -114,20 +114,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
-   "kept": 14,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Europe\u2019s Inflation Dilemma: ECB Signals Possible Pause as Energy Costs Threaten Growth"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 18,
    "kept": 0,
    "added": 0,
    "error": "",
