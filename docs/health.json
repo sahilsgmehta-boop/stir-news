@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T13:37:00Z",
+ "built": "2026-12-26T13:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -100,18 +100,30 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 39,
+   "kept": 5,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President",
+    "Lagarde Maxime vs Raczek Krzysztof - 2026 FIDE World Rapid Championships | Open",
+    "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
+    "What will happen to mortgages in 2027: how much your monthly payment can vary after the ECB\u2019s hike",
+    "ECB urges banks to quickly prepare for AI-assisted cyberattacks",
+    "ECB Rate Outlook 2027: Inflation and Hern\u00e1ndez de Cos",
+    "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League",
+    "Moeen Ali, Alex Hales face setback as ECB rejects appeals over Afghanistan Premier League",
+    "ECB Denies Moeen Ali, Alex Hales NOCs Amid APL Betting Links and Ownership Structure Concerns",
+    "\u2018That\u2019s wrong\u2019: Mark Butcher slams ECB for blocking Harry Brook\u2019s PSL move while allowing IPL participation"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
-   "kept": 7,
+   "fetched": 18,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
