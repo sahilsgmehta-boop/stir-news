@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T10:07:00Z",
+ "built": "2026-12-26T10:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 33,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -100,15 +100,17 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 27,
-   "kept": 10,
-   "added": 0,
+   "fetched": 28,
+   "kept": 8,
+   "added": 1,
    "error": "",
    "near_misses": [
     "CNA938 Rewind - Who comes after Lagarde \u2013 and how different could the ECB become?",
     "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
     "What will happen to mortgages in 2027: how much your monthly payment can vary after the ECB\u2019s hike",
     "Multan Sultans owner questions ECB's IPL bias as PSL offers 'life-changing money'",
+    "ECB Denies Moeen Ali, Alex Hales NOCs Amid APL Betting Links and Ownership Structure Concerns",
+    "\u2018That\u2019s wrong\u2019: Mark Butcher slams ECB for blocking Harry Brook\u2019s PSL move while allowing IPL participation",
     "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League",
     "Moeen Ali, Alex Hales face setback as ECB rejects appeals over Afghanistan Premier League"
    ]
@@ -118,12 +120,14 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 13,
-   "kept": 11,
+   "fetched": 16,
+   "kept": 9,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Europe\u2019s Inflation Dilemma: ECB Signals Possible Pause as Energy Costs Threaten Growth"
+    "Europe\u2019s Inflation Dilemma: ECB Signals Possible Pause as Energy Costs Threaten Growth",
+    "ECB likely to pause rate hikes at next meeting",
+    "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains"
    ]
   },
   {
@@ -265,7 +269,7 @@
    "ok": true,
    "fetched": 15,
    "kept": 13,
-   "added": 6,
+   "added": 7,
    "error": ""
   },
   {
