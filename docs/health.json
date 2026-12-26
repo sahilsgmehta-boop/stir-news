@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T13:25:30Z",
+ "built": "2026-12-26T13:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -100,30 +100,18 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
-   "kept": 6,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President",
-    "Lagarde Maxime vs Raczek Krzysztof - 2026 FIDE World Rapid Championships | Open",
-    "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
-    "What will happen to mortgages in 2027: how much your monthly payment can vary after the ECB\u2019s hike",
-    "ECB urges banks to quickly prepare for AI-assisted cyberattacks",
-    "ECB Rate Outlook 2027: Inflation and Hern\u00e1ndez de Cos",
-    "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League",
-    "Moeen Ali, Alex Hales face setback as ECB rejects appeals over Afghanistan Premier League",
-    "ECB Denies Moeen Ali, Alex Hales NOCs Amid APL Betting Links and Ownership Structure Concerns",
-    "\u2018That\u2019s wrong\u2019: Mark Butcher slams ECB for blocking Harry Brook\u2019s PSL move while allowing IPL participation"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
-   "kept": 8,
+   "fetched": 19,
+   "kept": 7,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -153,7 +141,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
+   "fetched": 20,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -167,7 +155,7 @@
     "Housing market under pressure from Bank of Canada rate hikes in 2027",
     "Bank of Canada says there's enough cash to go around as withdrawal demand jumps",
     "Bank of Canada confirms sufficient cash reserves despite increased withdrawal requests",
-    "Are Canadian banks running out of cash? Some branches ran short, but the Bank of Canada says it has enough"
+    "Anticipate the decisions of the Bank of Canada... Will it move to lower the interest rate again?"
    ]
   },
   {
