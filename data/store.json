@@ -203,7 +203,8 @@
 "Global Banking & Finance Review",
 "tovima.com",
 "Euronext Markets: Real-time Stock Market Data | live",
-"clb.org.hk"
+"clb.org.hk",
+"The Standard (HK)"
 ],
 "desc": "",
 "id": "4527642c773c",
@@ -31423,56 +31424,6 @@
 "ev": "",
 "basis": "",
 "drop": "not a remark"
-},
-{
-"t": "2026-11-11T10:00:00Z",
-"bank": "ECB",
-"speaker": "",
-"hl": "How the sovereign debt crisis shaped wealth inequality in the euro area",
-"url": "https://www.ecb.europa.eu//press/blog/date/2026/html/ecb.blog20261111~ee77dcd0d0.en.html",
-"src": "ECB blog",
-"tier": "official",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "896a6c259d45",
-"score": 0,
-"read": "Research blog on wealth inequality; no rate signal.",
-"sum": "ECB research blog on how the sovereign debt crisis shaped euro-area wealth inequality; not a policy statement.",
-"pts": [
-"Research blog post on wealth inequality after the sovereign debt crisis.",
-"Carries no guidance on rates or the balance sheet."
-],
-"rr": "No implication for ECB meeting pricing. Only news paraphrases were available.",
-"ev": "ECB Blog",
-"basis": "reports",
-"drop": ""
-},
-{
-"t": "2026-11-11T09:54:57Z",
-"bank": "Fed",
-"speaker": "Goolsbee",
-"hl": "Goldman adds another Fed rate hike to its forecast as Goolsbee calls October inflation 'borderline disturbing'",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTzNNX2JBOUIzUF9CUjZHWnEzclBla3pvY2VWNkprVnVFeEJ3NXh1OGRtUnQwS1lhTUc2OGNfbWhCSXNzU2xXLVh6MEkxbDNmOG8zcTVuZ1VaREZQV2x4bFVzX3hqU1FvSE15X1llaHA2cDI0ZzNUWTBwZEh6V28xcGVpVmtvT0pUTEhnSllPeWVpZjhxaTlReE1pc3JXNkQxQndTcTZtRkFGLXpkYVpCejN6aWtPYTRXNnBwSk9jMjF2SDFkVDAtUQ?oc=5",
-"src": "MLQ.ai",
-"tier": "comment",
-"tone": "hawk",
-"also": [
-"Scotsman Guide"
-],
-"desc": "",
-"id": "6173fb9077fd",
-"score": 5,
-"read": "Calling October inflation 'borderline disturbing' adds weight to further hikes.",
-"sum": "Goolsbee called October inflation 'borderline disturbing', as Goldman added another Fed hike to its forecast.",
-"pts": [
-"Described the October inflation data as 'borderline disturbing'.",
-"Goldman Sachs added another Fed hike to its forecast on the same day."
-],
-"rr": "Adds support for a December hike and a follow-up in early 2027; nothing reported points to him backing 50bp. Only news paraphrases were available.",
-"ev": "",
-"basis": "reports",
-"drop": ""
 }
 ]
 }

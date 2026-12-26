@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T09:52:01Z",
+ "built": "2026-12-26T10:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 34,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -65,12 +65,12 @@
     "ANOTHER VIEWPOINT: Fed chair looking out for Main Street",
     "Fed\u2019s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
     "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
-    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Falling Rates \u2013 Lock In CD Yields Before the Fed\u2019s First Cut, Then Refinance",
+    "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
     "Atlanta Fed\u2019s Q4 GDP Tracker Falls to 0.78%, Its Lowest Since April 2025",
+    "Analysts say Kevin Warsh safe choice for US Fed chair",
     "Fed\u2019s Inflation Problem Runs Deeper Than the Iran War",
-    "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
-    "Fed\u2019s preferred inflation gauge remains near three-year high"
+    "Brent gains with Fed's rate pause causing weaker dollar"
    ]
   },
   {
@@ -100,13 +100,17 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
-   "kept": 12,
+   "fetched": 27,
+   "kept": 10,
    "added": 0,
    "error": "",
    "near_misses": [
     "CNA938 Rewind - Who comes after Lagarde \u2013 and how different could the ECB become?",
-    "Multan Sultans owner questions ECB's IPL bias as PSL offers 'life-changing money'"
+    "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
+    "What will happen to mortgages in 2027: how much your monthly payment can vary after the ECB\u2019s hike",
+    "Multan Sultans owner questions ECB's IPL bias as PSL offers 'life-changing money'",
+    "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League",
+    "Moeen Ali, Alex Hales face setback as ECB rejects appeals over Afghanistan Premier League"
    ]
   },
   {
@@ -114,8 +118,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
-   "kept": 13,
+   "fetched": 13,
+   "kept": 11,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -127,7 +131,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
