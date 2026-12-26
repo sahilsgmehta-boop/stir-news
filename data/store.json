@@ -31377,51 +31377,6 @@
 "ev": "",
 "basis": "reports",
 "drop": ""
-},
-{
-"t": "2026-11-11T11:30:51Z",
-"bank": "Fed",
-"speaker": "Waller",
-"hl": "Weak US Treasury Auction Revives Inflation Fears as Fed's Waller Signals 50 Basis-Point Hike - News and Statistics",
-"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmZEN3pwaWs0ZGhQTDRscHhwNjUwN3d6V0RBMmdBdmdZRG5pbm1lazRma1FnYUNfRHNDQ2tXOHVOaXBMYk9yTFc0VExBbXFXSWhXeXptWjNnSWowWGpnc0lacEgyRUJ2R3lFT1ZUdHRpazE5ckROLTVtZ3dCY2dtTDdoZHZTWkpDSG5IemlEbHNwVUJsazJGMkxqaXJUU2hRLXc3Q09uY1Y1cnVNVndTbDV3?oc=5",
-"src": "IndexBox",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "c2001d4aeeb1",
-"score": 0,
-"read": "Not a policy remark.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": "not a remark"
-},
-{
-"t": "2026-11-11T11:30:00Z",
-"bank": "BoE",
-"speaker": "",
-"hl": "Principals and Agents – speech by Jonathan Hall",
-"url": "https://www.bankofengland.co.uk/speech/2026/november/jon-hall-speech-at-cf-imperial-workshop",
-"src": "Bank of England speeches",
-"tier": "official",
-"tone": "neutral",
-"also": [],
-"desc": "Given at CFM-Imperial Workshop on Quantitative Finance (hosted by Deutsche Bank)",
-"id": "cddc3dc30762",
-"score": 0,
-"read": "Workshop speech on quantitative finance; no monetary policy signal reported.",
-"sum": "Hall's workshop speech 'Principals and Agents' addressed quantitative finance; no monetary policy signal was reported.",
-"pts": [
-"Speech at a quantitative-finance workshop hosted by Deutsche Bank.",
-"No reported comment on Bank Rate, inflation or the December MPC."
-],
-"rr": "No implication for BoE meeting pricing. Only news paraphrases were available.",
-"ev": "Speech, CFM-Imperial Workshop on Quantitative Finance",
-"basis": "reports",
-"drop": ""
 }
 ]
 }
