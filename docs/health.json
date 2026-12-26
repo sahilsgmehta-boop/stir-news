@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T09:22:01Z",
+ "built": "2026-12-26T09:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 35,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -66,11 +66,11 @@
     "Fed\u2019s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
     "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
     "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-    "Falling Rates \u2013 Lock In CD Yields Before the Fed\u2019s First Cut, Then Refinance",
     "Atlanta Fed\u2019s Q4 GDP Tracker Falls to 0.78%, Its Lowest Since April 2025",
-    "Analysts say Kevin Warsh safe choice for US Fed chair",
+    "Falling Rates \u2013 Lock In CD Yields Before the Fed\u2019s First Cut, Then Refinance",
     "Fed\u2019s Inflation Problem Runs Deeper Than the Iran War",
-    "Brent gains with Fed's rate pause causing weaker dollar"
+    "Analysts say Kevin Warsh safe choice for US Fed chair",
+    "The Fed\u2019s Great Reversal! Will Interest Rates Return to 5% in 2027?"
    ]
   },
   {
@@ -101,7 +101,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 23,
-   "kept": 14,
+   "kept": 13,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -114,17 +114,20 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 16,
+   "kept": 13,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Europe\u2019s Inflation Dilemma: ECB Signals Possible Pause as Energy Costs Threaten Growth"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -132,9 +135,9 @@
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2819) 1.2950 Upside Target on 0.51% Rally and 83% BoE Hike Odds",
     "Bank of England Court Approves Funding for Frontier AI Response",
+    "Anticipate the decisions of the Bank of Canada... Will it move to lower the interest rate again?",
     "British Pound climbs above 1.2800 but Fed rate hike bets limit upside",
-    "Bank of England Decision 4 February 2027: 1 Vote From 4.25%",
-    "Anticipate the decisions of the Bank of Canada... Will it move to lower the interest rate again?"
+    "Bank of England Decision 4 February 2027: 1 Vote From 4.25%"
    ]
   },
   {
