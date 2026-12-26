@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T16:22:01Z",
+ "built": "2026-12-26T16:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 37,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -79,20 +79,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 73,
-   "added": 21,
+   "kept": 74,
+   "added": 22,
    "error": "",
    "near_misses": [
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-    "Trump Says The U.S. Could Make $20 Trillion Over 10 Years If Warsh's Fed Cuts Rates 3 Points. We Ran The Math",
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
     "Seven months in, economists grade Kevin Warsh's start as Fed chairman",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
     "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Word of the year: Fed edition"
+    "Word of the year: Fed edition",
+    "Trump rails against Fed in late night post before sharing pic with Hollywood icon"
    ]
   },
   {
@@ -122,8 +122,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
-   "kept": 6,
+   "fetched": 14,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
