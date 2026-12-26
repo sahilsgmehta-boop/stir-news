@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T17:37:00Z",
+ "built": "2026-12-26T17:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,10 +56,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 36,
+   "kept": 2,
+   "added": 1,
+   "error": "",
+   "near_misses": [
+    "Fed\u2019s favored inflation measure shows prices climbed 3.8% last month, above central bank\u2019s target",
+    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
+    "ANOTHER VIEWPOINT: Fed chair looking out for Main Street",
+    "Falling Rates \u2013 Lock In CD Yields Before the Fed\u2019s First Cut, Then Refinance",
+    "Trump and Federal Reserve set for confrontation in 2027",
+    "Brent gains with Fed's rate pause causing weaker dollar",
+    "The Fed\u2019s Great Reversal! Will Interest Rates Return to 5% in 2027?",
+    "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
+    "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+    "Fed gets another warning as inflation reaches a 3-year high"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -88,17 +100,29 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 38,
+   "kept": 4,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Spain\u2019s Pablo Hern\u00e1ndez de Cos Named Next ECB President",
+    "Lagarde Maxime vs Raczek Krzysztof - 2026 FIDE World Rapid Championships | Open",
+    "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
+    "What will happen to mortgages in 2027: how much your monthly payment can vary after the ECB\u2019s hike",
+    "ECB urges banks to quickly prepare for AI-assisted cyberattacks",
+    "ECB Rate Outlook 2027: Inflation and Hern\u00e1ndez de Cos",
+    "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League",
+    "Moeen Ali, Alex Hales face setback as ECB rejects appeals over Afghanistan Premier League",
+    "ECB Denies Moeen Ali, Alex Hales NOCs Amid APL Betting Links and Ownership Structure Concerns",
+    "\u2018That\u2019s wrong\u2019: Mark Butcher slams ECB for blocking Harry Brook\u2019s PSL move while allowing IPL participation"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 14,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -119,8 +143,7 @@
    "near_misses": [
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2819) 1.2950 Upside Target on 0.51% Rally and 83% BoE Hike Odds",
     "Bank of England Court Approves Funding for Frontier AI Response",
-    "Bank of England Decision 4 February 2027: 1 Vote From 4.25%",
-    "Anticipate the decisions of the Bank of Canada... Will it move to lower the interest rate again?"
+    "Bank of England Decision 4 February 2027: 1 Vote From 4.25%"
    ]
   },
   {
@@ -128,7 +151,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 16,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -139,8 +162,7 @@
     "News of the day: Next Bank of Canada governor, stock market predictions, tackling holiday costs, data breaches and more",
     "Bank of Canada saw \u2019clear consensus\u2019 for December interest-rate hike despite falling gas prices",
     "Bank of Canada says there's enough cash to go around as withdrawal demand jumps",
-    "Bank of Canada confirms sufficient cash reserves despite increased withdrawal requests",
-    "Anticipate the decisions of the Bank of Canada... Will it move to lower the interest rate again?"
+    "Bank of Canada confirms sufficient cash reserves despite increased withdrawal requests"
    ]
   },
   {
