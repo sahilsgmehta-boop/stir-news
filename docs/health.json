@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T16:37:00Z",
+ "built": "2026-12-27T16:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -80,7 +80,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 63,
-   "added": 7,
+   "added": 10,
    "error": "",
    "near_misses": [
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 31,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 10,
+   "fetched": 12,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -130,6 +130,7 @@
     "Greenback heads for best year since 2022 on Fed rate outlook, renminbi gains",
     "The Markets in Brief: Bitcoin, European Central Bank, Netflix, Rheinmetall",
     "The US dollar is on track for its strongest annual gain since 2022 on expectations of a Fed interest rate hike.",
+    "Yuan volatility bets hit multi-month highs ahead of Fed decision",
     "Dollar heads for a 7.9% annual gain on Fed rate outlook as yuan rises after trade truce"
    ]
   },
@@ -138,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -151,7 +152,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 13,
+   "fetched": 12,
    "kept": 1,
    "added": 0,
    "error": "",
