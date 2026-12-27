@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T12:52:00Z",
+ "built": "2026-12-27T13:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 35,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -70,7 +70,7 @@
     "Trump and Federal Reserve set for confrontation in 2027",
     "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
     "Fed Rate Outlook 2027: US Inflation and January Decision",
-    "Fed Gets Another Warning As Inflation Reaches A 3-Year High - TalkMarkets"
+    "Savings rates could reach 5% after Fed's December hike"
    ]
   },
   {
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 15,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -139,12 +139,13 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Could the Bank of England finally get its first female governor?"
+    "Could the Bank of England finally get its first female governor?",
+    "Bank of England Court Approves Funding for Frontier AI Response"
    ]
   },
   {
