@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T16:55:18Z",
+ "built": "2026-12-27T17:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 34,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -84,14 +84,14 @@
    "error": "",
    "near_misses": [
     "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
-    "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
     "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
+    "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Seven months in, economists grade Kevin Warsh's start as Fed chairman",
-    "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Seven months in, economists grade Kevin Warsh's start as Fed chairman",
     "Fed raises rates, sees more to come in '27",
+    "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
     "Word of the year: Fed edition"
    ]
   },
@@ -100,22 +100,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
-    "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
-    "Lagarde Maxime vs Raczek Krzysztof - 2026 FIDE World Rapid Championships | Open",
-    "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
-    "Multan Sultans owner slams ECB chief",
-    "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
-    "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
-    "ECB Denies Moeen Ali, Alex Hales NOCs Amid APL Betting Links and Ownership Structure Concerns",
-    "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League",
-    "Multan Sultans owner accuses ECB chief of racist remarks"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
