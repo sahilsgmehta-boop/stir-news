@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T06:37:00Z",
+ "built": "2026-12-27T06:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,8 +56,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
-   "kept": 1,
+   "fetched": 33,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -79,8 +79,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 58,
-   "added": 8,
+   "kept": 59,
+   "added": 7,
    "error": "",
    "near_misses": [
     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
@@ -110,10 +110,10 @@
     "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
     "What will happen to mortgages in 2027: how much your monthly payment can vary after the ECB\u2019s hike",
     "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
-    "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League",
     "ECB Denies Moeen Ali, Alex Hales NOCs Amid APL Betting Links and Ownership Structure Concerns",
-    "\u2018That\u2019s wrong\u2019: Mark Butcher slams ECB for blocking Harry Brook\u2019s PSL move while allowing IPL participation",
+    "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League",
     "ECB decision on Moeen Ali, Hales sparks row with Afghanistan cricket board",
+    "Mark Butcher slams ECB over Harry Brook\u2019s PSL ban",
     "ECB Chief Richard Gould Questions Sustainability of PSL's Big-Money Signings, Reaffirms Strict NOC Policy"
    ]
   },
@@ -122,12 +122,13 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 11,
+   "fetched": 14,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Yuan volatility bets hit multi-month highs ahead of Fed decision"
+    "Yuan volatility bets hit multi-month highs ahead of Fed decision",
+    "The Markets in Brief: Bitcoin, European Central Bank, Netflix, Rheinmetall"
    ]
   },
   {
