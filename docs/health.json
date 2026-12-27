@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T11:52:01Z",
+ "built": "2026-12-27T12:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,21 +56,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 36,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Fed\u2019s favored inflation measure shows prices climbed 3.8% last month, above central bank\u2019s target",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
+    "Fed\u2019s favored inflation measure shows prices climbed 3.8% last month, above central bank\u2019s target",
     "U.S. Companies Grow Unfazed by Price Hikes, Posing New Challenge for Fed's Inflation Fight",
     "Fed\u2019s Inflation Dilemma: Economics Vs. Politics",
     "ANOTHER VIEWPOINT: Fed chair looking out for Main Street",
     "Don't Expect Cheaper Credit Soon: Fed Projects Higher Rates Through 2027 Pushing Relief to 2028",
     "Trump and Federal Reserve set for confrontation in 2027",
-    "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
     "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-    "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year"
+    "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+    "Fed Rate Outlook 2027: US Inflation and January Decision"
    ]
   },
   {
@@ -100,10 +100,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 30,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
+    "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
+    "Lagarde Maxime vs Raczek Krzysztof - 2026 FIDE World Rapid Championships | Open",
+    "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
+    "What will happen to mortgages in 2027: how much your monthly payment can vary after the ECB\u2019s hike",
+    "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
+    "ECB chief questions sustainability of PSL spending",
+    "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
+    "ECB Denies Moeen Ali, Alex Hales NOCs Amid APL Betting Links and Ownership Structure Concerns",
+    "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League"
+   ]
   },
   {
    "id": "gn_ecb2",
