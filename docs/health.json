@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T00:22:01Z",
+ "built": "2026-12-27T00:25:29Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,8 +56,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
-   "kept": 1,
+   "fetched": 34,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -108,13 +108,13 @@
     "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
     "Lagarde Maxime vs Raczek Krzysztof - 2026 FIDE World Rapid Championships | Open",
     "What will happen to mortgages in 2027: how much your monthly payment can vary after the ECB\u2019s hike",
+    "ECB urges banks to quickly prepare for AI-assisted cyberattacks",
     "ECB Rate Outlook 2027: Inflation and Hern\u00e1ndez de Cos",
     "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League",
     "ECB Denies Moeen Ali, Alex Hales NOCs Amid APL Betting Links and Ownership Structure Concerns",
     "\u2018That\u2019s wrong\u2019: Mark Butcher slams ECB for blocking Harry Brook\u2019s PSL move while allowing IPL participation",
     "Moeen Ali, Alex Hales face setback as ECB rejects appeals over Afghanistan Premier League",
-    "ECB decision on Moeen Ali, Hales sparks row with Afghanistan cricket board",
-    "Mark Butcher slams ECB over Harry Brook\u2019s PSL ban"
+    "ECB decision on Moeen Ali, Hales sparks row with Afghanistan cricket board"
    ]
   },
   {
@@ -133,7 +133,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
