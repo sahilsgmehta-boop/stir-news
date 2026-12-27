@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T11:37:00Z",
+ "built": "2026-12-27T11:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 38,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -68,9 +68,9 @@
     "ANOTHER VIEWPOINT: Fed chair looking out for Main Street",
     "Don't Expect Cheaper Credit Soon: Fed Projects Higher Rates Through 2027 Pushing Relief to 2028",
     "Trump and Federal Reserve set for confrontation in 2027",
+    "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
     "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-    "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-    "Fed Rate Outlook 2027: US Inflation and January Decision"
+    "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year"
    ]
   },
   {
@@ -100,37 +100,25 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
-    "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
-    "Lagarde Maxime vs Raczek Krzysztof - 2026 FIDE World Rapid Championships | Open",
-    "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
-    "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
-    "What will happen to mortgages in 2027: how much your monthly payment can vary after the ECB\u2019s hike",
-    "ECB chief questions sustainability of PSL spending",
-    "ECB Denies Moeen Ali, Alex Hales NOCs Amid APL Betting Links and Ownership Structure Concerns",
-    "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League",
-    "ECB decision on Moeen Ali, Hales sparks row with Afghanistan cricket board"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 12,
+   "fetched": 13,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "Greenback heads for best year since 2022 on Fed rate outlook, renminbi gains",
     "The Markets in Brief: Bitcoin, European Central Bank, Netflix, Rheinmetall",
-    "Yuan volatility bets hit multi-month highs ahead of Fed decision",
     "The US dollar is on track for its strongest annual gain since 2022 on expectations of a Fed interest rate hike.",
+    "Yuan volatility bets hit multi-month highs ahead of Fed decision",
     "Dollar heads for a 7.9% annual gain on Fed rate outlook as yuan rises after trade truce"
    ]
   },
@@ -145,8 +133,7 @@
    "error": "",
    "near_misses": [
     "Could the Bank of England finally get its first female governor?",
-    "Bank of England Court Approves Funding for Frontier AI Response",
-    "Bank of England Decision 4 February 2027: 1 Vote From 4.25%"
+    "Bank of England Court Approves Funding for Frontier AI Response"
    ]
   },
   {
