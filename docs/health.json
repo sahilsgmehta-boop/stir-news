@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T02:37:01Z",
+ "built": "2026-12-27T02:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 36,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -67,10 +67,10 @@
     "U.S. Companies Grow Unfazed by Price Hikes, Posing New Challenge for Fed's Inflation Fight",
     "Don't Expect Cheaper Credit Soon: Fed Projects Higher Rates Through 2027 Pushing Relief to 2028",
     "Fed\u2019s Inflation Dilemma: Economics Vs. Politics",
-    "Trump and Federal Reserve set for confrontation in 2027",
-    "Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes",
     "Brent gains with Fed's rate pause causing weaker dollar",
-    "The Fed\u2019s Great Reversal! Will Interest Rates Return to 5% in 2027?"
+    "The Fed\u2019s Great Reversal! Will Interest Rates Return to 5% in 2027?",
+    "Trump and Federal Reserve set for confrontation in 2027",
+    "Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes"
    ]
   },
   {
@@ -79,7 +79,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 57,
+   "kept": 58,
    "added": 7,
    "error": "",
    "near_misses": [
@@ -110,11 +110,11 @@
     "What will happen to mortgages in 2027: how much your monthly payment can vary after the ECB\u2019s hike",
     "ECB urges banks to quickly prepare for AI-assisted cyberattacks",
     "ECB Rate Outlook 2027: Inflation and Hern\u00e1ndez de Cos",
-    "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League",
     "ECB Denies Moeen Ali, Alex Hales NOCs Amid APL Betting Links and Ownership Structure Concerns",
+    "ECB blocks Moeen Ali, Alex Hales from Afghanistan Premier League",
+    "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
     "\u2018That\u2019s wrong\u2019: Mark Butcher slams ECB for blocking Harry Brook\u2019s PSL move while allowing IPL participation",
-    "ECB decision on Moeen Ali, Hales sparks row with Afghanistan cricket board",
-    "Mark Butcher slams ECB over Harry Brook\u2019s PSL ban"
+    "ECB decision on Moeen Ali, Hales sparks row with Afghanistan cricket board"
    ]
   },
   {
@@ -122,11 +122,13 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 11,
+   "fetched": 12,
    "kept": 1,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "Yuan volatility bets hit multi-month highs ahead of Fed decision"
+   ]
   },
   {
    "id": "gn_boe",
@@ -139,8 +141,8 @@
    "error": "",
    "near_misses": [
     "Could the Bank of England finally get its first female governor?",
-    "Bank of England Decision 4 February 2027: 1 Vote From 4.25%",
-    "Bank of England Court Approves Funding for Frontier AI Response"
+    "Bank of England Court Approves Funding for Frontier AI Response",
+    "Bank of England Decision 4 February 2027: 1 Vote From 4.25%"
    ]
   },
   {
