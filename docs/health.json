@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T22:52:01Z",
+ "built": "2026-12-28T23:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -115,8 +115,8 @@
     "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
     "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
     "Multan Sultans owner slams ECB chief",
-    "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
-    "ECB chief questions sustainability of PSL spending"
+    "ECB chief questions sustainability of PSL spending",
+    "PSL chief Salman Naseer mocks Richard Gould over big-money deals; questions ECB's double standards"
    ]
   },
   {
@@ -124,28 +124,23 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus",
-    "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens",
-    "The European Central Bank will have fewer women than that of Saudi Arabia",
-    "Greenback heads for best year since 2022 on Fed rate outlook, renminbi gains"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Six days in 2027 could transform the Bank of England"
+    "Six days in 2027 could transform the Bank of England",
+    "GBP/USD Price Forecast \u2014 GBPUSD (1.2768) 1.2925 Upside Target on 5\u20134 BoE Vote and February Hike Bets"
    ]
   },
   {
@@ -153,13 +148,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada Defends Consecutive Interest Rate Hikes"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
@@ -319,7 +311,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
