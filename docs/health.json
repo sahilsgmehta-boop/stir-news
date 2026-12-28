@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T13:22:00Z",
+ "built": "2026-12-28T13:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 35,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -65,12 +65,12 @@
     "Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation",
+    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Memory Prices Stick Because \u201cDemand Running Ahead of Supply,\u201d per Nick Timiraos. The Fed\u2019s Hikes Aim at Micron\u2019s Margins",
     "Trump calls Fed the 'biggest' US enemy over China or Russia",
     "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts",
     "Federal Reserve Reports Record Hedge Fund Leverage as US Share Valuations Remain High",
-    "Trump calls Fed the \u2018biggest\u2019 US enemy over China or Russia",
-    "U.S. Companies Grow Unfazed by Price Hikes, Posing New Challenge for Fed's Inflation Fight"
+    "Trump calls Fed the \u2018biggest\u2019 US enemy over China or Russia"
    ]
   },
   {
@@ -100,22 +100,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
-    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
-    "The European Central Bank will have fewer women than that of Saudi Arabia",
-    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
-    "PSL CEO hits back at ECB over criticism of big-money player signings",
-    "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
-    "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
-    "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
-    "Multan Sultans owner slams ECB chief",
-    "ECB chief questions sustainability of PSL spending"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -138,7 +126,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
