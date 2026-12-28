@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T11:22:00Z",
+ "built": "2026-12-28T11:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,22 +56,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Fed\u2019s Core Inflation Gauge Climbs Again as Pasadena Owners Price 2027",
-    "Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia",
-    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
-    "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation",
-    "Fed\u2019s favored inflation measure shows prices climbed 3.8% last month, above central bank\u2019s target",
-    "\u2018Highly combustible moment\u2019: Will the Fed burst the AI bubble?",
-    "Memory Prices Stick Because \u201cDemand Running Ahead of Supply,\u201d per Nick Timiraos. The Fed\u2019s Hikes Aim at Micron\u2019s Margins",
-    "Trump calls Fed the 'biggest' US enemy over China or Russia",
-    "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts",
-    "Trump calls Fed the \u2018biggest\u2019 US enemy over China or Russia"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -100,7 +88,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 42,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -109,12 +97,12 @@
     "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "The European Central Bank will have fewer women than that of Saudi Arabia",
     "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
-    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
     "PSL CEO hits back at ECB over criticism of big-money player signings",
-    "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
+    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
     "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
-    "Multan Sultans owner slams ECB chief",
-    "PSL spending 'not sustainable', says ECB chief executive Richard Gould"
+    "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
+    "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
+    "Multan Sultans owner slams ECB chief"
    ]
   },
   {
@@ -122,15 +110,15 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 27,
+   "fetched": 24,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus",
     "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens",
-    "Euro moves little as Fed outlook, chip tensions weigh on sentiment",
     "US markets eye Fed minutes as rate hike clues sought",
+    "The European Central Bank will have fewer women than that of Saudi Arabia",
     "Greenback heads for best year since 2022 on Fed rate outlook, renminbi gains"
    ]
   },
@@ -139,7 +127,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -173,7 +161,8 @@
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": []
   },
   {
    "id": "ft_cb",
