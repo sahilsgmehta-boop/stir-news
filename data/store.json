@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-28T15:37:34Z",
+"bank": "BoC",
+"speaker": "Macklem",
+"hl": "Every interest rate move ‘is live,’ Macklem tells Globe and Mail",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTm9lakJ1OUxHcmJTd0JqTmIwUGc1ZzVNalhTUkI2VzZ6RHp2d25TU3FQa1VpZFVJUDBZcEVJZlJwN1FneWVKYWJaWklJcDg2SHhEdTMyaUt2VjhDZzhSNUdzRG5YMVQxZHZtQ0N6My0waU1Fb25LWWVDckpkNlIwdmJfbkZUOEJnajFubS1pU0ZHcnhOQnhuU2xHX2thY2Y3bWdkNjZQQ1EtNzd4a19ONnlTOG9COVRScUEtWG53?oc=5",
+"src": "Canadian Mortgage Trends",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "",
+"id": "48693a778354",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-28T15:01:00Z",
 "bank": "Fed",
 "speaker": "",
@@ -19,7 +40,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-28T09:26:02Z",
@@ -28903,73 +28924,6 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-13T15:45:00Z",
-"bank": "Fed",
-"speaker": "Collins",
-"hl": "Fed’s Susan Collins warns interest rates may rise more than expected as inflation risks persist",
-"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdnJ6NjRNM2tNaklfSGZBWFZSb3kxYm9QM055clQzTUl4bmFzQURCNWNJWUhaUWI2bjAtcXJ4VUZkMFl1NE40WjhfVDNPellUZENjSU1nXzlXbDRjTXRlNGZLdWVVNzBJQW9sSm13TmdQa25KOUk5TUJIRlNzQk9SMUtSYmlYSWlBU1RYOElCLUw2dUpkS0JPTHcyajRPTmdNSVNmeHZwR1QzQjItUjc1RmtyTTFZYmN5Ti1pUEMtRDIwVDRkVkE2NHpkNlU?oc=5",
-"src": "Business Upturn",
-"tier": "comment",
-"tone": "hawk",
-"also": [],
-"desc": "",
-"id": "ee4850769d02",
-"score": 5,
-"read": "Collins warns rates may rise more than expected as inflation risks persist.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-13T15:42:32Z",
-"bank": "Fed",
-"speaker": "Collins",
-"hl": "Fed's Collins: I would think some additional policy tightening is warranted soon",
-"url": "https://investinglive.com/central-banks/fed-s-collins-i-would-think-some-additional-policy-tightening-is-warranted-soon/",
-"src": "investingLive",
-"tier": "comment",
-"tone": "hawk",
-"also": [],
-"desc": "Possible Fed may ahve to raise more than expected Best care scenario is 'careful adjustment' of mon pol Labor market appears on solid footing The future direction of mon pol is clear Recent inflation data less promising than I hope Inflation is too high and appears to be broadening I don't see any way the Fed doesn't hike in December and now the market sees a 75% chance of back-to-back hikes. Today, Bank of America forecast back-to-back to back hikes in Dec, Jan and March. This article was written by Adam Button at investinglive.com.",
-"id": "7ebb5512f4e9",
-"score": 5,
-"read": "Thinks additional tightening is warranted soon; inflation too high and broadening.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
-},
-{
-"t": "2026-11-13T15:37:01Z",
-"bank": "BoC",
-"speaker": "Gravelle",
-"hl": "Speech: Edmonton Chamber of Commerce",
-"url": "https://www.bankofcanada.ca/multimedia/speech-edmonton-chamber-of-commerce-2026-11-18/",
-"src": "Bank of Canada speeches",
-"tier": "official",
-"tone": "neutral",
-"also": [],
-"desc": "Scenario analysis and risk-management approach to monetary policy — Deputy Governor Toni Gravelle speaks before the Edmonton Chamber of Commerce (12:45 (ET) approx.).",
-"id": "fe686bf07038",
-"score": 0,
-"read": "Advance notice of a Nov 18 speech; no remarks yet.",
-"sum": "Advance notice: Deputy Governor Gravelle will speak on scenario analysis and a risk-management approach to monetary policy in Edmonton on November 18.",
-"pts": [
-"Speech scheduled for November 18, about 12:45 ET, at the Edmonton Chamber of Commerce.",
-"Announced topic: scenario analysis and a risk-management approach to monetary policy.",
-"No remarks released yet; this item is the event listing."
-],
-"rr": "No signal for Bank of Canada pricing until the remarks are published; the risk-management framing may matter for how the Bank weighs inflation risks. Only news paraphrases were available.",
-"ev": "Speech, Edmonton Chamber of Commerce",
-"basis": "reports",
 "drop": ""
 }
 ]
