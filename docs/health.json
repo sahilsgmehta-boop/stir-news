@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T14:55:12Z",
+ "built": "2026-12-28T15:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -46,8 +46,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 10,
-   "kept": 0,
-   "added": 0,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": []
   },
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 36,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -66,11 +66,11 @@
     "Franco-Nevada: How To Play The Fed's Overtightening (NYSE:FNV)",
     "Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia",
     "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "\u2018Highly combustible moment\u2019: Will the Fed burst the AI bubble?",
     "Memory Prices Stick Because \u201cDemand Running Ahead of Supply,\u201d per Nick Timiraos. The Fed\u2019s Hikes Aim at Micron\u2019s Margins",
     "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts",
-    "Federal Reserve Reports Record Hedge Fund Leverage as US Share Valuations Remain High"
+    "Federal Reserve Reports Record Hedge Fund Leverage as US Share Valuations Remain High",
+    "Trump calls Fed the 'biggest' US enemy over China or Russia"
    ]
   },
   {
@@ -79,8 +79,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 67,
-   "added": 15,
+   "kept": 68,
+   "added": 16,
    "error": "",
    "near_misses": [
     "Despite launching a \u2018precision strike\u2019 on Cuba overnight, Trump says the Fed \u2018is our country\u2019s biggest and most dangerous enemy\u2019",
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 40,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -109,9 +109,9 @@
     "The European Central Bank will have fewer women than that of Saudi Arabia",
     "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
     "PSL CEO hits back at ECB over criticism of big-money player signings",
-    "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
     "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
     "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
+    "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
     "Multan Sultans owner slams ECB chief",
     "ECB chief questions sustainability of PSL spending",
     "Moeen Ali and Alex Hales lose ECB appeals over Afghanistan Premier League NOCs, legal challenge looms"
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 26,
+   "fetched": 27,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -152,8 +152,8 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
-   "kept": 1,
+   "fetched": 17,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -320,7 +320,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
