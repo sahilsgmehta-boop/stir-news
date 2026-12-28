@@ -72,7 +72,9 @@
 "src": "Yahoo Finance",
 "tier": "comment",
 "tone": "",
-"also": [],
+"also": [
+"The Globe and Mail"
+],
 "desc": "",
 "id": "e1dbf6b64818",
 "score": null,
@@ -28419,50 +28421,6 @@
 "ev": "",
 "basis": "",
 "drop": "recap"
-},
-{
-"t": "2026-11-13T18:36:02Z",
-"bank": "Fed",
-"speaker": "Warsh",
-"hl": "Fed Chair Warsh Wants Answers on AI Inflation—and Bitcoin May Feel the Impact",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0tXZkJ2R2JfbWRDVnpfQXpRUEVuYlI2TUVzb2JxY0lIOFRWYm5XUEE3bENNNk1ISGZfZ1VtM3NCVDhSNWhTWDhsVklGY093bzZCQTJRbncteVg1TVBzSFY3UVRxUDZkazg5dGlmdC1DRjZJLURlcjVOUjA1bHVFZUxn?oc=5",
-"src": "Decrypt",
-"tier": "comment",
-"tone": "neutral",
-"also": [
-"Yahoo Finance"
-],
-"desc": "",
-"id": "d03e308be6d6",
-"score": 0,
-"read": "Article on Warsh seeking answers on AI and inflation; no rates signal.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": "not a remark"
-},
-{
-"t": "2026-11-13T18:32:23Z",
-"bank": "Fed",
-"speaker": "Daly",
-"hl": "Fed’s Daly Says AI Is Slowing Hiring More Than Displacing Workers",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1TE5sWF9nMDhmY2FBeW50WFBQOXdudWw3OUM5amNGYUxuZTNxSkMyZkVrQTg1YTZ4dFFJZmRhRVR2aU90RE8wUlgza0dSQkRPNkZCdDRB?oc=5",
-"src": "www.tokenpost.com",
-"tier": "comment",
-"tone": "neutral",
-"also": [],
-"desc": "",
-"id": "8d56277475f9",
-"score": 0,
-"read": "AI slowing hiring more than displacing workers; no rates signal.",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
-"drop": ""
 }
 ]
 }
