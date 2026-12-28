@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T05:52:00Z",
+ "built": "2026-12-28T06:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,22 +56,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Investors eye Fed minutes to close out volatile US stocks year",
-    "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation",
-    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
-    "Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia",
-    "Fed\u2019s favored inflation measure shows prices climbed 3.8% last month, above central bank\u2019s target",
-    "Memory Prices Stick Because \u201cDemand Running Ahead of Supply,\u201d per Nick Timiraos. The Fed\u2019s Hikes Aim at Micron\u2019s Margins",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "ANOTHER VIEWPOINT: Fed chair looking out for Main Street",
-    "Trump and Federal Reserve set for confrontation in 2027",
-    "Trump calls Fed the \u2018biggest\u2019 US enemy over China or Russia"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -85,12 +73,12 @@
    "near_misses": [
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
     "Trump and Federal Reserve set for confrontation in 2027",
-    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "New York Fed chief warns AI spending could force more rate hikes as White House pushes for cuts",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
     "Seven months in, economists grade Kevin Warsh's start as Fed chairman",
     "Fed raises rates, sees more to come in '27",
-    "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
     "Trump Says the Fed\u2019s Rate Hikes Are a Bigger Problem Than China",
     "Word of the year: Fed edition"
    ]
@@ -100,7 +88,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -128,10 +116,10 @@
    "error": "",
    "near_misses": [
     "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens",
-    "Euro moves little as Fed outlook, chip tensions weigh on sentiment",
-    "Yuan volatility bets hit multi-month highs ahead of Fed decision",
     "US markets eye Fed minutes as rate hike clues sought",
+    "Euro moves little as Fed outlook, chip tensions weigh on sentiment",
     "Euro holds steady as Fed outlook and chip tensions dent sentiment",
+    "Yuan volatility bets hit multi-month highs ahead of Fed decision",
     "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains"
    ]
   },
@@ -140,11 +128,12 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Six days in 2027 could transform the Bank of England",
     "Could the Bank of England finally get its first female governor?"
    ]
   },
@@ -153,7 +142,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 15,
    "kept": 1,
    "added": 0,
    "error": "",
