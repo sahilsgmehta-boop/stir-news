@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T12:22:00Z",
+ "built": "2026-12-28T12:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,8 +56,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
-   "kept": 0,
+   "fetched": 31,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -79,20 +79,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 66,
-   "added": 14,
+   "kept": 68,
+   "added": 13,
    "error": "",
    "near_misses": [
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
     "Trump and Federal Reserve set for confrontation in 2027",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Kevin Warsh has staked the Fed's reputation on inflation at 2%\u2014Wall Street knows it may be impossible, but fears scrapping the target would be lethal",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Fed raises rates, sees more to come in '27",
     "Word of the year: Fed edition",
     "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
     "Chicago Fed president warns AI spending is fueling persistent inflation",
-    "Trump criticizes Fed rate hike, says Warsh won't challenge board",
-    "Fed raises rates by quarter percentage point, sees multiple hikes in 2027"
+    "Trump criticizes Fed rate hike, says Warsh won't challenge board"
    ]
   },
   {
@@ -129,7 +129,6 @@
    "near_misses": [
     "EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus",
     "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens",
-    "US markets eye Fed minutes as rate hike clues sought",
     "The European Central Bank will have fewer women than that of Saudi Arabia",
     "Greenback heads for best year since 2022 on Fed rate outlook, renminbi gains"
    ]
