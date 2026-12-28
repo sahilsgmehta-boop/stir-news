@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T19:22:00Z",
+ "built": "2026-12-28T19:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 34,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -69,8 +69,8 @@
     "Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia",
     "Trump Calls the Fed America\u2019s \u201cMost Dangerous Enemy,\u201d but His Own Policies Are Pushing Rates Higher",
     "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "Trump calls the Fed America\u2019s \u2018biggest and most dangerous enemy\u2019 over China and Russia as he demands lower rates"
+    "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts",
+    "\u2018Highly combustible moment\u2019: Will the Fed burst the AI bubble?"
    ]
   },
   {
@@ -79,20 +79,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 69,
-   "added": 16,
+   "kept": 68,
+   "added": 15,
    "error": "",
    "near_misses": [
     "Despite launching a \u2018precision strike\u2019 on Cuba overnight, Trump says the Fed \u2018is our country\u2019s biggest and most dangerous enemy\u2019",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "Trump demands lower rates, says the Fed \u2013 not China or Russia \u2013 is the country\u2019s \u2018most dangerous enemy\u2019",
     "Trump and Federal Reserve set for confrontation in 2027",
     "Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Fed raises rates, sees more to come in '27",
-    "Word of the year: Fed edition",
-    "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026"
+    "Word of the year: Fed edition"
    ]
   },
   {
@@ -100,12 +100,13 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 41,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "The European Central Bank will have fewer women than that of Saudi Arabia",
     "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
     "PSL CEO hits back at ECB over criticism of big-money player signings",
@@ -113,8 +114,7 @@
     "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
     "Multan Sultans owner slams ECB chief",
     "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
-    "ECB chief questions sustainability of PSL spending",
-    "Moeen Ali and Alex Hales lose ECB appeals over Afghanistan Premier League NOCs, legal challenge looms"
+    "ECB chief questions sustainability of PSL spending"
    ]
   },
   {
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 27,
+   "fetched": 28,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -138,7 +138,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 17,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -151,7 +151,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 19,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -319,7 +319,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
