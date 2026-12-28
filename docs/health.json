@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T09:25:35Z",
+ "built": "2026-12-28T09:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,20 +56,20 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
-   "kept": 0,
-   "added": 0,
+   "fetched": 34,
+   "kept": 1,
+   "added": 1,
    "error": "",
    "near_misses": [
     "Fed\u2019s Core Inflation Gauge Climbs Again as Pasadena Owners Price 2027",
     "Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia",
-    "Trump calls Fed 'biggest and most dangerous enemy' over China or Russia",
-    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation",
+    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "Fed\u2019s favored inflation measure shows prices climbed 3.8% last month, above central bank\u2019s target",
     "Trump and Federal Reserve set for confrontation in 2027",
     "Memory Prices Stick Because \u201cDemand Running Ahead of Supply,\u201d per Nick Timiraos. The Fed\u2019s Hikes Aim at Micron\u2019s Margins",
     "Trump calls Fed the 'biggest' US enemy over China or Russia",
+    "Trump calls Fed the \u2018biggest\u2019 US enemy over China or Russia",
     "Federal Reserve Reports Record Hedge Fund Leverage as US Share Valuations Remain High"
    ]
   },
@@ -79,7 +79,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 65,
+   "kept": 66,
    "added": 14,
    "error": "",
    "near_misses": [
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 40,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -140,7 +140,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -324,7 +324,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
