@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T08:07:01Z",
+ "built": "2026-12-28T08:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,7 +17,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 1,
+   "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": []
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 33,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -79,8 +79,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 66,
-   "added": 12,
+   "kept": 65,
+   "added": 13,
    "error": "",
    "near_misses": [
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -100,12 +100,13 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 36,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "The European Central Bank will have fewer women than that of Saudi Arabia",
     "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
     "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
@@ -113,8 +114,7 @@
     "Lagarde Maxime vs Raczek Krzysztof - 2026 FIDE World Rapid Championships | Open",
     "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
     "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
-    "Multan Sultans owner slams ECB chief",
-    "ECB chief questions sustainability of PSL spending"
+    "Multan Sultans owner slams ECB chief"
    ]
   },
   {
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 22,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -131,6 +131,7 @@
     "Euro moves little as Fed outlook, chip tensions weigh on sentiment",
     "Yuan volatility bets hit multi-month highs ahead of Fed decision",
     "US markets eye Fed minutes as rate hike clues sought",
+    "Greenback heads for best year since 2022 on Fed rate outlook, renminbi gains",
     "Euro holds steady as Fed outlook and chip tensions dent sentiment"
    ]
   },
