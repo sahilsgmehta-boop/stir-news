@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T10:37:00Z",
+ "built": "2026-12-28T10:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -67,8 +67,8 @@
     "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation",
     "Fed\u2019s favored inflation measure shows prices climbed 3.8% last month, above central bank\u2019s target",
     "\u2018Highly combustible moment\u2019: Will the Fed burst the AI bubble?",
-    "Trump and Federal Reserve set for confrontation in 2027",
     "Memory Prices Stick Because \u201cDemand Running Ahead of Supply,\u201d per Nick Timiraos. The Fed\u2019s Hikes Aim at Micron\u2019s Margins",
+    "Trump and Federal Reserve set for confrontation in 2027",
     "Trump calls Fed the 'biggest' US enemy over China or Russia",
     "Trump calls Fed the \u2018biggest\u2019 US enemy over China or Russia"
    ]
@@ -79,8 +79,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 68,
-   "added": 15,
+   "kept": 65,
+   "added": 14,
    "error": "",
    "near_misses": [
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -100,21 +100,21 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 40,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
-    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "The European Central Bank will have fewer women than that of Saudi Arabia",
-    "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
     "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
     "PSL CEO hits back at ECB over criticism of big-money player signings",
     "Lagarde Maxime vs Raczek Krzysztof - 2026 FIDE World Rapid Championships | Open",
+    "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
     "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
     "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
-    "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA"
+    "Multan Sultans owner slams ECB chief",
+    "ECB chief questions sustainability of PSL spending"
    ]
   },
   {
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 24,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -140,10 +140,14 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 15,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Six days in 2027 could transform the Bank of England",
+    "Could the Bank of England finally get its first female governor?"
+   ]
   },
   {
    "id": "gn_boc",
