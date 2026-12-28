@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T17:07:00Z",
+ "built": "2026-12-28T17:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -70,7 +70,7 @@
     "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "\u2018Highly combustible moment\u2019: Will the Fed burst the AI bubble?",
-    "Trump calls the Fed America\u2019s \u2018biggest and most dangerous enemy\u2019 over China and Russia as he demands lower rates"
+    "Memory Prices Stick Because \u201cDemand Running Ahead of Supply,\u201d per Nick Timiraos. The Fed\u2019s Hikes Aim at Micron\u2019s Margins"
    ]
   },
   {
@@ -100,10 +100,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 42,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
+    "The European Central Bank will have fewer women than that of Saudi Arabia",
+    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
+    "PSL CEO hits back at ECB over criticism of big-money player signings",
+    "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
+    "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
+    "Multan Sultans owner slams ECB chief",
+    "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
+    "ECB chief questions sustainability of PSL spending"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -126,21 +138,17 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Six days in 2027 could transform the Bank of England",
-    "Could the Bank of England finally get its first female governor?"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "kept": 1,
    "added": 0,
    "error": "",
