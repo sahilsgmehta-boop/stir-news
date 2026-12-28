@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T22:37:00Z",
+ "built": "2026-12-28T22:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 33,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -71,8 +71,8 @@
     "Fed\u2019s Core Inflation Gauge Climbs Again as Pasadena Owners Price 2027",
     "Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia",
     "Trump Calls the Fed America\u2019s \u201cMost Dangerous Enemy,\u201d but His Own Policies Are Pushing Rates Higher",
-    "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation",
-    "\u2018Highly combustible moment\u2019: Will the Fed burst the AI bubble?"
+    "Investors eye Fed minutes to close out volatile US stocks year",
+    "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation"
    ]
   },
   {
@@ -81,8 +81,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 67,
-   "added": 15,
+   "kept": 66,
+   "added": 14,
    "error": "",
    "near_misses": [
     "Despite launching a \u2018precision strike\u2019 on Cuba overnight, Trump says the Fed \u2018is our country\u2019s biggest and most dangerous enemy\u2019",
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -124,7 +124,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 29,
+   "fetched": 28,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -153,7 +153,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 15,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -319,7 +319,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
