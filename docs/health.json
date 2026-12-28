@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T14:22:01Z",
+ "built": "2026-12-28T14:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -68,9 +68,9 @@
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation",
     "Memory Prices Stick Because \u201cDemand Running Ahead of Supply,\u201d per Nick Timiraos. The Fed\u2019s Hikes Aim at Micron\u2019s Margins",
+    "\u2018Highly combustible moment\u2019: Will the Fed burst the AI bubble?",
     "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts",
-    "Federal Reserve Reports Record Hedge Fund Leverage as US Share Valuations Remain High",
-    "Trump calls Fed the \u2018biggest\u2019 US enemy over China or Russia"
+    "U.S. Companies Grow Unfazed by Price Hikes, Posing New Challenge for Fed's Inflation Fight"
    ]
   },
   {
@@ -79,8 +79,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 65,
-   "added": 14,
+   "kept": 67,
+   "added": 13,
    "error": "",
    "near_misses": [
     "Despite launching a \u2018precision strike\u2019 on Cuba overnight, Trump says the Fed \u2018is our country\u2019s biggest and most dangerous enemy\u2019",
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 41,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -111,10 +111,10 @@
     "PSL CEO hits back at ECB over criticism of big-money player signings",
     "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
     "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
-    "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
     "Multan Sultans owner slams ECB chief",
+    "PSL spending 'not sustainable', says ECB chief executive Richard Gould",
     "ECB chief questions sustainability of PSL spending",
-    "Moeen Ali and Alex Hales lose ECB appeals over Afghanistan Premier League NOCs, legal challenge looms"
+    "Happy to share notes: PSL CEO hits back at ECB for questioning spending spree"
    ]
   },
   {
@@ -122,16 +122,10 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus",
-    "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens",
-    "The European Central Bank will have fewer women than that of Saudi Arabia",
-    "Greenback heads for best year since 2022 on Fed rate outlook, renminbi gains"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
@@ -152,7 +146,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 16,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -320,7 +314,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
