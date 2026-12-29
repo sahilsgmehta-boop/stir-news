@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T05:52:01Z",
+ "built": "2026-12-29T06:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 33,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -96,7 +96,7 @@
     "Fed raises rates, sees more to come in '27",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike"
+    "Word of the year: Fed edition"
    ]
   },
   {
@@ -126,7 +126,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 27,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -161,7 +161,6 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Bank of Canada\u2019s Macklem \u2018more comfortable\u2019 with interest rates as inflation cools",
     "Bank of Canada Defends Consecutive Interest Rate Hikes"
    ]
   },
@@ -173,7 +172,8 @@
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": []
   },
   {
    "id": "ft_cb",
