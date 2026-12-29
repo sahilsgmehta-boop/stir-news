@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T16:52:00Z",
+ "built": "2026-12-29T17:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,22 +58,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Treasury yields rise ahead of 7-year note auction, Fed minutes",
-    "Fed\u2019s favored inflation measure shows prices climbed 3.8% last month, above central bank\u2019s target",
-    "Fed\u2019s Interest Rate Change Means 2027 Will Offer No-Risk Returns",
-    "Fed\u2019s Core Inflation Gauge Climbs Again as Pasadena Owners Price 2027",
-    "Fed\u2019s Inflation Dilemma: Economics vs. Politics",
-    "Will Trump Bomb the Federal Reserve?",
-    "The Fed's Payment System Moves as Much as $5 Trillion a Day. A Governor is Asking How Safe it is Now.",
-    "Franco-Nevada: How To Play The Fed's Overtightening (NYSE:FNV)",
-    "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-    "Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -124,7 +112,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 24,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -322,7 +310,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
