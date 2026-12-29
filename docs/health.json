@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T00:52:00Z",
+ "built": "2026-12-29T01:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -20,7 +20,9 @@
    "kept": 1,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027"
+   ]
   },
   {
    "id": "cnbc",
@@ -81,20 +83,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 65,
-   "added": 15,
+   "kept": 64,
+   "added": 14,
    "error": "",
    "near_misses": [
     "Despite launching a \u2018precision strike\u2019 on Cuba overnight, Trump says the Fed \u2018is our country\u2019s biggest and most dangerous enemy\u2019",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-    "Trump demands lower rates, says the Fed \u2013 not China or Russia \u2013 is the country\u2019s \u2018most dangerous enemy\u2019",
+    "Trump says Fed more dangerous enemy than China or Russia",
     "Trump and Federal Reserve set for confrontation in 2027",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Fed raises rates, sees more to come in '27"
+    "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike"
    ]
   },
   {
@@ -109,8 +111,8 @@
    "near_misses": [
     "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
     "The European Central Bank will have fewer women than that of Saudi Arabia",
-    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
     "PSL CEO hits back at ECB over criticism of big-money player signings",
+    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
     "Salman Naseer Hits Back at ECB Chief Over PSL Player Deals",
     "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
     "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
@@ -154,7 +156,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 13,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -321,7 +323,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
