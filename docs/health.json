@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T14:07:01Z",
+ "built": "2026-12-29T14:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,22 +58,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Fed\u2019s Interest Rate Change Means 2027 Will Offer No-Risk Returns",
-    "Fed\u2019s favored inflation measure shows prices climbed 3.8% last month, above central bank\u2019s target",
-    "Fed\u2019s Inflation Dilemma: Economics vs. Politics",
-    "Fed\u2019s Core Inflation Gauge Climbs Again as Pasadena Owners Price 2027",
-    "Treasury yields rise ahead of 7-year note auction, Fed minutes",
-    "The Fed's Payment System Moves as Much as $5 Trillion a Day. A Governor is Asking How Safe it is Now.",
-    "Franco-Nevada: How To Play The Fed's Overtightening (NYSE:FNV)",
-    "The Fed launches Wave Goodbye to Community Crime to highlight small shops and impact of crime",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -90,7 +78,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -149,6 +137,7 @@
    "error": "",
    "near_misses": [
     "WHEN Does Tiff Macklem's Term End, and How Will the Next Bank of Canada Governor Be Chosen?",
+    "Housing market under pressure from BoC rate hikes in 2027",
     "Bank of Canada\u2019s Macklem \u2018more comfortable\u2019 with interest rates as inflation cools"
    ]
   },
