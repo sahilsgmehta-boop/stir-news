@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T11:52:00Z",
+ "built": "2026-12-29T12:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -115,10 +115,10 @@
     "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
     "PSL CEO hits back at ECB over criticism of big-money player signings",
     "Salman Naseer Hits Back at ECB Chief Over PSL Player Deals",
+    "ECB Rate Outlook 2027: Inflation and Hern\u00e1ndez de Cos",
     "Multan Sultans owner slams ECB chief",
     "PSL chief Salman Naseer mocks Richard Gould over big-money deals; questions ECB's double standards",
-    "\u2018Happy to share notes\u2019: PSL CEO fires back at ECB over spending spree criticism",
-    "Moeen Ali and Alex Hales lose ECB appeals over Afghanistan Premier League NOCs, legal challenge looms"
+    "\u2018Happy to share notes\u2019: PSL CEO fires back at ECB over spending spree criticism"
    ]
   },
   {
@@ -141,25 +141,24 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 21,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Six days in 2027 could transform the Bank of England",
-    "GBP/USD Price Forecast \u2014 GBPUSD (1.2768) 1.2925 Upside Target on 5\u20134 BoE Vote and February Hike Bets",
-    "Cash ISA Rates and Bank of England Policy: What Savers Should Watch in 2027"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 17,
+   "kept": 4,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "WHEN Does Tiff Macklem's Term End, and How Will the Next Bank of Canada Governor Be Chosen?",
+    "Bank of Canada Defends Consecutive Interest Rate Hikes"
+   ]
   },
   {
    "id": "gn_snb",
@@ -318,7 +317,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
