@@ -19,7 +19,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "recap"
 },
 {
 "t": "2026-12-29T00:39:04Z",
@@ -40,7 +40,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-28T23:38:40Z",
@@ -50,12 +50,12 @@
 "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcUVUamdTWlBWMWRud1EtVHlwdXZSN2ROYi10cm00ZDlXY04takF3MVFXS2dBM3pDaHYxX1U4MGtHTlJoeGt4Ty1RYU5UTVNod2tOLWRjdlhIUTRQZVNfMFJkMXo2eFBHc3FDOU95SmlKckoyTGtsRU1tdEhaWHV5SVZJUQ?oc=5",
 "src": "Periskopi",
 "tier": "comment",
-"tone": "",
+"tone": "dove",
 "also": [],
 "desc": "",
 "id": "8792b8292ba5",
-"score": null,
-"read": "",
+"score": -4,
+"read": "Says further rate hikes in 2027 are unlikely as inflation cools, signalling an extended pause.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -71,19 +71,26 @@
 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNDQ3dWlMX2RWbTh6UkY3cHUxM0UweVdTRzE3U3czendJYnRQdmZIM043clY2VWh4dVBpV0V4S3JtMTQ4U1lhSFM3Wm5jYXpXaGV5LWs5S21tbWFkam9zMk04UWIzV2dlaGV3aE9jVkZKakVBQTExazRlOU1RcW9HY2JPcU1zSFRDMEZDQWE5Zjc?oc=5",
 "src": "Global News",
 "tier": "comment",
-"tone": "",
+"tone": "dove",
 "also": [
 "Forex Factory"
 ],
 "desc": "",
 "id": "d66d8c10e472",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": -4,
+"read": "Macklem agrees further 2027 hikes are unlikely and is comfortable at 2.75%, leaning against more tightening.",
+"sum": "Macklem says he is more comfortable with the 2.75% rate as inflation cools and calls further hikes in 2027 unlikely, while not prejudging January.",
+"pts": [
+"Called it a fair assessment that further rate hikes in 2027 are unlikely.",
+"Said he would not prejudge the next meeting on Jan. 28.",
+"At 2.75% policy is not restraining growth; the bank has taken its foot off the gas.",
+"November CPI fell to 2.4% from 3.1% on gas prices; core near 2% takes some edge off inflation risks.",
+"Earlier energy-driven cost pressures justified the December hike.",
+"Trade war and energy prices tied to the Iran war remain the key risks; new US tariffs will weigh on growth."
+],
+"rr": "Supports a hold in January and leans against pricing for further BoC hikes in 2027, pointing to an extended pause at 2.75%. Only news paraphrases were available.",
+"ev": "Interview, Global News",
+"basis": "reports",
 "drop": ""
 },
 {
