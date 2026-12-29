@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T19:22:00Z",
+ "built": "2026-12-29T19:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -70,7 +70,7 @@
     "What the Fed's December Minutes Could Reveal on Wednesday as Traders Bet on Back-To-Back Hikes",
     "The Fed launches Wave Goodbye to Community Crime to highlight small shops and impact of crime",
     "President Donald Trump Just Labeled the Federal Reserve as\u2026",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate"
+    "CNA938 Rewind - What the Fed\u2019s increasing opacity means for other central banks"
    ]
   },
   {
@@ -100,29 +100,17 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open",
-    "Lagarde Maxime vs Carlsen Magnus - 2026 FIDE World Blitz Championships | Open",
-    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "The European Central Bank will have fewer women than that of Saudi Arabia",
-    "Shimanov Aleksandr vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open",
-    "Bellahcene Bilel vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "Alexakis Dimitris vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
-    "Regulatory risk: How much do the ECB\u2019s monetary policy income weigh in the profits of the six Ibex banks"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 23,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -142,8 +130,8 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Six days in 2027 could transform the Bank of England",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2786) 1.2930 Upside Target on 5.12% Gilt Yield and February BoE Hike Bets",
+    "Six days in 2027 could transform the Bank of England",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2768) 1.2925 Upside Target on 5\u20134 BoE Vote and February Hike Bets",
     "Cash ISA Rates and Bank of England Policy: What Savers Should Watch in 2027"
    ]
@@ -153,7 +141,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 22,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -172,8 +160,7 @@
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": []
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
@@ -321,7 +308,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
