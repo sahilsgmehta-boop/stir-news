@@ -18086,6 +18086,45 @@
    "why": "Story about Trump criticising the Fed, not a Fed official speaking",
    "at": "2026-12-28T20:49:11Z",
    "by": "claude"
+  },
+  "d66d8c10e472": {
+   "tone": "dove",
+   "score": -4,
+   "read": "Macklem agrees further 2027 hikes are unlikely and is comfortable at 2.75%, leaning against more tightening.",
+   "sum": "Macklem says he is more comfortable with the 2.75% rate as inflation cools and calls further hikes in 2027 unlikely, while not prejudging January.",
+   "pts": [
+    "Called it a fair assessment that further rate hikes in 2027 are unlikely.",
+    "Said he would not prejudge the next meeting on Jan. 28.",
+    "At 2.75% policy is not restraining growth; the bank has taken its foot off the gas.",
+    "November CPI fell to 2.4% from 3.1% on gas prices; core near 2% takes some edge off inflation risks.",
+    "Earlier energy-driven cost pressures justified the December hike.",
+    "Trade war and energy prices tied to the Iran war remain the key risks; new US tariffs will weigh on growth."
+   ],
+   "rr": "Supports a hold in January and leans against pricing for further BoC hikes in 2027, pointing to an extended pause at 2.75%. Only news paraphrases were available.",
+   "ev": "Interview, Global News",
+   "basis": "reports",
+   "at": "2026-12-29T06:49:45Z",
+   "by": "claude"
+  },
+  "8792b8292ba5": {
+   "tone": "dove",
+   "score": -4,
+   "read": "Says further rate hikes in 2027 are unlikely as inflation cools, signalling an extended pause.",
+   "lead": "d66d8c10e472",
+   "at": "2026-12-29T06:49:45Z",
+   "by": "claude"
+  },
+  "51da3e4784f5": {
+   "drop": "recap",
+   "why": "Repeats Globe and Mail 'every decision is live' interview reported Dec 26",
+   "at": "2026-12-29T06:49:45Z",
+   "by": "claude"
+  },
+  "d2b1d4bd307d": {
+   "drop": "not a remark",
+   "why": "Goldman Sachs forecast, not a Fed policymaker's words",
+   "at": "2026-12-29T06:49:45Z",
+   "by": "claude"
   }
  }
 }

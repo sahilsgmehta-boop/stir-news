@@ -1503,26 +1503,29 @@
    "next": {
     "call": "hold",
     "how": "implied",
-    "note": "Dec 9: after hiking to 2.75%, said a rate in the middle of the neutral zone positions policy well to manage risks; the statement dropped the further-hikes line. Also said neutral is a good place to be and a lot more data (two CPIs, trade talks, Iran) arrive before January.",
-    "quote": "positions monetary policy well to manage the risks ahead",
-    "qsrc": "press conference (Reuters), Dec 9"
+    "note": "Dec 28 (Global News): comfortable with 2.75% and agreed further 2027 hikes are unlikely, but would not prejudge the January meeting.",
+    "quote": "more comfortable with current rates",
+    "qsrc": "headline (Global News), Dec 28"
    },
    "following": {
-    "call": "",
-    "note": ""
+    "call": "hold",
+    "how": "implied",
+    "note": "Dec 28: called it a fair assessment that further hikes in 2027 are unlikely.",
+    "quote": "further rate hikes in 2027 are unlikely",
+    "qsrc": "headline (Periskopi), Dec 28"
    },
    "path": {
-    "total": "",
-    "by": "",
-    "note": "Dec 9: rate now mid-way in the neutral zone; no further path given, pass-through of producer and import prices is the risk. The neutral range is reassessed in April, with little chance it is lowered."
+    "total": "none",
+    "by": "2027",
+    "note": "Dec 28: further hikes in 2027 unlikely; policy at 2.75% is not restraining growth. Neutral range reassessed in April."
    },
-   "view": "Says 2.75% sits in the middle of the neutral zone and leaves policy well placed; inflation is too high but energy has eased and pass-through timing is uncertain.",
-   "shift": "Less hawkish: from a hike on the table (Nov 24) to no tightening bias after the Dec 9 hike.",
-   "last": "2026-12-09",
-   "ev": "Rate decision press conference",
+   "view": "Comfortable holding at 2.75% as inflation cools to 2.4% with core near 2%; sees further hikes in 2027 as unlikely but keeps each decision live.",
+   "shift": "Slightly more dovish: from no tightening bias after the Dec 9 hike to further 2027 hikes unlikely (Dec 28).",
+   "last": "2026-12-28",
+   "ev": "Interview, Global News",
    "basis": "reports",
    "conf": "medium",
-   "asof": "2026-12-10"
+   "asof": "2026-12-29"
   },
   "BoC|Rogers": {
    "votes": {
