@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T12:07:01Z",
+ "built": "2026-12-29T12:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,7 +61,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 35,
-   "kept": 2,
+   "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 40,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -113,12 +113,12 @@
     "Regulatory risk: How much do the ECB\u2019s monetary policy income weigh in the profits of the six Ibex banks",
     "The European Central Bank will have fewer women than that of Saudi Arabia",
     "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
-    "PSL CEO hits back at ECB over criticism of big-money player signings",
     "Salman Naseer Hits Back at ECB Chief Over PSL Player Deals",
     "ECB Rate Outlook 2027: Inflation and Hern\u00e1ndez de Cos",
     "Multan Sultans owner slams ECB chief",
     "PSL chief Salman Naseer mocks Richard Gould over big-money deals; questions ECB's double standards",
-    "\u2018Happy to share notes\u2019: PSL CEO fires back at ECB over spending spree criticism"
+    "\u2018Happy to share notes\u2019: PSL CEO fires back at ECB over spending spree criticism",
+    "Moeen Ali and Alex Hales lose ECB appeals over Afghanistan Premier League NOCs, legal challenge looms"
    ]
   },
   {
@@ -141,10 +141,15 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 26,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Six days in 2027 could transform the Bank of England",
+    "GBP/USD Price Forecast \u2014 GBPUSD (1.2768) 1.2925 Upside Target on 5\u20134 BoE Vote and February Hike Bets",
+    "Cash ISA Rates and Bank of England Policy: What Savers Should Watch in 2027"
+   ]
   },
   {
    "id": "gn_boc",
