@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T02:07:00Z",
+ "built": "2026-12-29T02:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -83,8 +83,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 62,
-   "added": 13,
+   "kept": 64,
+   "added": 14,
    "error": "",
    "near_misses": [
     "Despite launching a \u2018precision strike\u2019 on Cuba overnight, Trump says the Fed \u2018is our country\u2019s biggest and most dangerous enemy\u2019",
@@ -94,9 +94,9 @@
     "Trump and Federal Reserve set for confrontation in 2027",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike",
-    "Fed raises rates, sees more to come in '27",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone"
+    "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike"
    ]
   },
   {
@@ -113,12 +113,12 @@
     "The European Central Bank will have fewer women than that of Saudi Arabia",
     "PSL CEO hits back at ECB over criticism of big-money player signings",
     "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
-    "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
     "Salman Naseer Hits Back at ECB Chief Over PSL Player Deals",
     "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
     "Multan Sultans owner slams ECB chief",
     "ECB chief questions sustainability of PSL spending",
-    "Moeen Ali and Alex Hales lose ECB appeals over Afghanistan Premier League NOCs, legal challenge looms"
+    "Moeen Ali and Alex Hales lose ECB appeals over Afghanistan Premier League NOCs, legal challenge looms",
+    "PSL chief Salman Naseer mocks Richard Gould over big-money deals; questions ECB's double standards"
    ]
   },
   {
@@ -126,7 +126,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 27,
+   "fetched": 28,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -173,8 +173,7 @@
    "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": []
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "ft_cb",
