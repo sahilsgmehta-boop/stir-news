@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T01:37:00Z",
+ "built": "2026-12-29T01:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,10 +60,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 33,
+   "kept": 1,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Fed\u2019s Interest Rate Change Means 2027 Will Offer No-Risk Returns",
+    "Fed\u2019s favored inflation measure shows prices climbed 3.8% last month, above central bank\u2019s target",
+    "Fed\u2019s Inflation Dilemma: Economics vs. Politics",
+    "The Fed's Payment System Moves as Much as $5 Trillion a Day. A Governor is Asking How Safe it is Now.",
+    "Franco-Nevada: How To Play The Fed's Overtightening (NYSE:FNV)",
+    "Fed\u2019s Core Inflation Gauge Climbs Again as Pasadena Owners Price 2027",
+    "Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia",
+    "The Fed launches Wave Goodbye to Community Crime to highlight small shops and impact of crime",
+    "Investors eye Fed minutes to close out volatile US stocks year",
+    "Trump Calls the Fed America\u2019s \u201cMost Dangerous Enemy,\u201d but His Own Policies Are Pushing Rates Higher"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -92,20 +104,38 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 38,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
+    "The European Central Bank will have fewer women than that of Saudi Arabia",
+    "PSL CEO hits back at ECB over criticism of big-money player signings",
+    "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
+    "Economists predicted the new head of the ECB \u201cbaptism of battle\u201d \u00b7 EIA",
+    "How much power will Hern\u00e1ndez de Cos have to raise or lower the ECB's interest rates",
+    "Salman Naseer Hits Back at ECB Chief Over PSL Player Deals",
+    "Multan Sultans owner slams ECB chief",
+    "ECB chief questions sustainability of PSL spending",
+    "PSL spending 'not sustainable', says ECB chief executive Richard Gould"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 28,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus",
+    "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens",
+    "The European Central Bank will have fewer women than that of Saudi Arabia",
+    "Greenback heads for best year since 2022 on Fed rate outlook, renminbi gains"
+   ]
   },
   {
    "id": "gn_boe",
@@ -293,7 +323,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
