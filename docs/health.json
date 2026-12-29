@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T18:22:01Z",
+ "built": "2026-12-29T18:27:24Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -105,15 +105,15 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Carlsen Magnus - 2026 FIDE World Blitz Championships | Open",
     "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Shimanov Aleksandr vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "The European Central Bank will have fewer women than that of Saudi Arabia",
     "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation",
-    "Shimanov Aleksandr vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open",
     "Bellahcene Bilel vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Alexakis Dimitris vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Regulatory risk: How much do the ECB\u2019s monetary policy income weigh in the profits of the six Ibex banks",
     "Salman Naseer Hits Back at ECB Chief Over PSL Player Deals"
    ]
   },
@@ -142,8 +142,8 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "GBP/USD Price Forecast \u2014 GBPUSD (1.2786) 1.2930 Upside Target on 5.12% Gilt Yield and February BoE Hike Bets",
     "Six days in 2027 could transform the Bank of England",
+    "GBP/USD Price Forecast \u2014 GBPUSD (1.2786) 1.2930 Upside Target on 5.12% Gilt Yield and February BoE Hike Bets",
     "GBP/USD Price Forecast \u2014 GBPUSD (1.2768) 1.2925 Upside Target on 5\u20134 BoE Vote and February Hike Bets",
     "Cash ISA Rates and Bank of England Policy: What Savers Should Watch in 2027"
    ]
@@ -321,7 +321,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
