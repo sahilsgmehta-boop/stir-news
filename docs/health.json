@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T13:37:01Z",
+ "built": "2026-12-29T13:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 34,
+   "fetched": 35,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -67,12 +67,12 @@
     "Fed\u2019s favored inflation measure shows prices climbed 3.8% last month, above central bank\u2019s target",
     "Fed\u2019s Inflation Dilemma: Economics vs. Politics",
     "Fed\u2019s Core Inflation Gauge Climbs Again as Pasadena Owners Price 2027",
+    "Treasury yields rise ahead of 7-year note auction, Fed minutes",
     "The Fed's Payment System Moves as Much as $5 Trillion a Day. A Governor is Asking How Safe it is Now.",
     "Franco-Nevada: How To Play The Fed's Overtightening (NYSE:FNV)",
     "The Fed launches Wave Goodbye to Community Crime to highlight small shops and impact of crime",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation",
-    "\u2018Highly combustible moment\u2019: Will the Fed burst the AI bubble?"
+    "The Weekly Bottom Line: The Fed\u2019s New Year\u2019s Resolution \u2013 Taming Inflation"
    ]
   },
   {
@@ -124,22 +124,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus",
-    "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens",
-    "The European Central Bank will have fewer women than that of Saudi Arabia"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 30,
    "kept": 0,
    "added": 0,
    "error": "",
