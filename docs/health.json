@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T14:37:01Z",
+ "built": "2026-12-29T14:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -51,7 +51,9 @@
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "Gold could bottom well before the Fed stops raising rates \u2014 if it hasn\u2019t already"
+   ]
   },
   {
    "id": "gn_fed",
@@ -81,8 +83,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 59,
-   "added": 11,
+   "kept": 57,
+   "added": 10,
    "error": "",
    "near_misses": [
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -102,11 +104,12 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Alexakis Dimitris vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Regulatory risk: How much do the ECB\u2019s monetary policy income weigh in the profits of the six Ibex banks",
     "The European Central Bank will have fewer women than that of Saudi Arabia",
@@ -115,8 +118,7 @@
     "Salman Naseer Hits Back at ECB Chief Over PSL Player Deals",
     "21-month low: Euro retests trough against US Dollar ahead of FOMC minutes",
     "\u2018Happy to share notes\u2019: PSL CEO fires back at ECB over spending spree criticism",
-    "Moeen Ali and Alex Hales lose ECB appeals over Afghanistan Premier League NOCs, legal challenge looms",
-    "ECB warns eurozone debt costs hit highest levels since 2012"
+    "Moeen Ali and Alex Hales lose ECB appeals over Afghanistan Premier League NOCs, legal challenge looms"
    ]
   },
   {
@@ -124,7 +126,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 24,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -139,7 +141,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -155,7 +157,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 19,
+   "fetched": 20,
    "kept": 4,
    "added": 0,
    "error": "",
