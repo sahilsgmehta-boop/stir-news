@@ -18159,6 +18159,28 @@
    "basis": "reports",
    "at": "2026-12-30T11:49:54Z",
    "by": "claude"
+  },
+  "5189c2ec2fdd": {
+   "drop": "not a remark",
+   "why": "Market wrap previewing the Fed minutes, no policymaker remark",
+   "at": "2026-12-30T15:49:15Z",
+   "by": "claude"
+  },
+  "e73668d16c12": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Fiscal advice on deficits and bond yields; says nothing about the ECB rate path.",
+   "sum": "Kocher says cutting government deficits is the main answer to bond-market jitters, putting the onus on fiscal policy rather than the ECB.",
+   "pts": [
+    "Says reducing budget deficits is the key response to recent bond-market nervousness.",
+    "Frames rising yields as a fiscal issue for governments to address.",
+    "No reported comment on the February meeting or the rate path."
+   ],
+   "rr": "No direct read for February pricing or the curve; a fiscal message that offers no hint of an ECB backstop for spreads. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-30T15:49:15Z",
+   "by": "claude"
   }
  }
 }
