@@ -18143,6 +18143,22 @@
    "why": "Politics story: Trump criticizing Warsh, not Warsh's own remarks",
    "at": "2026-12-30T06:49:07Z",
    "by": "claude"
+  },
+  "1d6f77af8d18": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Fiscal advice to France on debt; says nothing about the ECB rate path.",
+   "sum": "Kocher urged France to bring its public debt down over the longer term, a fiscal message with no new signal on ECB rates.",
+   "pts": [
+    "Called on France to reduce its debt over the longer term.",
+    "Framed it as a medium-term fiscal task rather than an immediate one.",
+    "Gave no view on the February meeting or the rate path in the reports available."
+   ],
+   "rr": "No read-across to February pricing or the curve; at most a reminder that the ECB will not lean on French spreads. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-30T11:49:54Z",
+   "by": "claude"
   }
  }
 }
