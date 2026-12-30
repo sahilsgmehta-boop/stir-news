@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T12:52:01Z",
+ "built": "2026-12-30T13:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -81,8 +81,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 61,
-   "added": 12,
+   "kept": 72,
+   "added": 24,
    "error": "",
    "near_misses": [
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -93,8 +93,8 @@
     "Trump says Fed more dangerous enemy than China or Russia",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent"
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
    ]
   },
   {
@@ -102,10 +102,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 46,
+   "kept": 1,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
+    "ECB official quits early, warns of inflation missteps and looming risks",
+    "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open",
+    "Lagarde Maxime vs Carlsen Magnus - 2026 FIDE World Blitz Championships | Open",
+    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Shimanov Aleksandr vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open",
+    "Alexakis Dimitris vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Bellahcene Bilel vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "ECB's Draghi :'ample degree of stimulus' still needed"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -305,7 +317,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
