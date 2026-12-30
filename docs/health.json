@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T20:22:00Z",
+ "built": "2026-12-30T20:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 52,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -71,8 +71,8 @@
     "Morning in New York: The Fed's Final Word of the Year",
     "US futures mostly flat ahead of Fed's minutes",
     "Wednesday\u2019s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
-    "Gold in 2027: Can Asia's buying power challenge the US Fed's grip on global gold prices?",
-    "The Fed Expects to Miss Its Target Until 2029. Why Wait to Raise Rates?"
+    "The Fed's Pollyanna economics could lead America into stagflation",
+    "Gold in 2027: Can Asia's buying power challenge the US Fed's grip on global gold prices?"
    ]
   },
   {
@@ -102,12 +102,13 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 47,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde adds to the Euro dovishness",
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
     "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "ECB official quits early, warns of inflation missteps and looming risks",
@@ -115,8 +116,7 @@
     "Goutham Krishna H vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Carlsen Magnus - 2026 FIDE World Blitz Championships | Open",
-    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open"
+    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open"
    ]
   },
   {
@@ -138,22 +138,17 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 25,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
-    "British Pound holds modest losses below 1.2750 as Fed minutes loom",
-    "Bank of England CPI Letter Flags February Rate Rise Risk"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 17,
    "kept": 4,
    "added": 0,
    "error": "",
@@ -319,7 +314,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
