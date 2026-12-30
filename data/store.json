@@ -8,17 +8,21 @@
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObWNhMVpyV1pkanNWREE4RzVUeVNuZzdDekdyaDBkZU5yZFVYdFBydi1wcjNuQTRhR0RRM24tdlpueDg2THlhNGp0MXpVeVlBSjJ3bmVwMEtOUHRUYXNSU1I0c0FobEtYSkZmcWZLbHlLS1B6dndqLUZxYzFJZUNYSDBldEFHRTV6RTNiRDc4TjRwT09ydEZsMTNycWZISkE3dEx4blhiQmVTVEVKdkJzZXNROA?oc=5",
 "src": "marketscreener.com",
 "tier": "comment",
-"tone": "",
+"tone": "neutral",
 "also": [],
 "desc": "",
 "id": "1d6f77af8d18",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
+"score": 0,
+"read": "Fiscal advice to France on debt; says nothing about the ECB rate path.",
+"sum": "Kocher urged France to bring its public debt down over the longer term, a fiscal message with no new signal on ECB rates.",
+"pts": [
+"Called on France to reduce its debt over the longer term.",
+"Framed it as a medium-term fiscal task rather than an immediate one.",
+"Gave no view on the February meeting or the rate path in the reports available."
+],
+"rr": "No read-across to February pricing or the curve; at most a reminder that the ECB will not lean on French spreads. Only news paraphrases were available.",
 "ev": "",
-"basis": "",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -27838,34 +27842,6 @@
 "ev": "",
 "basis": "",
 "drop": "not a remark"
-},
-{
-"t": "2026-11-15T11:37:33Z",
-"bank": "Fed",
-"speaker": "Goolsbee",
-"hl": "Fed's Goolsbee Warns Stubborn Inflation Could Force More Aggressive Rate Hikes — 'We're Not On Path Back To 2%'",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONEFUY3NPX3F4bFlHb1FIV04zSVlsUmtMQ1RZMHB3UkcyUXJMZ3FRSlFZdjNxRlJHVHk4aE4yak1XR3lYblFnM3ZrbS1IcjdWZ1dQb2ZEdFhJNDRuN1lyRkxIVmJLNFhDOVhMWTdmeW91RTMzdDNSU2dOU3luNk1ZNEtQTlo2R0p3QWRLZUwyZDZPcjBYcU5HYjcxbXpuNnB3Yk9XVnZR?oc=5",
-"src": "Yahoo Finance",
-"tier": "comment",
-"tone": "hawk",
-"also": [
-"Stocktwits",
-"Asianet Newsable"
-],
-"desc": "",
-"id": "c12a9b974bdb",
-"score": 6,
-"read": "Re-report: Goolsbee warns stubborn inflation could force more aggressive hikes.",
-"sum": "Goolsbee warned that stubborn inflation could force more aggressive rate hikes, saying the Fed is not on a path back to 2%.",
-"pts": [
-"Said the Fed is not on a path back to its 2% target.",
-"Warned stubborn inflation could force more aggressive rate hikes.",
-"Restates his CNBC interview of November 13 that the Fed must re-establish inflation credibility."
-],
-"rr": "Supports the December hike and keeps a 50bp or extended-hiking tail alive into early 2027; hawkish for the front end. Only news paraphrases were available.",
-"ev": "Interview, CNBC (re-report)",
-"basis": "reports",
-"drop": "recap"
 }
 ]
 }
