@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T06:22:00Z",
+ "built": "2026-12-30T06:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -100,22 +100,10 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open",
-    "ECB official quits early, warns of inflation missteps and looming risks",
-    "Lagarde Maxime vs Carlsen Magnus - 2026 FIDE World Blitz Championships | Open",
-    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "Shimanov Aleksandr vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open",
-    "Bellahcene Bilel vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "Alexakis Dimitris vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "The challenges facing the new ECB President.",
-    "PSL CEO hits back at ECB over criticism of big-money player signings"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -152,10 +140,15 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 18,
+   "kept": 5,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Bank of Canada defends raised interest rate to 2.75% amid stronger economy and inflation concerns",
+    "WHEN Does Tiff Macklem's Term End, and How Will the Next Bank of Canada Governor Be Chosen?",
+    "BoC says there\u2019s enough cash to go around as withdrawal demand jumps"
+   ]
   },
   {
    "id": "gn_snb",
@@ -314,7 +307,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
