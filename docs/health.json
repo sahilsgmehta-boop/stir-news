@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T20:37:00Z",
+ "built": "2026-12-30T20:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,21 +58,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 52,
+   "fetched": 55,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
-    "Fed\u2019s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
     "Revisiting our estimates for the Fed\u2019s neutral rate",
     "Power shift on Capitol Hill next year provides insulation around Fed independence",
     "Taking Interest in Rate Hikes: What the Fed\u2019s 2027 Plans Mean for Banks",
+    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Morning in New York: The Fed's Final Word of the Year",
     "US futures mostly flat ahead of Fed's minutes",
     "Wednesday\u2019s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
     "The Fed's Pollyanna economics could lead America into stagflation",
-    "Gold in 2027: Can Asia's buying power challenge the US Fed's grip on global gold prices?"
+    "The Fed Expects to Miss Its Target Until 2029. Why Wait to Raise Rates?"
    ]
   },
   {
@@ -85,8 +85,8 @@
    "added": 9,
    "error": "",
    "near_misses": [
-    "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
     "Despite launching a \u2018precision strike\u2019 on Cuba overnight, Trump says the Fed \u2018is our country\u2019s biggest and most dangerous enemy\u2019",
+    "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
     "Three things that will shape Warsh\u2019s Fed reform agenda in 2027",
     "Jack Farley 2027 outlook: Fed hikes and chip stocks",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
@@ -108,7 +108,6 @@
    "error": "",
    "near_misses": [
     "Lagarde adds to the Euro dovishness",
-    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
     "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "ECB official quits early, warns of inflation missteps and looming risks",
@@ -116,7 +115,8 @@
     "Goutham Krishna H vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Carlsen Magnus - 2026 FIDE World Blitz Championships | Open",
-    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open"
+    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open"
    ]
   },
   {
@@ -138,10 +138,14 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 25,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "British Pound holds modest losses below 1.2750 as Fed minutes loom",
+    "Bank of England CPI Letter Flags February Rate Rise Risk"
+   ]
   },
   {
    "id": "gn_boc",
