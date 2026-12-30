@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T19:52:00Z",
+ "built": "2026-12-30T20:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,8 +17,8 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 2,
-   "added": 0,
+   "kept": 3,
+   "added": 1,
    "error": "",
    "near_misses": []
   },
@@ -46,17 +46,19 @@
    "kind": "headline",
    "ok": true,
    "fetched": 10,
-   "kept": 1,
+   "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019"
+   ]
   },
   {
    "id": "gn_fed",
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 50,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -65,11 +67,11 @@
     "Revisiting our estimates for the Fed\u2019s neutral rate",
     "Power shift on Capitol Hill next year provides insulation around Fed independence",
     "Taking Interest in Rate Hikes: What the Fed\u2019s 2027 Plans Mean for Banks",
+    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Morning in New York: The Fed's Final Word of the Year",
     "US futures mostly flat ahead of Fed's minutes",
     "Gold in 2027: Can Asia's buying power challenge the US Fed's grip on global gold prices?",
     "The Fed's Pollyanna economics could lead America into stagflation",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Supreme Court seems inclined to keep Fed governor Cook despite Trump's firing attempt"
    ]
   },
@@ -106,7 +108,6 @@
    "error": "",
    "near_misses": [
     "Lagarde adds to the Euro dovishness",
-    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
     "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "ECB official quits early, warns of inflation missteps and looming risks",
@@ -114,7 +115,8 @@
     "Goutham Krishna H vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Carlsen Magnus - 2026 FIDE World Blitz Championships | Open",
-    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open"
+    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open"
    ]
   },
   {
@@ -317,7 +319,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
