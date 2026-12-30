@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T03:07:01Z",
+ "built": "2026-12-30T03:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 37,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -67,10 +67,10 @@
     "Fed\u2019s Inflation Dilemma: Economics vs. Politics",
     "With Output Surging, Why Did the Dallas Fed's Texas Factory Gauge Slide to Minus 1.9 and Turn Negative in December?",
     "Treasury yields rise ahead of 7-year note auction, Fed minutes",
-    "Will Trump Bomb the Federal Reserve?",
     "The Fed's Payment System Moves as Much as $5 Trillion a Day. A Governor is Asking How Safe it is Now.",
     "Franco-Nevada: How To Play The Fed's Overtightening (NYSE:FNV)",
-    "Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia"
+    "What the Fed's December Minutes Could Reveal on Wednesday as Traders Bet on Back-To-Back Hikes",
+    "The Fed launches Wave Goodbye to Community Crime to highlight small shops and impact of crime"
    ]
   },
   {
@@ -79,8 +79,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 61,
-   "added": 14,
+   "kept": 62,
+   "added": 15,
    "error": "",
    "near_misses": [
     "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -89,8 +89,8 @@
     "Trump says Fed more dangerous enemy than China or Russia",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
     "Fed raises rates, sees more to come in '27",
     "Word of the year: Fed edition"
    ]
@@ -111,8 +111,8 @@
     "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Shimanov Aleksandr vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open",
-    "Alexakis Dimitris vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Bellahcene Bilel vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Alexakis Dimitris vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "The European Central Bank will have fewer women than that of Saudi Arabia",
     "New ECB president faces \u2018baptism of fire\u2019 over public debt and inflation"
    ]
@@ -122,7 +122,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 27,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -322,7 +322,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
