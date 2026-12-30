@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T06:37:00Z",
+ "built": "2026-12-30T06:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -100,10 +100,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 44,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open",
+    "ECB official quits early, warns of inflation missteps and looming risks",
+    "Lagarde Maxime vs Carlsen Magnus - 2026 FIDE World Blitz Championships | Open",
+    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Shimanov Aleksandr vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open",
+    "Bellahcene Bilel vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Alexakis Dimitris vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "The challenges facing the new ECB President.",
+    "Regulatory risk: How much do the ECB\u2019s monetary policy income weigh in the profits of the six Ibex banks"
+   ]
   },
   {
    "id": "gn_ecb2",
