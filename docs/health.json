@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T06:07:01Z",
+ "built": "2026-12-30T06:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 37,
+   "fetched": 38,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -113,8 +113,8 @@
     "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open",
     "Bellahcene Bilel vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Alexakis Dimitris vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "The European Central Bank will have fewer women than that of Saudi Arabia",
-    "The challenges facing the new ECB President."
+    "The challenges facing the new ECB President.",
+    "PSL CEO hits back at ECB over criticism of big-money player signings"
    ]
   },
   {
@@ -128,7 +128,6 @@
    "error": "",
    "near_misses": [
     "EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus",
-    "The European Central Bank will have fewer women than that of Saudi Arabia",
     "Three ECB hikes later: Where in Europe do mortgages cost the most now?"
    ]
   },
@@ -153,15 +152,10 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
-   "kept": 5,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Bank of Canada defends raised interest rate to 2.75% amid stronger economy and inflation concerns",
-    "WHEN Does Tiff Macklem's Term End, and How Will the Next Bank of Canada Governor Be Chosen?",
-    "BoC says there\u2019s enough cash to go around as withdrawal demand jumps"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_snb",
@@ -320,7 +314,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
