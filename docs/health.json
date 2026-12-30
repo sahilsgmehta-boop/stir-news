@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T22:37:00Z",
+ "built": "2026-12-30T22:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 48,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -70,9 +70,9 @@
     "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases",
     "The Fed\u2019s Unfinished Inflation Fight Could Define 2027",
     "Revisiting our estimates for the Fed\u2019s neutral rate",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Power shift on Capitol Hill next year provides insulation around Fed independence",
-    "Taking Interest in Rate Hikes: What the Fed\u2019s 2027 Plans Mean for Banks",
-    "Morning in New York: The Fed's Final Word of the Year"
+    "Taking Interest in Rate Hikes: What the Fed\u2019s 2027 Plans Mean for Banks"
    ]
   },
   {
@@ -108,6 +108,7 @@
    "error": "",
    "near_misses": [
     "Lagarde adds to the Euro dovishness",
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
     "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "ECB official quits early, warns of inflation missteps and looming risks",
@@ -115,8 +116,7 @@
     "Goutham Krishna H vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Carlsen Magnus - 2026 FIDE World Blitz Championships | Open",
-    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open"
+    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open"
    ]
   },
   {
@@ -124,12 +124,13 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 23,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "Three ECB hikes later: Where in Europe do mortgages cost the most now?",
+    "REC obtains USD-300m ECB loan for renewables funding in India",
     "Euro Slides to 1.0613 Low as Fed Hike Odds Widen Rate Gap With ECB"
    ]
   },
@@ -318,7 +319,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
