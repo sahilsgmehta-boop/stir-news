@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T02:22:01Z",
+ "built": "2026-12-30T02:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,19 +56,19 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
-   "kept": 1,
-   "added": 0,
+   "fetched": 36,
+   "kept": 2,
+   "added": 1,
    "error": "",
    "near_misses": [
     "The Fed's Pollyanna economics could lead America into stagflation",
-    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Fed\u2019s Core Inflation Gauge Climbs Again as Pasadena Owners Price 2027",
     "Treasury yields rise ahead of 7-year note auction, Fed minutes",
     "With Output Surging, Why Did the Dallas Fed's Texas Factory Gauge Slide to Minus 1.9 and Turn Negative in December?",
     "Fed\u2019s Inflation Dilemma: Economics vs. Politics",
     "Will Trump Bomb the Federal Reserve?",
     "The Fed's Payment System Moves as Much as $5 Trillion a Day. A Governor is Asking How Safe it is Now.",
+    "Supreme Court seems inclined to keep Fed governor Cook despite Trump's firing attempt",
     "Franco-Nevada: How To Play The Fed's Overtightening (NYSE:FNV)",
     "Trump says US Federal Reserve more \u2018dangerous\u2019 enemy than China or Russia"
    ]
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 45,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -138,17 +138,24 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 29,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "British Pound holds modest losses below 1.2750 as Fed minutes loom",
+    "Six days in 2027 could transform the Bank of England",
+    "GBP/USD Price Forecast \u2014 GBPUSD (1.2786) 1.2930 Upside Target on 5.12% Gilt Yield and February BoE Hike Bets",
+    "GBP/USD Price Forecast \u2014 GBPUSD (1.2768) 1.2925 Upside Target on 5\u20134 BoE Vote and February Hike Bets",
+    "Cash ISA Rates and Bank of England Policy: What Savers Should Watch in 2027"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 19,
    "kept": 5,
    "added": 0,
    "error": "",
