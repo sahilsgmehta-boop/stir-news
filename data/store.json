@@ -1,6 +1,27 @@
 {
 "items": [
 {
+"t": "2026-12-30T20:54:04Z",
+"bank": "Fed",
+"speaker": "",
+"hl": "Event calendar in Asia Thursday, Dec. 31, 2026: China PMIs after impactful FOMC minutes",
+"url": "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/",
+"src": "investingLive central banks",
+"tier": "comment",
+"tone": "",
+"also": [],
+"desc": "The minutes of the Federal Reserve's December 8-9 meeting, released on Wednesday, landed on the hawkish side. All participants backed the 25 basis point rate hike, and almost all saw further increases as likely to be appropriate. A couple were open to moves larger than 25 basis points if inflation does not show convincing progress towards 2%. Most judged that such progress had stalled. More here: Fed minutes: Almost all participants see further rate hikes as appropriate US stocks extended their losses right after the release, with the Dow slipping back below 50,000. Treasury yields and the US ",
+"id": "9debc8b3df8f",
+"score": null,
+"read": "",
+"sum": "",
+"pts": [],
+"rr": "",
+"ev": "",
+"basis": "",
+"drop": ""
+},
+{
 "t": "2026-12-30T19:05:30Z",
 "bank": "Fed",
 "speaker": "",
@@ -8,12 +29,12 @@
 "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/",
 "src": "investingLive",
 "tier": "comment",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "The minutes from the Federal Reserve's December 8–9 FOMC meeting have been released: Almost all participants judged further rate hikes would likely be appropriate under their baseline outlooks. All participants supported a 25-basis-point rate hike. Some participants raised their rate path outlook relative to September projections, citing stronger economic activity, broader and more persistent inflation, and upside risks to inflation. A couple of participants judged rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%. Participan",
 "id": "1572c4c634ab",
-"score": null,
-"read": "",
+"score": 5,
+"read": "Almost all see more hikes; a couple open to moves above 25bp if inflation stalls.",
 "sum": "",
 "pts": [],
 "rr": "",
@@ -29,17 +50,23 @@
 "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
 "src": "Federal Reserve monetary policy",
 "tier": "official",
-"tone": "",
+"tone": "hawk",
 "also": [],
 "desc": "",
 "id": "8655541140e0",
-"score": null,
-"read": "",
-"sum": "",
-"pts": [],
-"rr": "",
-"ev": "",
-"basis": "",
+"score": 5,
+"read": "Almost all see more hikes; a couple open to moves above 25bp if inflation stalls.",
+"sum": "December minutes show a committee united behind more tightening, with almost all participants expecting further hikes and a couple open to larger moves.",
+"pts": [
+"All participants supported the 25bp hike to 4.00-4.25%.",
+"Almost all judged further rate hikes would likely be appropriate under their baseline outlooks.",
+"Some raised their rate path from September, citing stronger activity and broader, more persistent inflation.",
+"Upside risks to inflation were flagged as a reason for the higher path.",
+"A couple said hikes larger than 25bp might become appropriate if inflation fails to make convincing progress to 2%."
+],
+"rr": "Backs further 25bp hikes in 2027 and leans toward the higher end of the two-to-three-hike dot range; keeps a tail of 50bp moves alive if inflation stalls. Supports pricing for a hike at the January or March meeting. Only news paraphrases were available.",
+"ev": "FOMC minutes, December 8-9 meeting",
+"basis": "reports",
 "drop": ""
 },
 {
@@ -61,7 +88,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-30T16:41:00Z",
@@ -82,7 +109,7 @@
 "rr": "",
 "ev": "",
 "basis": "",
-"drop": ""
+"drop": "not a remark"
 },
 {
 "t": "2026-12-30T13:22:31Z",
