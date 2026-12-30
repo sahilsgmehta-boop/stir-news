@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T23:22:00Z",
+ "built": "2026-12-30T23:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,21 +60,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 46,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
+    "Inside the Fed's December debate: hawks, job market pain, and AI risks",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Fed\u2019s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
     "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases",
     "The Fed\u2019s Unfinished Inflation Fight Could Define 2027",
-    "U.S. stocks fell for the third consecutive day: the market was rattled by the Fed\u2019s \u201chawkish\u201d minutes",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Revisiting our estimates for the Fed\u2019s neutral rate"
+    "Revisiting our estimates for the Fed\u2019s neutral rate",
+    "Power shift on Capitol Hill next year provides insulation around Fed independence"
    ]
   },
   {
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 60,
+   "kept": 63,
    "added": 11,
    "error": "",
    "near_misses": [
@@ -110,7 +110,6 @@
    "error": "",
    "near_misses": [
     "Lagarde adds to the Euro dovishness",
-    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
     "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "ECB official quits early, warns of inflation missteps and looming risks",
@@ -118,7 +117,8 @@
     "Goutham Krishna H vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Carlsen Magnus - 2026 FIDE World Blitz Championships | Open",
-    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open"
+    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open"
    ]
   },
   {
@@ -126,7 +126,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 22,
+   "fetched": 21,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -156,7 +156,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 17,
-   "kept": 3,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -322,7 +322,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
