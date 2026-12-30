@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T07:22:00Z",
+ "built": "2026-12-30T07:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -64,13 +64,13 @@
     "Revisiting our estimates for the Fed\u2019s neutral rate",
     "Taking Interest in Rate Hikes: What the Fed\u2019s 2027 Plans Mean for Banks",
     "The Fed's Pollyanna economics could lead America into stagflation",
+    "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
     "Fed\u2019s Core Inflation Gauge Climbs Again as Pasadena Owners Price 2027",
     "Fed\u2019s Inflation Dilemma: Economics vs. Politics",
     "With Output Surging, Why Did the Dallas Fed's Texas Factory Gauge Slide to Minus 1.9 and Turn Negative in December?",
     "Treasury yields rise ahead of 7-year note auction, Fed minutes",
     "Will Trump Bomb the Federal Reserve?",
-    "The Fed's Payment System Moves as Much as $5 Trillion a Day. A Governor is Asking How Safe it is Now.",
-    "Supreme Court seems inclined to keep Fed governor Cook despite Trump's firing attempt"
+    "The Fed's Payment System Moves as Much as $5 Trillion a Day. A Governor is Asking How Safe it is Now."
    ]
   },
   {
@@ -122,24 +122,26 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 25,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus",
+    "Three ECB hikes later: Where in Europe do mortgages cost the most now?"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 16,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "British Pound holds modest losses below 1.2750 as Fed minutes loom",
-    "GBP/USD Price Forecast \u2014 GBPUSD (1.2768) 1.2925 Upside Target on 5\u20134 BoE Vote and February Hike Bets",
-    "Cash ISA Rates and Bank of England Policy: What Savers Should Watch in 2027"
+    "British Pound holds modest losses below 1.2750 as Fed minutes loom"
    ]
   },
   {
