@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T01:52:00Z",
+ "built": "2026-12-30T02:07:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -56,7 +56,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 35,
+   "fetched": 36,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -100,7 +100,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 48,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -122,14 +122,15 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 23,
+   "fetched": 31,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "EUR/USD Weekly Forecast: ECB Pause Talk Hits Different as 1.0668 Comes Into Focus",
     "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens",
-    "The European Central Bank will have fewer women than that of Saudi Arabia"
+    "The European Central Bank will have fewer women than that of Saudi Arabia",
+    "Three ECB hikes later: Where in Europe do mortgages cost the most now?"
    ]
   },
   {
@@ -137,7 +138,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 28,
+   "fetched": 29,
    "kept": 0,
    "added": 0,
    "error": "",
