@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T10:52:00Z",
+ "built": "2026-12-31T11:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,22 +59,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
-   "kept": 3,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
-    "Inside the Fed's December debate: hawks, job market pain, and AI risks",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -103,7 +91,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 50,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -125,23 +113,28 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 16,
+   "kept": 2,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Euro rises as Japanese Yen weakens as ECB, BoJ paths diverge",
+    "REC obtains USD-300m ECB loan for renewables funding in India",
+    "Euro Slides to 1.0613 Low as Fed Hike Odds Widen Rate Gap With ECB"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "British Pound holds modest losses below 1.2750 as Fed minutes loom",
     "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
+    "British Pound holds modest losses below 1.2750 as Fed minutes loom",
     "GBP/USD hits 52-week low on Fed rate rise bets",
     "Bank of England CPI Letter Flags February Rate Rise Risk"
    ]
