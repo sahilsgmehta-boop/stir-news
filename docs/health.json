@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T17:22:01Z",
+ "built": "2026-12-31T17:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 53,
+   "fetched": 54,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -83,7 +83,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 73,
-   "added": 26,
+   "added": 28,
    "error": "",
    "near_misses": [
     "Despite launching a \u2018precision strike\u2019 on Cuba overnight, Trump says the Fed \u2018is our country\u2019s biggest and most dangerous enemy\u2019",
@@ -103,18 +103,18 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 2,
-   "added": 0,
+   "fetched": 46,
+   "kept": 3,
+   "added": 1,
    "error": "",
    "near_misses": [
-    "EUR/USD: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
     "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "No Klaus Schwab, Christine Lagarde at helm: What to expect when Davos 2027 kicks off on Jan 18",
     "Lagarde's Pivot: Change at Davos 2027-2028 for Tech Boards",
     "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
     "ECB official quits early, warns of inflation missteps and looming risks",
     "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "EUR/USD: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
     "The euro turns 25: the ECB\u2019s celebrations, the new banknotes and the digital version",
     "Lagarde Maxime vs Suyarov Mukhammadzokhid - 2026 FIDE World Blitz Championships | Open",
     "Goutham Krishna H vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open"
@@ -125,8 +125,8 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
-   "kept": 2,
+   "fetched": 17,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -205,7 +205,7 @@
    "ok": true,
    "fetched": 15,
    "kept": 11,
-   "added": 5,
+   "added": 4,
    "error": ""
   },
   {
