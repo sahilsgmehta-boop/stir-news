@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T08:07:00Z",
+ "built": "2026-12-31T08:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 52,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -170,11 +170,13 @@
    "name": "Google News: SNB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 1,
    "kept": 0,
    "added": 0,
    "error": "",
-   "near_misses": []
+   "near_misses": [
+    "SNB Refrained From Currency Interventions in Third Quarter"
+   ]
   },
   {
    "id": "ft_cb",
