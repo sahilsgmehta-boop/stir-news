@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T03:52:00Z",
+ "built": "2026-12-31T04:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -61,7 +61,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 44,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -71,11 +71,11 @@
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "U.S. stocks fell for the third consecutive day: the market was rattled by the Fed\u2019s \u201chawkish\u201d minutes",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show"
+    "U.S. stocks fell for the third consecutive day: the market was rattled by the Fed\u2019s \u201chawkish\u201d minutes"
    ]
   },
   {
@@ -105,7 +105,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 47,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -323,7 +323,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
