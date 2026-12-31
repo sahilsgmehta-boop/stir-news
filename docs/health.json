@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T15:37:00Z",
+ "built": "2026-12-31T15:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,51 +59,27 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
-   "kept": 3,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle",
-    "Inside the Fed's December debate: hawks, job market pain, and AI risks",
-    "Morgan Stanley Sees 3 Rate Hikes In 4 Months \u2013 Citi Expects Fed\u2019s \u2018Push-Pull\u2019 With Tight Financial Conditions To Persist In 2027",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "More rate hikes could be in the Fed's future for 2027",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 60,
-   "added": 9,
-   "error": "",
-   "near_misses": [
-    "Despite launching a \u2018precision strike\u2019 on Cuba overnight, Trump says the Fed \u2018is our country\u2019s biggest and most dangerous enemy\u2019",
-    "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-    "Three things that will shape Warsh\u2019s Fed reform agenda in 2027",
-    "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
-    "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
-    "Trump says Fed more dangerous enemy than China or Russia",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Jack Farley 2027 outlook: Fed hikes and chip stocks",
-    "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 45,
    "kept": 2,
    "added": 0,
    "error": "",
