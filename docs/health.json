@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T00:07:00Z",
+ "built": "2026-12-31T00:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 40,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -72,9 +72,9 @@
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "U.S. stocks fell for the third consecutive day: the market was rattled by the Fed\u2019s \u201chawkish\u201d minutes",
+    "The Fed\u2019s Unfinished Inflation Fight Could Define 2027",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "The Fed\u2019s Unfinished Inflation Fight Could Define 2027"
+    "U.S. stocks fell for the third consecutive day: the market was rattled by the Fed\u2019s \u201chawkish\u201d minutes"
    ]
   },
   {
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 46,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -147,6 +147,7 @@
    "error": "",
    "near_misses": [
     "British Pound holds modest losses below 1.2750 as Fed minutes loom",
+    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "Bank of England CPI Letter Flags February Rate Rise Risk"
    ]
   },
