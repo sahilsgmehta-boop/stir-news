@@ -18255,6 +18255,22 @@
    "why": "Lone TokenPost item, no wire; rehashes Bowman's Dec 16 speech on energy and AI investment",
    "at": "2026-12-31T11:55:00Z",
    "by": "claude"
+  },
+  "0ceb36c31855": {
+   "tone": "neutral",
+   "score": 0,
+   "read": "Fiscal and AI remarks on taxing automation and an EU budget; nothing on the rate path.",
+   "sum": "Stournaras argued that automation erodes the tax base because robots pay no taxes, and called for a common European budget.",
+   "pts": [
+    "Said robots and automation do not pay taxes, which threatens public revenues.",
+    "Expressed support for a common European fiscal budget.",
+    "Gave no view on inflation or the ECB rate path in the reported remarks."
+   ],
+   "rr": "No rate signal; leaves his Dec 24 call for a February pause and pricing for a mid-2027 hike unchanged. Only news paraphrases were available.",
+   "ev": "",
+   "basis": "reports",
+   "at": "2026-12-31T20:55:00Z",
+   "by": "claude"
   }
  }
 }
