@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T00:37:00Z",
+ "built": "2026-12-31T00:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,7 +60,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 47,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -147,6 +147,7 @@
    "error": "",
    "near_misses": [
     "British Pound holds modest losses below 1.2750 as Fed minutes loom",
+    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "Bank of England CPI Letter Flags February Rate Rise Risk"
    ]
   },
@@ -160,7 +161,6 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Video: Bank of Canada governor warns of slowing economic growth",
     "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began",
     "Bank of Canada defends raised interest rate to 2.75% amid stronger economy and inflation concerns",
     "WHEN Does Tiff Macklem's Term End, and How Will the Next Bank of Canada Governor Be Chosen?"
@@ -323,7 +323,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
