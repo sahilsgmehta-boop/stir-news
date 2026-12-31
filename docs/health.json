@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T10:22:00Z",
+ "built": "2026-12-31T10:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 48,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -70,9 +70,9 @@
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle",
-    "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show"
    ]
   },
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 51,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -139,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 31,
+   "fetched": 32,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -155,11 +155,12 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 13,
+   "fetched": 14,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Video: Bank of Canada governor warns of slowing economic growth",
     "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began",
     "Bank of Canada defends raised interest rate to 2.75% amid stronger economy and inflation concerns"
    ]
