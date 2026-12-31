@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T06:22:00Z",
+ "built": "2026-12-31T06:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 50,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -140,7 +140,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 23,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -322,7 +322,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
