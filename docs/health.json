@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T06:52:01Z",
+ "built": "2026-12-31T07:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,22 +59,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
-    "Inside the Fed's December debate: hawks, job market pain, and AI risks",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "U.S. stocks fell for the third consecutive day: the market was rattled by the Fed\u2019s \u201chawkish\u201d minutes"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -92,8 +80,8 @@
     "Three things that will shape Warsh\u2019s Fed reform agenda in 2027",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
     "Trump says Fed more dangerous enemy than China or Russia",
-    "Jack Farley 2027 outlook: Fed hikes and chip stocks",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Jack Farley 2027 outlook: Fed hikes and chip stocks",
     "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
    ]
@@ -103,7 +91,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 51,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -322,7 +310,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
