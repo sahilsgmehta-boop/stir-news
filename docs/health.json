@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T08:56:10Z",
+ "built": "2026-12-31T09:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -17,7 +17,7 @@
    "kind": "headline",
    "ok": true,
    "fetched": 25,
-   "kept": 4,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -59,7 +59,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 44,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -82,8 +82,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 76,
-   "added": 28,
+   "kept": 62,
+   "added": 10,
    "error": "",
    "near_misses": [
     "Despite launching a \u2018precision strike\u2019 on Cuba overnight, Trump says the Fed \u2018is our country\u2019s biggest and most dangerous enemy\u2019",
@@ -91,11 +91,11 @@
     "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
     "Three things that will shape Warsh\u2019s Fed reform agenda in 2027",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Trump says Fed more dangerous enemy than China or Russia",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Jack Farley 2027 outlook: Fed hikes and chip stocks",
     "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
-    "Jack Farley 2027 outlook: Fed hikes and chip stocks"
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
    ]
   },
   {
@@ -125,7 +125,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 15,
+   "fetched": 14,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -139,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 27,
+   "fetched": 28,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -154,15 +154,15 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 13,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Video: Bank of Canada governor warns of slowing economic growth",
     "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began",
     "Bank of Canada defends raised interest rate to 2.75% amid stronger economy and inflation concerns",
-    "WHEN Does Tiff Macklem's Term End, and How Will the Next Bank of Canada Governor Be Chosen?"
+    "WHEN Does Tiff Macklem's Term End, and How Will the Next Bank of Canada Governor Be Chosen?",
+    "BoC says there\u2019s enough cash to go around as withdrawal demand jumps"
    ]
   },
   {
@@ -324,7 +324,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
