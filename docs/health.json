@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T14:25:35Z",
+ "built": "2026-12-31T14:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,22 +59,10 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
-   "kept": 3,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
-    "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Inside the Fed's December debate: hawks, job market pain, and AI risks",
-    "Morgan Stanley Sees 3 Rate Hikes In 4 Months \u2013 Citi Expects Fed\u2019s \u2018Push-Pull\u2019 With Tight Financial Conditions To Persist In 2027",
-    "More rate hikes could be in the Fed's future for 2027",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Morgan Stanley sees 3 rate hikes in 4 months \u2013 Citi expects Fed\u2019s push-pull with tight financial conditions to persist in 2027",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_fed2",
@@ -103,7 +91,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 44,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -145,8 +133,8 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "GBP/USD hits 52-week low on Fed rate rise bets",
     "British Pound holds modest losses below 1.2750 as Fed minutes loom",
+    "GBP/USD hits 52-week low on Fed rate rise bets",
     "Bank of England CPI Letter Flags February Rate Rise Risk"
    ]
   },
@@ -160,9 +148,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Video: Bank of Canada governor warns of slowing economic growth",
     "Bank of Canada defends raised interest rate to 2.75% amid stronger economy and inflation concerns",
-    "BoC says there\u2019s enough cash to go around as withdrawal demand jumps",
     "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began"
    ]
   },
