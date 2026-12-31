@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T07:07:00Z",
+ "built": "2026-12-31T07:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,10 +59,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 43,
+   "kept": 1,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
+    "Inside the Fed's December debate: hawks, job market pain, and AI risks",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
+    "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
+    "U.S. stocks fell for the third consecutive day: the market was rattled by the Fed\u2019s \u201chawkish\u201d minutes"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -150,7 +162,8 @@
    "near_misses": [
     "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began",
     "Bank of Canada defends raised interest rate to 2.75% amid stronger economy and inflation concerns",
-    "WHEN Does Tiff Macklem's Term End, and How Will the Next Bank of Canada Governor Be Chosen?"
+    "WHEN Does Tiff Macklem's Term End, and How Will the Next Bank of Canada Governor Be Chosen?",
+    "BoC says there\u2019s enough cash to go around as withdrawal demand jumps"
    ]
   },
   {
@@ -310,7 +323,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 11,
    "added": 0,
    "error": ""
   }
