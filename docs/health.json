@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T02:37:00Z",
+ "built": "2026-12-31T02:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -84,7 +84,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
+   "kept": 62,
    "added": 10,
    "error": "",
    "near_misses": [
@@ -105,12 +105,13 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 48,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde adds to the Euro dovishness",
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
     "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "ECB official quits early, warns of inflation missteps and looming risks",
@@ -118,8 +119,7 @@
     "Goutham Krishna H vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Carlsen Magnus - 2026 FIDE World Blitz Championships | Open",
-    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open"
+    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open"
    ]
   },
   {
@@ -142,13 +142,12 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 24,
+   "fetched": 23,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
     "British Pound holds modest losses below 1.2750 as Fed minutes loom",
-    "Bank of England raises interest rates to 4% as Welsh households face mortgage pressure",
     "Bank of England CPI Letter Flags February Rate Rise Risk"
    ]
   },
@@ -157,12 +156,12 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 13,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began",
+    "Video: Bank of Canada governor warns of slowing economic growth",
     "Bank of Canada defends raised interest rate to 2.75% amid stronger economy and inflation concerns",
     "WHEN Does Tiff Macklem's Term End, and How Will the Next Bank of Canada Governor Be Chosen?"
    ]
@@ -324,7 +323,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
