@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T14:07:00Z",
+ "built": "2026-12-31T14:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,21 +59,21 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 51,
    "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
     "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Inside the Fed's December debate: hawks, job market pain, and AI risks",
     "Morgan Stanley Sees 3 Rate Hikes In 4 Months \u2013 Citi Expects Fed\u2019s \u2018Push-Pull\u2019 With Tight Financial Conditions To Persist In 2027",
+    "More rate hikes could be in the Fed's future for 2027",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Morgan Stanley sees 3 rate hikes in 4 months \u2013 Citi expects Fed\u2019s push-pull with tight financial conditions to persist in 2027",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
-    "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases"
+    "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength"
    ]
   },
   {
@@ -81,44 +81,20 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 60,
-   "added": 9,
-   "error": "",
-   "near_misses": [
-    "Despite launching a \u2018precision strike\u2019 on Cuba overnight, Trump says the Fed \u2018is our country\u2019s biggest and most dangerous enemy\u2019",
-    "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-    "Three things that will shape Warsh\u2019s Fed reform agenda in 2027",
-    "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
-    "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
-    "Trump says Fed more dangerous enemy than China or Russia",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Jack Farley 2027 outlook: Fed hikes and chip stocks",
-    "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 2,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "EUR/USD: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
-    "No Klaus Schwab, Christine Lagarde at helm: What to expect when Davos 2027 kicks off on Jan 18",
-    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
-    "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
-    "ECB official quits early, warns of inflation missteps and looming risks",
-    "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "The euro turns 25: the ECB\u2019s celebrations, the new banknotes and the digital version",
-    "Lagarde Maxime vs Suyarov Mukhammadzokhid - 2026 FIDE World Blitz Championships | Open",
-    "Goutham Krishna H vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb2",
@@ -140,13 +116,13 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "British Pound holds modest losses below 1.2750 as Fed minutes loom",
     "GBP/USD hits 52-week low on Fed rate rise bets",
+    "British Pound holds modest losses below 1.2750 as Fed minutes loom",
     "Bank of England CPI Letter Flags February Rate Rise Risk"
    ]
   },
@@ -155,13 +131,15 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 17,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began",
-    "Bank of Canada defends raised interest rate to 2.75% amid stronger economy and inflation concerns"
+    "Video: Bank of Canada governor warns of slowing economic growth",
+    "Bank of Canada defends raised interest rate to 2.75% amid stronger economy and inflation concerns",
+    "BoC says there\u2019s enough cash to go around as withdrawal demand jumps",
+    "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began"
    ]
   },
   {
