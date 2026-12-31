@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T10:07:00Z",
+ "built": "2026-12-31T10:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 49,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -103,12 +103,11 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 50,
    "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "No Klaus Schwab, Christine Lagarde at helm: What to expect when Davos 2027 kicks off on Jan 18",
     "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
     "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
@@ -117,7 +116,8 @@
     "Goutham Krishna H vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Carlsen Magnus - 2026 FIDE World Blitz Championships | Open",
     "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open"
+    "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open",
+    "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open"
    ]
   },
   {
@@ -155,15 +155,13 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 13,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began",
-    "Bank of Canada defends raised interest rate to 2.75% amid stronger economy and inflation concerns",
-    "WHEN Does Tiff Macklem's Term End, and How Will the Next Bank of Canada Governor Be Chosen?",
-    "BoC says there\u2019s enough cash to go around as withdrawal demand jumps"
+    "Bank of Canada defends raised interest rate to 2.75% amid stronger economy and inflation concerns"
    ]
   },
   {
@@ -206,7 +204,7 @@
    "ok": true,
    "fetched": 15,
    "kept": 11,
-   "added": 3,
+   "added": 4,
    "error": ""
   },
   {
@@ -325,7 +323,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 10,
+   "kept": 9,
    "added": 0,
    "error": ""
   }
