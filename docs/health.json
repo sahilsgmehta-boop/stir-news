@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T05:07:00Z",
+ "built": "2026-12-31T05:22:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -73,7 +73,7 @@
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "U.S. stocks fell for the third consecutive day: the market was rattled by the Fed\u2019s \u201chawkish\u201d minutes",
-    "The Fed\u2019s Unfinished Inflation Fight Could Define 2027"
+    "Fed's December minutes was 'very hawkish,' says Fedwatch Advisors' Ben Emons"
    ]
   },
   {
@@ -103,10 +103,22 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 47,
+   "kept": 2,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
+    "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
+    "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "ECB official quits early, warns of inflation missteps and looming risks",
+    "Lagarde Maxime vs Suyarov Mukhammadzokhid - 2026 FIDE World Blitz Championships | Open",
+    "Goutham Krishna H vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Lagarde Maxime vs Uskov Artem - 2026 FIDE World Blitz Championships | Open",
+    "Lagarde Maxime vs Carlsen Magnus - 2026 FIDE World Blitz Championships | Open",
+    "Yuffa Daniil vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "Lagarde Maxime vs Materia Marco - 2026 FIDE World Blitz Championships | Open"
+   ]
   },
   {
    "id": "gn_ecb2",
@@ -310,7 +322,7 @@
    "kind": "official",
    "ok": true,
    "fetched": 50,
-   "kept": 11,
+   "kept": 10,
    "added": 0,
    "error": ""
   }
