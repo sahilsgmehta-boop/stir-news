@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T10:37:00Z",
+ "built": "2026-12-31T10:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 48,
+   "fetched": 49,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 46,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -125,21 +125,17 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
-   "kept": 2,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "REC obtains USD-300m ECB loan for renewables funding in India",
-    "Euro Slides to 1.0613 Low as Fed Hike Odds Widen Rate Gap With ECB"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 32,
+   "fetched": 33,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -155,12 +151,11 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 14,
+   "fetched": 13,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Video: Bank of Canada governor warns of slowing economic growth",
     "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began",
     "Bank of Canada defends raised interest rate to 2.75% amid stronger economy and inflation concerns"
    ]
