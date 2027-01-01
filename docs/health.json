@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T14:07:00Z",
+ "built": "2027-01-01T14:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,8 +59,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
-   "kept": 4,
+   "fetched": 51,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -73,7 +73,7 @@
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Fed injects $20.5 billion in repo facility ahead of year-end",
     "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle",
-    "US Job Growth Expected to Rebound as Wage Cooling Reinforces Fed\u2019s Inflation Fight"
+    "Morgan Stanley Sees 3 Rate Hikes In 4 Months \u2013 Citi Expects Fed\u2019s \u2018Push-Pull\u2019 With Tight Financial Conditions To Persist In 2027"
    ]
   },
   {
@@ -83,7 +83,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 75,
-   "added": 29,
+   "added": 30,
    "error": "",
    "near_misses": [
     "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
@@ -103,7 +103,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 41,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -124,13 +124,12 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 10,
+   "fetched": 8,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde Enters 2027 With Inflation Still Far From ECB\u2019s 2% Goal",
-    "Lagarde enters 2027 with inflation still far from ECB\u2019s 2% goal",
     "Euro rises as Japanese Yen weakens as ECB, BoJ paths diverge",
     "Euro Slides to 1.0613 Low as Fed Hike Odds Widen Rate Gap With ECB"
    ]
