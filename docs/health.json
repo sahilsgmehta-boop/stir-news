@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T22:22:00Z",
+ "built": "2027-01-01T22:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 35,
-   "kept": 3,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -82,7 +82,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 77,
-   "added": 34,
+   "added": 33,
    "error": "",
    "near_misses": [
     "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
@@ -121,7 +121,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 10,
+   "fetched": 9,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -153,7 +153,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 19,
    "kept": 0,
    "added": 0,
    "error": "",
