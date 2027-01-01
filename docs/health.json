@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T13:37:01Z",
+ "built": "2027-01-01T13:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,8 +59,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
-   "kept": 2,
+   "fetched": 50,
+   "kept": 4,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -83,7 +83,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 76,
-   "added": 31,
+   "added": 30,
    "error": "",
    "near_misses": [
     "Three things that will shape Warsh\u2019s Fed reform agenda in 2027",
@@ -124,13 +124,12 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 10,
+   "fetched": 9,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde Enters 2027 With Inflation Still Far From ECB\u2019s 2% Goal",
-    "Lagarde enters 2027 with inflation still far from ECB\u2019s 2% goal",
     "Euro rises as Japanese Yen weakens as ECB, BoJ paths diverge",
     "Euro Slides to 1.0613 Low as Fed Hike Odds Widen Rate Gap With ECB"
    ]
@@ -140,7 +139,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 50,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -149,8 +148,7 @@
     "GBP/USD Price Forecast \u2014 GBP/USD (1.2709) 1.2835 Upside Target on 21-Month Low and 5-4 BoE Split",
     "GBP/USD hits 52-week low on Fed rate rise bets",
     "Bank of England vs ECB Rate Decisions: How to Read the Statements",
-    "UK CPI vs CPIH: Which Inflation Measure Does the Bank of England Target?",
-    "Bank of England CPI Letter Flags February Rate Rise Risk"
+    "UK CPI vs CPIH: Which Inflation Measure Does the Bank of England Target?"
    ]
   },
   {
