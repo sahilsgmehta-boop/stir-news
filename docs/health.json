@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T15:22:01Z",
+ "built": "2027-01-01T15:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,15 +59,15 @@
    "kind": "news",
    "ok": true,
    "fetched": 51,
-   "kept": 4,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
     "Dec. 31 Was a Target for Ending the Fed\u2019s Account Pause",
     "Inside the Fed's December debate: hawks, job market pain, and AI risks",
     "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
-    "Why inflation will still be the Fed's biggest headache in 2027",
     "Fed's year-end liquidity support sees modest demand as repo borrowing stands at $20.5 billion",
+    "Why inflation will still be the Fed's biggest headache in 2027",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "Fed injects $20.5 billion in repo facility ahead of year-end",
@@ -80,22 +80,10 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 63,
-   "added": 11,
-   "error": "",
-   "near_misses": [
-    "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
-    "Three things that will shape Warsh\u2019s Fed reform agenda in 2027",
-    "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
-    "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Jack Farley 2027 outlook: Fed hikes and chip stocks",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Fed raises rates, sees more to come in '27",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "AI-enabled attacks top of mind for the Fed: Bowman"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
@@ -125,8 +113,7 @@
    "error": "",
    "near_misses": [
     "Lagarde Enters 2027 With Inflation Still Far From ECB\u2019s 2% Goal",
-    "Euro rises as Japanese Yen weakens as ECB, BoJ paths diverge",
-    "Euro Slides to 1.0613 Low as Fed Hike Odds Widen Rate Gap With ECB"
+    "Euro rises as Japanese Yen weakens as ECB, BoJ paths diverge"
    ]
   },
   {
@@ -151,7 +138,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 21,
    "kept": 0,
    "added": 0,
    "error": "",
