@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T11:22:01Z",
+ "built": "2027-01-01T11:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 48,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -103,8 +103,8 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
-   "kept": 3,
+   "fetched": 43,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -126,7 +126,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 11,
-   "kept": 3,
+   "kept": 2,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -140,7 +140,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 50,
+   "fetched": 49,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -148,7 +148,6 @@
     "AI boom could trigger market shocks - Bank of England boss warns",
     "GBP/USD Price Forecast \u2014 GBP/USD (1.2709) 1.2835 Upside Target on 21-Month Low and 5-4 BoE Split",
     "GBP/USD hits 52-week low on Fed rate rise bets",
-    "Sterling slips as dollar firms ahead of Fed minutes",
     "Bank of England vs ECB Rate Decisions: How to Read the Statements",
     "UK CPI vs CPIH: Which Inflation Measure Does the Bank of England Target?",
     "Bank of England CPI Letter Flags February Rate Rise Risk"
