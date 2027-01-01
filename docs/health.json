@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T08:22:00Z",
+ "built": "2027-01-01T08:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -83,7 +83,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 65,
+   "kept": 64,
    "added": 12,
    "error": "",
    "near_misses": [
@@ -104,7 +104,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 46,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -141,11 +141,12 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 41,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
+    "AI boom could trigger market shocks - Bank of England boss warns",
     "GBP/USD hits 52-week low on Fed rate rise bets",
     "GBP/USD Price Forecast \u2014 GBP/USD (1.2709) 1.2835 Upside Target on 21-Month Low and 5-4 BoE Split",
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
@@ -159,7 +160,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 21,
    "kept": 0,
    "added": 0,
    "error": "",
