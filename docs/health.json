@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T16:07:01Z",
+ "built": "2027-01-01T16:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -82,7 +82,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 75,
-   "added": 30,
+   "added": 29,
    "error": "",
    "near_misses": [
     "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
@@ -120,32 +120,20 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 9,
-   "kept": 1,
+   "fetched": 0,
+   "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "Lagarde Enters 2027 With Inflation Still Far From ECB\u2019s 2% Goal",
-    "Euro rises as Japanese Yen weakens as ECB, BoJ paths diverge",
-    "The inflation problem for the new President of the European Central Bank."
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "AI boom could trigger market shocks - Bank of England boss warns",
-    "GBP/USD Price Forecast \u2014 GBP/USD (1.2709) 1.2835 Upside Target on 21-Month Low and 5-4 BoE Split",
-    "GBP/USD hits 52-week low on Fed rate rise bets",
-    "Bank of England vs ECB Rate Decisions: How to Read the Statements",
-    "UK CPI vs CPIH: Which Inflation Measure Does the Bank of England Target?"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
