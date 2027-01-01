@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T10:22:00Z",
+ "built": "2027-01-01T10:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,7 +59,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 51,
+   "fetched": 52,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -81,29 +81,17 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 64,
-   "added": 12,
-   "error": "",
-   "near_misses": [
-    "Three things that will shape Warsh\u2019s Fed reform agenda in 2027",
-    "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
-    "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "Fed raises rates, sees more to come in '27",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
-    "AI-enabled attacks top of mind for the Fed: Bowman",
-    "Trump criticizes Fed rate hike, says Warsh won't challenge board"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 46,
    "kept": 3,
    "added": 0,
    "error": "",
@@ -115,8 +103,8 @@
     "Maxime Lagarde \u2013 FIDE rating, tournaments and results",
     "No Klaus Schwab, Christine Lagarde at helm: What to expect when Davos 2027 kicks off on Jan 18",
     "Lagarde's Pivot: Change at Davos 2027-2028 for Tech Boards",
-    "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "EUR/USD: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
+    "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Suyarov Mukhammadzokhid - 2026 FIDE World Blitz Championships | Open"
    ]
   },
@@ -125,7 +113,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 11,
+   "fetched": 12,
    "kept": 3,
    "added": 0,
    "error": "",
