@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T23:22:00Z",
+ "built": "2027-01-01T23:25:14Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,9 +58,9 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 35,
    "kept": 5,
-   "added": 1,
+   "added": 0,
    "error": "",
    "near_misses": [
     "What Happens to Gold and Silver Between the Fed\u2019s Last Hike and Its First Cut?",
@@ -72,7 +72,7 @@
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle",
     "Morgan Stanley Sees 3 Rate Hikes In 4 Months \u2013 Citi Expects Fed\u2019s \u2018Push-Pull\u2019 With Tight Financial Conditions To Persist In 2027",
-    "More rate hikes could be in the Fed's future for 2027"
+    "Fed injects $20.5 billion in repo facility ahead of year-end"
    ]
   },
   {
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
+   "fetched": 39,
    "kept": 1,
    "added": 0,
    "error": "",
