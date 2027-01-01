@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T21:52:00Z",
+ "built": "2027-01-01T22:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,19 +58,19 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
-   "kept": 5,
+   "fetched": 35,
+   "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
     "What Happens to Gold and Silver Between the Fed\u2019s Last Hike and Its First Cut?",
     "Inside the Fed's December debate: hawks, job market pain, and AI risks",
+    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "Dec. 31 Was a Target for Ending the Fed\u2019s Account Pause",
     "Fed's year-end liquidity support sees modest demand as repo borrowing stands at $20.5 billion",
-    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
-    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
-    "Fed's December minutes was 'very hawkish,' says Fedwatch Advisors' Ben Emons",
     "Why inflation will still be the Fed's biggest headache in 2027",
+    "Fed's December minutes was 'very hawkish,' says Fedwatch Advisors' Ben Emons",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle",
     "Morgan Stanley Sees 3 Rate Hikes In 4 Months \u2013 Citi Expects Fed\u2019s \u2018Push-Pull\u2019 With Tight Financial Conditions To Persist In 2027"
    ]
@@ -121,7 +121,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 10,
+   "fetched": 9,
    "kept": 1,
    "added": 0,
    "error": "",
