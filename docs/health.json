@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T14:52:00Z",
+ "built": "2027-01-01T15:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -21,8 +21,7 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "US yields surge in 2026 as the Fed/Markets gets it wrong",
-    "US companies plan 4% price rises in 2027. Why the Fed fears it\u2019s becoming a habit"
+    "US yields surge in 2026 as the Fed/Markets gets it wrong"
    ]
   },
   {
@@ -59,10 +58,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 51,
+   "kept": 4,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Dec. 31 Was a Target for Ending the Fed\u2019s Account Pause",
+    "Inside the Fed's December debate: hawks, job market pain, and AI risks",
+    "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
+    "Why inflation will still be the Fed's biggest headache in 2027",
+    "Fed's year-end liquidity support sees modest demand as repo borrowing stands at $20.5 billion",
+    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
+    "Fed injects $20.5 billion in repo facility ahead of year-end",
+    "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+    "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -71,7 +82,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 75,
-   "added": 29,
+   "added": 30,
    "error": "",
    "near_misses": [
     "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
@@ -91,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 38,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -123,7 +134,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 51,
    "kept": 0,
    "added": 0,
    "error": "",
