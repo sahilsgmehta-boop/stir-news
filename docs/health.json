@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T21:07:00Z",
+ "built": "2027-01-01T21:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,8 +58,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
-   "kept": 3,
+   "fetched": 46,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -153,10 +153,14 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
+   "fetched": 20,
    "kept": 0,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Video: Bank of Canada governor warns of slowing economic growth",
+    "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began"
+   ]
   },
   {
    "id": "gn_snb",
