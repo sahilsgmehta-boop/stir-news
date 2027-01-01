@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T05:37:00Z",
+ "built": "2027-01-01T05:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -60,10 +60,22 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 58,
+   "kept": 2,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Dec. 31 Was a Target for Ending the Fed\u2019s Account Pause",
+    "Fed's year-end liquidity support sees modest demand as repo borrowing stands at $20.5 billion",
+    "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
+    "Why inflation will still be the Fed's biggest headache in 2027",
+    "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
+    "Inside the Fed's December debate: hawks, job market pain, and AI risks",
+    "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle",
+    "Fed injects $20.5 billion in repo facility ahead of year-end",
+    "Morgan Stanley Sees 3 Rate Hikes In 4 Months \u2013 Citi Expects Fed\u2019s \u2018Push-Pull\u2019 With Tight Financial Conditions To Persist In 2027",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show"
+   ]
   },
   {
    "id": "gn_fed2",
@@ -92,11 +104,12 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 48,
    "kept": 3,
    "added": 0,
    "error": "",
    "near_misses": [
+    "Lagarde adds to the Euro dovishness",
     "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
     "EUR/USD: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
     "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
@@ -105,8 +118,7 @@
     "ECB official quits early, warns of inflation missteps and looming risks",
     "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
     "Lagarde Maxime vs Suyarov Mukhammadzokhid - 2026 FIDE World Blitz Championships | Open",
-    "Goutham Krishna H vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
-    "EUR/USD Forecast: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight"
+    "Goutham Krishna H vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open"
    ]
   },
   {
@@ -129,7 +141,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 30,
+   "fetched": 31,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -137,6 +149,7 @@
     "GBP/USD Price Forecast \u2014 GBP/USD (1.2709) 1.2835 Upside Target on 21-Month Low and 5-4 BoE Split",
     "GBP/USD hits 52-week low on Fed rate rise bets",
     "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
+    "UK CPI vs CPIH: Which Inflation Measure Does the Bank of England Target?",
     "Bank of England CPI Letter Flags February Rate Rise Risk"
    ]
   },
