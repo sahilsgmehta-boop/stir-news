@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T17:55:01Z",
+ "built": "2027-01-01T18:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 51,
    "kept": 2,
    "added": 0,
    "error": "",
@@ -68,8 +68,8 @@
     "Dec. 31 Was a Target for Ending the Fed\u2019s Account Pause",
     "Fed's year-end liquidity support sees modest demand as repo borrowing stands at $20.5 billion",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
-    "Why inflation will still be the Fed's biggest headache in 2027",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
+    "Why inflation will still be the Fed's biggest headache in 2027",
     "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
     "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle",
     "Fed injects $20.5 billion in repo facility ahead of year-end"
@@ -81,8 +81,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 64,
-   "added": 11,
+   "kept": 65,
+   "added": 13,
    "error": "",
    "near_misses": [
     "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
@@ -102,15 +102,15 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
+   "fetched": 40,
    "kept": 1,
    "added": 0,
    "error": "",
    "near_misses": [
     "Lagarde Enters 2027 With Inflation Still Far From ECB\u2019s 2% Goal",
     "EUR/USD: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
-    "No Klaus Schwab, Christine Lagarde at helm: What to expect when Davos 2027 kicks off on Jan 18",
     "The inflation problem for the new President of the European Central Bank.",
+    "No Klaus Schwab, Christine Lagarde at helm: What to expect when Davos 2027 kicks off on Jan 18",
     "Lagarde's Pivot: Change at Davos 2027-2028 for Tech Boards",
     "EUR/USD Forecast: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight"
    ]
@@ -120,7 +120,7 @@
    "name": "Google News: ECB names",
    "kind": "news",
    "ok": true,
-   "fetched": 8,
+   "fetched": 9,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -157,7 +157,8 @@
    "added": 0,
    "error": "",
    "near_misses": [
-    "Video: Bank of Canada governor warns of slowing economic growth"
+    "Video: Bank of Canada governor warns of slowing economic growth",
+    "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began"
    ]
   },
   {
