@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T04:37:01Z",
+ "built": "2027-01-01T04:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -59,71 +59,125 @@
    "id": "gn_fed",
    "name": "Google News: Fed",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
+   "ok": true,
+   "fetched": 58,
+   "kept": 2,
    "added": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "",
+   "near_misses": [
+    "Dec. 31 Was a Target for Ending the Fed\u2019s Account Pause",
+    "Why inflation will still be the Fed's biggest headache in 2027",
+    "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
+    "Inside the Fed's December debate: hawks, job market pain, and AI risks",
+    "Fed injects $20.5 billion in repo facility ahead of year-end",
+    "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle",
+    "Morgan Stanley Sees 3 Rate Hikes In 4 Months \u2013 Citi Expects Fed\u2019s \u2018Push-Pull\u2019 With Tight Financial Conditions To Persist In 2027",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
+    "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
+    "Why 3% is the new 2% on Fed\u2019s preferred inflation measure"
+   ]
   },
   {
    "id": "gn_fed2",
    "name": "Google News: Fed names",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "fetched": 100,
+   "kept": 62,
+   "added": 9,
+   "error": "",
+   "near_misses": [
+    "Three things that will shape Warsh\u2019s Fed reform agenda in 2027",
+    "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+    "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+    "Jack Farley 2027 outlook: Fed hikes and chip stocks",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Fed raises rates, sees more to come in '27",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
+   "ok": true,
+   "fetched": 46,
+   "kept": 3,
    "added": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "",
+   "near_misses": [
+    "Christine Lagarde Helped Block Binance\u2019s Foothold in Europe",
+    "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
+    "Lagarde's Pivot: Change at Davos 2027-2028 for Tech Boards",
+    "No Klaus Schwab, Christine Lagarde at helm: What to expect when Davos 2027 kicks off on Jan 18",
+    "ECB official quits early, warns of inflation missteps and looming risks",
+    "Sahidi Samir vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "EUR/USD: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
+    "Lagarde Maxime vs Suyarov Mukhammadzokhid - 2026 FIDE World Blitz Championships | Open",
+    "Goutham Krishna H vs Lagarde Maxime - 2026 FIDE World Blitz Championships | Open",
+    "EUR/USD Forecast: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
+   "ok": true,
+   "fetched": 18,
+   "kept": 3,
    "added": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "",
+   "near_misses": [
+    "Euro rises as Japanese Yen weakens as ECB, BoJ paths diverge",
+    "REC obtains USD-300m ECB loan for renewables funding in India",
+    "Euro Slides to 1.0613 Low as Fed Hike Odds Widen Rate Gap With ECB"
+   ]
   },
   {
    "id": "gn_boe",
    "name": "Google News: BoE",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 30,
    "kept": 0,
    "added": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "",
+   "near_misses": [
+    "GBP/USD Price Forecast \u2014 GBP/USD (1.2709) 1.2835 Upside Target on 21-Month Low and 5-4 BoE Split",
+    "GBP/USD hits 52-week low on Fed rate rise bets",
+    "US Dollar forecast: Overbought DXY eases after ECB hike and surprise BoE hold",
+    "Bank of England CPI Letter Flags February Rate Rise Risk"
+   ]
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "kept": 0,
    "added": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "",
+   "near_misses": [
+    "Video: Bank of Canada governor warns of slowing economic growth",
+    "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began"
+   ]
   },
   {
    "id": "gn_snb",
    "name": "Google News: SNB",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 1,
    "kept": 0,
    "added": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "",
+   "near_misses": [
+    "SNB Refrained From Currency Interventions in Third Quarter"
+   ]
   },
   {
    "id": "ft_cb",
