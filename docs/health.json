@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T21:22:00Z",
+ "built": "2027-01-01T21:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 45,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -82,7 +82,7 @@
    "ok": true,
    "fetched": 100,
    "kept": 64,
-   "added": 13,
+   "added": 17,
    "error": "",
    "near_misses": [
     "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 40,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -136,7 +136,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 47,
+   "fetched": 48,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -153,13 +153,12 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 20,
+   "fetched": 19,
    "kept": 0,
    "added": 0,
    "error": "",
    "near_misses": [
-    "Video: Bank of Canada governor warns of slowing economic growth",
-    "Bank of Canada Sees Biggest Single-Week Cash Jump Since Records Began"
+    "Video: Bank of Canada governor warns of slowing economic growth"
    ]
   },
   {
