@@ -1,5 +1,5 @@
 {
- "built": "2027-01-02T04:07:00Z",
+ "built": "2027-01-02T04:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,12 +58,13 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 38,
-   "kept": 5,
+   "fetched": 40,
+   "kept": 6,
    "added": 0,
    "error": "",
    "near_misses": [
     "In the Fed\u2019s mind: What monetary policy surprises reveal",
+    "Iran Peace Deal No Silver Bullet for Fed\u2019s Inflation Dilemma: Mike Dolan",
     "What Happens to Gold and Silver Between the Fed\u2019s Last Hike and Its First Cut?",
     "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "Dec. 31 Was a Target for Ending the Fed\u2019s Account Pause",
@@ -71,8 +72,7 @@
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle",
     "Fed's year-end liquidity support sees modest demand as repo borrowing stands at $20.5 billion",
-    "Morgan Stanley Sees 3 Rate Hikes In 4 Months \u2013 Citi Expects Fed\u2019s \u2018Push-Pull\u2019 With Tight Financial Conditions To Persist In 2027",
-    "Fed injects $20.5 billion in repo facility ahead of year-end"
+    "Morgan Stanley Sees 3 Rate Hikes In 4 Months \u2013 Citi Expects Fed\u2019s \u2018Push-Pull\u2019 With Tight Financial Conditions To Persist In 2027"
    ]
   },
   {
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
+   "kept": 64,
    "added": 16,
    "error": "",
    "near_misses": [
@@ -92,8 +92,8 @@
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Jack Farley 2027 outlook: Fed hikes and chip stocks",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "Fed raises rates, sees more to come in '27",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent"
    ]
   },
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -114,7 +114,8 @@
     "No Klaus Schwab, Christine Lagarde at helm: What to expect when Davos 2027 kicks off on Jan 18",
     "Lagarde's Pivot: Change at Davos 2027-2028 for Tech Boards",
     "The inflation problem for the new President of the European Central Bank.",
-    "EUR/USD Forecast: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight"
+    "EUR/USD Forecast: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
+    "Bank of England vs ECB Rate Decisions: How to Read the Statements"
    ]
   },
   {
@@ -145,7 +146,6 @@
     "AI boom could trigger market shocks - Bank of England boss warns",
     "GBP/USD Price Forecast \u2014 GBP/USD (1.2709) 1.2835 Upside Target on 21-Month Low and 5-4 BoE Split",
     "GBP/USD hits 52-week low on Fed rate rise bets",
-    "GBP/USD Forecast: Pound Loses 1.2700 as the BoE Falls Behind the Fed",
     "Bank of England vs ECB Rate Decisions: How to Read the Statements",
     "UK CPI vs CPIH: Which Inflation Measure Does the Bank of England Target?"
    ]
