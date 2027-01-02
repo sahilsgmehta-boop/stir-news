@@ -18283,6 +18283,18 @@
    "why": "Lawyer's comments on White House fraud hearing, not Cook's policy remarks",
    "at": "2027-01-02T06:50:00Z",
    "by": "claude"
+  },
+  "61387fb12172": {
+   "drop": "recap",
+   "why": "Lone NewsBreak clickbait on New Year's Day; no wire or Fed item, no new Cook remark found",
+   "at": "2027-01-02T11:55:00Z",
+   "by": "claude"
+  },
+  "a8b8fb616e68": {
+   "drop": "not a remark",
+   "why": "Opinion column about Warsh, not his own words",
+   "at": "2027-01-02T11:55:00Z",
+   "by": "claude"
   }
  }
 }
