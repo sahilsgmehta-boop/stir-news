@@ -1,5 +1,5 @@
 {
- "built": "2027-01-02T11:07:00Z",
+ "built": "2027-01-02T11:22:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -80,10 +80,22 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "fetched": 100,
+   "kept": 77,
+   "added": 36,
+   "error": "",
+   "near_misses": [
+    "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
+    "Three things that will shape Warsh\u2019s Fed reform agenda in 2027",
+    "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Fed raises rates, sees more to come in '27",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+    "AI-enabled attacks top of mind for the Fed: Bowman"
+   ]
   },
   {
    "id": "gn_ecb",
@@ -98,8 +110,6 @@
     "Freight giant Kuehne+Nagel says intruders accessed its data",
     "Lagarde Leaves Inflation Puzzle for Successor as Data Arrives",
     "Lagarde Enters 2027 With Inflation Still Far From ECB\u2019s 2% Goal",
-    "EUR/USD: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
-    "Lagarde's Pivot: Change at Davos 2027-2028 for Tech Boards",
     "The inflation problem for the new President of the European Central Bank.",
     "Bank of England vs ECB Rate Decisions: How to Read the Statements"
    ]
@@ -123,7 +133,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 45,
    "kept": 0,
    "added": 0,
    "error": "",
