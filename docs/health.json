@@ -1,5 +1,5 @@
 {
- "built": "2027-01-02T11:37:00Z",
+ "built": "2027-01-02T11:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 41,
+   "fetched": 42,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 36,
+   "fetched": 35,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -110,8 +110,7 @@
     "Freight giant Kuehne+Nagel says intruders accessed its data",
     "Lagarde Leaves Inflation Puzzle for Successor as Data Arrives",
     "Lagarde Enters 2027 With Inflation Still Far From ECB\u2019s 2% Goal",
-    "The inflation problem for the new President of the European Central Bank.",
-    "Bank of England vs ECB Rate Decisions: How to Read the Statements"
+    "The inflation problem for the new President of the European Central Bank."
    ]
   },
   {
@@ -133,7 +132,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 44,
+   "fetched": 45,
    "kept": 0,
    "added": 0,
    "error": "",
