@@ -1,5 +1,5 @@
 {
- "built": "2027-01-02T04:22:00Z",
+ "built": "2027-01-02T04:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,8 +58,8 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 40,
-   "kept": 6,
+   "fetched": 42,
+   "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
@@ -71,8 +71,8 @@
     "Why inflation will still be the Fed's biggest headache in 2027",
     "Data center buildout fuels Fed\u2019s inflation worries, minutes show",
     "The Fed\u2019s rate outlook intensifies the financing risks of the AI investment cycle",
-    "Fed's year-end liquidity support sees modest demand as repo borrowing stands at $20.5 billion",
-    "Morgan Stanley Sees 3 Rate Hikes In 4 Months \u2013 Citi Expects Fed\u2019s \u2018Push-Pull\u2019 With Tight Financial Conditions To Persist In 2027"
+    "Morgan Stanley Sees 3 Rate Hikes In 4 Months \u2013 Citi Expects Fed\u2019s \u2018Push-Pull\u2019 With Tight Financial Conditions To Persist In 2027",
+    "Fed's year-end liquidity support sees modest demand as repo borrowing stands at $20.5 billion"
    ]
   },
   {
@@ -81,7 +81,7 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 64,
+   "kept": 63,
    "added": 16,
    "error": "",
    "near_misses": [
