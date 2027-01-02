@@ -1,5 +1,5 @@
 {
- "built": "2027-01-02T08:37:00Z",
+ "built": "2027-01-02T08:52:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 47,
    "kept": 6,
    "added": 0,
    "error": "",
@@ -79,31 +79,59 @@
    "id": "gn_fed2",
    "name": "Google News: Fed names",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "added": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "fetched": 100,
+   "kept": 64,
+   "added": 19,
+   "error": "",
+   "near_misses": [
+    "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
+    "Three things that will shape Warsh\u2019s Fed reform agenda in 2027",
+    "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
+    "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
+    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Jack Farley 2027 outlook: Fed hikes and chip stocks",
+    "Fed raises rates, sees more to come in '27",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent"
+   ]
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
+   "ok": true,
+   "fetched": 42,
+   "kept": 1,
    "added": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "",
+   "near_misses": [
+    "Freight giant Kuehne+Nagel says intruders accessed its data",
+    "Lagarde Leaves Inflation Puzzle for Successor as Data Arrives",
+    "Lagarde Enters 2027 With Inflation Still Far From ECB\u2019s 2% Goal",
+    "EUR/USD: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
+    "Lagarde's Pivot: Change at Davos 2027-2028 for Tech Boards",
+    "The inflation problem for the new President of the European Central Bank.",
+    "EUR/USD forecast: why the ECB is unlikely to deliver a dovish hike",
+    "EUR/USD Forecast: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
+    "Bank of England vs ECB Rate Decisions: How to Read the Statements"
+   ]
   },
   {
    "id": "gn_ecb2",
    "name": "Google News: ECB names",
    "kind": "news",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
+   "ok": true,
+   "fetched": 9,
+   "kept": 1,
    "added": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "",
+   "near_misses": [
+    "Lagarde Enters 2027 With Inflation Still Far From ECB\u2019s 2% Goal",
+    "Euro rises as Japanese Yen weakens as ECB, BoJ paths diverge",
+    "The inflation problem for the new President of the European Central Bank."
+   ]
   },
   {
    "id": "gn_boe",
@@ -118,6 +146,7 @@
     "BRUMMER: Government must select next Bank of England boss carefully",
     "GBP/USD Price Forecast \u2014 GBP/USD (1.2709) 1.2835 Upside Target on 21-Month Low and 5-4 BoE Split",
     "AI boom could trigger market shocks - Bank of England boss warns",
+    "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss",
     "GBP/USD Forecast: Pound Loses 1.2700 as the BoE Falls Behind the Fed",
     "Bank of England vs ECB Rate Decisions: How to Read the Statements",
     "UK CPI vs CPIH: Which Inflation Measure Does the Bank of England Target?"
