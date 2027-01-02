@@ -1,5 +1,5 @@
 {
- "built": "2027-01-02T05:22:00Z",
+ "built": "2027-01-02T05:37:01Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 44,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -81,8 +81,8 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 63,
-   "added": 16,
+   "kept": 64,
+   "added": 19,
    "error": "",
    "near_misses": [
     "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
@@ -90,8 +90,8 @@
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
     "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
     "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "Jack Farley 2027 outlook: Fed hikes and chip stocks",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
+    "Jack Farley 2027 outlook: Fed hikes and chip stocks",
     "Fed raises rates, sees more to come in '27",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent"
@@ -102,7 +102,7 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 43,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -138,7 +138,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 49,
+   "fetched": 48,
    "kept": 0,
    "added": 0,
    "error": "",
