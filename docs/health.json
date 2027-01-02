@@ -1,5 +1,5 @@
 {
- "built": "2027-01-02T09:37:00Z",
+ "built": "2027-01-02T09:52:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -102,10 +102,20 @@
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 0,
-   "kept": 0,
+   "fetched": 39,
+   "kept": 1,
    "added": 0,
-   "error": "rate-limited by Google News this pass; retried next pass"
+   "error": "",
+   "near_misses": [
+    "Freight giant Kuehne+Nagel says intruders accessed its data",
+    "Lagarde Leaves Inflation Puzzle for Successor as Data Arrives",
+    "Lagarde Enters 2027 With Inflation Still Far From ECB\u2019s 2% Goal",
+    "EUR/USD: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
+    "Lagarde's Pivot: Change at Davos 2027-2028 for Tech Boards",
+    "The inflation problem for the new President of the European Central Bank.",
+    "EUR/USD Forecast: Slowing Eurozone Money Growth Complicates the ECB's Inflation Fight",
+    "Bank of England vs ECB Rate Decisions: How to Read the Statements"
+   ]
   },
   {
    "id": "gn_ecb2",
