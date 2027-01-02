@@ -1,5 +1,5 @@
 {
- "built": "2027-01-02T12:52:00Z",
+ "built": "2027-01-02T13:07:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,18 +58,18 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 43,
+   "fetched": 42,
    "kept": 5,
    "added": 0,
    "error": "",
    "near_misses": [
     "In the Fed\u2019s mind: What monetary policy surprises reveal",
     "Morici: Fed\u2019s misplaced optimism on inflation",
+    "Will the Fed raise interest rates this year? Divided economists weigh in",
     "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed\u2019s Abandon of the Third Mandate",
-    "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
     "What Happens to Gold and Silver Between the Fed\u2019s Last Hike and Its First Cut?",
-    "Iran Peace Deal No Silver Bullet for Fed\u2019s Inflation Dilemma: Mike Dolan",
     "Dec. 31 Was a Target for Ending the Fed\u2019s Account Pause",
+    "Iran Peace Deal No Silver Bullet for Fed\u2019s Inflation Dilemma: Mike Dolan",
     "Why inflation will still be the Fed's biggest headache in 2027",
     "Fed's year-end liquidity support sees modest demand as repo borrowing stands at $20.5 billion",
     "Fed\u2019s Second 2026 Hike Sends Bitcoin To $47,650, Lowest Since 2024"
@@ -80,29 +80,17 @@
    "name": "Google News: Fed names",
    "kind": "news",
    "ok": true,
-   "fetched": 100,
-   "kept": 63,
-   "added": 15,
-   "error": "",
-   "near_misses": [
-    "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
-    "Three things that will shape Warsh\u2019s Fed reform agenda in 2027",
-    "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
-    "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
-    "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
-    "Fed raises rates, sees more to come in '27",
-    "AI-enabled attacks top of mind for the Fed: Bowman",
-    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "added": 0,
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_ecb",
    "name": "Google News: ECB",
    "kind": "news",
    "ok": true,
-   "fetched": 39,
+   "fetched": 40,
    "kept": 1,
    "added": 0,
    "error": "",
@@ -136,26 +124,17 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 46,
+   "fetched": 0,
    "kept": 0,
    "added": 0,
-   "error": "",
-   "near_misses": [
-    "BRUMMER: Government must select next Bank of England boss carefully",
-    "GBP/USD Price Forecast \u2014 GBP/USD (1.2709) 1.2835 Upside Target on 21-Month Low and 5-4 BoE Split",
-    "AI boom could trigger market shocks - Bank of England boss warns",
-    "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss",
-    "Bank of England vs ECB Rate Decisions: How to Read the Statements",
-    "UK CPI vs CPIH: Which Inflation Measure Does the Bank of England Target?",
-    "Iran oil shock tests Fed rate strategy, deVere warns"
-   ]
+   "error": "rate-limited by Google News this pass; retried next pass"
   },
   {
    "id": "gn_boc",
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 16,
+   "fetched": 15,
    "kept": 0,
    "added": 0,
    "error": "",
