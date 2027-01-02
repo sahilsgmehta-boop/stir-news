@@ -1,5 +1,5 @@
 {
- "built": "2027-01-02T11:22:00Z",
+ "built": "2027-01-02T11:37:00Z",
  "sources": [
   {
    "id": "il_cb",
@@ -58,7 +58,7 @@
    "name": "Google News: Fed",
    "kind": "news",
    "ok": true,
-   "fetched": 42,
+   "fetched": 41,
    "kept": 5,
    "added": 0,
    "error": "",
@@ -81,20 +81,20 @@
    "kind": "news",
    "ok": true,
    "fetched": 100,
-   "kept": 77,
-   "added": 36,
+   "kept": 63,
+   "added": 15,
    "error": "",
    "near_misses": [
     "Fed Officials Said Progress on Taming Inflation Had \u2018Stalled\u2019",
     "Three things that will shape Warsh\u2019s Fed reform agenda in 2027",
     "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
-    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
-    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike",
     "The Federal Reserve\u2019s Christopher Waller on where interest rates are headed in 2027",
     "Fed raises rates, sees more to come in '27",
+    "AI-enabled attacks top of mind for the Fed: Bowman",
     "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "AI-enabled attacks top of mind for the Fed: Bowman"
+    "The New York Times. . President Trump said Kevin M. Warsh, the chairman of the Federal Reserve, called him to laud the strength of the economy ahead of the cent"
    ]
   },
   {
@@ -133,7 +133,7 @@
    "name": "Google News: BoE",
    "kind": "news",
    "ok": true,
-   "fetched": 45,
+   "fetched": 44,
    "kept": 0,
    "added": 0,
    "error": "",
@@ -151,7 +151,7 @@
    "name": "Google News: BoC",
    "kind": "news",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "kept": 0,
    "added": 0,
    "error": "",
